@@ -1,0 +1,266 @@
+{
+  "bookId": "2chronicles",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2chronicles-hard-1",
+      "text": "How many talents of gold did Solomon use to overlay the Most Holy Place?",
+      "options": [
+        "300 talents",
+        "450 talents",
+        "600 talents",
+        "900 talents"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 3:8"
+    },
+    {
+      "id": "2chronicles-hard-2",
+      "text": "What were the dimensions of the bronze altar Solomon made?",
+      "options": [
+        "10 cubits high and 10 cubits square",
+        "20 cubits high and 20 cubits square",
+        "20 cubits long, 20 cubits wide, and 10 cubits high",
+        "30 cubits long, 10 cubits wide, and 5 cubits high"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 4:1"
+    },
+    {
+      "id": "2chronicles-hard-3",
+      "text": "How many gold lampstands did Solomon place in the temple?",
+      "options": [
+        "5",
+        "7",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 4:7"
+    },
+    {
+      "id": "2chronicles-hard-4",
+      "text": "What was the capacity of the bronze Sea (large basin) in the temple?",
+      "options": [
+        "2,000 baths",
+        "3,000 baths",
+        "4,000 baths",
+        "5,000 baths"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 4:5"
+    },
+    {
+      "id": "2chronicles-hard-5",
+      "text": "Who was the skilled craftsman from Tyre who worked with bronze for Solomon's temple?",
+      "options": [
+        "Hiram-Abi",
+        "Bezalel",
+        "Oholiab",
+        "Adoniram"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 2:13-14"
+    },
+    {
+      "id": "2chronicles-hard-6",
+      "text": "How many gold shields did Solomon make for the Palace of the Forest of Lebanon?",
+      "options": [
+        "200 large shields and 300 small shields",
+        "300 large shields and 300 small shields",
+        "500 large shields only",
+        "200 large shields and 500 small shields"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 9:15-16"
+    },
+    {
+      "id": "2chronicles-hard-7",
+      "text": "How many stalls for horses did Solomon have?",
+      "options": [
+        "4,000",
+        "12,000",
+        "40,000",
+        "144,000"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 9:25"
+    },
+    {
+      "id": "2chronicles-hard-8",
+      "text": "Who was the Egyptian king who attacked Jerusalem in Rehoboam's fifth year?",
+      "options": [
+        "Pharaoh Neco",
+        "Pharaoh Shishak",
+        "Pharaoh Hophra",
+        "Pharaoh So"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 12:2"
+    },
+    {
+      "id": "2chronicles-hard-9",
+      "text": "How many men did King Abijah of Judah lose in battle against King Jeroboam of Israel?",
+      "options": [
+        "50,000",
+        "400,000",
+        "500,000",
+        "Not specified in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 13:3-18"
+    },
+    {
+      "id": "2chronicles-hard-10",
+      "text": "How many men did King Jeroboam lose in battle against King Abijah?",
+      "options": [
+        "300,000",
+        "400,000",
+        "500,000",
+        "800,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 13:17"
+    },
+    {
+      "id": "2chronicles-hard-11",
+      "text": "What was the size of the Ethiopian army that came against King Asa?",
+      "options": [
+        "A million men",
+        "500,000 men",
+        "300,000 men",
+        "100,000 men"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 14:9"
+    },
+    {
+      "id": "2chronicles-hard-12",
+      "text": "For how many years was there no war during Asa's reign?",
+      "options": [
+        "5 years",
+        "10 years",
+        "20 years",
+        "35 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 14:1"
+    },
+    {
+      "id": "2chronicles-hard-13",
+      "text": "What was King Asa's disease that afflicted his feet?",
+      "options": [
+        "Leprosy",
+        "Dropsy",
+        "A severe foot disease",
+        "Not specified in the text"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 16:12"
+    },
+    {
+      "id": "2chronicles-hard-14",
+      "text": "How many fighting men did Jehoshaphat have in his army?",
+      "options": [
+        "780,000",
+        "1,160,000",
+        "1,600,000",
+        "2,000,000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 17:14-18"
+    },
+    {
+      "id": "2chronicles-hard-15",
+      "text": "What prophet confronted Jehoshaphat about his alliance with wicked King Ahab?",
+      "options": [
+        "Elijah",
+        "Elisha",
+        "Jehu son of Hanani",
+        "Micaiah son of Imlah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 19:2"
+    },
+    {
+      "id": "2chronicles-hard-16",
+      "text": "Who was the Levite who prophesied victory for Jehoshaphat before the battle against Moab and Ammon?",
+      "options": [
+        "Asaph",
+        "Jahaziel son of Zechariah",
+        "Jehu son of Hanani",
+        "Eliezer son of Dodavahu"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 20:14-17"
+    },
+    {
+      "id": "2chronicles-hard-17",
+      "text": "What happened to the ships that Jehoshaphat built at Ezion Geber?",
+      "options": [
+        "They were captured by enemies",
+        "They were destroyed in a storm",
+        "They were wrecked and could not sail",
+        "They successfully brought gold from Ophir"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 20:36-37"
+    },
+    {
+      "id": "2chronicles-hard-18",
+      "text": "How did King Jehoram kill his brothers when he became king?",
+      "options": [
+        "With the sword",
+        "By poisoning them",
+        "By burning them alive",
+        "By throwing them from the city walls"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 21:4"
+    },
+    {
+      "id": "2chronicles-hard-19",
+      "text": "What was the disease that afflicted King Jehoram before his death?",
+      "options": [
+        "Leprosy",
+        "A disease of the bowels",
+        "Blindness",
+        "Paralysis"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 21:18-19"
+    },
+    {
+      "id": "2chronicles-hard-20",
+      "text": "How many oxen did King Hezekiah and the officials provide for the Passover celebration?",
+      "options": [
+        "1,000 bulls and 7,000 sheep",
+        "1,000 bulls and 10,000 sheep",
+        "2,000 bulls and 14,000 sheep",
+        "3,000 bulls and 17,000 sheep"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 30:24"
+    }
+  ]
+}

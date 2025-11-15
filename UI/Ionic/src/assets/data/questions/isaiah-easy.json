@@ -1,0 +1,266 @@
+{
+  "bookId": "isaiah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "isaiah-easy-1",
+      "text": "During whose reigns did Isaiah prophesy according to Isaiah 1:1?",
+      "options": [
+        "Saul, David, and Solomon",
+        "Uzziah, Jotham, Ahaz, and Hezekiah",
+        "Jehoiakim, Jehoiachin, and Zedekiah",
+        "Jeroboam, Zechariah, and Menahem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 1:1"
+    },
+    {
+      "id": "isaiah-easy-2",
+      "text": "In Isaiah's vision in chapter 6, what did the seraphim use to cleanse Isaiah's lips?",
+      "options": [
+        "Water from the Jordan",
+        "Oil from the temple",
+        "A burning coal from the altar",
+        "Gold from the ark"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 6:6-7"
+    },
+    {
+      "id": "isaiah-easy-3",
+      "text": "According to Isaiah 7, what was the name of the child who would be a sign that God was with his people?",
+      "options": [
+        "Maher-Shalal-Hash-Baz",
+        "Immanuel",
+        "Shear-Jashub",
+        "Wonderful Counselor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 7:14"
+    },
+    {
+      "id": "isaiah-easy-4",
+      "text": "In Isaiah 9, what titles are given to the child who will be born?",
+      "options": [
+        "King of Kings and Lord of Lords",
+        "Alpha and Omega, Beginning and End",
+        "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace",
+        "The Way, the Truth, and the Life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 9:6"
+    },
+    {
+      "id": "isaiah-easy-5",
+      "text": "According to Isaiah 11, what will come from the stump of Jesse?",
+      "options": [
+        "A branch",
+        "A flood",
+        "A fire",
+        "A sword"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 11:1"
+    },
+    {
+      "id": "isaiah-easy-6",
+      "text": "In Isaiah 40, to what are people compared?",
+      "options": [
+        "Trees of the field",
+        "Stars in the sky",
+        "Grass that withers",
+        "Sheep without a shepherd"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 40:6-8"
+    },
+    {
+      "id": "isaiah-easy-7",
+      "text": "In Isaiah 40, what does God say about those who wait on the Lord?",
+      "options": [
+        "They shall be comforted",
+        "They shall inherit the earth",
+        "They shall be called children of God",
+        "They shall renew their strength"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Isaiah 40:31"
+    },
+    {
+      "id": "isaiah-easy-8",
+      "text": "According to Isaiah 53, how is the suffering servant described?",
+      "options": [
+        "Mighty in battle",
+        "Despised and rejected",
+        "Wealthy and powerful",
+        "Honored and celebrated"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 53:3"
+    },
+    {
+      "id": "isaiah-easy-9",
+      "text": "In Isaiah 55, what does God say is not like human thoughts and ways?",
+      "options": [
+        "His thoughts and ways",
+        "The sun and moon",
+        "The stars and planets",
+        "The mountains and hills"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 55:8-9"
+    },
+    {
+      "id": "isaiah-easy-10",
+      "text": "According to Isaiah 61, who is anointed to bring good news to the poor?",
+      "options": [
+        "The king",
+        "The priests",
+        "The Spirit of the Lord",
+        "Isaiah himself"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Isaiah 61:1"
+    },
+    {
+      "id": "isaiah-easy-11",
+      "text": "In Isaiah 1, what does God say he is weary of?",
+      "options": [
+        "The people's pride",
+        "Their burnt offerings and sacrifices",
+        "Their complaining",
+        "Their lack of faith"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 1:11-14"
+    },
+    {
+      "id": "isaiah-easy-12",
+      "text": "According to Isaiah 2, what will happen to the mountain of the Lord's temple in the last days?",
+      "options": [
+        "It will be destroyed",
+        "It will be established as the highest mountain",
+        "It will be covered in darkness",
+        "It will be hidden from view"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 2:2"
+    },
+    {
+      "id": "isaiah-easy-13",
+      "text": "In Isaiah 5, what does Isaiah compare Israel to?",
+      "options": [
+        "A flock of sheep",
+        "A great cedar",
+        "A vineyard",
+        "A mighty river"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 5:1-7"
+    },
+    {
+      "id": "isaiah-easy-14",
+      "text": "According to Isaiah 6, what did the seraphim call to one another in Isaiah's vision?",
+      "options": [
+        "\"Repent, for the kingdom of heaven is at hand!\"",
+        "\"Holy, holy, holy is the Lord of hosts!\"",
+        "\"The Lord is my shepherd, I shall not want.\"",
+        "\"Blessed is he who comes in the name of the Lord!\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 6:3"
+    },
+    {
+      "id": "isaiah-easy-15",
+      "text": "In Isaiah 43, what does God promise to be with his people through?",
+      "options": [
+        "Mountains and valleys",
+        "Darkness and light",
+        "Waters and fire",
+        "Life and death"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 43:2"
+    },
+    {
+      "id": "isaiah-easy-16",
+      "text": "According to Isaiah 60, what will cover the earth while the Lord's glory appears?",
+      "options": [
+        "Fire",
+        "Water",
+        "Darkness",
+        "Light"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 60:2"
+    },
+    {
+      "id": "isaiah-easy-17",
+      "text": "In Isaiah 65, what new things does God say he will create?",
+      "options": [
+        "A new covenant and a new law",
+        "A new heaven and a new earth",
+        "A new temple and a new priesthood",
+        "A new king and a new kingdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 65:17"
+    },
+    {
+      "id": "isaiah-easy-18",
+      "text": "According to Isaiah 29, what city is referred to as \"Ariel\"?",
+      "options": [
+        "Babylon",
+        "Samaria",
+        "Jerusalem",
+        "Damascus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 29:1"
+    },
+    {
+      "id": "isaiah-easy-19",
+      "text": "In Isaiah 37, which king of Assyria threatened Jerusalem during Hezekiah's reign?",
+      "options": [
+        "Nebuchadnezzar",
+        "Sennacherib",
+        "Shalmaneser",
+        "Tiglath-Pileser"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Isaiah 37:1-38"
+    },
+    {
+      "id": "isaiah-easy-20",
+      "text": "According to Isaiah 6, what was Isaiah's response when he heard the voice of the Lord asking who will go?",
+      "options": [
+        "\"Send someone else\"",
+        "\"I am unworthy\"",
+        "\"Here am I. Send me!\"",
+        "\"I am afraid\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Isaiah 6:8"
+    }
+  ]
+}

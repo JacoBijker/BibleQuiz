@@ -1,0 +1,266 @@
+{
+  "bookId": "leviticus",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "lev-hard-1",
+      "text": "What grain offering was to be presented with the daily burnt offering?",
+      "options": [
+        "One-tenth of an ephah of fine flour mixed with one-fourth of a hin of oil",
+        "One-fifth of an ephah of fine flour mixed with one-third of a hin of oil",
+        "One-half of an ephah of fine flour mixed with one-half of a hin of oil",
+        "Two-tenths of an ephah of fine flour mixed with one-third of a hin of oil"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 6:14-15, Numbers 28:5"
+    },
+    {
+      "id": "lev-hard-2",
+      "text": "What was Aaron wearing when he entered the Most Holy Place on the Day of Atonement?",
+      "options": [
+        "His elaborate high priestly garments",
+        "Simple linen garments",
+        "Sackcloth and ashes",
+        "Purple robes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Leviticus 16:4"
+    },
+    {
+      "id": "lev-hard-3",
+      "text": "How many times did the high priest sprinkle blood on the atonement cover on the Day of Atonement?",
+      "options": [
+        "3 times",
+        "5 times",
+        "7 times",
+        "10 times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Leviticus 16:14"
+    },
+    {
+      "id": "lev-hard-4",
+      "text": "What was the name of the man who blasphemed the Name and was stoned?",
+      "options": [
+        "Zimri",
+        "Shelomith's son",
+        "Achan",
+        "Korah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Leviticus 24:10-11"
+    },
+    {
+      "id": "lev-hard-5",
+      "text": "What was the nationality of the father of the man who blasphemed?",
+      "options": [
+        "Israelite",
+        "Egyptian",
+        "Moabite",
+        "Hittite"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Leviticus 24:10"
+    },
+    {
+      "id": "lev-hard-6",
+      "text": "What tribe was the mother of the blasphemer from?",
+      "options": [
+        "Judah",
+        "Reuben",
+        "Dan",
+        "Levi"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Leviticus 24:11"
+    },
+    {
+      "id": "lev-hard-7",
+      "text": "What was the value of a male between 20 and 60 years old in the special vow valuation?",
+      "options": [
+        "30 shekels",
+        "50 shekels",
+        "15 shekels",
+        "10 shekels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Leviticus 27:3"
+    },
+    {
+      "id": "lev-hard-8",
+      "text": "What was the value of a female between 20 and 60 years old in the special vow valuation?",
+      "options": [
+        "10 shekels",
+        "20 shekels",
+        "30 shekels",
+        "40 shekels"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Leviticus 27:4"
+    },
+    {
+      "id": "lev-hard-9",
+      "text": "What offering was required when someone unintentionally defiled something holy?",
+      "options": [
+        "Peace offering",
+        "Sin offering",
+        "Guilt offering",
+        "Wave offering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Leviticus 5:15"
+    },
+    {
+      "id": "lev-hard-10",
+      "text": "How much was added as a penalty when someone sinned against holy things?",
+      "options": [
+        "One-fifth",
+        "One-fourth",
+        "One-third",
+        "One-half"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 5:16"
+    },
+    {
+      "id": "lev-hard-11",
+      "text": "What was the required restitution for defrauding a neighbor?",
+      "options": [
+        "The value plus one-fifth",
+        "The value plus one-fourth",
+        "The value plus one-third",
+        "The value plus one-half"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 6:5"
+    },
+    {
+      "id": "lev-hard-12",
+      "text": "What happened to the remainder of the grain offering?",
+      "options": [
+        "It was burned",
+        "It was given to the poor",
+        "It belonged to Aaron and his sons",
+        "It was returned to the offerer"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Leviticus 2:3"
+    },
+    {
+      "id": "lev-hard-13",
+      "text": "What were the two sons of Aaron who survived the incident with unauthorized fire?",
+      "options": [
+        "Nadab and Abihu",
+        "Hophni and Phinehas",
+        "Gershom and Eliezer",
+        "Eleazar and Ithamar"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Leviticus 10:1-2, 10:12"
+    },
+    {
+      "id": "lev-hard-14",
+      "text": "How many days was a woman ceremonially unclean after giving birth to a boy?",
+      "options": [
+        "7 days",
+        "14 days",
+        "33 days",
+        "40 days"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 12:2"
+    },
+    {
+      "id": "lev-hard-15",
+      "text": "How many days was a woman ceremonially unclean after giving birth to a girl?",
+      "options": [
+        "14 days",
+        "66 days",
+        "80 days",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Leviticus 12:5"
+    },
+    {
+      "id": "lev-hard-16",
+      "text": "What colors might indicate mold in a garment according to Leviticus?",
+      "options": [
+        "Black or brown",
+        "Green or red",
+        "Yellow or blue",
+        "Purple or white"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Leviticus 13:49"
+    },
+    {
+      "id": "lev-hard-17",
+      "text": "In the ritual cleansing of a house with mold, what were the materials used besides the two birds?",
+      "options": [
+        "Cedarwood, hyssop, and scarlet yarn",
+        "Olive oil, salt, and water",
+        "Incense, flour, and wine",
+        "Gold, silver, and bronze"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 14:49-53"
+    },
+    {
+      "id": "lev-hard-18",
+      "text": "What feast occurred on the fifteenth day of the seventh month?",
+      "options": [
+        "Feast of Unleavened Bread",
+        "Feast of Weeks",
+        "Feast of Trumpets",
+        "Feast of Tabernacles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Leviticus 23:34"
+    },
+    {
+      "id": "lev-hard-19",
+      "text": "How long did the Feast of Tabernacles last?",
+      "options": [
+        "3 days",
+        "5 days",
+        "7 days",
+        "10 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Leviticus 23:34"
+    },
+    {
+      "id": "lev-hard-20",
+      "text": "What was the penalty for selling land permanently in Israel?",
+      "options": [
+        "It was impossible - all land reverted in the Jubilee",
+        "The seller was exiled",
+        "The seller paid a heavy fine",
+        "The seller lost all inheritance rights"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 25:23-28"
+    }
+  ]
+}

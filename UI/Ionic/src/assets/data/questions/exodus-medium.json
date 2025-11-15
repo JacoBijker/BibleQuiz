@@ -1,0 +1,266 @@
+{
+  "bookId": "exodus",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "exod-medium-1",
+      "text": "Who was Moses' sister?",
+      "options": [
+        "Rachel",
+        "Ruth",
+        "Miriam",
+        "Leah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 15:20"
+    },
+    {
+      "id": "exod-medium-2",
+      "text": "What was the name of Moses' father-in-law?",
+      "options": [
+        "Jethro",
+        "Hobab",
+        "Reuel",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Exodus 2:18, 3:1, 4:18"
+    },
+    {
+      "id": "exod-medium-3",
+      "text": "What animal did God first turn Moses' staff into?",
+      "options": [
+        "A serpent",
+        "A lion",
+        "An eagle",
+        "A bear"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 4:3"
+    },
+    {
+      "id": "exod-medium-4",
+      "text": "What happened to Moses' hand when he put it inside his cloak and took it out?",
+      "options": [
+        "It shrank",
+        "It grew larger",
+        "It became leprous",
+        "It turned blue"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 4:6"
+    },
+    {
+      "id": "exod-medium-5",
+      "text": "What was the second plague God sent on Egypt?",
+      "options": [
+        "Lice",
+        "Flies",
+        "Frogs",
+        "Darkness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 8:2-6"
+    },
+    {
+      "id": "exod-medium-6",
+      "text": "What did the Israelites put on their doorposts to be spared from the tenth plague?",
+      "options": [
+        "Lamb's blood",
+        "Olive oil",
+        "A mark with hyssop",
+        "A sign in Hebrew"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 12:7"
+    },
+    {
+      "id": "exod-medium-7",
+      "text": "Who led the women in singing after crossing the Red Sea?",
+      "options": [
+        "Zipporah",
+        "Miriam",
+        "Puah",
+        "Shiphrah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 15:20-21"
+    },
+    {
+      "id": "exod-medium-8",
+      "text": "Where did God sweeten bitter water for the Israelites?",
+      "options": [
+        "Elim",
+        "Marah",
+        "Rephidim",
+        "Shur"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 15:23-25"
+    },
+    {
+      "id": "exod-medium-9",
+      "text": "How long were the Israelites to gather manna each week?",
+      "options": [
+        "4 days",
+        "5 days",
+        "6 days",
+        "7 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 16:26"
+    },
+    {
+      "id": "exod-medium-10",
+      "text": "Who held up Moses' hands during the battle with the Amalekites?",
+      "options": [
+        "Joshua and Caleb",
+        "Aaron and Hur",
+        "Nadab and Abihu",
+        "Gershom and Eliezer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 17:12"
+    },
+    {
+      "id": "exod-medium-11",
+      "text": "How long was Moses on Mount Sinai receiving the Law?",
+      "options": [
+        "7 days",
+        "14 days",
+        "30 days",
+        "40 days and 40 nights"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Exodus 24:18"
+    },
+    {
+      "id": "exod-medium-12",
+      "text": "What did Moses do when he saw the golden calf?",
+      "options": [
+        "He prayed for the people",
+        "He broke the tablets of the Law",
+        "He called for Aaron",
+        "He cried out to God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 32:19"
+    },
+    {
+      "id": "exod-medium-13",
+      "text": "What did Moses place in the Ark of the Covenant?",
+      "options": [
+        "The Ten Commandments",
+        "A pot of manna",
+        "Aaron's rod",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 25:16, 40:20"
+    },
+    {
+      "id": "exod-medium-14",
+      "text": "Who was appointed to make the priestly garments?",
+      "options": [
+        "Aaron",
+        "Moses",
+        "Bezalel",
+        "Joshua"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 31:1-11"
+    },
+    {
+      "id": "exod-medium-15",
+      "text": "What did Moses ask to see of God on Mount Sinai?",
+      "options": [
+        "God's power",
+        "God's glory",
+        "God's face",
+        "God's wisdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 33:18"
+    },
+    {
+      "id": "exod-medium-16",
+      "text": "What covering was on Moses' face after speaking with God?",
+      "options": [
+        "Oil",
+        "Water",
+        "A veil",
+        "Gold dust"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 34:33"
+    },
+    {
+      "id": "exod-medium-17",
+      "text": "Who was Bezalel's assistant in building the tabernacle?",
+      "options": [
+        "Aaron",
+        "Oholiab",
+        "Ithamar",
+        "Eleazar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 31:6"
+    },
+    {
+      "id": "exod-medium-18",
+      "text": "What was the basin in the tabernacle made from?",
+      "options": [
+        "Gold",
+        "Silver",
+        "Bronze",
+        "Bronze mirrors"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Exodus 38:8"
+    },
+    {
+      "id": "exod-medium-19",
+      "text": "What was Moses doing when God called to him from the burning bush?",
+      "options": [
+        "Praying",
+        "Tending sheep",
+        "Traveling",
+        "Resting"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 3:1-2"
+    },
+    {
+      "id": "exod-medium-20",
+      "text": "What was special about the bush that Moses saw burning?",
+      "options": [
+        "It was very large",
+        "It was on a mountain",
+        "It was not consumed by the fire",
+        "It spoke with a human voice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Exodus 3:2"
+    }
+  ]
+}

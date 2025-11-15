@@ -1,0 +1,266 @@
+{
+  "bookId": "hosea",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "hosea-easy-1",
+      "text": "Whom did God tell Hosea to marry?",
+      "options": [
+        "A widow",
+        "A foreigner",
+        "A prostitute",
+        "A princess"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 1:2"
+    },
+    {
+      "id": "hosea-easy-2",
+      "text": "What was the name of Hosea's wife?",
+      "options": [
+        "Gomer",
+        "Ruth",
+        "Rahab",
+        "Miriam"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hosea 1:3"
+    },
+    {
+      "id": "hosea-easy-3",
+      "text": "What did Hosea's marriage symbolize?",
+      "options": [
+        "God's blessing on Israel",
+        "Israel's unfaithfulness to God",
+        "The coming prosperity",
+        "The exile to Assyria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 1:2, 3:1"
+    },
+    {
+      "id": "hosea-easy-4",
+      "text": "What was the name of Hosea's first son?",
+      "options": [
+        "Lo-Ruhamah",
+        "Lo-Ammi",
+        "Jezreel",
+        "Jareb"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 1:4"
+    },
+    {
+      "id": "hosea-easy-5",
+      "text": "What does the name Lo-Ruhamah mean?",
+      "options": [
+        "Not loved",
+        "Not my people",
+        "No mercy",
+        "No king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 1:6"
+    },
+    {
+      "id": "hosea-easy-6",
+      "text": "What does the name Lo-Ammi mean?",
+      "options": [
+        "Not loved",
+        "Not my people",
+        "No mercy",
+        "No king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 1:9"
+    },
+    {
+      "id": "hosea-easy-7",
+      "text": "In Hosea 2:23, what does God promise to say to those who were not His people?",
+      "options": [
+        "\"You are my enemy\"",
+        "\"You are my servant\"",
+        "\"You are my people\"",
+        "\"You are my witness\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 2:23"
+    },
+    {
+      "id": "hosea-easy-8",
+      "text": "What did God command Hosea to do after his wife left him?",
+      "options": [
+        "Forget about her",
+        "Find a new wife",
+        "Love her again and buy her back",
+        "Condemn her publicly"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 3:1-2"
+    },
+    {
+      "id": "hosea-easy-9",
+      "text": "What does Hosea 4:6 say is destroyed for lack of knowledge?",
+      "options": [
+        "The temple",
+        "The nation",
+        "God's people",
+        "The priesthood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 4:6"
+    },
+    {
+      "id": "hosea-easy-10",
+      "text": "According to Hosea 6:6, what does God desire rather than sacrifice?",
+      "options": [
+        "Mercy",
+        "Prayer",
+        "Fasting",
+        "Singing"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hosea 6:6"
+    },
+    {
+      "id": "hosea-easy-11",
+      "text": "What does God compare Israel to in Hosea 7:8?",
+      "options": [
+        "A stubborn ox",
+        "A cake not turned over",
+        "A broken bow",
+        "A vine"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 7:8"
+    },
+    {
+      "id": "hosea-easy-12",
+      "text": "What does God say Israel has sown and reaped in Hosea 8:7?",
+      "options": [
+        "Blessing and prosperity",
+        "Wind and whirlwind",
+        "Righteousness and peace",
+        "Seeds and harvest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 8:7"
+    },
+    {
+      "id": "hosea-easy-13",
+      "text": "In Hosea 11:1, God says, \"Out of Egypt I called my...\"",
+      "options": [
+        "Prophet",
+        "People",
+        "Son",
+        "Servant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 11:1"
+    },
+    {
+      "id": "hosea-easy-14",
+      "text": "What does God compare Himself to in Hosea 11:10?",
+      "options": [
+        "A shepherd",
+        "A lion",
+        "A father",
+        "A king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 11:10"
+    },
+    {
+      "id": "hosea-easy-15",
+      "text": "According to Hosea 10:12, what should the people sow for themselves?",
+      "options": [
+        "Seeds of joy",
+        "Righteousness",
+        "Goodwill",
+        "Peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 10:12"
+    },
+    {
+      "id": "hosea-easy-16",
+      "text": "What does God promise to be like to Israel in Hosea 14:5?",
+      "options": [
+        "A shield",
+        "A rock",
+        "Dew",
+        "A fortress"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 14:5"
+    },
+    {
+      "id": "hosea-easy-17",
+      "text": "What tree is Israel compared to in Hosea 14:6?",
+      "options": [
+        "A palm tree",
+        "A cedar of Lebanon",
+        "An olive tree",
+        "A fig tree"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 14:6"
+    },
+    {
+      "id": "hosea-easy-18",
+      "text": "According to Hosea 14:9, who is wise enough to understand God's ways?",
+      "options": [
+        "The prophets",
+        "The righteous",
+        "The discerning",
+        "The priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hosea 14:9"
+    },
+    {
+      "id": "hosea-easy-19",
+      "text": "What does God say He will do to Israel's punishment in Hosea 2:14-15?",
+      "options": [
+        "Increase it",
+        "Turn her Valley of Trouble into a door of hope",
+        "End it immediately",
+        "Delay it for a generation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 2:14-15"
+    },
+    {
+      "id": "hosea-easy-20",
+      "text": "What animal is Ephraim compared to in Hosea 7:11?",
+      "options": [
+        "A lion",
+        "A dove",
+        "An eagle",
+        "A serpent"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hosea 7:11"
+    }
+  ]
+}

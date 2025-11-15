@@ -1,0 +1,149 @@
+ion-card {
+  margin: 0px;
+}
+
+.progress-text {
+  text-align: center;
+  margin: 10px 0 20px;
+  color: var(--ion-color-medium);
+  font-size: 14px;
+}
+
+.answer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+
+  ion-button {
+    --padding-start: 15px;
+    --padding-end: 15px;
+    --padding-top: 12px;
+    --padding-bottom: 12px;
+    height: auto;
+    white-space: normal;
+    text-align: left;
+    text-transform: none;
+    font-weight: normal;
+    font-size: 16px;
+
+    &.correct-answer {
+      --background: var(--ion-color-success);
+      --color: white;
+      --border-color: var(--ion-color-success);
+    }
+
+    &.selected-answer {
+      --background: var(--ion-color-primary);
+      --color: white;
+    }
+  }
+}
+
+.feedback-container {
+  margin: 20px 0;
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+
+  .correct-answer,
+  .incorrect-answer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 18px;
+
+    ion-icon {
+      font-size: 24px;
+    }
+  }
+
+  .correct-answer {
+    color: var(--ion-color-success);
+  }
+
+  .incorrect-answer {
+    color: var(--ion-color-danger);
+  }
+}
+
+.verse-reference {
+  margin-top: 10px;
+  font-size: 16px;
+
+  a {
+    color: var(--ion-color-primary);
+    text-decoration: underline;
+  }
+}
+
+.results-card {
+  text-align: center;
+
+  .score-container {
+    margin-bottom: 30px;
+
+    h2 {
+      margin-bottom: 10px;
+      color: var(--ion-color-medium);
+    }
+
+    .score {
+      font-size: 48px;
+      font-weight: bold;
+      color: var(--ion-color-dark);
+    }
+
+    .percentage {
+      font-size: 24px;
+      color: var(--ion-color-medium);
+      margin-bottom: 15px;
+    }
+
+    .success-message,
+    .try-again-message {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 20px;
+      margin-top: 10px;
+
+      ion-icon {
+        font-size: 24px;
+      }
+    }
+
+    .success-message {
+      color: var(--ion-color-success);
+    }
+
+    .try-again-message {
+      color: var(--ion-color-warning);
+    }
+  }
+
+  .action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.explanation {
+  text-align: justify;
+}
+
+.star {
+  width: 96px !important;
+  height: 96px !important;
+  aspect-ratio: 1;
+}
+
+.star-outline {
+  width: 114px !important;
+  height: 114px !important;
+  aspect-ratio: 1;
+}

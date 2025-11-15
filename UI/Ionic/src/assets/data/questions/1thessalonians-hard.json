@@ -1,0 +1,266 @@
+{
+  "bookId": "1thessalonians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "1thess-hard-1",
+      "text": "In 1 Thessalonians 1:1, by what three-fold designation does Paul address the Thessalonian church?",
+      "options": [
+        "The called, chosen, and faithful ones",
+        "The church of the Thessalonians in God the Father and the Lord Jesus Christ",
+        "The saints, bishops, and deacons in Thessalonica",
+        "The elect, beloved, and sanctified of Thessalonica"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 1:1"
+    },
+    {
+      "id": "1thess-hard-2",
+      "text": "What specific phrase does Paul use in 1 Thessalonians 1:5 to describe how the gospel came to the Thessalonians?",
+      "options": [
+        "With signs and wonders following",
+        "In demonstration of the Spirit and of power",
+        "Not in word only, but also in power, in the Holy Spirit and with full conviction",
+        "With wisdom and eloquence of speech"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 1:5"
+    },
+    {
+      "id": "1thess-hard-3",
+      "text": "In 1 Thessalonians 1:9-10, what two-fold response of the Thessalonians does Paul mention?",
+      "options": [
+        "Believing and being baptized",
+        "Hearing and obeying",
+        "Turning to God from idols and waiting for his Son from heaven",
+        "Repenting and receiving the Holy Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 1:9-10"
+    },
+    {
+      "id": "1thess-hard-4",
+      "text": "In 1 Thessalonians 2:2, what specific location does Paul mention where they had been shamefully treated before coming to Thessalonica?",
+      "options": [
+        "Jerusalem",
+        "Philippi",
+        "Athens",
+        "Ephesus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:2"
+    },
+    {
+      "id": "1thess-hard-5",
+      "text": "In 1 Thessalonians 2:4, whom does Paul say they are trying to please with their preaching?",
+      "options": [
+        "The church leadership",
+        "The Gentiles",
+        "God who tests our hearts",
+        "The Jewish authorities"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:4"
+    },
+    {
+      "id": "1thess-hard-6",
+      "text": "According to 1 Thessalonians 2:9, what time period does Paul mention regarding his manual labor among the Thessalonians?",
+      "options": [
+        "Day and night",
+        "Morning to evening",
+        "Six days a week",
+        "Three months"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:9"
+    },
+    {
+      "id": "1thess-hard-7",
+      "text": "In 1 Thessalonians 2:12, to what does Paul say God calls believers?",
+      "options": [
+        "Salvation and eternal life",
+        "His kingdom and glory",
+        "Service and ministry",
+        "Holiness and purity"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:12"
+    },
+    {
+      "id": "1thess-hard-8",
+      "text": "In 1 Thessalonians 2:14-15, what specific charges does Paul level against 'the Jews'?",
+      "options": [
+        "They rejected the gospel message",
+        "They killed the Lord Jesus and the prophets, drove out Paul and his companions, displease God, and oppose all mankind",
+        "They persecuted the church and blasphemed Christ",
+        "They followed their traditions rather than God's commands"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:14-15"
+    },
+    {
+      "id": "1thess-hard-9",
+      "text": "According to 1 Thessalonians 2:16, what has come upon 'the Jews' to the uttermost?",
+      "options": [
+        "Blindness and hardness of heart",
+        "The wrath of God",
+        "The curse of the law",
+        "Judgment and condemnation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:16"
+    },
+    {
+      "id": "1thess-hard-10",
+      "text": "In 1 Thessalonians 2:17, what phrase does Paul use to describe his separation from the Thessalonians?",
+      "options": [
+        "Taken away for a short time",
+        "Torn away from you for a short time, in person not in heart",
+        "Forced to leave you temporarily",
+        "Separated but not forgotten"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 2:17"
+    },
+    {
+      "id": "1thess-hard-11",
+      "text": "According to 1 Thessalonians 3:1-2, where was Paul when he sent Timothy to the Thessalonians?",
+      "options": [
+        "Corinth",
+        "Jerusalem",
+        "Athens",
+        "Ephesus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 3:1-2"
+    },
+    {
+      "id": "1thess-hard-12",
+      "text": "In 1 Thessalonians 3:2, what two titles does Paul give to Timothy?",
+      "options": [
+        "Apostle and prophet",
+        "Brother and servant",
+        "Our brother and God's coworker in the gospel of Christ",
+        "Evangelist and teacher"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 3:2"
+    },
+    {
+      "id": "1thess-hard-13",
+      "text": "According to 1 Thessalonians 3:10, how often did Paul pray for the Thessalonians?",
+      "options": [
+        "Daily",
+        "Night and day",
+        "Constantly",
+        "At set times"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 3:10"
+    },
+    {
+      "id": "1thess-hard-14",
+      "text": "In 1 Thessalonians 3:13, for what future event does Paul pray that the Thessalonians' hearts would be established blameless in holiness?",
+      "options": [
+        "Their death",
+        "The judgment seat of Christ",
+        "The coming of our Lord Jesus with all his saints",
+        "Their full maturity"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 3:13"
+    },
+    {
+      "id": "1thess-hard-15",
+      "text": "In 1 Thessalonians 4:4, what does Paul say each person should know how to do?",
+      "options": [
+        "Control his temper",
+        "Control his possessions",
+        "Control his vessel/body in holiness and honor",
+        "Control his thoughts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 4:4"
+    },
+    {
+      "id": "1thess-hard-16",
+      "text": "According to 1 Thessalonians 4:8, who does Paul say a person rejects if they disregard his teaching on sexual purity?",
+      "options": [
+        "Paul himself",
+        "The church",
+        "God, who gives his Holy Spirit to you",
+        "The Lord Jesus Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 4:8"
+    },
+    {
+      "id": "1thess-hard-17",
+      "text": "In 1 Thessalonians 4:13, what Greek term does Paul use for those who have died in Christ?",
+      "options": [
+        "Nekros (dead ones)",
+        "Koimaomai (those who sleep/have fallen asleep)",
+        "Apothnesko (the deceased)",
+        "Teleios (the perfected ones)"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 4:13"
+    },
+    {
+      "id": "1thess-hard-18",
+      "text": "According to 1 Thessalonians 4:15, on what authority does Paul make his statements about the return of Christ?",
+      "options": [
+        "His apostolic authority",
+        "The Old Testament prophets",
+        "The words of Jesus",
+        "A word from the Lord"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 4:15"
+    },
+    {
+      "id": "1thess-hard-19",
+      "text": "In 1 Thessalonians 5:1-2, what phrase does Paul use to describe the timing of the day of the Lord?",
+      "options": [
+        "In the fullness of time",
+        "No one knows the day or hour",
+        "Like a thief in the night",
+        "After the tribulation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 5:1-2"
+    },
+    {
+      "id": "1thess-hard-20",
+      "text": "In 1 Thessalonians 5:19-22, what four short commands does Paul give regarding spiritual gifts and discernment?",
+      "options": [
+        "Pray constantly, rejoice always, give thanks, do not sin",
+        "Love one another, serve each other, forgive freely, worship God",
+        "Do not quench the Spirit, do not despise prophecies, test everything, hold fast to good",
+        "Be watchful, stand firm, act like men, be strong"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Thessalonians 5:19-22"
+    }
+  ]
+}

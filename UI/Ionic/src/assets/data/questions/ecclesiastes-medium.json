@@ -1,0 +1,266 @@
+{
+  "bookId": "ecclesiastes",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "ecclesiastes-medium-1",
+      "text": "What Hebrew title is given to the author of Ecclesiastes?",
+      "options": [
+        "Melech (King)",
+        "Navi (Prophet)",
+        "Kohelet (Preacher/Teacher)",
+        "Chakham (Wise One)"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 1:1"
+    },
+    {
+      "id": "ecclesiastes-medium-2",
+      "text": "In Ecclesiastes, what is described as being 'crooked' and unable to be made straight?",
+      "options": [
+        "Human nature",
+        "The path of life",
+        "The rich man's ways",
+        "The poor man's fate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 1:15"
+    },
+    {
+      "id": "ecclesiastes-medium-3",
+      "text": "According to Ecclesiastes, what does wealth not permit its owner to do?",
+      "options": [
+        "Enjoy life",
+        "Sleep",
+        "Find wisdom",
+        "Make friends"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 5:12"
+    },
+    {
+      "id": "ecclesiastes-medium-4",
+      "text": "What does Ecclesiastes say about the house of mourning versus the house of feasting?",
+      "options": [
+        "Both are equally valuable",
+        "The house of feasting is better",
+        "The house of mourning is better",
+        "Both should be avoided"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 7:2"
+    },
+    {
+      "id": "ecclesiastes-medium-5",
+      "text": "What metaphor does Ecclesiastes use for words of the wise?",
+      "options": [
+        "Flowing rivers",
+        "Golden apples",
+        "Goads and firmly embedded nails",
+        "Mighty trees"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 12:11"
+    },
+    {
+      "id": "ecclesiastes-medium-6",
+      "text": "In Ecclesiastes, what is said to be better than laughter?",
+      "options": [
+        "Wisdom",
+        "Sorrow",
+        "Silence",
+        "Sleep"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 7:3"
+    },
+    {
+      "id": "ecclesiastes-medium-7",
+      "text": "According to Ecclesiastes, what has God placed in the human heart?",
+      "options": [
+        "Love",
+        "Wisdom",
+        "Eternity",
+        "Fear"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 3:11"
+    },
+    {
+      "id": "ecclesiastes-medium-8",
+      "text": "What does Ecclesiastes say is the fate of all humans and animals?",
+      "options": [
+        "To return to the earth",
+        "To be forgotten",
+        "To be judged",
+        "To find rest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 3:20"
+    },
+    {
+      "id": "ecclesiastes-medium-9",
+      "text": "What does Ecclesiastes advise about making vows to God?",
+      "options": [
+        "Make them frequently",
+        "Don't be hasty to make them",
+        "Never make them",
+        "Make them only in the Temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 5:2-5"
+    },
+    {
+      "id": "ecclesiastes-medium-10",
+      "text": "According to Ecclesiastes, what happens to wealth when its owner dies?",
+      "options": [
+        "It goes to the wise",
+        "It disappears",
+        "It goes to someone who did not toil for it",
+        "It is destroyed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 2:18-19"
+    },
+    {
+      "id": "ecclesiastes-medium-11",
+      "text": "What does Ecclesiastes say about the pattern of generations?",
+      "options": [
+        "Each is better than the last",
+        "Each is worse than the last",
+        "One generation passes away, another comes",
+        "Each generation has unique challenges"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 1:4"
+    },
+    {
+      "id": "ecclesiastes-medium-12",
+      "text": "In Ecclesiastes, what comparison is made between a living dog and a dead lion?",
+      "options": [
+        "A living dog is stronger",
+        "A living dog is better off",
+        "A living dog is more respected",
+        "A living dog is more content"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 9:4"
+    },
+    {
+      "id": "ecclesiastes-medium-13",
+      "text": "What does Ecclesiastes say about the timing of birth and death?",
+      "options": [
+        "It is random",
+        "It is determined by fate",
+        "It is a time for everything",
+        "It is controllable by wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 3:2"
+    },
+    {
+      "id": "ecclesiastes-medium-14",
+      "text": "According to Ecclesiastes, what happens when a ruler's anger rises against you?",
+      "options": [
+        "Fight back immediately",
+        "Run away",
+        "Do not leave your post",
+        "Seek wise counsel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 10:4"
+    },
+    {
+      "id": "ecclesiastes-medium-15",
+      "text": "What does Ecclesiastes say about the advantage of two people versus one?",
+      "options": [
+        "They can move faster",
+        "They have a good return for their labor",
+        "They can outsmart enemies",
+        "They can acquire more wealth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 4:9"
+    },
+    {
+      "id": "ecclesiastes-medium-16",
+      "text": "What does Ecclesiastes say about the one who loves money?",
+      "options": [
+        "Will never be satisfied with money",
+        "Will be blessed by God",
+        "Will find true happiness",
+        "Will gain respect from others"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 5:10"
+    },
+    {
+      "id": "ecclesiastes-medium-17",
+      "text": "According to Ecclesiastes, what is better than great wisdom and prosperity?",
+      "options": [
+        "A good name",
+        "A long life",
+        "Many children",
+        "Political power"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 7:1"
+    },
+    {
+      "id": "ecclesiastes-medium-18",
+      "text": "What does Ecclesiastes say about the future?",
+      "options": [
+        "It can be predicted by the wise",
+        "It is always better than the past",
+        "No one can tell what will happen",
+        "It is determined by our actions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 8:7"
+    },
+    {
+      "id": "ecclesiastes-medium-19",
+      "text": "What is the reason given in Ecclesiastes for why people should rejoice in their youth?",
+      "options": [
+        "Because old age brings many troubles",
+        "Because youth is the time of strength",
+        "Because the days of darkness will be many",
+        "Because youth is when we learn best"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 11:8"
+    },
+    {
+      "id": "ecclesiastes-medium-20",
+      "text": "What metaphor does Ecclesiastes use for old age when it says 'the grinders cease because they are few'?",
+      "options": [
+        "Workers becoming scarce",
+        "Teeth falling out",
+        "Mills shutting down",
+        "Friends departing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ecclesiastes 12:3"
+    }
+  ]
+}

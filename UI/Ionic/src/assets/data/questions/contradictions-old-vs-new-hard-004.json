@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-old-vs-new-hard",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-hard-031",
+      "text": "How does the Deuteronomistic cosmic order theology in the Hebrew Bible conflict with the New Testament's eschatological transformation worldview regarding the permanence of created order?",
+      "options": [
+        "Deuteronomy emphasizes eternal cosmic stability while Revelation describes complete cosmic renewal and dissolution of current order",
+        "Both traditions maintain identical views of cosmic permanence with only minor differences in emphasis",
+        "The cosmic order theology develops progressively from temporary to eternal without any contradictory elements",
+        "New Testament writers intentionally harmonized their eschatology with Deuteronomistic cosmic stability"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 4:40; 5:29; 2 Peter 3:10-13; Revelation 21:1",
+      "explanation": "The Deuteronomistic tradition emphasizes the enduring nature of God's created order and covenant arrangements, while New Testament eschatology anticipates radical transformation including 'new heavens and new earth' where the former things pass away completely."
+    },
+    {
+      "id": "cont-old-vs-new-hard-032",
+      "text": "What theological tension exists between ancient Near Eastern temple spatial theology preserved in Levitical literature and the New Testament's spiritual geography that transcends physical sacred space?",
+      "options": [
+        "Levitical codes establish graduated holiness with the Most Holy Place as unique divine dwelling, while New Testament presents God's presence equally accessible everywhere through Christ",
+        "Both systems maintain identical concepts of sacred space with temple theology seamlessly continuing in Christian worship",
+        "The New Testament simply spiritualizes temple concepts without challenging the fundamental spatial hierarchy",
+        "Levitical spatial theology was always understood metaphorically, making transition to spiritual geography unproblematic"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 16:2-34; Exodus 26:33-34; John 4:20-24; 1 Corinthians 3:16",
+      "explanation": "The Levitical system creates a hierarchy of sacred spaces with restricted access to the divine presence, fundamentally challenged by Jesus' declaration that worship is neither 'on this mountain nor in Jerusalem' and Paul's teaching that believers themselves are God's temple."
+    },
+    {
+      "id": "cont-old-vs-new-hard-033",
+      "text": "How does the ancient Hebrew calendar theology embedded in Levitical festival cycles contradict the New Testament's temporal transcendence that relativizes ritual calendar observance?",
+      "options": [
+        "Levitical festivals establish perpetual calendar obligations 'throughout your generations forever' while Colossians declares such observances shadows that have fulfilled their purpose in Christ",
+        "New Testament writers uniformly encourage continued festival observance as spiritual disciplines for Christian growth",
+        "The calendar theology undergoes smooth development from ritual to spiritual without any contradictory abandonment",
+        "Paul's criticism of calendar observance applies only to pagan festivals, not biblical ones"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 23:14, 21, 31, 41; Colossians 2:16-17; Galatians 4:9-11",
+      "explanation": "The Levitical system establishes festivals as perpetual ordinances, while Paul explicitly identifies these as 'shadows' that believers should not be judged for abandoning, creating tension between eternal commandments and fulfilled symbols."
+    },
+    {
+      "id": "cont-old-vs-new-hard-034",
+      "text": "What contradiction emerges between Levitical dietary holiness theology that creates permanent clean/unclean categories and the New Testament's freedom theology that abolishes these distinctions?",
+      "options": [
+        "Leviticus establishes dietary laws as eternal statutes distinguishing holy people from nations, while Acts and Romans declare all foods clean and dietary restrictions void",
+        "New Testament dietary freedom applies only to Gentile converts while Jewish Christians maintain Levitical obligations",
+        "The dietary laws were always ceremonial pictures that naturally evolved into spiritual principles without contradiction",
+        "Paul's dietary teaching maintains Levitical categories while extending them to include previously forbidden foods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11:44-47; Deuteronomy 14:21; Acts 10:9-16; Romans 14:14, 20",
+      "explanation": "Levitical literature presents dietary restrictions as permanent markers of Israel's holy separation, directly contradicted by Peter's vision and Paul's teaching that no food is unclean in itself, representing a fundamental theological reversal."
+    },
+    {
+      "id": "cont-old-vs-new-hard-035",
+      "text": "How does ancient Israelite circumcision theology as an eternal covenant sign conflict with New Testament spiritual circumcision that renders physical circumcision religiously irrelevant?",
+      "options": [
+        "Genesis and Leviticus establish circumcision as an everlasting covenant sign for all male descendants, while Paul declares circumcision worthless and spiritual circumcision the only meaningful reality",
+        "New Testament spiritual circumcision supplements rather than replaces physical circumcision requirements",
+        "The circumcision theology develops naturally from physical to spiritual without contradicting the eternal covenant claims",
+        "Paul's critique targets only Judaizer misunderstandings while affirming circumcision's continuing covenant significance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 17:10-14; Leviticus 12:3; Galatians 5:2-6; Philippians 3:2-3",
+      "explanation": "The Abrahamic covenant establishes circumcision as an eternal sign that cannot be broken without covenant exclusion, while Paul declares that circumcision profits nothing and warns against it as destructive to faith, creating fundamental theological tension."
+    },
+    {
+      "id": "cont-old-vs-new-hard-036",
+      "text": "What theological contradiction exists between the Levitical temple festival theology that requires physical presence in Jerusalem and the New Testament's celebration theology that transcends geographical limitations?",
+      "options": [
+        "Deuteronomy mandates three annual pilgrimages to the chosen place for all males, while New Testament worship requires no specific location and celebrates spiritual rather than calendrical festivals",
+        "New Testament festival theology maintains Jerusalem's centrality while expanding accessibility through spiritual participation",
+        "The geographical requirements naturally evolve into spiritual principles without contradicting the centralization mandates",
+        "Christian celebration theology fulfills rather than contradicts temple festival geography by establishing churches as local temples"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 16:16; 1 Kings 8:29-30; John 4:20-24; 1 Corinthians 5:7-8",
+      "explanation": "The Deuteronomic law requires physical presence at the central sanctuary for major festivals, fundamentally challenged by Jesus' teaching that worship location is irrelevant and Paul's transformation of Passover into a continuous spiritual celebration."
+    },
+    {
+      "id": "cont-old-vs-new-hard-037",
+      "text": "How does ancient Israelite tithing theology as mandatory temple support conflict with New Testament giving theology based on voluntary generosity rather than obligatory percentages?",
+      "options": [
+        "Levitical and Deuteronomic codes establish tithing as legal obligation with specific percentages and penalties, while New Testament giving emphasizes heart motivation and voluntary generosity without fixed amounts",
+        "New Testament giving theology maintains tithing percentages while adding voluntary offerings as additional spiritual discipline",
+        "The tithing system seamlessly transitions from legal to voluntary without contradicting the mandatory nature of the original commands",
+        "Paul's giving instructions presuppose tithing as the foundation while encouraging additional generosity beyond the required ten percent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 27:30-32; Numbers 18:21-28; 2 Corinthians 9:6-7; 1 Corinthians 16:2",
+      "explanation": "The Mosaic system establishes tithing as a legal requirement with specific enforcement mechanisms, while Paul explicitly states that giving should be voluntary, cheerful, and according to individual decision rather than compulsory amounts."
+    },
+    {
+      "id": "cont-old-vs-new-hard-038",
+      "text": "What contradiction emerges between Levitical offering theology that requires specific animal sacrifices for atonement and New Testament service theology that transforms sacrifice into acts of mercy and justice?",
+      "options": [
+        "Levitical codes mandate blood sacrifices as the only acceptable atonement while New Testament presents acts of service and mercy as more valuable than ritual offerings",
+        "New Testament service theology supplements rather than replaces Levitical sacrifice requirements until the temple's destruction",
+        "The offering theology develops from ritual to ethical without contradicting the blood atonement requirements",
+        "Christian service maintains the sacrificial principle while adapting the specific forms to post-temple conditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 1:3-9; 4:13-21; Romans 12:1; Hebrews 13:15-16; Matthew 9:13",
+      "explanation": "Levitical literature establishes blood sacrifice as essential for atonement, while Jesus quotes Hosea declaring God desires mercy rather than sacrifice, and New Testament writers present living sacrifice and acts of service as superior to ritual offerings."
+    },
+    {
+      "id": "cont-old-vs-new-hard-039",
+      "text": "How does ancient Hebrew oath theology that sanctions divine name invocation in solemn vows conflict with New Testament speech ethics that prohibit oath-taking entirely?",
+      "options": [
+        "Deuteronomic law commands swearing by Yahweh's name as proper reverence while Jesus explicitly forbids all oath-taking, declaring simple yes/no sufficient for disciples",
+        "New Testament oath prohibitions apply only to casual swearing while maintaining solemn religious oaths as acceptable",
+        "The oath theology evolves from external ritual to internal sincerity without contradicting the divine name invocation requirements",
+        "Jesus' oath teaching clarifies proper procedures rather than contradicting Old Testament oath-taking principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 6:13; 10:20; Matthew 5:33-37; James 5:12",
+      "explanation": "Deuteronomic legislation requires oath-taking by God's name as evidence of covenant loyalty, directly contradicted by Jesus' teaching that disciples should not swear at all, with James reinforcing this absolute prohibition."
+    },
+    {
+      "id": "cont-old-vs-new-hard-040",
+      "text": "What theological tension exists between ancient Israelite temple vow theology that creates binding sacred obligations and New Testament commitment theology that emphasizes freedom in Christ over religious obligations?",
+      "options": [
+        "Levitical and Numbers legislation establishes vows as irrevocable sacred commitments with strict fulfillment requirements, while New Testament emphasizes Christian liberty and freedom from religious bondage",
+        "New Testament commitment theology maintains vow obligations while adding grace for those unable to fulfill sacred promises",
+        "The vow theology transitions smoothly from legal to voluntary without contradicting the binding nature of sacred commitments",
+        "Christian freedom applies only to ceremonial laws while maintaining moral and devotional vow obligations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 27:1-34; Numbers 30:1-16; Galatians 5:1; Colossians 2:20-23",
+      "explanation": "The Mosaic system creates elaborate vow legislation with strict fulfillment requirements and redemption procedures, while Paul warns against religious regulations and emphasizes that Christ has freed believers from such bondage, creating fundamental tension between sacred obligation and Christian liberty."
+    }
+  ]
+}

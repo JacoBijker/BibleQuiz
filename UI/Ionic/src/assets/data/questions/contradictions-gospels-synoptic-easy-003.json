@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-syn-021",
+      "text": "What contradiction exists between the Gospel accounts regarding the responses from authorities to Jesus' teachings?",
+      "options": [
+        "Matthew shows Pharisees consistently opposing while Luke shows some supporting Jesus",
+        "All Gospels show identical responses from all religious groups",
+        "Mark shows only positive responses while John shows only negative ones",
+        "The responses are described identically in all four Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 23:13-36; Luke 7:36-50, 13:31"
+    },
+    {
+      "id": "cont-syn-022",
+      "text": "How do the Gospels contradict each other regarding the travel routes Jesus took during his ministry?",
+      "options": [
+        "Mark emphasizes Galilee-focused ministry while Luke emphasizes the journey to Jerusalem",
+        "All Gospels describe identical travel patterns with no variations",
+        "Matthew shows Jesus never leaving Judea while John shows only Galilean ministry",
+        "The travel routes are perfectly synchronized across all four accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 1:14-15; Luke 9:51-19:27"
+    },
+    {
+      "id": "cont-syn-023",
+      "text": "What specific contradiction appears in the Gospel accounts of Jesus' miracle details?",
+      "options": [
+        "The feeding of 5000 has different numbers of baskets collected: 12 in some accounts, 7 in others",
+        "All miracle accounts are completely identical in every detail",
+        "Only Matthew records any miracles while other Gospels omit them entirely",
+        "The miracles happen in exactly the same order in all four Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 14:20, 15:37; Mark 6:43, 8:8"
+    },
+    {
+      "id": "cont-syn-024",
+      "text": "How do the Synoptic Gospels contradict each other in their records of Jesus' dialogue?",
+      "options": [
+        "The same conversations are quoted with different words and emphasis in different Gospels",
+        "All three Synoptics use identical quotations for every conversation",
+        "Matthew records only actions while Mark and Luke record only words",
+        "Each Gospel quotes Jesus in a completely different language"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:3-12; Luke 6:20-26"
+    },
+    {
+      "id": "cont-syn-025",
+      "text": "What contradiction exists regarding the numbers of people involved in Gospel events?",
+      "options": [
+        "The transfiguration involves 3 disciples in Synoptics but different witnesses in some accounts",
+        "All Gospels report identical crowd sizes for every event",
+        "Matthew always doubles the numbers reported in Mark and Luke",
+        "The numbers are completely omitted from all Gospel accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 17:1; Mark 9:2; Luke 9:28"
+    },
+    {
+      "id": "cont-syn-026",
+      "text": "How do the Gospels contradict each other regarding weather and environmental details?",
+      "options": [
+        "The storm on the sea is described with different levels of intensity and different outcomes",
+        "All environmental descriptions are identical across all four Gospels",
+        "Weather is only mentioned in John's Gospel and omitted from the Synoptics",
+        "Environmental details are completely absent from all Gospel accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:23-27; Mark 4:35-41; Luke 8:22-25"
+    },
+    {
+      "id": "cont-syn-027",
+      "text": "What contradiction appears in the Gospel accounts regarding which disciples were present at specific events?",
+      "options": [
+        "Some events show different combinations of disciples present, particularly inner circle events",
+        "All Gospels show identical disciple attendance at every event",
+        "Only Peter is mentioned as present in all Gospel accounts",
+        "The Gospels never specify which disciples were present at any events"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 26:37; Mark 14:33; Luke 22:39-46"
+    },
+    {
+      "id": "cont-syn-028",
+      "text": "How do the Synoptic Gospels contradict each other in their time references for the same events?",
+      "options": [
+        "The cleansing of the temple occurs at different points in Jesus' ministry across the Gospels",
+        "All time references are perfectly synchronized across the three Synoptic Gospels",
+        "Time is never mentioned in any of the Synoptic Gospel accounts",
+        "Each Gospel uses a completely different calendar system"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 21:12-13; Mark 11:15-17; John 2:13-16"
+    },
+    {
+      "id": "cont-syn-029",
+      "text": "What contradiction exists in the Gospel descriptions of emotional responses to Jesus' teachings?",
+      "options": [
+        "The same events produce different emotional reactions (amazement vs fear vs joy) in different accounts",
+        "All Gospels describe identical emotional responses to every teaching",
+        "Emotions are only described in Matthew and completely absent from other Gospels",
+        "The Gospels never mention any emotional responses to Jesus' ministry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 7:28-29; Mark 1:22; Luke 4:32"
+    },
+    {
+      "id": "cont-syn-030",
+      "text": "How do the Gospel accounts contradict each other regarding the physical descriptions of the same events?",
+      "options": [
+        "The resurrection appearances describe Jesus with different physical characteristics and limitations",
+        "All physical descriptions are completely identical across all Gospel accounts",
+        "Physical descriptions are only found in Mark and absent from all other Gospels",
+        "The Gospels avoid all physical descriptions of people and events"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Luke 24:36-43; John 20:19-20, 20:26-27"
+    }
+  ]
+}

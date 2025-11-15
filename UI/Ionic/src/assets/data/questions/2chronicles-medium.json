@@ -1,0 +1,266 @@
+{
+  "bookId": "2chronicles",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2chronicles-medium-1",
+      "text": "What specific materials did Solomon request from King Hiram of Tyre?",
+      "options": [
+        "Gold, silver, and bronze",
+        "Cedar, cypress, and algum trees",
+        "Linen, purple, and crimson yarns",
+        "Olive oil, wheat, and wine"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 2:7-8"
+    },
+    {
+      "id": "2chronicles-medium-2",
+      "text": "How many years did it take Solomon to build the temple?",
+      "options": [
+        "3 years",
+        "7 years",
+        "10 years",
+        "12 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 3:2"
+    },
+    {
+      "id": "2chronicles-medium-3",
+      "text": "What were the names of the two pillars at the entrance of the temple?",
+      "options": [
+        "Strength and Beauty",
+        "Boaz and Jachin",
+        "Light and Truth",
+        "David and Solomon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 3:17"
+    },
+    {
+      "id": "2chronicles-medium-4",
+      "text": "How many bronze bulls supported the Sea (large basin) in Solomon's temple?",
+      "options": [
+        "4",
+        "10",
+        "12",
+        "20"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 4:4"
+    },
+    {
+      "id": "2chronicles-medium-5",
+      "text": "What appeared when the priests brought the Ark into the Holy of Holies?",
+      "options": [
+        "Fire from heaven",
+        "A bright light",
+        "A cloud",
+        "Angels"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 5:13-14"
+    },
+    {
+      "id": "2chronicles-medium-6",
+      "text": "What did God promise would happen if the people humbled themselves and prayed?",
+      "options": [
+        "He would give them military victory",
+        "He would make them prosperous",
+        "He would hear from heaven, forgive their sin, and heal their land",
+        "He would send a prophet to guide them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 7:14"
+    },
+    {
+      "id": "2chronicles-medium-7",
+      "text": "What was Solomon's annual income of gold?",
+      "options": [
+        "420 talents",
+        "666 talents",
+        "1,000 talents",
+        "3,000 talents"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 9:13"
+    },
+    {
+      "id": "2chronicles-medium-8",
+      "text": "Who advised Rehoboam that led to the division of the kingdom?",
+      "options": [
+        "The older counselors only",
+        "The younger counselors only",
+        "Both sets of counselors equally",
+        "He followed the younger counselors over the older ones"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 10:8-14"
+    },
+    {
+      "id": "2chronicles-medium-9",
+      "text": "Why did God prevent Rehoboam from attacking Israel after the kingdom divided?",
+      "options": [
+        "Rehoboam's army was too small",
+        "The division was from God",
+        "Solomon had made a peace treaty",
+        "The people refused to fight"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 11:4"
+    },
+    {
+      "id": "2chronicles-medium-10",
+      "text": "What prophet told King Asa that the Lord would be with him if Asa was with the Lord?",
+      "options": [
+        "Nathan",
+        "Azariah son of Oded",
+        "Hanani",
+        "Jehu"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 15:1-2"
+    },
+    {
+      "id": "2chronicles-medium-11",
+      "text": "What happened to the prophet Zechariah when he rebuked King Joash?",
+      "options": [
+        "He was imprisoned",
+        "He was banished from Judah",
+        "He was stoned to death",
+        "Nothing happened to him"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 24:20-21"
+    },
+    {
+      "id": "2chronicles-medium-12",
+      "text": "Why did King Uzziah become a leper?",
+      "options": [
+        "He touched a dead body",
+        "He married foreign women",
+        "He tried to offer incense in the temple",
+        "He failed to help the poor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 26:16-21"
+    },
+    {
+      "id": "2chronicles-medium-13",
+      "text": "What did King Ahaz do with the temple vessels?",
+      "options": [
+        "He melted them down for money",
+        "He cut them in pieces",
+        "He gave them to the king of Assyria",
+        "He hid them in a secret location"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 28:24"
+    },
+    {
+      "id": "2chronicles-medium-14",
+      "text": "What miraculous sign did God give King Hezekiah regarding his healing?",
+      "options": [
+        "A rainbow appeared",
+        "Fire came down from heaven",
+        "The shadow on the stairway went backward ten steps",
+        "The king's withered hand was restored"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 32:24"
+    },
+    {
+      "id": "2chronicles-medium-15",
+      "text": "Where was King Manasseh taken as a prisoner?",
+      "options": [
+        "Egypt",
+        "Babylon",
+        "Assyria",
+        "Damascus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 33:11"
+    },
+    {
+      "id": "2chronicles-medium-16",
+      "text": "How old was Josiah when he began to seek the Lord?",
+      "options": [
+        "Eight years old",
+        "Twelve years old",
+        "Sixteen years old",
+        "Twenty years old"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 34:3"
+    },
+    {
+      "id": "2chronicles-medium-17",
+      "text": "What prophetess did Josiah consult when the Book of the Law was found?",
+      "options": [
+        "Deborah",
+        "Miriam",
+        "Huldah",
+        "Noadiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 34:22"
+    },
+    {
+      "id": "2chronicles-medium-18",
+      "text": "How was King Josiah killed?",
+      "options": [
+        "In battle against the Egyptians",
+        "By assassins in his palace",
+        "By a disease",
+        "By a falling building"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 35:20-24"
+    },
+    {
+      "id": "2chronicles-medium-19",
+      "text": "Who was the last king of Judah according to 2 Chronicles?",
+      "options": [
+        "Jehoiakim",
+        "Jehoiachin",
+        "Zedekiah",
+        "Shallum"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 36:11-14"
+    },
+    {
+      "id": "2chronicles-medium-20",
+      "text": "What was the spiritual condition of King Zedekiah?",
+      "options": [
+        "He worshipped at the high places",
+        "He stiffened his neck and hardened his heart against returning to God",
+        "He consulted mediums and spiritists",
+        "He was devoted to the Lord"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 36:13"
+    }
+  ]
+}

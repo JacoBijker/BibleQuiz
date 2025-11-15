@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-genealogy-medium-003",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-genealogy-medium-021",
+      "text": "What genealogical complication arises regarding Caleb's tribal affiliation in biblical records?",
+      "options": [
+        "Caleb is listed as both a Judahite and a Kenizzite, creating confusion about his ethnic origin",
+        "Caleb appears in multiple tribal genealogies simultaneously",
+        "Caleb's sons are assigned to different tribes in various accounts",
+        "Caleb's genealogy contradicts his age at conquest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 13:6; Joshua 14:6,14; 1 Chronicles 4:15"
+    },
+    {
+      "id": "cont-genealogy-medium-022",
+      "text": "How do biblical records create complexity regarding Machir's genealogical placement?",
+      "options": [
+        "Machir is described as both son of Manasseh and father of Gilead in overlapping but inconsistent ways",
+        "Machir appears in both Manasseh's and Ephraim's genealogies",
+        "Machir's birth order changes between different biblical books",
+        "Machir is given different mothers in separate accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 26:29; 1 Chronicles 7:14-17; Joshua 17:1"
+    },
+    {
+      "id": "cont-genealogy-medium-023",
+      "text": "What genealogical issue exists concerning Gershom and Eliezer in Moses' family records?",
+      "options": [
+        "The genealogical records of Moses' sons show inconsistencies in their descendants and tribal connections",
+        "Gershom and Eliezer are listed with different mothers",
+        "Their birth order is reversed in different passages",
+        "One son is omitted entirely in some genealogical lists"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 18:3-4; 1 Chronicles 23:15-17"
+    },
+    {
+      "id": "cont-genealogy-medium-024",
+      "text": "How do Aaron and Moses' family lineage details create genealogical complications?",
+      "options": [
+        "Different accounts provide varying information about their parents and family connections within the Levitical line",
+        "Aaron is sometimes listed as older, sometimes as younger than Moses",
+        "Their sister Miriam appears in some genealogies but not others",
+        "They are assigned to different Levitical sub-clans"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 6:16-20; Numbers 26:58-59; 1 Chronicles 6:1-3"
+    },
+    {
+      "id": "cont-genealogy-medium-025",
+      "text": "What contradiction exists regarding Phinehas's genealogical continuation in priestly records?",
+      "options": [
+        "Phinehas's descendants show gaps and inconsistencies that complicate the high priestly succession",
+        "Phinehas is listed as serving in different time periods",
+        "His father Eleazar's genealogy conflicts with his own",
+        "Phinehas appears to have different wives in separate accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 6:4-15; Ezra 7:1-5; Numbers 25:10-13"
+    },
+    {
+      "id": "cont-genealogy-medium-026",
+      "text": "How does Eli's family line create tension with legitimate priesthood genealogies?",
+      "options": [
+        "Eli's genealogical connection to Aaron appears problematic, raising questions about his priestly legitimacy",
+        "Eli's sons are given different genealogical backgrounds",
+        "Eli appears in multiple tribal listings",
+        "His family's geographic origins contradict priestly assignments"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 1:3; 1 Kings 2:27; 1 Chronicles 6:7-8"
+    },
+    {
+      "id": "cont-genealogy-medium-027",
+      "text": "What genealogical complication surrounds Samuel's tribal connection?",
+      "options": [
+        "Samuel is connected to Ephraim geographically but to Levi genealogically, creating tribal assignment issues",
+        "Samuel's father appears in different tribal genealogies",
+        "Samuel's sons serve in territories that don't match their ancestry",
+        "Samuel's mother Hannah has conflicting tribal connections"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 1:1; 1 Chronicles 6:27-28"
+    },
+    {
+      "id": "cont-genealogy-medium-028",
+      "text": "How do biblical records create complexity in Saul's family genealogy versus later references?",
+      "options": [
+        "Saul's genealogical details show inconsistencies when comparing initial records with later historical references",
+        "Saul's tribal affiliation changes between different books",
+        "His father Kish appears with different genealogical backgrounds",
+        "Saul's sons are listed in varying birth orders"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 9:1; 1 Chronicles 8:33; 1 Chronicles 9:39"
+    },
+    {
+      "id": "cont-genealogy-medium-029",
+      "text": "What genealogical issues exist concerning Jonathan's sons in biblical records?",
+      "options": [
+        "Jonathan's descendants show inconsistent genealogical tracking, particularly regarding Mephibosheth's lineage",
+        "Jonathan is given different numbers of sons in various accounts",
+        "His sons serve different tribal territories than expected",
+        "Jonathan's wife comes from conflicting tribal backgrounds"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 4:4; 1 Chronicles 8:34; 1 Chronicles 9:40"
+    },
+    {
+      "id": "cont-genealogy-medium-030",
+      "text": "How does Mephibosheth's genealogical continuation present complications in biblical records?",
+      "options": [
+        "Mephibosheth's descendants and family connections show inconsistencies that affect Saulide family continuity",
+        "Mephibosheth appears with different names in genealogical lists",
+        "His physical condition affects his genealogical recording",
+        "He is assigned to different geographic territories"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 9:6-13; 1 Chronicles 8:34-40"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-geo-011",
+      "text": "What geographical contradiction exists between biblical descriptions of Philistine territory and archaeological evidence?",
+      "options": [
+        "Biblical texts suggest Philistines controlled inland mountain regions, while archaeology shows they were limited to coastal plains",
+        "The Bible places Philistine cities in modern Lebanon, but archaeology locates them in southern Palestine",
+        "Biblical accounts describe five major Philistine cities, but only three have been archaeologically confirmed",
+        "There is no contradiction - biblical and archaeological evidence perfectly align"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 13:2-3; 1 Samuel 6:17; Archaeological surveys of Philistine settlement patterns"
+    },
+    {
+      "id": "cont-geo-012",
+      "text": "How do biblical descriptions of Phoenician trade routes contradict archaeological evidence?",
+      "options": [
+        "The Bible describes extensive Phoenician trade with India, but archaeology shows they never sailed beyond the Mediterranean",
+        "Biblical accounts suggest Phoenicians only traded by land, while archaeology reveals extensive maritime commerce",
+        "The Bible places Phoenician colonies in Britain, but archaeological evidence shows no such presence",
+        "Biblical descriptions of Phoenician wealth and extensive trade networks are supported by archaeological findings"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 9:26-28; 10:22; Phoenician archaeological remains and trade goods distribution"
+    },
+    {
+      "id": "cont-geo-013",
+      "text": "What contradiction exists regarding the location of the Queen of Sheba's kingdom?",
+      "options": [
+        "Biblical context suggests an Arabian location, but Ethiopian tradition and some evidence points to Africa",
+        "The Bible clearly states she came from India, contradicting all other historical evidence",
+        "Biblical accounts place her kingdom in modern-day Turkey, conflicting with Arabian traditions",
+        "All sources agree the Queen of Sheba came from Yemen with no geographical contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:1-13; 2 Chronicles 9:1-12; Ethiopian Kebra Nagast; Arabian archaeological evidence"
+    },
+    {
+      "id": "cont-geo-014",
+      "text": "How do biblical descriptions of Persian administrative provinces contradict historical records?",
+      "options": [
+        "The Bible mentions 127 provinces under Ahasuerus, while Persian administrative records suggest a different provincial structure",
+        "Biblical accounts place the Persian capital in Babylon, contradicting historical evidence of Persepolis",
+        "The Bible suggests Persia controlled only Mesopotamia, while historical records show a vast empire",
+        "Biblical and Persian administrative records are in complete agreement about provincial organization"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Esther 1:1; 8:9; Persian administrative documents; Herodotus' Histories"
+    },
+    {
+      "id": "cont-geo-015",
+      "text": "What geographical contradiction exists regarding Greek influence in biblical Palestine?",
+      "options": [
+        "Biblical texts suggest minimal Greek cultural presence, while archaeological evidence shows extensive Hellenistic influence",
+        "The Bible describes Greek armies conquering Jerusalem in David's time, contradicting historical chronology",
+        "Biblical accounts place Greek cities throughout Galilee, but archaeology shows no Greek settlements there",
+        "Biblical and archaeological evidence consistently show the same level of Greek influence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 8:21; 1 Maccabees 1:10-15; Hellenistic archaeological remains in Palestine"
+    },
+    {
+      "id": "cont-geo-016",
+      "text": "How do biblical descriptions of Roman road networks in Palestine compare with archaeological evidence?",
+      "options": [
+        "The Bible describes extensive Roman roads connecting all major cities, while archaeology shows limited road construction in Palestine",
+        "Biblical accounts suggest no Roman infrastructure in Palestine, contradicting extensive archaeological remains",
+        "The Bible places Roman roads in areas where geography makes construction impossible",
+        "Biblical descriptions and archaeological evidence perfectly match regarding Roman road systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Acts 8:26; Matthew 22:16-17; Roman milestone inscriptions and road archaeological remains"
+    },
+    {
+      "id": "cont-geo-017",
+      "text": "What contradiction exists between biblical and geographical descriptions of the 'Sea of Galilee'?",
+      "options": [
+        "The Bible consistently calls it a 'sea,' but geographically it's a freshwater lake about 13 miles long",
+        "Biblical accounts place it in southern Palestine, contradicting its actual northern location",
+        "The Bible describes it as saltwater connected to the Mediterranean, which is geographically impossible",
+        "Biblical descriptions of its size and location perfectly match geographical reality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:18; Mark 1:16; Luke 5:1; Modern geographical measurements of Lake Kinneret"
+    },
+    {
+      "id": "cont-geo-018",
+      "text": "How do biblical descriptions of mountain ranges in Palestine contradict topographical realities?",
+      "options": [
+        "The Bible describes specific peaks and elevations that don't align with actual Palestinian topography",
+        "Biblical accounts place major mountains in valleys, contradicting basic geographical principles",
+        "The Bible suggests Palestine has no mountains, contradicting obvious topographical features",
+        "All biblical mountain references accurately correspond to identified Palestinian peaks"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 34:1-3; 1 Kings 18:19; Modern topographical surveys of Palestinian highlands"
+    },
+    {
+      "id": "cont-geo-019",
+      "text": "What geographical contradiction exists regarding biblical descriptions of desert regions?",
+      "options": [
+        "The Bible describes settled cities and agriculture in areas that are geographically unsuitable desert regions",
+        "Biblical accounts place all action in fertile regions, contradicting the known presence of deserts",
+        "The Bible locates the Judean wilderness in northern Galilee, contradicting geographical reality",
+        "Biblical descriptions of wilderness areas perfectly match current geographical conditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 23:14; 2 Chronicles 20:16; Modern climate and geographical studies of Palestinian arid regions"
+    },
+    {
+      "id": "cont-geo-020",
+      "text": "How do biblical descriptions of valley systems contradict agricultural and defensive geographical realities?",
+      "options": [
+        "The Bible describes valleys being used for agriculture and defense in ways that contradict their actual geographical capabilities",
+        "Biblical accounts place major valleys on mountaintops, which is geographically impossible",
+        "The Bible suggests Palestine has no valleys, contradicting obvious geographical features",
+        "All biblical valley descriptions align perfectly with their agricultural and strategic potential"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 20:23-28; Joel 3:2; Isaiah 22:5; Geographical analysis of Palestinian valley systems"
+    }
+  ]
+}

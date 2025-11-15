@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-theo-hard-001",
+      "text": "How does the patristic development of Trinitarian theology create tension with the strict monotheistic declarations found in Deuteronomy 6:4 and Isaiah 44:6?",
+      "options": [
+        "Patristic theology developed categories foreign to biblical monotheism, creating conceptual contradictions that require philosophical reconciliation",
+        "The biblical texts anticipate Trinitarian development through subtle hints that patristic theologians correctly identified and systematized",
+        "Both traditions are entirely compatible since patristic theology merely clarifies what Scripture already teaches implicitly",
+        "The contradiction is resolved by recognizing different audiences and purposes in biblical versus patristic literature"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 6:4; Isaiah 44:6; Nicene Creed (325 AD); Athanasian Creed"
+    },
+    {
+      "id": "cont-theo-hard-002", 
+      "text": "What theological contradiction emerges between Chalcedonian christological formulations (451 AD) and the diverse New Testament presentations of Jesus's divine and human natures?",
+      "options": [
+        "Chalcedon imposed later philosophical categories that create tensions with the fluid, narrative-based christologies found in different New Testament authors",
+        "The Chalcedonian definition perfectly captures and systematizes the christological insights scattered throughout the New Testament",
+        "No contradiction exists because the Council simply translated biblical concepts into contemporary philosophical language",
+        "The New Testament authors were proto-Chalcedonian in their thinking and would have endorsed the formal definition"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard", 
+      "reference": "Chalcedonian Definition; John 1:1-14; Philippians 2:5-11; Hebrews 1:1-4; Mark 13:32"
+    },
+    {
+      "id": "cont-theo-hard-003",
+      "text": "How does Augustine's theological anthropology regarding original sin contradict the diverse biblical perspectives on human nature and moral capacity?",
+      "options": [
+        "Augustine's systematic pessimism about human nature conflicts with biblical texts that affirm human moral agency and the possibility of righteousness",
+        "Augustine merely systematized clear biblical teaching about universal human depravity that is consistent throughout Scripture",
+        "The contradiction is apparent rather than real, since Augustine distinguished between different aspects of human nature that Scripture also recognizes",
+        "Biblical diversity on human nature reflects different covenantal contexts that Augustine's theology properly harmonizes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 5:12-21; Genesis 1:27-31; Ecclesiastes 7:29; Romans 2:14-15; Augustine's De Peccatorum Meritis"
+    },
+    {
+      "id": "cont-theo-hard-004",
+      "text": "What contradiction exists between Thomistic theological systematization and the theological diversity evident across different biblical corpora?",
+      "options": [
+        "Thomas Aquinas imposed Aristotelian logical consistency that flattens the genuine theological tensions and developments found across biblical literature",
+        "Aquinas successfully synthesized apparent biblical contradictions into a coherent theological system that respects biblical authority",
+        "No contradiction exists because biblical theology is inherently systematic and Thomas merely made explicit what was always implicit",
+        "The apparent diversity in Scripture is due to human limitations in understanding the underlying theological unity that Thomas clarified"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Summa Theologica; Deuteronomistic vs Priestly theology; Pauline vs Jacobean soteriology; Johannine vs Synoptic christology"
+    },
+    {
+      "id": "cont-theo-hard-005",
+      "text": "How do Reformation theological innovations regarding justification by faith alone contradict the theological continuity claimed between Old and New Testaments?",
+      "options": [
+        "Reformation theology created artificial distinctions that ignore the consistent covenantal framework linking Jewish and Christian theological systems",
+        "The Reformation correctly identified genuine discontinuities in salvation theology that biblical authors themselves acknowledged",
+        "No contradiction exists because justification by faith was always the underlying principle in both testaments despite different expressions",
+        "The theological continuity is maintained at a deeper level while allowing for surface-level soteriological development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 3:21-28; Galatians 3:1-14; James 2:14-26; Deuteronomy 30:11-14; Luther's Commentary on Romans"
+    },
+    {
+      "id": "cont-theo-hard-006",
+      "text": "What theological contradiction emerges between Eastern Orthodox theological distinctives and Western theological development regarding the filioque controversy?",
+      "options": [
+        "The filioque represents Western theological innovation that contradicts both biblical pneumatology and early church theological consensus",
+        "Western theology correctly developed implicit biblical teaching about intra-Trinitarian relationships that Eastern theology failed to recognize",
+        "Both traditions validly developed different aspects of biblical teaching about the Spirit's procession within acceptable theological diversity",
+        "The controversy is primarily linguistic and cultural rather than substantively theological, with no real doctrinal contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 15:26; John 14:16-17; Niceno-Constantinopolitan Creed (381 AD); Western additions (1014 AD)"
+    },
+    {
+      "id": "cont-theo-hard-007",
+      "text": "How does Protestant theological diversity contradict claims about biblical theological unity and perspicuity?",
+      "options": [
+        "Protestant interpretive diversity demonstrates that Scripture is not self-interpreting and requires external theological authority that Protestantism rejected",
+        "Theological diversity within Protestantism reflects legitimate differences in non-essential matters while maintaining unity in fundamental doctrines",
+        "The diversity is temporary and will be resolved as Protestant theology matures in its understanding of biblical truth",
+        "Protestant diversity actually validates biblical authority by showing that Scripture can support multiple legitimate theological systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16-17; Lutheran vs Reformed vs Anabaptist theologies; Westminster Confession vs Augsburg Confession"
+    },
+    {
+      "id": "cont-theo-hard-008",
+      "text": "What contradiction exists between Catholic theological development and biblical authority claims in areas like Marian dogma and papal infallibility?",
+      "options": [
+        "Catholic doctrinal development extends beyond biblical warrant through theological extrapolation that contradicts Protestant principles of biblical sufficiency",
+        "Catholic theology legitimately develops implicit biblical teaching through guided theological reflection that maintains consistency with scriptural foundations",
+        "No contradiction exists because Catholic theology recognizes Scripture and Tradition as complementary sources of divine revelation",
+        "The apparent contradiction dissolves when Catholic theological development is understood as explication rather than addition to biblical teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16-17; Immaculate Conception (1854); Papal Infallibility (1870); Assumption of Mary (1950)"
+    },
+    {
+      "id": "cont-theo-hard-009",
+      "text": "How does Pentecostal theological innovation regarding spiritual gifts contradict cessationist theological interpretations of biblical pneumatology?",
+      "options": [
+        "Pentecostal theology represents experiential innovation that contradicts careful exegetical analysis of New Testament teachings on spiritual gift cessation",
+        "Pentecostalism correctly recovers biblical pneumatology that cessationist theology wrongly restricted through theological prejudice",
+        "Both positions validly interpret different aspects of biblical teaching about the Spirit's work in different historical contexts",
+        "The contradiction is resolved by recognizing that both traditions address different aspects of pneumatological experience and doctrine"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Corinthians 12-14; Ephesians 2:20; 1 Corinthians 13:8-12; Acts 2:1-31; cessationist theologians like Warfield"
+    },
+    {
+      "id": "cont-theo-hard-010",
+      "text": "What theological contradiction emerges between liberation theological methodology and traditional theological approaches to biblical interpretation?",
+      "options": [
+        "Liberation theology imposes contemporary political categories onto biblical texts that contradict the texts' original theological intentions and contexts",
+        "Liberation theology legitimately recovers biblical social concern that traditional theology ignored through political and economic privilege",
+        "Both approaches contribute valid insights to biblical interpretation without fundamental methodological contradiction",
+        "The contradiction is cultural rather than theological, reflecting different social contexts for theological reflection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 4:16-21; Matthew 25:31-46; James 2:1-9; Gustavo Gutiérrez's 'A Theology of Liberation'; traditional systematic theology"
+    }
+  ]
+}

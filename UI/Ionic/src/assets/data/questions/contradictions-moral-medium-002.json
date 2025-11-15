@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-moral-011",
+      "text": "What moral contradiction exists between biblical teachings on capital punishment and rehabilitation?",
+      "options": [
+        "The Bible consistently advocates for rehabilitation over punishment",
+        "Old Testament death penalties conflict with New Testament emphasis on forgiveness and restoration",
+        "Both testaments uniformly support capital punishment",
+        "There is no contradiction since different crimes require different responses"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 24:17; Matthew 5:38-39; Romans 12:19-21"
+    },
+    {
+      "id": "cont-moral-012",
+      "text": "How do biblical teachings on oath-taking present a moral contradiction?",
+      "options": [
+        "Jesus' prohibition against oaths conflicts with Old Testament oath requirements and divine oath-making",
+        "The Bible consistently forbids all oath-taking throughout both testaments",
+        "Oaths are always required for legal proceedings in biblical law",
+        "There is no contradiction since context determines appropriateness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 30:2; Deuteronomy 6:13; Matthew 5:33-37; James 5:12"
+    },
+    {
+      "id": "cont-moral-013",
+      "text": "What contradiction exists between biblical teachings on revenge and forgiveness?",
+      "options": [
+        "The Bible uniformly teaches forgiveness without any provision for justice",
+        "Lex talionis ('eye for eye') contradicts Jesus' command to 'turn the other cheek'",
+        "Both testaments consistently teach immediate revenge",
+        "There is no contradiction since justice and mercy can coexist"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 21:24; Leviticus 24:20; Matthew 5:38-39; Luke 6:27-29"
+    },
+    {
+      "id": "cont-moral-014",
+      "text": "How do biblical teachings create moral tension between exclusivity and inclusivity?",
+      "options": [
+        "The Bible consistently teaches universal inclusion without any exclusions",
+        "Commands to destroy Canaanites conflict with teachings about loving all people",
+        "All biblical exclusions are justified by moral considerations",
+        "There is no tension since different situations require different responses"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 7:1-2; 1 Samuel 15:3; Matthew 28:19; Acts 10:34-35"
+    },
+    {
+      "id": "cont-moral-015",
+      "text": "What contradiction exists between biblical teachings on authority submission and prophetic resistance?",
+      "options": [
+        "The Bible uniformly teaches absolute submission to all authority",
+        "Commands to obey rulers conflict with examples of righteous civil disobedience",
+        "The Bible consistently advocates revolution against unjust authority",
+        "There is no contradiction since spiritual and civil authority are separate"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Romans 13:1-2; Daniel 3:16-18; Acts 4:19-20; Acts 5:29"
+    },
+    {
+      "id": "cont-moral-016",
+      "text": "How do biblical teachings create tension between family loyalty and universal compassion?",
+      "options": [
+        "The Bible always prioritizes family relationships over all other considerations",
+        "Jesus' teachings about leaving family conflict with commandments to honor parents",
+        "Universal compassion always takes precedence over family obligations",
+        "There is no tension since both can be maintained simultaneously"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 20:12; Matthew 10:37; Matthew 19:29; Luke 14:26"
+    },
+    {
+      "id": "cont-moral-017",
+      "text": "What moral contradiction exists between ritual purity and moral integrity in biblical teaching?",
+      "options": [
+        "Emphasis on ceremonial cleanliness conflicts with inner heart transformation priority",
+        "The Bible consistently emphasizes external rituals over internal morality",
+        "Moral integrity always supersedes ritual requirements in biblical law",
+        "There is no contradiction since both external and internal purity are required"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 11-15; Isaiah 1:11-17; Matthew 15:1-20; Mark 7:14-23"
+    },
+    {
+      "id": "cont-moral-018",
+      "text": "How do biblical teachings create tension between legalism and antinomianism?",
+      "options": [
+        "The Bible consistently teaches strict law observance without grace",
+        "Detailed legal requirements conflict with teachings about freedom from law",
+        "Grace always eliminates the need for any moral standards",
+        "There is no tension since law and grace serve different purposes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 4:2; Galatians 3:10-13; Romans 6:14-15; 1 Corinthians 9:21"
+    },
+    {
+      "id": "cont-moral-019",
+      "text": "What contradiction exists between individual rights and community welfare in biblical ethics?",
+      "options": [
+        "The Bible consistently prioritizes individual rights over community needs",
+        "Personal freedom conflicts with communal responsibility and mutual submission",
+        "Community welfare always supersedes individual considerations",
+        "There is no contradiction since both can be balanced appropriately"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 6:12; 1 Corinthians 8:9-13; 1 Corinthians 10:24; Philippians 2:3-4"
+    },
+    {
+      "id": "cont-moral-020",
+      "text": "How do biblical teachings create tension between environmental stewardship and human dominion?",
+      "options": [
+        "Dominion mandate conflicts with care for creation and environmental protection",
+        "The Bible consistently teaches environmental preservation over human needs",
+        "Human dominion always justifies unlimited resource exploitation",
+        "There is no tension since dominion includes responsible stewardship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 1:28; Genesis 2:15; Psalm 24:1; Romans 8:19-22"
+    }
+  ]
+}

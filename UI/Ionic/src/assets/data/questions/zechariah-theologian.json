@@ -1,0 +1,286 @@
+{
+  "bookId": "zechariah",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "zechariah-theologian-1",
+      "text": "How does Zechariah's opening call to repentance relate to covenant theology?",
+      "options": [
+        "It introduces a new covenant framework",
+        "It reaffirms the conditional nature of the Mosaic covenant",
+        "It negates previous covenant stipulations",
+        "It elevates personal over national covenant obligations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 1:2-6",
+      "explanation": "Zechariah's call to repentance reaffirms the conditional nature of the Mosaic covenant. It emphasizes that covenant blessings are contingent upon the people's faithfulness and obedience to God's commands."
+    },
+    {
+      "id": "zechariah-theologian-2",
+      "text": "What theological concept is represented by the man among the myrtle trees in Zechariah's first vision?",
+      "options": [
+        "Divine judgment",
+        "Divine sovereignty",
+        "Divine omnipresence",
+        "Divine intercession"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Zechariah 1:8-12",
+      "explanation": "The man among the myrtle trees represents divine intercession. This vision portrays God's active involvement in the restoration and protection of His people during their trials."
+    },
+    {
+      "id": "zechariah-theologian-3",
+      "text": "What theological principle is illustrated by God's promise to be \"a wall of fire around Jerusalem\"?",
+      "options": [
+        "Divine judgment",
+        "Divine protection",
+        "Divine glory",
+        "Divine holiness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 2:5",
+      "explanation": "God's promise to be 'a wall of fire around Jerusalem' illustrates divine protection. It signifies God's safeguarding presence and His commitment to defend His people."
+    },
+    {
+      "id": "zechariah-theologian-4",
+      "text": "What theological motif is illustrated in the cleansing of Joshua's filthy garments?",
+      "options": [
+        "Ritual purification",
+        "Justification by faith",
+        "Sanctification process",
+        "Vicarious atonement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 3:1-5",
+      "explanation": "The cleansing of Joshua's filthy garments symbolizes justification by faith. It demonstrates God's grace in removing sin and restoring the sinner to a state of righteousness."
+    },
+    {
+      "id": "zechariah-theologian-5",
+      "text": "What messianic typology is present in the prophecy of the Branch?",
+      "options": [
+        "The Suffering Servant",
+        "The Conquering King",
+        "The Royal Priest",
+        "The Davidic Shepherd"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Zechariah 3:8, 6:12-13",
+      "explanation": "The prophecy of the Branch typifies the Royal Priest, combining kingly and priestly roles in the Messiah. This dual role highlights the Messiah's comprehensive work of redemption and mediation."
+    },
+    {
+      "id": "zechariah-theologian-6",
+      "text": "What theological principle is emphasized in the phrase \"Not by might nor by power, but by my Spirit\"?",
+      "options": [
+        "The necessity of divine empowerment",
+        "The rejection of human effort",
+        "The priority of spiritual over physical means",
+        "The inadequacy of military solutions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Zechariah 4:6",
+      "explanation": "The phrase 'Not by might nor by power, but by my Spirit' emphasizes the necessity of divine empowerment. It underscores that God's purposes are accomplished through His Spirit, not human strength."
+    },
+    {
+      "id": "zechariah-theologian-7",
+      "text": "What does the seven-eyed stone represent theologically?",
+      "options": [
+        "Divine omniscience",
+        "Complete perfection",
+        "Universal judgment",
+        "Covenant completion"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Zechariah 3:9",
+      "explanation": "The seven-eyed stone represents divine omniscience. It signifies God's all-seeing knowledge and His ability to oversee and accomplish His redemptive plan."
+    },
+    {
+      "id": "zechariah-theologian-8",
+      "text": "How does the lampstand vision relate to the theme of God's presence?",
+      "options": [
+        "It symbolizes the temple menorah and ritual worship",
+        "It represents Israel as God's light to the nations",
+        "It portrays the Spirit's continuous empowerment of God's people",
+        "It depicts the manifestation of divine glory"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Zechariah 4:1-14",
+      "explanation": "The lampstand vision portrays the Spirit's continuous empowerment of God's people. It symbolizes God's presence and provision for His people to fulfill their mission."
+    },
+    {
+      "id": "zechariah-theologian-9",
+      "text": "What eschatological theme is represented by the flying scroll?",
+      "options": [
+        "Final judgment based on the law",
+        "The spread of the gospel to all nations",
+        "The universal application of covenant stipulations",
+        "The removal of God's word from unfaithful Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Zechariah 5:1-4",
+      "explanation": "The flying scroll represents final judgment based on the law. It highlights God's justice in holding people accountable to His covenantal standards."
+    },
+    {
+      "id": "zechariah-theologian-10",
+      "text": "What theological concept is represented by the woman in the basket being transported to Shinar?",
+      "options": [
+        "The exile of unfaithful Israel",
+        "The removal of sin from God's people",
+        "The judgment of pagan religious systems",
+        "The confinement of evil to its proper place"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Zechariah 5:5-11",
+      "explanation": "The woman in the basket being transported to Shinar symbolizes the confinement of evil to its proper place. It depicts God's ultimate judgment and removal of wickedness from His people."
+    },
+    {
+      "id": "zechariah-theologian-11",
+      "text": "How does the vision of the four chariots relate to divine sovereignty?",
+      "options": [
+        "It demonstrates God's control over earthly kingdoms",
+        "It shows God's judgment coming from the heavenly temple",
+        "It portrays God's agents patrolling and implementing His will throughout the earth",
+        "It represents the four corners of the earth under divine authority"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Zechariah 6:1-8",
+      "explanation": "The vision of the four chariots portrays God's agents patrolling and implementing His will throughout the earth. It demonstrates God's sovereignty over all nations and events."
+    },
+    {
+      "id": "zechariah-theologian-12",
+      "text": "What theological significance does the crowning of Joshua have?",
+      "options": [
+        "It transfers royal authority to the priesthood",
+        "It symbolizes the unification of royal and priestly offices in the Messiah",
+        "It establishes a theocratic government model",
+        "It represents the primacy of the priestly office over royal authority"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 6:9-15",
+      "explanation": "The crowning of Joshua symbolizes the unification of royal and priestly offices in the Messiah. It points to the Messiah's role as both King and Priest, mediating between God and His people."
+    },
+    {
+      "id": "zechariah-theologian-13",
+      "text": "What theological principle is at work in God's rejection of empty ritual fasting?",
+      "options": [
+        "The abrogation of the ceremonial law",
+        "The priority of moral obedience over ritual observance",
+        "The temporality of Old Testament worship practices",
+        "The internalization of religious devotion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 7:4-14",
+      "explanation": "God's rejection of empty ritual fasting emphasizes the priority of moral obedience over ritual observance. It calls for genuine devotion and ethical living as true worship."
+    },
+    {
+      "id": "zechariah-theologian-14",
+      "text": "What covenant theme is emphasized in God's promise to \"be their God in faithfulness and righteousness\"?",
+      "options": [
+        "The Abrahamic covenant of blessing",
+        "The Davidic covenant of kingship",
+        "The Mosaic covenant of law",
+        "The covenant formula of relationship"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Zechariah 8:8",
+      "explanation": "God's promise to 'be their God in faithfulness and righteousness' emphasizes the covenant formula of relationship. It reaffirms God's commitment to His people and their reciprocal loyalty to Him."
+    },
+    {
+      "id": "zechariah-theologian-15",
+      "text": "How does the messianic prophecy in Zechariah 9:9-10 synthesize different messianic themes?",
+      "options": [
+        "It combines Davidic kingship with servant humility",
+        "It unites prophetic and priestly roles",
+        "It merges the suffering servant with the conquering king",
+        "It integrates Mosaic lawgiver with Davidic ruler"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Zechariah 9:9-10",
+      "explanation": "The messianic prophecy in Zechariah 9:9-10 synthesizes Davidic kingship with servant humility. It portrays the Messiah as a humble yet victorious King bringing peace to the nations."
+    },
+    {
+      "id": "zechariah-theologian-16",
+      "text": "What covenant imagery is used in Zechariah's depiction of God strengthening His people?",
+      "options": [
+        "Marriage covenant imagery",
+        "Sinai covenant imagery",
+        "Davidic covenant imagery",
+        "Shepherd covenant imagery"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Zechariah 10:3-12",
+      "explanation": "The depiction of God strengthening His people uses shepherd covenant imagery. It highlights God's care, guidance, and provision for His flock."
+    },
+    {
+      "id": "zechariah-theologian-17",
+      "text": "What theological concept is illustrated by the breaking of the staffs named Favor and Union?",
+      "options": [
+        "The dissolution of God's covenant with Israel",
+        "The temporary suspension of divine protection and national unity",
+        "The replacement of the old covenant with a new one",
+        "The separation of Israel from the nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 11:7-14",
+      "explanation": "The breaking of the staffs named Favor and Union illustrates the temporary suspension of divine protection and national unity. It reflects the consequences of Israel's disobedience."
+    },
+    {
+      "id": "zechariah-theologian-18",
+      "text": "How does Zechariah's prophecy of \"looking on him whom they have pierced\" relate to atonement theology?",
+      "options": [
+        "It establishes vicarious substitution",
+        "It introduces the concept of sacrificial identification",
+        "It connects divine suffering with human repentance",
+        "It prefigures the crucifixion as a revelatory event leading to national mourning"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Zechariah 12:10",
+      "explanation": "Zechariah's prophecy of 'looking on him whom they have pierced' prefigures the crucifixion as a revelatory event leading to national mourning. It connects divine suffering with human repentance."
+    },
+    {
+      "id": "zechariah-theologian-19",
+      "text": "What eschatological purification is described by the fountain opened for sin and uncleanness?",
+      "options": [
+        "Ritual cleansing through temple ceremonies",
+        "National repentance and restoration",
+        "Messianic atonement through sacrificial blood",
+        "Spiritual renewal through divine grace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Zechariah 13:1",
+      "explanation": "The fountain opened for sin and uncleanness describes messianic atonement through sacrificial blood. It signifies the cleansing and restoration available through Christ's sacrifice."
+    },
+    {
+      "id": "zechariah-theologian-20",
+      "text": "What theological concept is represented by \"HOLINESS TO THE LORD\" being inscribed on common items?",
+      "options": [
+        "The abolition of the sacred/secular distinction",
+        "The extension of temple holiness to all areas of life",
+        "The sanctification of creation through redemption",
+        "The fulfillment of Mosaic ritual requirements"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Zechariah 14:20-21",
+      "explanation": "The inscription 'HOLINESS TO THE LORD' on common items represents the extension of temple holiness to all areas of life. It signifies the sanctification of everyday existence through God's redemptive work."
+    }
+  ]
+}

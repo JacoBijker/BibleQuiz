@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-moral-021",
+      "text": "How do ancient Mesopotamian gender role ethics fundamentally contradict biblical gender equality theology as developed through textual criticism of Galatians 3:28?",
+      "options": [
+        "Mesopotamian hierarchical gender systems reflect patriarchal social structures, while Galatians 3:28 represents a revolutionary egalitarian theology that challenges ancient gender assumptions",
+        "Both systems actually support identical gender hierarchies, with biblical texts merely reflecting contemporary ancient Near Eastern social norms without theological innovation",
+        "The apparent contradiction dissolves when Galatians 3:28 is understood as referring only to spiritual equality while maintaining social gender distinctions",
+        "Mesopotamian ethics were more progressive than biblical gender theology, making the biblical position the more restrictive system"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 3:28; Genesis 1:27; Ancient Near Eastern Legal Codes"
+    },
+    {
+      "id": "cont-moral-022", 
+      "text": "What scholarly tension exists between Egyptian ma'at justice principles and biblical righteousness theology regarding moral authority sources?",
+      "options": [
+        "Ma'at derives from cosmic order while biblical righteousness stems from divine covenantal relationship, creating fundamentally different epistemological foundations for moral knowledge",
+        "Both systems derive moral authority from identical sources, showing biblical dependence on Egyptian ethical systems",
+        "The contradiction is artificial since both refer to the same universal moral principles expressed in different cultural languages", 
+        "Biblical righteousness is actually derived from ma'at principles through cultural borrowing during the Egyptian sojourn"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Psalm 89:14; Proverbs 8:15-16; Egyptian Wisdom Literature"
+    },
+    {
+      "id": "cont-moral-023",
+      "text": "How do ancient tribal survival ethics contradict biblical universal ethics in the treatment of strangers and outsiders?",
+      "options": [
+        "Tribal ethics prioritized group survival over individual rights while biblical ethics demands universal love including enemies, representing a fundamental moral paradigm shift",
+        "Biblical ethics actually supports tribal exclusivity through chosen people theology, making it identical to ancient tribal systems",
+        "The contradiction is resolved by understanding biblical universalism as applying only to fellow believers, not actual universality",
+        "Ancient tribal ethics were more inclusive than biblical ethics, which emphasizes exclusive covenant relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard", 
+      "reference": "Deuteronomy 10:19; Matthew 5:44; Leviticus 19:34; Ancient Tribal Codes"
+    },
+    {
+      "id": "cont-moral-024",
+      "text": "What fundamental contradiction exists between ancient Near Eastern warfare ethics and Jesus' peace theology regarding conflict resolution methodology?",
+      "options": [
+        "Ancient warfare ethics viewed violence as necessary for justice while Jesus' teaching advocates non-resistance and love for enemies, representing opposing moral frameworks for addressing conflict",
+        "Jesus' peace theology only applies to personal relationships, not political conflicts, thus avoiding contradiction with necessary warfare",
+        "Both systems actually support identical approaches to conflict, with biblical warfare commands overriding Jesus' pacifist teachings",
+        "Ancient warfare was more ethical than Jesus' teachings because it provided practical solutions to real-world conflicts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:39-44; 1 Samuel 15:3; Deuteronomy 20:16-17; Ancient Near Eastern Military Codes"
+    },
+    {
+      "id": "cont-moral-025",
+      "text": "How do ancient Mesopotamian economic ethics contradict biblical stewardship morality regarding wealth accumulation and distribution?",
+      "options": [
+        "Mesopotamian systems emphasized individual wealth accumulation for status while biblical stewardship theology demands communal sharing and care for the poor, representing fundamentally different economic moral priorities",
+        "Both systems equally support wealth accumulation, with biblical prosperity theology matching ancient economic ethics",
+        "The apparent contradiction dissolves when biblical stewardship is understood as efficient wealth management rather than wealth distribution",
+        "Ancient Mesopotamian systems were more generous to the poor than biblical economic ethics, which emphasizes individual responsibility"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 2:44-47; Luke 16:19-31; Amos 5:11-12; Mesopotamian Economic Codes"
+    },
+    {
+      "id": "cont-moral-026",
+      "text": "What scholarly tension exists between ancient slavery ethics and biblical liberation morality regarding human dignity and freedom?",
+      "options": [
+        "Ancient systems viewed slavery as natural social hierarchy while biblical liberation theology affirms universal human dignity and freedom, creating irreconcilable moral worldviews about human worth",
+        "Biblical texts actually endorse slavery more strongly than ancient systems, making ancient ethics more progressive",
+        "The contradiction is artificial since biblical slavery regulations humanize an existing institution rather than challenge the system",
+        "Both systems treated slaves identically, showing no meaningful ethical distinction between ancient and biblical approaches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 3:28; Exodus 21:16; Philemon 16; Ancient Near Eastern Slavery Codes"
+    },
+    {
+      "id": "cont-moral-027",
+      "text": "How do ancient honor-shame cultural ethics contradict biblical guilt-grace morality in their approach to moral failure and restoration?",
+      "options": [
+        "Honor-shame systems focus on social status preservation while biblical guilt-grace theology emphasizes internal transformation through divine forgiveness, representing different anthropological understandings of human moral nature",
+        "Both systems operate identically since biblical culture was honor-shame based, making no meaningful distinction possible",
+        "The contradiction is resolved by recognizing biblical ethics as simply ancient honor-shame culture expressed in religious language", 
+        "Honor-shame systems provide more effective moral motivation than biblical grace-based ethics, making ancient systems superior"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 3:23-24; 2 Corinthians 5:21; Matthew 5:3-4; Ancient Honor-Shame Codes"
+    },
+    {
+      "id": "cont-moral-028",
+      "text": "What fundamental contradiction exists between ancient royal ethics and biblical servant leadership regarding authority and power exercise?",
+      "options": [
+        "Ancient royal ethics emphasized divine right dominion while biblical servant leadership demands humble service and sacrifice, representing opposing models of legitimate authority exercise",
+        "Biblical kingship theology actually supports identical royal ethics as ancient systems, showing no meaningful distinction",
+        "The contradiction is artificial since Jesus' servant leadership applies only to religious contexts, not political authority",
+        "Ancient royal systems were more democratic than biblical authority structures, making biblical ethics more hierarchical"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Mark 10:42-44; Matthew 20:25-28; 1 Samuel 8:10-18; Ancient Royal Ideology"
+    },
+    {
+      "id": "cont-moral-029",
+      "text": "How do ancient priestly ethics contradict biblical prophetic morality regarding religious authority and social critique?",
+      "options": [
+        "Priestly ethics emphasized ritual purity and institutional stability while prophetic morality demands social justice and institutional critique, representing competing approaches to religious moral authority",
+        "Both systems function identically since priests and prophets served complementary rather than contradictory roles",
+        "The apparent contradiction dissolves when prophecy is understood as serving priestly institutional interests rather than challenging them",
+        "Ancient priestly systems were more socially progressive than biblical prophetic ethics, which focused on ritual rather than justice"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 5:21-24; Micah 6:6-8; Leviticus 10:10; Ancient Near Eastern Priestly Codes"
+    },
+    {
+      "id": "cont-moral-030",
+      "text": "What scholarly tension exists between ancient technological ethics and biblical creation stewardship regarding human relationship to natural resources?",
+      "options": [
+        "Ancient technological ethics viewed nature as resource for human exploitation while biblical stewardship theology emphasizes responsible care and sustainable relationship with creation, representing different environmental moral paradigms",
+        "Both systems equally support unlimited resource exploitation, showing biblical theology matches ancient technological attitudes",
+        "The contradiction is artificial since biblical dominion language actually supports technological exploitation more than ancient systems",
+        "Ancient systems were more environmentally conscious than biblical stewardship ethics, which emphasizes human dominance over nature"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:15; Psalm 24:1; Romans 8:19-22; Ancient Near Eastern Technology Codes"
+    }
+  ]
+}

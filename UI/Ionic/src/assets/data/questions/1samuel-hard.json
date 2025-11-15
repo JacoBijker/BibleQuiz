@@ -1,0 +1,266 @@
+{
+  "bookId": "1samuel",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "1samuel-hard-1",
+      "text": "What town was Samuel from?",
+      "options": [
+        "Bethlehem",
+        "Ramah",
+        "Shiloh",
+        "Gibeah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 1:1, 19"
+    },
+    {
+      "id": "1samuel-hard-2",
+      "text": "How many daughters did Hannah have after Samuel?",
+      "options": [
+        "None",
+        "Two",
+        "Three",
+        "The Bible doesn't specify"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Samuel 2:21"
+    },
+    {
+      "id": "1samuel-hard-3",
+      "text": "Which judge of Israel does Hannah mention in her prayer?",
+      "options": [
+        "Deborah",
+        "Gideon",
+        "Samson",
+        "None"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Samuel 2:1-10"
+    },
+    {
+      "id": "1samuel-hard-4",
+      "text": "What did the men of Beth Shemesh do wrong when the ark returned?",
+      "options": [
+        "They worshipped the Philistine idols",
+        "They looked inside the ark",
+        "They refused to accept it",
+        "They tried to move it without Levites"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 6:19"
+    },
+    {
+      "id": "1samuel-hard-5",
+      "text": "How many men of Beth Shemesh were struck down for looking into the ark?",
+      "options": [
+        "70",
+        "50,070",
+        "3,000",
+        "70,50"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 6:19"
+    },
+    {
+      "id": "1samuel-hard-6",
+      "text": "Where did the Israelites gather to repent before the Lord under Samuel's leadership?",
+      "options": [
+        "Shiloh",
+        "Mizpah",
+        "Gilgal",
+        "Bethel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 7:5-6"
+    },
+    {
+      "id": "1samuel-hard-7",
+      "text": "What did Samuel name the stone he set up after defeating the Philistines?",
+      "options": [
+        "Gilgal",
+        "Mizpah",
+        "Ebenezer",
+        "Beth Shemesh"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Samuel 7:12"
+    },
+    {
+      "id": "1samuel-hard-8",
+      "text": "How old was Saul when he began to reign?",
+      "options": [
+        "30 years old",
+        "40 years old",
+        "The Bible doesn't specifically state his age",
+        "20 years old"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Samuel 9-10"
+    },
+    {
+      "id": "1samuel-hard-9",
+      "text": "Who was the Ammonite king that threatened Jabesh Gilead?",
+      "options": [
+        "Eglon",
+        "Nahash",
+        "Balak",
+        "Agag"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 11:1"
+    },
+    {
+      "id": "1samuel-hard-10",
+      "text": "What did the people of Jabesh Gilead request from Nahash before surrendering?",
+      "options": [
+        "Seven days to seek help",
+        "Mercy for their children",
+        "Safe passage to another land",
+        "To keep their weapons"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 11:3"
+    },
+    {
+      "id": "1samuel-hard-11",
+      "text": "What was Saul doing when messengers came with news about Jabesh Gilead?",
+      "options": [
+        "Praying in the temple",
+        "Coming in from the field with his oxen",
+        "Meeting with Samuel",
+        "Preparing for battle"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 11:5"
+    },
+    {
+      "id": "1samuel-hard-12",
+      "text": "Which king of the Amalekites did Saul spare against God's command?",
+      "options": [
+        "Agag",
+        "Balak",
+        "Zeba",
+        "Cushan"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 15:8-9"
+    },
+    {
+      "id": "1samuel-hard-13",
+      "text": "What was the occupation of Jesse's youngest son David when Samuel came to anoint him?",
+      "options": [
+        "Carpenter",
+        "Shepherd",
+        "Farmer",
+        "Musician"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 16:11"
+    },
+    {
+      "id": "1samuel-hard-14",
+      "text": "Who was David's oldest brother who rebuked him at the battle line?",
+      "options": [
+        "Abinadab",
+        "Shammah",
+        "Eliab",
+        "Nethanel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Samuel 17:28"
+    },
+    {
+      "id": "1samuel-hard-15",
+      "text": "How long did Goliath challenge Israel before David arrived?",
+      "options": [
+        "7 days",
+        "40 days",
+        "30 days",
+        "3 months"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 17:16"
+    },
+    {
+      "id": "1samuel-hard-16",
+      "text": "What was the name of Jonathan's son?",
+      "options": [
+        "Merib-baal",
+        "Mephibosheth",
+        "Ishbosheth",
+        "Abinadab"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 20:42, 2 Samuel 4:4"
+    },
+    {
+      "id": "1samuel-hard-17",
+      "text": "What city did David flee to when he first escaped from Saul?",
+      "options": [
+        "Ramah",
+        "Nob",
+        "Gath",
+        "Adullam"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 21:1"
+    },
+    {
+      "id": "1samuel-hard-18",
+      "text": "Who betrayed the priests of Nob to Saul?",
+      "options": [
+        "Jonathan",
+        "Doeg the Edomite",
+        "Abner",
+        "Abiathar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 22:9-10"
+    },
+    {
+      "id": "1samuel-hard-19",
+      "text": "In which wilderness area did David hide from Saul when Saul pursued him with 3,000 chosen men?",
+      "options": [
+        "Wilderness of Ziph",
+        "Wilderness of Maon",
+        "Wilderness of En Gedi",
+        "Wilderness of Paran"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Samuel 24:1-2"
+    },
+    {
+      "id": "1samuel-hard-20",
+      "text": "What did David take from Saul's camp at night to prove he could have killed him?",
+      "options": [
+        "His crown and scepter",
+        "His spear and water jug",
+        "His sword and shield",
+        "His cloak and sandals"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 26:12"
+    }
+  ]
+}

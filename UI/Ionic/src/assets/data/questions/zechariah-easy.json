@@ -1,0 +1,266 @@
+{
+  "bookId": "zechariah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "zechariah-easy-1",
+      "text": "Who was Zechariah's father?",
+      "options": [
+        "Iddo",
+        "Berechiah",
+        "Haggai",
+        "Jeshua"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 1:1"
+    },
+    {
+      "id": "zechariah-easy-2",
+      "text": "What was Zechariah's occupation?",
+      "options": [
+        "King",
+        "Priest",
+        "Prophet",
+        "Governor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 1:1"
+    },
+    {
+      "id": "zechariah-easy-3",
+      "text": "During whose reign did Zechariah prophesy?",
+      "options": [
+        "Nebuchadnezzar",
+        "Cyrus",
+        "Darius",
+        "Artaxerxes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 1:1"
+    },
+    {
+      "id": "zechariah-easy-4",
+      "text": "What did Zechariah see in his first vision?",
+      "options": [
+        "Four horns",
+        "A man on a red horse",
+        "A flying scroll",
+        "A golden lampstand"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 1:8"
+    },
+    {
+      "id": "zechariah-easy-5",
+      "text": "What message did God give through Zechariah to the people who had returned from exile?",
+      "options": [
+        "Build the temple",
+        "Return to Him",
+        "Prepare for war",
+        "Anoint a new king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 1:3"
+    },
+    {
+      "id": "zechariah-easy-6",
+      "text": "What did the angel say Jerusalem would be like in the future?",
+      "options": [
+        "A walled fortress",
+        "A city without walls",
+        "The capital of the world",
+        "A holy mountain"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 2:4-5"
+    },
+    {
+      "id": "zechariah-easy-7",
+      "text": "What did Zechariah see Joshua the high priest wearing in his vision?",
+      "options": [
+        "Golden crown",
+        "Scarlet robe",
+        "Filthy garments",
+        "Breastplate of judgment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 3:3"
+    },
+    {
+      "id": "zechariah-easy-8",
+      "text": "What did the angel give Joshua after his filthy clothes were removed?",
+      "options": [
+        "A crown",
+        "A staff",
+        "Clean garments",
+        "A sword"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 3:4-5"
+    },
+    {
+      "id": "zechariah-easy-9",
+      "text": "What did Zechariah see next to the golden lampstand?",
+      "options": [
+        "Two olive trees",
+        "Seven lamps",
+        "A flying scroll",
+        "Four horns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Zechariah 4:3"
+    },
+    {
+      "id": "zechariah-easy-10",
+      "text": "What famous phrase about God's power appears in Zechariah 4?",
+      "options": [
+        "\"The Lord is my strength and my shield\"",
+        "\"Not by might nor by power, but by my Spirit\"",
+        "\"The Lord will fight for you\"",
+        "\"If God is for us, who can be against us\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 4:6"
+    },
+    {
+      "id": "zechariah-easy-11",
+      "text": "What did Zechariah see flying in one of his visions?",
+      "options": [
+        "Angels",
+        "Birds",
+        "A scroll",
+        "Chariots"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 5:1-2"
+    },
+    {
+      "id": "zechariah-easy-12",
+      "text": "What was inside the basket that Zechariah saw in his vision?",
+      "options": [
+        "Gold and silver",
+        "A woman",
+        "Grain offerings",
+        "Scrolls"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 5:7-8"
+    },
+    {
+      "id": "zechariah-easy-13",
+      "text": "What colors were the horses in Zechariah's vision of the four chariots?",
+      "options": [
+        "Red, black, white, and dappled",
+        "Red, yellow, blue, and green",
+        "White, black, brown, and spotted",
+        "Gold, silver, bronze, and iron"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Zechariah 6:2-3"
+    },
+    {
+      "id": "zechariah-easy-14",
+      "text": "What was Zechariah instructed to make for Joshua the high priest?",
+      "options": [
+        "A sword",
+        "A breastplate",
+        "A crown",
+        "A staff"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 6:11"
+    },
+    {
+      "id": "zechariah-easy-15",
+      "text": "What does God desire according to Zechariah 7:9?",
+      "options": [
+        "Sacrifices and offerings",
+        "True justice and mercy",
+        "Fasting and prayer",
+        "Temple worship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 7:9"
+    },
+    {
+      "id": "zechariah-easy-16",
+      "text": "How does Zechariah describe the future Jerusalem?",
+      "options": [
+        "City of War",
+        "City of Truth",
+        "City of Gold",
+        "City of Priests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 8:3"
+    },
+    {
+      "id": "zechariah-easy-17",
+      "text": "How does Zechariah describe the future king coming to Jerusalem?",
+      "options": [
+        "Riding on a white horse",
+        "Riding on a donkey",
+        "Carried on a golden throne",
+        "Descending from heaven"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 9:9"
+    },
+    {
+      "id": "zechariah-easy-18",
+      "text": "For how many pieces of silver was the shepherd valued in Zechariah's prophecy?",
+      "options": [
+        "Ten",
+        "Twenty",
+        "Thirty",
+        "Fifty"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Zechariah 11:12"
+    },
+    {
+      "id": "zechariah-easy-19",
+      "text": "What will people look upon according to Zechariah 12:10?",
+      "options": [
+        "The temple",
+        "The one they have pierced",
+        "The king on his throne",
+        "The glory of God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Zechariah 12:10"
+    },
+    {
+      "id": "zechariah-easy-20",
+      "text": "What will be written on the bells of the horses according to Zechariah?",
+      "options": [
+        "\"Holy to the LORD\"",
+        "\"Peace and Prosperity\"",
+        "\"The Lord Reigns\"",
+        "\"Jerusalem Forever\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Zechariah 14:20"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "titus",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "titus-medium-1",
+      "text": "What specific titles does Paul use to describe himself in the opening of Titus?",
+      "options": [
+        "Apostle and prophet",
+        "Servant of God and apostle of Jesus Christ",
+        "Prisoner and messenger",
+        "Teacher and evangelist"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 1:1"
+    },
+    {
+      "id": "titus-medium-2",
+      "text": "What does Paul say his apostleship is based on?",
+      "options": [
+        "His Damascus road experience",
+        "The faith of God's elect and knowledge of the truth",
+        "His Roman citizenship",
+        "His training under Gamaliel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 1:1"
+    },
+    {
+      "id": "titus-medium-3",
+      "text": "When does Paul say God promised eternal life?",
+      "options": [
+        "During the time of Moses",
+        "Through the prophets",
+        "Before the beginning of time",
+        "During Jesus' ministry"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 1:2"
+    },
+    {
+      "id": "titus-medium-4",
+      "text": "What task did Paul specifically leave for Titus to complete in Crete?",
+      "options": [
+        "Build churches",
+        "Straighten out what was left unfinished and appoint elders",
+        "Collect money for the Jerusalem church",
+        "Teach Greek to new believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 1:5"
+    },
+    {
+      "id": "titus-medium-5",
+      "text": "What family requirement does Paul give for elders in Titus 1?",
+      "options": [
+        "Must be unmarried",
+        "Must have believing children who are not wild or disobedient",
+        "Must have at least three children",
+        "Must come from a priestly family"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 1:6"
+    },
+    {
+      "id": "titus-medium-6",
+      "text": "What negative character traits must an overseer not have according to Titus 1?",
+      "options": [
+        "Poor speaking ability",
+        "Lack of education",
+        "Overbearing, quick-tempered, drunken, violent, or dishonest",
+        "Physical disability"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 1:7"
+    },
+    {
+      "id": "titus-medium-7",
+      "text": "What positive character traits should an overseer have according to Titus 1?",
+      "options": [
+        "Hospitable, loving what is good, self-controlled, upright, holy and disciplined",
+        "Wealthy, well-connected, and influential",
+        "Eloquent, educated, and from a good family",
+        "Young, energetic, and innovative"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Titus 1:8"
+    },
+    {
+      "id": "titus-medium-8",
+      "text": "What must an elder be able to do with sound doctrine according to Titus 1?",
+      "options": [
+        "Memorize it completely",
+        "Translate it into Greek",
+        "Hold firmly to it and encourage others and refute opponents",
+        "Write extensive commentaries about it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 1:9"
+    },
+    {
+      "id": "titus-medium-9",
+      "text": "Who does Paul say must be silenced in Titus 1?",
+      "options": [
+        "Women in the church",
+        "Rebellious people, mere talkers and deceivers",
+        "Roman officials",
+        "Children during worship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 1:10-11"
+    },
+    {
+      "id": "titus-medium-10",
+      "text": "From which group does Paul say many deceivers come?",
+      "options": [
+        "Roman authorities",
+        "Greek philosophers",
+        "The circumcision group",
+        "Egyptian magicians"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 1:10"
+    },
+    {
+      "id": "titus-medium-11",
+      "text": "Which prophet does Paul quote when describing the Cretans?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Epimenides",
+        "Ezekiel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 1:12"
+    },
+    {
+      "id": "titus-medium-12",
+      "text": "What does Paul say is the reason to rebuke the Cretans sharply?",
+      "options": [
+        "So they will be punished",
+        "So they will be sound in the faith",
+        "So they will leave the island",
+        "So they will pay more in offerings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 1:13"
+    },
+    {
+      "id": "titus-medium-13",
+      "text": "What does Paul say the impure and unbelieving should not pay attention to?",
+      "options": [
+        "Roman laws",
+        "Greek philosophy",
+        "Jewish myths and commands of those who reject the truth",
+        "Christian teachings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 1:14"
+    },
+    {
+      "id": "titus-medium-14",
+      "text": "What specific groups does Paul instruct Titus to teach in Titus 2?",
+      "options": [
+        "Only church leaders",
+        "Only new converts",
+        "Older men, older women, young women, young men, and slaves",
+        "Only those who speak Greek"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 2:1-10"
+    },
+    {
+      "id": "titus-medium-15",
+      "text": "What qualities does Paul say older men should have?",
+      "options": [
+        "Wealthy and influential",
+        "Temperate, worthy of respect, self-controlled, sound in faith, love and endurance",
+        "Physically strong and able to work",
+        "Able to speak Greek and Hebrew"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 2:2"
+    },
+    {
+      "id": "titus-medium-16",
+      "text": "What should older women teach younger women according to Titus 2?",
+      "options": [
+        "How to read and write",
+        "Greek philosophy and culture",
+        "To love their husbands and children and be self-controlled and pure",
+        "How to make money and be successful"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 2:4-5"
+    },
+    {
+      "id": "titus-medium-17",
+      "text": "What reason does Paul give for why Titus should encourage young women to be subject to their husbands?",
+      "options": [
+        "So they will be happy",
+        "So their husbands will be pleased",
+        "So no one will malign the word of God",
+        "So they will have more children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Titus 2:5"
+    },
+    {
+      "id": "titus-medium-18",
+      "text": "What does Paul say about how Titus himself should be an example?",
+      "options": [
+        "In family management",
+        "In everything, setting an example by doing good",
+        "In speaking Greek fluently",
+        "In knowing Roman law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 2:7"
+    },
+    {
+      "id": "titus-medium-19",
+      "text": "What does Paul say will be the result of slaves being subject to their masters?",
+      "options": [
+        "They will be set free",
+        "They will make the teaching about God our Savior attractive",
+        "They will be promoted to higher positions",
+        "They will receive higher wages"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Titus 2:9-10"
+    },
+    {
+      "id": "titus-medium-20",
+      "text": "According to Titus 3, who will be saved by the renewal of the Holy Spirit?",
+      "options": [
+        "Only the Jews",
+        "Only the Gentiles",
+        "Only church leaders",
+        "Not specified - Paul uses 'us' inclusively"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Titus 3:5-6"
+    }
+  ]
+}

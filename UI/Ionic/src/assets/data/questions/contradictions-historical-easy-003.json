@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-hist-021",
+      "text": "What contradiction exists between 1 Kings and 2 Chronicles regarding military strategies used in the same campaign?",
+      "options": [
+        "Different battle tactics are described for identical conflicts",
+        "Both accounts describe identical military strategies",
+        "Only one account mentions military strategies",
+        "The strategies mentioned are for different campaigns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 20:1-34; 2 Chronicles 18:1-34"
+    },
+    {
+      "id": "cont-hist-022",
+      "text": "How do the accounts of diplomatic missions in Kings and Chronicles contradict each other?",
+      "options": [
+        "Different outcomes and participants are described for the same diplomatic efforts",
+        "All diplomatic missions are described identically",
+        "Only Kings mentions diplomatic missions",
+        "The missions described are completely different events"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 10:1-13; 2 Chronicles 9:1-12"
+    },
+    {
+      "id": "cont-hist-023",
+      "text": "What contradiction appears in the descriptions of economic conditions during the same reign?",
+      "options": [
+        "Prosperity is described in one account while economic hardship is mentioned in another",
+        "Both accounts describe identical economic conditions",
+        "Economic conditions are not mentioned in either account",
+        "The economic descriptions refer to different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 14:25-26; 2 Chronicles 12:9-11"
+    },
+    {
+      "id": "cont-hist-024",
+      "text": "How do parallel accounts contradict each other regarding religious reform efforts?",
+      "options": [
+        "Different levels of success and different specific reforms are attributed to the same king",
+        "Both accounts describe identical reform efforts",
+        "Only one account mentions religious reforms",
+        "The reforms described happened during different reigns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 18:1-8; 2 Chronicles 29:1-36"
+    },
+    {
+      "id": "cont-hist-025",
+      "text": "What contradiction exists in the accounts of justice system operations during the monarchies?",
+      "options": [
+        "Different judicial procedures and court systems are described for the same periods",
+        "Justice system operations are described identically",
+        "Justice systems are not mentioned in the parallel accounts",
+        "The judicial descriptions refer to different kingdoms entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 3:16-28; 2 Chronicles 19:4-11"
+    },
+    {
+      "id": "cont-hist-026",
+      "text": "How do Kings and Chronicles contradict each other about cultural practices during the same era?",
+      "options": [
+        "Different cultural norms and practices are described as prevalent during identical time periods",
+        "Cultural practices are described identically in both accounts",
+        "Cultural practices are not mentioned in either account",
+        "The cultural descriptions refer to different geographic regions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 11:1-8; 2 Chronicles 8:11"
+    },
+    {
+      "id": "cont-hist-027",
+      "text": "What contradiction appears in the accounts of trade relationships with foreign nations?",
+      "options": [
+        "Different trading partners and trade volumes are described for the same historical periods",
+        "Trade relationships are described identically",
+        "Trade relationships are not mentioned in parallel accounts",
+        "The trade descriptions refer to completely different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 9:26-28; 2 Chronicles 8:17-18"
+    },
+    {
+      "id": "cont-hist-028",
+      "text": "How do the parallel accounts contradict each other regarding inheritance disputes during the monarchy?",
+      "options": [
+        "Different heirs and different resolution methods are described for similar succession crises",
+        "Inheritance disputes are resolved identically in both accounts",
+        "Inheritance disputes are not mentioned in parallel accounts",
+        "The inheritance disputes described are completely different cases"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 1:5-53; 1 Chronicles 23:1"
+    },
+    {
+      "id": "cont-hist-029",
+      "text": "What contradiction exists in the descriptions of social upheaval during the divided kingdom period?",
+      "options": [
+        "Different causes and different severity levels are attributed to social unrest in the same periods",
+        "Social upheaval is described identically in parallel accounts",
+        "Social upheaval is not mentioned in either account",
+        "The social descriptions refer to different kingdoms entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 12:1-20; 2 Chronicles 10:1-19"
+    },
+    {
+      "id": "cont-hist-030",
+      "text": "How do Kings and Chronicles contradict each other about technological advancement accounts?",
+      "options": [
+        "Different levels of technological development and different innovations are described for the same eras",
+        "Technological advancements are described identically",
+        "Technological advancements are not mentioned in either account",
+        "The technological descriptions refer to different geographic regions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 7:13-51; 2 Chronicles 2:13-14"
+    }
+  ]
+}

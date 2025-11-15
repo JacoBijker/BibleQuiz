@@ -1,0 +1,266 @@
+{
+  "bookId": "jude",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "jude-hard-1",
+      "text": "In Jude's greeting, what specific term does he use to describe his relationship to Jesus Christ?",
+      "options": [
+        "Apostle",
+        "Brother",
+        "Servant (or slave/doulos)",
+        "Friend"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:1"
+    },
+    {
+      "id": "jude-hard-2",
+      "text": "What precise phrase does Jude use to describe his original writing intention?",
+      "options": [
+        "I was eager to write to you about our common faith",
+        "I was eager to write to you about our common salvation",
+        "I was eager to write to you about the grace of God",
+        "I was eager to write to you about the kingdom of God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jude 1:3"
+    },
+    {
+      "id": "jude-hard-3",
+      "text": "According to Jude, when were the ungodly people designated for condemnation?",
+      "options": [
+        "When they rejected the gospel",
+        "When they entered the church",
+        "Long ago",
+        "At the beginning of time"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:4"
+    },
+    {
+      "id": "jude-hard-4",
+      "text": "What specific location does Jude mention regarding the angels who did not stay within their own position?",
+      "options": [
+        "Heaven",
+        "The abyss",
+        "Their proper dwelling",
+        "The earth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:6"
+    },
+    {
+      "id": "jude-hard-5",
+      "text": "What specific cities does Jude mention along with Sodom and Gomorrah?",
+      "options": [
+        "Zoar and Admah",
+        "Admah and Zeboiim",
+        "The surrounding cities",
+        "Zoar and Segor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:7"
+    },
+    {
+      "id": "jude-hard-6",
+      "text": "What specific term does Jude use to describe the men he's warning about in verse 8?",
+      "options": [
+        "Deceivers",
+        "False teachers",
+        "Dreamers",
+        "Wolves"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:8"
+    },
+    {
+      "id": "jude-hard-7",
+      "text": "According to Jude, these ungodly people blaspheme what specifically?",
+      "options": [
+        "God",
+        "The glorious ones",
+        "The Holy Spirit",
+        "The church"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jude 1:8"
+    },
+    {
+      "id": "jude-hard-8",
+      "text": "What does Jude say these people blaspheme about?",
+      "options": [
+        "Things they understand",
+        "Things they do not understand",
+        "Things they have seen",
+        "Things they have heard"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jude 1:10"
+    },
+    {
+      "id": "jude-hard-9",
+      "text": "What does Jude say these people understand instinctively?",
+      "options": [
+        "Spiritual truths",
+        "Biblical teachings",
+        "The things that irrational animals understand instinctively",
+        "The will of God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:10"
+    },
+    {
+      "id": "jude-hard-10",
+      "text": "What specific path does Jude say these ungodly people have walked in?",
+      "options": [
+        "The way of Cain",
+        "The way of Balaam",
+        "The way of Korah",
+        "The way of the Gentiles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jude 1:11"
+    },
+    {
+      "id": "jude-hard-11",
+      "text": "For what gain does Jude say these people have abandoned themselves in Balaam's error?",
+      "options": [
+        "Political gain",
+        "Spiritual gain",
+        "Material gain",
+        "Wages"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Jude 1:11"
+    },
+    {
+      "id": "jude-hard-12",
+      "text": "What specific feast does Jude mention where these ungodly people feast without fear?",
+      "options": [
+        "Passover feasts",
+        "Love feasts",
+        "Wedding feasts",
+        "Sabbath feasts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jude 1:12"
+    },
+    {
+      "id": "jude-hard-13",
+      "text": "What specific phrase does Jude use to describe how these people shepherd?",
+      "options": [
+        "They shepherd others",
+        "They shepherd without care",
+        "They shepherd the flock of God",
+        "They shepherd only themselves"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Jude 1:12"
+    },
+    {
+      "id": "jude-hard-14",
+      "text": "What exact generation from Adam was Enoch, according to Jude?",
+      "options": [
+        "Fifth",
+        "Sixth",
+        "Seventh",
+        "Eighth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:14"
+    },
+    {
+      "id": "jude-hard-15",
+      "text": "According to Enoch's prophecy cited by Jude, with how many holy ones will the Lord come?",
+      "options": [
+        "Thousands",
+        "Tens of thousands",
+        "A multitude",
+        "Myriads"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jude 1:14"
+    },
+    {
+      "id": "jude-hard-16",
+      "text": "What will the Lord do when he comes, according to the prophecy cited by Jude?",
+      "options": [
+        "Save the righteous",
+        "Establish his kingdom",
+        "Execute judgment on all",
+        "Destroy the earth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:15"
+    },
+    {
+      "id": "jude-hard-17",
+      "text": "What specific words did the apostles predict would come in the last time?",
+      "options": [
+        "False teachers",
+        "Scoffers",
+        "Antichrists",
+        "Wolves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jude 1:18"
+    },
+    {
+      "id": "jude-hard-18",
+      "text": "What does Jude say these people cause?",
+      "options": [
+        "Arguments",
+        "Heresies",
+        "Divisions",
+        "Confusion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:19"
+    },
+    {
+      "id": "jude-hard-19",
+      "text": "What does Jude say these people do not have?",
+      "options": [
+        "Faith",
+        "Love",
+        "The Spirit",
+        "Truth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:19"
+    },
+    {
+      "id": "jude-hard-20",
+      "text": "How does Jude instruct believers to treat those who are doubting?",
+      "options": [
+        "Rebuke them",
+        "Avoid them",
+        "Have mercy on them",
+        "Report them to church leaders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jude 1:22"
+    }
+  ]
+}

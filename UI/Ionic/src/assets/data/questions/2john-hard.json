@@ -1,0 +1,266 @@
+{
+  "bookId": "2john",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2john-hard-1",
+      "text": "What exact phrase does the Elder use to describe how he and all who know the truth love the elect lady?",
+      "options": [
+        "In spirit and in truth",
+        "With a pure heart",
+        "In truth",
+        "With sincere affection"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:1"
+    },
+    {
+      "id": "2john-hard-2",
+      "text": "What is the complete description of how the Elder describes the truth in 2 John 1:2?",
+      "options": [
+        "The truth which gives us life",
+        "The truth which abides in us and will be with us forever",
+        "The truth which sets us free",
+        "The truth which was from the beginning"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:2"
+    },
+    {
+      "id": "2john-hard-3",
+      "text": "What is the exact wording of the Elder's blessing in 2 John 1:3?",
+      "options": [
+        "Grace and peace to you from God our Father and the Lord Jesus Christ",
+        "Grace, mercy, and peace will be with us, from God the Father and from Jesus Christ, the Father's Son, in truth and love",
+        "The grace of our Lord Jesus Christ be with you all",
+        "May the God of peace sanctify you completely"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:3"
+    },
+    {
+      "id": "2john-hard-4",
+      "text": "According to 2 John 1:4, how did the Elder feel when he found some of the elect lady's children walking in truth?",
+      "options": [
+        "He was encouraged",
+        "He was pleased",
+        "He rejoiced greatly",
+        "He gave thanks to God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:4"
+    },
+    {
+      "id": "2john-hard-5",
+      "text": "What exact phrase does the Elder use to describe the commandment in 2 John 1:5?",
+      "options": [
+        "A new commandment",
+        "The great commandment",
+        "Not as though I were writing you a new commandment, but the one we have had from the beginning",
+        "The commandment of our Lord"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:5"
+    },
+    {
+      "id": "2john-hard-6",
+      "text": "According to 2 John 1:6, what is the exact definition of love given?",
+      "options": [
+        "To lay down one's life for one's friends",
+        "To walk according to his commandments",
+        "To serve one another",
+        "To put others before yourself"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:6"
+    },
+    {
+      "id": "2john-hard-7",
+      "text": "What specific doctrinal error does the Elder address in 2 John 1:7?",
+      "options": [
+        "Denial of the resurrection",
+        "Claiming the law is no longer valid",
+        "Not confessing Jesus Christ coming in the flesh",
+        "Teaching salvation by works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:7"
+    },
+    {
+      "id": "2john-hard-8",
+      "text": "In 2 John 1:7, what two terms does the Elder use to describe those who do not confess Jesus Christ coming in the flesh?",
+      "options": [
+        "Liars and sinners",
+        "Deceivers and antichrists",
+        "False prophets and teachers",
+        "Enemies and adversaries"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:7"
+    },
+    {
+      "id": "2john-hard-9",
+      "text": "In 2 John 1:8, what specific warning does the Elder give about what they might lose?",
+      "options": [
+        "Your salvation",
+        "Your faith",
+        "What we worked for",
+        "Your first love"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:8"
+    },
+    {
+      "id": "2john-hard-10",
+      "text": "According to 2 John 1:8, what would be the result of watching themselves?",
+      "options": [
+        "You may not lose what we worked for, but may win a full reward",
+        "You may be saved in the day of judgment",
+        "You may remain faithful to the end",
+        "You may be found blameless"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 John 1:8"
+    },
+    {
+      "id": "2john-hard-11",
+      "text": "What phrase does the Elder use in 2 John 1:9 to describe those who don't remain in Christ's teaching?",
+      "options": [
+        "They have departed from the faith",
+        "They have run ahead and do not abide in the teaching",
+        "They have turned away from the truth",
+        "They have fallen from grace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:9"
+    },
+    {
+      "id": "2john-hard-12",
+      "text": "According to 2 John 1:9, what is the consequence for those who do not abide in the teaching of Christ?",
+      "options": [
+        "They face church discipline",
+        "They will be judged harshly",
+        "They do not have God",
+        "They lose their reward"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:9"
+    },
+    {
+      "id": "2john-hard-13",
+      "text": "What does 2 John 1:9 say about those who abide in the teaching?",
+      "options": [
+        "They will be saved",
+        "They have both the Father and the Son",
+        "They will receive a reward",
+        "They know the truth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:9"
+    },
+    {
+      "id": "2john-hard-14",
+      "text": "What two specific actions does the Elder prohibit regarding those who don't bring Christ's teaching in 2 John 1:10?",
+      "options": [
+        "Do not listen to them or follow them",
+        "Do not worship with them or eat with them",
+        "Do not receive them into your house or greet them",
+        "Do not believe them or support them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:10"
+    },
+    {
+      "id": "2john-hard-15",
+      "text": "According to 2 John 1:11, what happens if someone greets a person who doesn't bring Christ's teaching?",
+      "options": [
+        "They become like them",
+        "They risk being deceived",
+        "They lose their reward",
+        "They share in their wicked works"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 John 1:11"
+    },
+    {
+      "id": "2john-hard-16",
+      "text": "In 2 John 1:12, what writing materials does the Elder mention?",
+      "options": [
+        "Parchment and quill",
+        "Tablets and stylus",
+        "Paper and ink",
+        "Scroll and seal"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:12"
+    },
+    {
+      "id": "2john-hard-17",
+      "text": "What is the exact phrase the Elder uses in 2 John 1:12 about how he hopes to communicate?",
+      "options": [
+        "To see you soon",
+        "To come to you",
+        "To visit you in person",
+        "To come to you and speak face to face"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 John 1:12"
+    },
+    {
+      "id": "2john-hard-18",
+      "text": "According to 2 John 1:12, what would be the result of speaking face to face?",
+      "options": [
+        "So that our faith may be strengthened",
+        "So that our joy may be complete",
+        "So that our knowledge may increase",
+        "So that our love may abound"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 John 1:12"
+    },
+    {
+      "id": "2john-hard-19",
+      "text": "Who exactly sends greetings in 2 John 1:13?",
+      "options": [
+        "The children of your elect sister",
+        "The church that meets in my house",
+        "The believers who are with me",
+        "The saints who remember you"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 John 1:13"
+    },
+    {
+      "id": "2john-hard-20",
+      "text": "What is the exact term the Elder uses for the recipient in the greeting?",
+      "options": [
+        "The beloved",
+        "The chosen one",
+        "The elect lady",
+        "The faithful servant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 John 1:1"
+    }
+  ]
+}

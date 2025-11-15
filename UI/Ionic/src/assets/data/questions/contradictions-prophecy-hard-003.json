@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy-hard-003",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-prophecy-hard-021",
+      "text": "How does the archaeological absence of Edomite settlements during Nebuchadnezzar's reign challenge Obadiah's prophecy of Edom's participation in Jerusalem's destruction?",
+      "options": [
+        "Archaeological evidence shows Edom was largely uninhabited during the Babylonian period, contradicting Obadiah's contemporary accusations",
+        "Edomite settlements were destroyed by Nebuchadnezzar before Jerusalem, validating the prophecy",
+        "The prophecy refers to future Edomite actions, not contemporary ones",
+        "Archaeological dating methods are unreliable for this period"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:10-14; archaeological surveys of Edom"
+    },
+    {
+      "id": "cont-prophecy-hard-022",
+      "text": "What textual critical problem emerges when comparing Isaiah 7:14's Hebrew 'almah' with Matthew 1:23's Greek 'parthenos' in prophetic fulfillment claims?",
+      "options": [
+        "The Hebrew term denotes any young woman, while Greek specifically means virgin, creating translation-based fulfillment",
+        "Both terms have identical semantic ranges in their respective languages",
+        "The Septuagint translation predates Christian interpretation, proving virginal meaning",
+        "Ancient Hebrew and Greek cultures had no distinction between these concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 7:14; Matthew 1:23; Hebrew and Greek lexicography"
+    },
+    {
+      "id": "cont-prophecy-hard-023",
+      "text": "How do the Dead Sea Scrolls' pesher interpretations of Daniel 9:24-27 differ from traditional Christian prophetic chronology regarding the 'seventy weeks'?",
+      "options": [
+        "Qumran texts apply the prophecy to Seleucid persecution ending in 164 BCE, not distant messianic fulfillment",
+        "The scrolls confirm traditional Christian dating of the prophecy",
+        "Qumran avoided interpreting Daniel's prophetic passages entirely",
+        "The pesher method supports literal 490-year calculations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 9:24-27; 4Q174 (Florilegium); 11Q13 (Melchizedek)"
+    },
+    {
+      "id": "cont-prophecy-hard-024",
+      "text": "What historical problem arises with Ezekiel 26:7-14's prophecy that Nebuchadnezzar would completely destroy Tyre and cast its stones into the sea?",
+      "options": [
+        "Babylonian records and archaeology show Tyre survived Nebuchadnezzar's 13-year siege, remaining inhabited and prosperous",
+        "Archaeological evidence confirms total destruction during the Babylonian period",
+        "The prophecy was fulfilled symbolically rather than literally",
+        "Nebuchadnezzar's siege records are incomplete and unreliable"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 26:7-14; Babylonian Chronicle; Tyrian archaeology"
+    },
+    {
+      "id": "cont-prophecy-hard-025",
+      "text": "How does the Cyrus Cylinder's portrayal of Babylon's fall contradict Isaiah 13:17-22's prophecy of violent Median destruction and perpetual desolation?",
+      "options": [
+        "The Cylinder describes a peaceful takeover preserving Babylonian culture, while Isaiah predicts violent destruction and abandonment",
+        "Both sources describe identical conquest narratives",
+        "The Cyrus Cylinder is Persian propaganda contradicting historical reality",
+        "Isaiah's prophecy refers to a different historical Babylon"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 13:17-22; Cyrus Cylinder; Babylonian transition records"
+    },
+    {
+      "id": "cont-prophecy-hard-026",
+      "text": "What chronological contradiction emerges between Daniel 11's detailed historical sequence and the actual succession of Hellenistic rulers?",
+      "options": [
+        "The text conflates different historical periods and rulers, suggesting composition during rather than prediction before the events",
+        "Archaeological evidence confirms Daniel's precise chronological sequence",
+        "The prophecy uses symbolic rather than literal historical references",
+        "Hellenistic historical records are too fragmentary for comparison"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 11:2-45; Seleucid and Ptolemaic historical records"
+    },
+    {
+      "id": "cont-prophecy-hard-027",
+      "text": "How does the archaeological evidence for Jerusalem's destruction in 586 BCE challenge Jeremiah 25:11-12's prophecy of exactly seventy years of Babylonian dominance?",
+      "options": [
+        "Multiple dating systems (temple destruction, deportations, Babylonian fall) yield different seventy-year calculations, none matching precisely",
+        "Archaeological dating confirms exactly seventy years between destruction and restoration",
+        "The prophecy uses round numbers typical of ancient Near Eastern literature",
+        "Jeremiah's chronology perfectly matches Neo-Babylonian royal records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jeremiah 25:11-12; 2 Chronicles 36:21; Babylonian Chronicle"
+    },
+    {
+      "id": "cont-prophecy-hard-028",
+      "text": "What textual problem emerges in Joel 2:28-32's prophecy when comparing Hebrew manuscript traditions with Peter's quotation in Acts 2:17-21?",
+      "options": [
+        "Peter's citation includes textual variants and interpretive additions not found in standard Hebrew manuscripts",
+        "The Hebrew and Greek texts are identical in all significant details",
+        "Acts preserves a more original Hebrew text than the Masoretic tradition",
+        "The differences reflect translation techniques rather than textual variants"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 2:28-32; Acts 2:17-21; Hebrew MT vs Greek LXX variations"
+    },
+    {
+      "id": "cont-prophecy-hard-029",
+      "text": "How do Mesopotamian divination texts' successful predictions challenge claims of biblical prophecy's unique supernatural accuracy?",
+      "options": [
+        "Babylonian and Assyrian texts contain verified predictions of political events, suggesting prophecy reflected contemporary intelligence networks rather than divine revelation",
+        "No ancient Near Eastern texts contain genuine predictive elements",
+        "Biblical prophecies are categorically different from ancient divination practices",
+        "Mesopotamian predictions were only made after events occurred"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Babylonian astronomical diaries; Assyrian prophecy texts; biblical comparative prophecy"
+    },
+    {
+      "id": "cont-prophecy-hard-030",
+      "text": "What archaeological challenge does the absence of Late Bronze Age destructions pose to Joshua's prophetic promises of immediate conquest success?",
+      "options": [
+        "Archaeological evidence shows gradual, peaceful settlement rather than rapid military conquest, contradicting prophetic expectations of swift victory",
+        "Extensive Late Bronze destruction layers confirm the conquest narrative",
+        "The prophecies refer to spiritual rather than military conquest",
+        "Archaeological methods cannot detect ancient military campaigns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 1:3-5; 21:43-45; archaeological surveys of Canaan LB-Iron I transition"
+    }
+  ]
+}

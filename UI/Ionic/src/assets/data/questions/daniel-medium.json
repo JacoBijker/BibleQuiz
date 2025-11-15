@@ -1,0 +1,266 @@
+{
+  "bookId": "daniel",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "daniel-medium-1",
+      "text": "What Babylonian name was given to Daniel?",
+      "options": [
+        "Abednego",
+        "Shadrach",
+        "Meshach",
+        "Belteshazzar"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Daniel 1:7"
+    },
+    {
+      "id": "daniel-medium-2",
+      "text": "What Babylonian name was given to Hananiah?",
+      "options": [
+        "Abednego",
+        "Shadrach",
+        "Meshach",
+        "Belteshazzar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 1:7"
+    },
+    {
+      "id": "daniel-medium-3",
+      "text": "What Babylonian name was given to Mishael?",
+      "options": [
+        "Abednego",
+        "Shadrach",
+        "Meshach",
+        "Belteshazzar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Daniel 1:7"
+    },
+    {
+      "id": "daniel-medium-4",
+      "text": "What Babylonian name was given to Azariah?",
+      "options": [
+        "Abednego",
+        "Shadrach",
+        "Meshach",
+        "Belteshazzar"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 1:7"
+    },
+    {
+      "id": "daniel-medium-5",
+      "text": "How much hotter than usual did Nebuchadnezzar command the furnace to be heated?",
+      "options": [
+        "Three times",
+        "Five times",
+        "Seven times",
+        "Ten times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Daniel 3:19"
+    },
+    {
+      "id": "daniel-medium-6",
+      "text": "What happened to the men who threw Shadrach, Meshach, and Abednego into the furnace?",
+      "options": [
+        "They were promoted",
+        "They were killed by the flames",
+        "They were thrown in after them",
+        "They became believers in God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 3:22"
+    },
+    {
+      "id": "daniel-medium-7",
+      "text": "For how long was Nebuchadnezzar driven away from people and lived like an animal?",
+      "options": [
+        "One year",
+        "Three and a half years",
+        "Seven years",
+        "Ten years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Daniel 4:32-33"
+    },
+    {
+      "id": "daniel-medium-8",
+      "text": "What was the interpretation of 'TEKEL' in the writing on the wall?",
+      "options": [
+        "God has numbered your kingdom and finished it",
+        "You have been weighed in the balances and found wanting",
+        "Your kingdom has been divided and given to the Medes and Persians",
+        "You have rejected the God of heaven"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 5:27"
+    },
+    {
+      "id": "daniel-medium-9",
+      "text": "Who conquered Babylon on the night of Belshazzar's feast?",
+      "options": [
+        "The Assyrians",
+        "The Medes and Persians",
+        "The Greeks",
+        "The Egyptians"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 5:30-31"
+    },
+    {
+      "id": "daniel-medium-10",
+      "text": "How many governors did Darius appoint over his kingdom?",
+      "options": [
+        "72",
+        "120",
+        "127",
+        "300"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 6:1"
+    },
+    {
+      "id": "daniel-medium-11",
+      "text": "How many administrators did Darius appoint over the governors?",
+      "options": [
+        "Three",
+        "Seven",
+        "Twelve",
+        "Twenty"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 6:2"
+    },
+    {
+      "id": "daniel-medium-12",
+      "text": "What did King Darius do during the night while Daniel was in the lion's den?",
+      "options": [
+        "He slept peacefully",
+        "He fasted",
+        "He prayed to Daniel's God",
+        "He planned Daniel's funeral"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 6:18"
+    },
+    {
+      "id": "daniel-medium-13",
+      "text": "What physical feature distinguished the third beast in Daniel's vision?",
+      "options": [
+        "Three heads",
+        "Four wings and four heads",
+        "Ten horns",
+        "Iron teeth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 7:6"
+    },
+    {
+      "id": "daniel-medium-14",
+      "text": "In Daniel's vision of the ram and goat, how many horns did the goat initially have?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Ten"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 8:5"
+    },
+    {
+      "id": "daniel-medium-15",
+      "text": "What happened to the notable horn of the goat in Daniel's vision?",
+      "options": [
+        "It grew larger",
+        "It was broken, and four horns grew in its place",
+        "It turned into a crown",
+        "It spoke blasphemies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 8:8"
+    },
+    {
+      "id": "daniel-medium-16",
+      "text": "What was Daniel doing when Gabriel came to explain the vision of the seventy weeks?",
+      "options": [
+        "Sleeping",
+        "Praying",
+        "Studying scrolls",
+        "Fasting"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 9:20-21"
+    },
+    {
+      "id": "daniel-medium-17",
+      "text": "How long did Daniel mourn and fast before receiving the vision in chapter 10?",
+      "options": [
+        "Three days",
+        "Seven days",
+        "Three weeks",
+        "Forty days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Daniel 10:2-3"
+    },
+    {
+      "id": "daniel-medium-18",
+      "text": "What did the messenger say had delayed him from coming to Daniel for 21 days?",
+      "options": [
+        "He was fighting with the king of Persia",
+        "He was receiving instructions from God",
+        "He was helping Michael in another battle",
+        "He was delivering a message to another prophet"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 10:13"
+    },
+    {
+      "id": "daniel-medium-19",
+      "text": "According to Daniel 12, who will rise to everlasting life?",
+      "options": [
+        "Everyone who has died",
+        "Those whose names are written in the book",
+        "The righteous only",
+        "Those who have been martyred"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Daniel 12:1-2"
+    },
+    {
+      "id": "daniel-medium-20",
+      "text": "What did the angel tell Daniel to do with the words of the prophecy?",
+      "options": [
+        "Proclaim them to all nations",
+        "Teach them to the exiles",
+        "Seal them until the time of the end",
+        "Write them on temple walls"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Daniel 12:4"
+    }
+  ]
+}

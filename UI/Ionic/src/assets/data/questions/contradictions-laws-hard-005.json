@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-laws-hard-041",
+      "text": "How does the ancient legal concept of territorial jurisdiction in Mesopotamian law codes differ from biblical legal claims of universal divine law application, particularly regarding the enforcement of covenant obligations outside territorial boundaries?",
+      "options": [
+        "Ancient law was geographically bounded while biblical law claimed universal divine authority transcending territorial limits",
+        "Both systems recognized only territorial jurisdiction without extraterritorial claims",
+        "Biblical law was more territorially restrictive than ancient Near Eastern legal systems",
+        "Universal legal application was a common feature of all ancient legal systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 4:5-8; Exodus 19:5-6; ancient ANE law codes"
+    },
+    {
+      "id": "cont-laws-hard-042",
+      "text": "What legal theological tension exists between Mesopotamian international treaty law and biblical covenant theology regarding the binding nature of agreements with foreign powers versus exclusive devotion to Yahweh?",
+      "options": [
+        "Ancient treaties allowed multiple divine witnesses while biblical covenants demanded exclusive loyalty creating diplomatic conflicts",
+        "Both legal systems equally accommodated polytheistic treaty arrangements",
+        "Biblical law was more flexible regarding foreign alliances than ancient legal traditions",
+        "International law precedent always superseded religious law in both traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 7:2-6; Joshua 9:3-21; ancient ANE treaty formulations"
+    },
+    {
+      "id": "cont-laws-hard-043",
+      "text": "How do ancient Near Eastern military legal codes regarding conduct in warfare conflict with biblical legal provisions for holy war, particularly regarding the treatment of prisoners and spoils of war?",
+      "options": [
+        "Ancient military law emphasized pragmatic survival while biblical law incorporated theological purity requirements creating enforcement contradictions",
+        "Both legal traditions maintained identical warfare regulations without theological distinctions",
+        "Biblical military law was consistently more lenient than ancient legal precedents",
+        "Ancient warfare law was more restrictive regarding prisoner treatment than biblical regulations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 20:10-20; Joshua 6:17-21; ancient ANE military codes"
+    },
+    {
+      "id": "cont-laws-hard-044",
+      "text": "What contradiction emerges between Egyptian legal economic regulation systems and biblical legal economic stewardship principles regarding state control versus divine ownership of resources?",
+      "options": [
+        "Egyptian law centralized economic control under divine pharaoh while biblical law distributed stewardship under divine ownership creating competing sovereignty claims",
+        "Both systems equally emphasized private property rights without divine involvement",
+        "Biblical law granted more absolute state control over economic resources than Egyptian legal traditions",
+        "Egyptian legal systems provided more individual economic freedom than biblical economic regulations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 25:23; Deuteronomy 8:17-18; Egyptian economic administrative texts"
+    },
+    {
+      "id": "cont-laws-hard-045",
+      "text": "How do ancient legal educational requirements for judicial competence contradict biblical legal wisdom tradition regarding the source and nature of legal understanding?",
+      "options": [
+        "Ancient law emphasized technical legal education while biblical law prioritized divine wisdom and moral character creating different judicial qualification standards",
+        "Both traditions required identical formal legal education without spiritual components",
+        "Biblical law demanded more technical legal expertise than ancient educational systems",
+        "Ancient legal systems placed greater emphasis on moral character than technical legal knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 1:13; 1 Kings 3:9-12; ancient legal education texts"
+    },
+    {
+      "id": "cont-laws-hard-046",
+      "text": "What legal tension exists between Mesopotamian religious legal integration and biblical spiritual formation regarding the relationship between ceremonial law and moral transformation?",
+      "options": [
+        "Mesopotamian law integrated ritual and civil law functionally while biblical law emphasized internal transformation through ceremonial observance creating different legal purposes",
+        "Both legal systems maintained complete separation between religious and civil legal domains",
+        "Biblical ceremonial law was purely external without moral implications unlike ancient legal traditions",
+        "Ancient religious law emphasized internal spiritual development more than biblical ceremonial regulations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11:44-45; Deuteronomy 30:6; Mesopotamian religious legal codes"
+    },
+    {
+      "id": "cont-laws-hard-047",
+      "text": "How do ancient legal artistic regulation systems conflict with biblical legal aesthetic freedom regarding the control of creative expression and religious representation?",
+      "options": [
+        "Ancient law regulated art for political control while biblical law prohibited religious images for theological purity creating different censorship rationales",
+        "Both legal systems provided identical artistic freedom without religious restrictions",
+        "Biblical law was more permissive regarding religious artistic expression than ancient legal controls",
+        "Ancient artistic regulations were primarily theological rather than political in motivation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:4-6; Deuteronomy 4:15-19; ancient artistic regulation codes"
+    },
+    {
+      "id": "cont-laws-hard-048",
+      "text": "What contradiction appears between Egyptian legal technological development promotion and biblical legal creation stewardship regarding human innovation versus divine creative authority?",
+      "options": [
+        "Egyptian law encouraged unlimited technological advancement while biblical law emphasized responsible stewardship under divine creative authority creating innovation boundaries",
+        "Both legal systems equally promoted unrestricted technological development without divine considerations",
+        "Biblical law was more technologically progressive than ancient Egyptian legal innovation policies",
+        "Egyptian legal systems placed greater restrictions on technological development than biblical stewardship principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:28; Deuteronomy 8:17-18; Egyptian technological development texts"
+    },
+    {
+      "id": "cont-laws-hard-049",
+      "text": "How do ancient legal environmental management systems contradict biblical legal ecological responsibility regarding the relationship between human authority and natural resource utilization?",
+      "options": [
+        "Ancient law treated environment as human possession while biblical law emphasized stewardship responsibility under divine ownership creating different ecological relationships",
+        "Both legal systems maintained identical approaches to environmental exploitation without divine accountability",
+        "Biblical law granted more absolute human dominion over nature than ancient environmental regulations",
+        "Ancient legal systems provided stronger environmental protections than biblical ecological stewardship principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:15; Leviticus 25:2-7; ancient environmental management codes"
+    },
+    {
+      "id": "cont-laws-hard-050",
+      "text": "What legal theological contradiction exists between Mesopotamian urban planning legal requirements and biblical community organization regarding the structure of human social organization versus divine community design?",
+      "options": [
+        "Mesopotamian law emphasized hierarchical urban efficiency while biblical law promoted covenantal community relationships creating different social organizational principles",
+        "Both legal systems maintained identical urban planning requirements without theological distinctives",
+        "Biblical community organization was more hierarchically structured than ancient urban planning legal requirements",
+        "Ancient legal systems emphasized covenantal relationships more than biblical community organizational principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 6:4-9; Joshua 20:1-9; Mesopotamian urban planning codes"
+    }
+  ]
+}

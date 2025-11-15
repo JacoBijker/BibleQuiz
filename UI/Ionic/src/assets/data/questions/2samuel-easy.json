@@ -1,0 +1,266 @@
+{
+  "bookId": "2samuel",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "2samuel-easy-1",
+      "text": "Who became king after Saul died?",
+      "options": [
+        "Samuel",
+        "Jonathan",
+        "David",
+        "Solomon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 2:4"
+    },
+    {
+      "id": "2samuel-easy-2",
+      "text": "How did David find out about Saul and Jonathan's deaths?",
+      "options": [
+        "A messenger brought the news",
+        "God told him in a dream",
+        "Samuel's ghost appeared to him",
+        "He saw it himself in battle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 1:1-16"
+    },
+    {
+      "id": "2samuel-easy-3",
+      "text": "Which city did David capture to establish as his capital?",
+      "options": [
+        "Bethlehem",
+        "Jerusalem",
+        "Hebron",
+        "Jericho"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 5:6-9"
+    },
+    {
+      "id": "2samuel-easy-4",
+      "text": "What was the new name David gave to Jerusalem?",
+      "options": [
+        "David's City",
+        "The Holy City",
+        "Zion",
+        "New Jerusalem"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 5:9"
+    },
+    {
+      "id": "2samuel-easy-5",
+      "text": "What happened when David tried to bring the Ark of the Covenant to Jerusalem the first time?",
+      "options": [
+        "It was stolen by the Philistines",
+        "It fell and nearly broke",
+        "Uzzah touched it and died",
+        "It disappeared in a cloud"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 6:6-7"
+    },
+    {
+      "id": "2samuel-easy-6",
+      "text": "How did David celebrate when the Ark was successfully brought to Jerusalem?",
+      "options": [
+        "By offering a large sacrifice",
+        "By dancing with all his might",
+        "By composing a psalm",
+        "By building a temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 6:14"
+    },
+    {
+      "id": "2samuel-easy-7",
+      "text": "Who criticized David for dancing before the Ark?",
+      "options": [
+        "The high priest",
+        "Samuel",
+        "Michal, Saul's daughter",
+        "Nathan the prophet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 6:16, 20"
+    },
+    {
+      "id": "2samuel-easy-8",
+      "text": "What did David want to build for God?",
+      "options": [
+        "A palace",
+        "A temple",
+        "An altar",
+        "A monument"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 7:1-3"
+    },
+    {
+      "id": "2samuel-easy-9",
+      "text": "Which prophet told David that he would not build the temple?",
+      "options": [
+        "Elijah",
+        "Isaiah",
+        "Nathan",
+        "Samuel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 7:12-13"
+    },
+    {
+      "id": "2samuel-easy-10",
+      "text": "What sin did David commit with Bathsheba?",
+      "options": [
+        "He stole her property",
+        "He committed adultery with her",
+        "He falsely accused her",
+        "He denied her justice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 11:2-5"
+    },
+    {
+      "id": "2samuel-easy-11",
+      "text": "Who was Bathsheba's husband?",
+      "options": [
+        "Joab",
+        "Uriah",
+        "Nathan",
+        "Absalom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 11:3"
+    },
+    {
+      "id": "2samuel-easy-12",
+      "text": "What did David do to Bathsheba's husband?",
+      "options": [
+        "Promoted him",
+        "Exiled him",
+        "Arranged for his death in battle",
+        "Forgave him"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 11:14-17"
+    },
+    {
+      "id": "2samuel-easy-13",
+      "text": "Which prophet confronted David about his sin with Bathsheba?",
+      "options": [
+        "Samuel",
+        "Elijah",
+        "Nathan",
+        "Gad"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 12:1-7"
+    },
+    {
+      "id": "2samuel-easy-14",
+      "text": "What parable did Nathan tell David to confront him about his sin?",
+      "options": [
+        "A story about a lost sheep",
+        "A story about a rich man who took a poor man's lamb",
+        "A story about a vineyard owner",
+        "A story about a king and his servants"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 12:1-4"
+    },
+    {
+      "id": "2samuel-easy-15",
+      "text": "Which of David's sons led a rebellion against him?",
+      "options": [
+        "Solomon",
+        "Absalom",
+        "Adonijah",
+        "Amnon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 15:10-12"
+    },
+    {
+      "id": "2samuel-easy-16",
+      "text": "What was distinctive about Absalom's appearance?",
+      "options": [
+        "He was very tall",
+        "He had a birthmark on his face",
+        "He had beautiful long hair",
+        "He was missing an eye"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 14:25-26"
+    },
+    {
+      "id": "2samuel-easy-17",
+      "text": "How did Absalom die?",
+      "options": [
+        "He was killed by David",
+        "He fell on his own sword",
+        "His hair got caught in a tree and he was killed",
+        "He was stoned to death"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 18:9-15"
+    },
+    {
+      "id": "2samuel-easy-18",
+      "text": "How did David react to the news of Absalom's death?",
+      "options": [
+        "He celebrated his victory",
+        "He mourned deeply",
+        "He was indifferent",
+        "He ordered a monument built"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Samuel 18:33"
+    },
+    {
+      "id": "2samuel-easy-19",
+      "text": "Who was the commander of David's army?",
+      "options": [
+        "Abner",
+        "Jonathan",
+        "Joab",
+        "Benaiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 8:16"
+    },
+    {
+      "id": "2samuel-easy-20",
+      "text": "What sin did David commit at the end of his reign that caused a plague?",
+      "options": [
+        "He built an altar to idols",
+        "He took many foreign wives",
+        "He conducted a census of the people",
+        "He stopped offering sacrifices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Samuel 24:1-15"
+    }
+  ]
+}

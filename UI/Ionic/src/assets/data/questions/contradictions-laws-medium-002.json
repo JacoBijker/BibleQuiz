@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-laws-011",
+      "text": "What legal contradiction exists between Leviticus 11:6 declaring rabbits chew cud and modern biological understanding of rabbit digestion?",
+      "options": [
+        "Rabbits practice cecotrophy (eating soft feces) which resembles cud-chewing but isn't true rumination",
+        "The Hebrew word 'gerah' refers to any repetitive chewing motion, not specifically rumination",
+        "Ancient Israelites correctly observed rabbits as ruminants before modern science proved otherwise",
+        "The text describes apparent behavior rather than internal digestive processes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:6; Deuteronomy 14:7"
+    },
+    {
+      "id": "cont-laws-012",
+      "text": "How do inheritance rules in Numbers 27:1-11 regarding daughters' rights conflict with earlier patriarchal inheritance assumptions?",
+      "options": [
+        "Daughters could inherit only when no male heirs existed, challenging absolute patrilineal succession",
+        "The law gave daughters equal inheritance rights with sons in all circumstances",
+        "Inheritance rules applied only to priestly families, not general population",
+        "The law was temporary, applying only during wilderness wandering period"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 27:1-11; Numbers 36:1-12"
+    },
+    {
+      "id": "cont-laws-013",
+      "text": "What contradiction appears between Exodus 21:23-25's 'eye for an eye' principle and Leviticus 24:17-22's application of the same law?",
+      "options": [
+        "Exodus applies to Hebrew-on-Hebrew violence while Leviticus extends to foreigners residing in Israel",
+        "The laws describe different types of injuries requiring different legal responses",
+        "Exodus establishes the principle while Leviticus provides specific courtroom procedures",
+        "The passages represent different legal traditions merged into unified law"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 21:23-25; Leviticus 24:17-22"
+    },
+    {
+      "id": "cont-laws-014",
+      "text": "How does judicial authority in Deuteronomy 17:8-13 requiring consultation with Levitical priests conflict with later judicial reforms?",
+      "options": [
+        "Later reforms separated civil and religious courts, removing mandatory priestly involvement in legal decisions",
+        "The law applied only to capital cases, not general civil or criminal matters",
+        "Priestly consultation remained advisory rather than binding on judicial decisions",
+        "The requirement was fulfilled through written legal precedents rather than direct consultation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 17:8-13; 2 Chronicles 19:8-11"
+    },
+    {
+      "id": "cont-laws-015",
+      "text": "What legal inconsistency exists between covenant renewal ceremonies in Deuteronomy 31:10-13 and historical practice?",
+      "options": [
+        "The law required reading every seven years during Feast of Booths, but historical records show irregular observance",
+        "Covenant renewal occurred annually rather than every seven years as prescribed",
+        "The ceremony was limited to priests rather than including all people as commanded",
+        "Reading requirements applied only to portions of law rather than complete text"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 31:10-13; Nehemiah 8:1-18"
+    },
+    {
+      "id": "cont-laws-016",
+      "text": "How do dietary restriction rationales in Leviticus 11 conflict with health-based explanations often proposed?",
+      "options": [
+        "Many permitted animals (locusts, doves) pose health risks while prohibited animals (pork, shellfish) can be safely consumed with proper preparation",
+        "All dietary laws correspond directly to health benefits and disease prevention",
+        "Health considerations were primary with religious symbolism added later",
+        "Dietary laws applied only during wilderness period when food safety was crucial"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:1-47; Deuteronomy 14:3-21"
+    },
+    {
+      "id": "cont-laws-017",
+      "text": "What contradiction exists between work prohibition on Sabbath in Exodus 35:3 and necessary activities described elsewhere?",
+      "options": [
+        "Temple service, circumcision, and rescue operations were permitted despite general work prohibition",
+        "The fire prohibition applied only to cooking, not heating or light",
+        "Work restrictions applied only to commercial activity, not domestic tasks",
+        "Emergency situations automatically suspended all Sabbath restrictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 35:3; Numbers 28:9-10; Luke 14:5"
+    },
+    {
+      "id": "cont-laws-018",
+      "text": "How does inheritance law in Deuteronomy 21:15-17 regarding firstborn rights conflict with biblical narratives of younger sons receiving priority?",
+      "options": [
+        "The law protected legal inheritance while God's sovereign choice often favored younger sons for covenant purposes",
+        "Firstborn laws applied only when fathers had multiple wives, not in monogamous marriages",
+        "The double portion could be transferred to younger sons through formal adoption procedures",
+        "Biblical narratives describe exceptions that prove the rule rather than contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 21:15-17; Genesis 25:23; 1 Samuel 16:1-13"
+    },
+    {
+      "id": "cont-laws-019",
+      "text": "What legal tension exists between slavery regulations in Exodus 21:1-11 and broader principles of human dignity?",
+      "options": [
+        "Slavery laws regulated existing practices while maintaining fundamental distinctions between temporary Hebrew servitude and permanent foreign slavery",
+        "All slavery was temporary and voluntary, serving as economic protection for the poor",
+        "Slavery laws applied only during extreme economic conditions, not normal circumstances",
+        "The regulations gradually eliminated slavery through increasingly restrictive provisions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 21:1-11; Leviticus 25:39-55"
+    },
+    {
+      "id": "cont-laws-020",
+      "text": "How does debt forgiveness in Deuteronomy 15:1-11 conflict with practical economic realities of lending?",
+      "options": [
+        "The law encouraged lending despite sabbatical year debt cancellation, creating tension between charity and economic prudence",
+        "Debt forgiveness applied only to interest, not principal amounts",
+        "Commercial loans were exempt from sabbatical year cancellation requirements",
+        "The law was idealistic rather than practically implemented in ancient Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 15:1-11; Deuteronomy 15:7-9"
+    }
+  ]
+}

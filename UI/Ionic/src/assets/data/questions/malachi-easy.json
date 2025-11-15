@@ -1,0 +1,266 @@
+{
+  "bookId": "malachi",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "malachi-easy-1",
+      "text": "What does the name 'Malachi' mean?",
+      "options": [
+        "King of Israel",
+        "My messenger",
+        "Voice of God",
+        "Final prophet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 1:1"
+    },
+    {
+      "id": "malachi-easy-2",
+      "text": "How does God describe His feelings toward Jacob in Malachi?",
+      "options": [
+        "I have blessed Jacob",
+        "I have chosen Jacob",
+        "I have loved Jacob",
+        "I have called Jacob"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 1:2"
+    },
+    {
+      "id": "malachi-easy-3",
+      "text": "What kind of offerings were the priests bringing that displeased God?",
+      "options": [
+        "Stolen offerings",
+        "Foreign offerings",
+        "Defiled offerings",
+        "Incomplete offerings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 1:7-8"
+    },
+    {
+      "id": "malachi-easy-4",
+      "text": "What specific animals does Malachi mention as unacceptable offerings?",
+      "options": [
+        "Sick and lame",
+        "Young and old",
+        "Fat and lean",
+        "Wild and tame"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Malachi 1:8"
+    },
+    {
+      "id": "malachi-easy-5",
+      "text": "According to Malachi, who was the covenant made with?",
+      "options": [
+        "Abraham",
+        "Moses",
+        "Levi",
+        "David"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 2:4-5"
+    },
+    {
+      "id": "malachi-easy-6",
+      "text": "What did God say about the priests' lips?",
+      "options": [
+        "They speak falsely",
+        "They should guard knowledge",
+        "They are unclean",
+        "They praise idols"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 2:7"
+    },
+    {
+      "id": "malachi-easy-7",
+      "text": "What sin involving marriage does Malachi condemn?",
+      "options": [
+        "Marrying too young",
+        "Not getting married",
+        "Divorcing the wife of their youth",
+        "Having multiple wives"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 2:14-16"
+    },
+    {
+      "id": "malachi-easy-8",
+      "text": "What did God say about divorce in Malachi?",
+      "options": [
+        "It is permitted in certain cases",
+        "It is necessary for unfaithful wives",
+        "He hates it",
+        "It requires special offerings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 2:16"
+    },
+    {
+      "id": "malachi-easy-9",
+      "text": "Who did Malachi prophesy would come before the day of the Lord?",
+      "options": [
+        "A king",
+        "A priest",
+        "A messenger",
+        "An angel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 3:1"
+    },
+    {
+      "id": "malachi-easy-10",
+      "text": "What did God accuse the people of doing to Him?",
+      "options": [
+        "Forgetting Him",
+        "Robbing Him",
+        "Disobeying Him",
+        "Mocking Him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 3:8"
+    },
+    {
+      "id": "malachi-easy-11",
+      "text": "How were the people robbing God according to Malachi?",
+      "options": [
+        "By stealing temple treasures",
+        "In tithes and offerings",
+        "By worshiping other gods",
+        "By entering the holy place"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 3:8"
+    },
+    {
+      "id": "malachi-easy-12",
+      "text": "What did God promise to do if the people brought their full tithes?",
+      "options": [
+        "Make them priests",
+        "Open the windows of heaven",
+        "Forgive their sins",
+        "Rebuild the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 3:10"
+    },
+    {
+      "id": "malachi-easy-13",
+      "text": "What did some people say was futile according to Malachi?",
+      "options": [
+        "Worshiping God",
+        "Serving God",
+        "Sacrificing to God",
+        "Praying to God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 3:14"
+    },
+    {
+      "id": "malachi-easy-14",
+      "text": "What did God promise to prepare for those who feared His name?",
+      "options": [
+        "A book of remembrance",
+        "A new temple",
+        "A special blessing",
+        "A place in heaven"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Malachi 3:16"
+    },
+    {
+      "id": "malachi-easy-15",
+      "text": "What did God say the day of the Lord would be like for the wicked?",
+      "options": [
+        "Like a flood",
+        "Like a burning oven",
+        "Like an earthquake",
+        "Like darkness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 4:1"
+    },
+    {
+      "id": "malachi-easy-16",
+      "text": "What did God say would rise for those who fear His name?",
+      "options": [
+        "A mighty army",
+        "A new king",
+        "The sun of righteousness",
+        "A holy nation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 4:2"
+    },
+    {
+      "id": "malachi-easy-17",
+      "text": "What would the righteous do to the wicked according to Malachi 4:3?",
+      "options": [
+        "Judge them",
+        "Tread them down like ashes",
+        "Exile them",
+        "Convert them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 4:3"
+    },
+    {
+      "id": "malachi-easy-18",
+      "text": "Whose law did God tell the people to remember?",
+      "options": [
+        "David's",
+        "Moses'",
+        "Abraham's",
+        "Joshua's"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Malachi 4:4"
+    },
+    {
+      "id": "malachi-easy-19",
+      "text": "Which prophet did God say He would send before the day of the Lord?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel",
+        "Elijah"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Malachi 4:5"
+    },
+    {
+      "id": "malachi-easy-20",
+      "text": "What would Elijah do when he comes according to Malachi?",
+      "options": [
+        "Perform miracles",
+        "Restore all things",
+        "Turn the hearts of fathers to children",
+        "Rebuild the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Malachi 4:6"
+    }
+  ]
+}

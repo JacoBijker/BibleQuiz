@@ -1,0 +1,286 @@
+{
+  "bookId": "nahum",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "nahum-theologian-1",
+      "text": "What theological tension is displayed between Nahum 1:2-3 and Jonah's message to Nineveh?",
+      "options": [
+        "The timing of God's judgment vs. prophecy fulfillment",
+        "God's justice and vengeance vs. His mercy and patience",
+        "The scope of prophecy: local vs. universal",
+        "Conditional vs. unconditional prophecy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:2-3, Book of Jonah",
+      "explanation": "The theological tension between Nahum 1:2-3 and Jonah's message to Nineveh centers on God's justice and vengeance versus His mercy and patience. Nahum begins with a forceful declaration of God as an avenging deity: 'The LORD is a jealous and avenging God; the LORD takes vengeance and is filled with wrath' (1:2), while Jonah's message resulted in divine mercy when Nineveh repented. The Hebrew terms אֵל קַנּוֹא וְנֹקֵם (El kanno v'nokeim, 'jealous and avenging God') in Nahum contrast sharply with Jonah's complaint that God is חַנּוּן וְרַחוּם (channun v'rachum, 'gracious and compassionate'). The timing of God's judgment vs. prophecy fulfillment (option A) is a secondary issue, not the primary tension. The scope of prophecy (option C) isn't directly addressed in this contrast. Conditional vs. unconditional prophecy (option D) relates but doesn't capture the core theological tension about God's character. This tension creates an interpretive challenge: how can the same God be both the merciful deity of Jonah and the vengeful God of Nahum? The resolution emerges through understanding that these attributes aren't contradictory but complementary—divine mercy has limits, particularly when initial repentance doesn't lead to lasting change. Nahum 1:3 itself contains this resolution, declaring God 'slow to anger' (אֶרֶךְ אַפַּיִם, erekh appayim) before emphasizing He 'will not leave the guilty unpunished.' This passage contributes significantly to biblical theology by demonstrating that divine patience and mercy don't nullify justice—the same attributes appear in both books, but with different emphasis depending on Nineveh's spiritual condition. This tension ultimately points toward the cross, where justice and mercy find perfect resolution in Christ's atonement. The theological principle established here—that God's character includes both mercy and justice in perfect tension—becomes foundational for understanding divine wrath and love throughout Scripture."
+    },
+    {
+      "id": "nahum-theologian-2",
+      "text": "What theological principle is illustrated by Nineveh's initial repentance (in Jonah) followed by later destruction (in Nahum)?",
+      "options": [
+        "God's promises are unreliable",
+        "Temporary repentance without lasting change leads to judgment",
+        "National sin eventually overcomes individual righteousness",
+        "God's patience has strict time limits"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Book of Jonah, Nahum",
+      "explanation": "The theological principle illustrated by Nineveh's initial repentance in Jonah followed by later destruction in Nahum is that temporary repentance without lasting change leads to judgment. This progression reveals that momentary contrition without sustained moral transformation ultimately fails to avert divine judgment. Approximately 150 years separated Jonah's ministry from Nahum's prophecy, giving Nineveh ample time to demonstrate whether their repentance was genuine and lasting. The Hebrew terms for repentance in Jonah (שׁוּב, shuv) and destruction in Nahum (חָרַב, charav) create a theological framework for understanding the relationship between human response and divine judgment. The claim that God's promises are unreliable (option A) mischaracterizes the situation, as God's mercy was genuine but conditional on continued repentance. The idea that national sin eventually overcomes individual righteousness (option C) isn't supported by the text, which indicates corporate moral regression. The notion that God's patience has strict time limits (option D) oversimplifies the complex interplay between divine patience and justice. This historical sequence creates theological tension regarding divine forgiveness—is it revocable? The resolution comes through understanding that authentic repentance produces lasting change; when such change is absent, the initial repentance proves superficial. This principle makes a significant contribution to biblical theology by demonstrating that divine patience has purpose—providing opportunity for genuine transformation—but isn't indefinite when such transformation is rejected. This theological pattern appears throughout Scripture, from Israel's cycles of repentance and apostasy to Jesus' parable of the unforgiving servant (Matthew 18:21-35), where forgiveness is revoked due to subsequent behavior. The Nineveh narrative ultimately establishes an important principle: God's response to human repentance is genuine, but temporal mercy doesn't guarantee permanent exemption from accountability—each generation must maintain covenant faithfulness."
+    },
+    {
+      "id": "nahum-theologian-3",
+      "text": "What theological concept is demonstrated in the acrostic pattern found in Nahum 1?",
+      "options": [
+        "Divine inspiration through poetic structure",
+        "God's systematic and orderly judgment",
+        "The completeness of God's attributes from aleph to tav",
+        "The covenant structure mirrored in literary form"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:2-8",
+      "explanation": "The theological concept demonstrated in the acrostic pattern found in Nahum 1 is the completeness of God's attributes from aleph to tav. While the acrostic is partial rather than complete, the use of successive Hebrew alphabet letters (particularly in verses 2-8) creates a structured poetic framework that suggests the comprehensive nature of divine attributes—symbolically covering everything from A to Z. The Hebrew alphabet was understood to encompass the totality of expression, making an acrostic a powerful literary device for conveying completeness. Divine inspiration through poetic structure (option A) is too general and doesn't address the specific theological significance of the alphabetic pattern. God's systematic and orderly judgment (option B) relates to the content rather than the acrostic form itself. The covenant structure mirrored in literary form (option D) isn't directly connected to alphabetic acrostics. This literary device creates theological meaning by suggesting that God's character and actions are comprehensive and complete—nothing is missing from His nature or response to evil. The use of a structured poetic form to describe divine attributes creates interpretive tension with the seemingly chaotic nature of judgment described in the content. This tension resolves through understanding that even God's most severe judgments operate within the ordered framework of His character and purposes. The acrostic contributes significantly to biblical theology by illustrating how literary form itself can communicate theological truth—the very structure of the text embodies its message about divine completeness. Similar acrostic patterns appear in other biblical texts (notably several Psalms and Lamentations), establishing this as a recognized technique for expressing theological completeness. This literary-theological device ultimately points toward the comprehensive nature of divine revelation—from aleph to tav (or alpha to omega in Greek)—a concept later expressed in Revelation 1:8 where Christ is 'the Alpha and the Omega,' signifying the completeness of divine revelation in Him."
+    },
+    {
+      "id": "nahum-theologian-4",
+      "text": "How does Nahum's theology of divine judgment differ from the concept found in prophets like Amos?",
+      "options": [
+        "Nahum focuses on judgment of foreign nations rather than Israel",
+        "Nahum emphasizes God's wrath without calls for repentance",
+        "Nahum presents judgment as inevitable rather than conditional",
+        "Nahum describes judgment in more violent terms"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 1-3, Book of Amos",
+      "explanation": "Nahum's theology of divine judgment differs from prophets like Amos primarily because Nahum emphasizes God's wrath without calls for repentance. Unlike Amos, who repeatedly urges Israel to 'seek the LORD and live' (Amos 5:6) and offers conditional statements ('if...then'), Nahum presents Nineveh's doom as sealed with no opportunity for repentance. The Hebrew term חֲזוֹן (chazon, 'vision/oracle') in Nahum 1:1 introduces a prophecy focused entirely on destruction without the calls to repentance (שׁוּבוּ, shuvu) frequently found in Amos. While Nahum does focus on judgment of a foreign nation rather than Israel (option A), this isn't the primary distinction since Amos also pronounces judgment on foreign nations (chapters 1-2). Nahum doesn't uniquely present judgment as inevitable rather than conditional (option C), as other prophets also describe certain judgments as irrevocable. Nahum doesn't necessarily use more violent language (option D) than other prophetic books. This distinction creates theological tension regarding divine mercy—is it available to all, or are some beyond its reach? The resolution emerges through historical context: Nineveh had already experienced mercy through Jonah's ministry but returned to extreme violence and oppression, placing them beyond the point of repentance. This theological perspective contributes significantly to biblical theology by establishing that divine patience has limits—persistent rejection of grace eventually results in judgment without further opportunity for repentance. This principle appears elsewhere in Scripture, from the flood narrative to Jesus' pronouncements against unrepentant cities (Matthew 11:20-24). The absence of calls to repentance doesn't negate God's mercy but rather demonstrates that mercy has already been extended and rejected. This theological perspective ultimately informs New Testament concepts like the 'sin against the Holy Spirit' (Mark 3:29) and 'willful sin' (Hebrews 10:26)—suggesting that persistent rejection of divine mercy can reach a point of no return."
+    },
+    {
+      "id": "nahum-theologian-5",
+      "text": "What theological principle is illustrated in the statement 'The Lord is slow to anger and great in power, and will not at all acquit the wicked'?",
+      "options": [
+        "God's mercy always overrides His justice",
+        "God's justice is merely punitive, not restorative",
+        "God's patience does not nullify His justice",
+        "God's power is primarily demonstrated through judgment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:3",
+      "explanation": "The theological principle illustrated in the statement 'The Lord is slow to anger and great in power, and will not at all acquit the wicked' is that God's patience does not nullify His justice. This pivotal declaration in Nahum 1:3 holds divine patience (אֶרֶךְ אַפַּיִם, erekh appayim, 'slow to anger') in tension with divine justice (וְנַקֵּה לֹא יְנַקֶּה, v'nakkeh lo y'nakkeh, 'will not at all acquit [the wicked]'), establishing that these attributes operate in harmony rather than opposition. The phrase 'slow to anger' directly quotes the divine self-revelation in Exodus 34:6, while 'will not at all acquit the wicked' echoes Exodus 34:7, demonstrating theological continuity with Torah. The claim that God's mercy always overrides His justice (option A) contradicts the explicit statement that God 'will not acquit the wicked.' The characterization of God's justice as merely punitive, not restorative (option B) imposes a false dichotomy not present in the text. The assertion that God's power is primarily demonstrated through judgment (option D) misinterprets the phrase 'great in power,' which describes God's nature rather than His specific actions. This statement creates theological tension regarding how seemingly contradictory divine attributes operate together. The resolution emerges through understanding that divine patience serves justice by providing opportunity for repentance, but doesn't eliminate accountability for those who persist in wickedness. This theological principle contributes significantly to biblical theology by affirming both divine patience and justice as essential attributes that operate in harmony rather than competition. The specific phrasing—using the emphatic construction 'will not at all acquit'—emphasizes that divine patience has purpose and limits; it delays judgment to allow repentance but doesn't eliminate accountability. This theological framework ultimately points toward the cross, where divine justice and mercy find their perfect expression—judgment is executed while pardon becomes available through Christ. This principle establishes that authentic biblical theology must maintain both divine patience and justice without diminishing either."
+    },
+    {
+      "id": "nahum-theologian-6",
+      "text": "What theological concept is illustrated by God being described as both a 'stronghold in the day of trouble' and the one who 'will pursue his enemies into darkness'?",
+      "options": [
+        "God's dualistic nature",
+        "God as both protector and avenger",
+        "The inconsistency of divine attributes",
+        "The evolution of God's character"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:7-8",
+      "explanation": "The theological concept illustrated by God being described as both a 'stronghold in the day of trouble' and the one who 'will pursue his enemies into darkness' is that God functions as both protector and avenger. This dual portrayal in Nahum 1:7-8 reveals how divine attributes that might seem contradictory actually operate in harmonious relationship, directed toward different objects based on their relationship to God. The Hebrew terms מָעוֹז (ma'oz, 'stronghold/fortress') and רֹדֵף (rodef, 'pursuer') create a powerful contrast between God's protection of the faithful and pursuit of His enemies. God's dualistic nature (option A) improperly suggests divided divine attributes rather than unified attributes with different objects. The inconsistency of divine attributes (option C) mischaracterizes the complementary nature of these functions. The evolution of God's character (option D) incorrectly implies changing divine attributes rather than different expressions of consistent attributes. This dual portrayal creates theological tension regarding how God can simultaneously function as both protector and destroyer. The resolution emerges through understanding that these aren't contradictory but complementary aspects of divine character—God's protection of the faithful necessarily involves opposition to those who threaten them. This theological perspective contributes significantly to biblical theology by establishing that divine judgment and salvation aren't competing attributes but different expressions of God's consistent character based on one's relationship to Him. This dual function appears throughout Scripture, from the Exodus (where God simultaneously protected Israel while destroying Egypt) to Revelation (where divine judgment of evil accompanies salvation of the faithful). The specific contrast between 'stronghold' and 'pursuing into darkness' creates a spatial metaphor—God as place of refuge versus God as active pursuer—that powerfully communicates how divine attributes operate differently toward different groups. This theological framework ultimately informs New Testament understandings of God as both 'just and justifier' (Romans 3:26) and Jesus as both savior and judge."
+    },
+    {
+      "id": "nahum-theologian-7",
+      "text": "What is the theological significance of the imagery of Nineveh as a lion's den in Nahum 2:11-13?",
+      "options": [
+        "It suggests Nineveh was actually protecting other nations",
+        "It symbolizes the reversal of Assyria's national emblem",
+        "It portrays Nineveh as having a divine mandate to rule",
+        "It represents the bestial nature of all human empires"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 2:11-13",
+      "explanation": "The theological significance of the imagery of Nineveh as a lion's den in Nahum 2:11-13 lies in how it symbolizes the reversal of Assyria's national emblem. The Assyrian empire prominently used lion imagery in royal iconography to symbolize their power and ferocity. Nahum subverts this symbol by depicting God entering the 'lion's den' of Nineveh to destroy the predator in its own lair. The Hebrew phrases מְעוֹן אֲרָיוֹת (me'on arayot, 'den of lions') and הִכְפִיר אַרְיֵה (hikhpir aryeh, 'lion has torn enough') create a sustained metaphor of Assyria as a predatory beast whose reign of terror God terminates. The suggestion that Nineveh was actually protecting other nations (option A) contradicts the text's portrayal of Assyria as a predator. The idea that Nineveh had a divine mandate to rule (option C) isn't supported by the passage. The claim that it represents the bestial nature of all human empires (option D) generalizes beyond the specific focus on Assyria's national symbol. This imagery creates theological tension regarding how God responds to human power symbols. The resolution emerges through understanding that divine judgment often appropriates and inverts the very symbols through which human powers express their supposed greatness. This theological perspective contributes significantly to biblical theology by demonstrating how God subverts human power symbols rather than being intimidated by them. The lion metaphor continues biblical traditions that associate predatory animals with oppressive powers (Daniel 7), while anticipating later imagery like the beast in Revelation. The specific phrase 'I am against you' (הִנְנִי אֵלַיִךְ, hineni elayikh) in verse 13 establishes a direct confrontation between divine and human power, with the lion imagery emphasizing the dramatic reversal—the hunter becomes the hunted. This theological framework ultimately informs New Testament perspectives on how divine power operates not by mimicking human power structures but by subverting them (1 Corinthians 1:27)."
+    },
+    {
+      "id": "nahum-theologian-8",
+      "text": "What theological principle regarding divine sovereignty is illustrated in God's declaration 'Behold, I am against you'?",
+      "options": [
+        "God arbitrarily chooses enemies based on His preferences",
+        "God is in opposition to all national powers",
+        "God's opposition is based on His righteous character and response to sin",
+        "God's opposition is merely symbolic, not actual"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 2:13, 3:5",
+      "explanation": "The theological principle regarding divine sovereignty illustrated in God's declaration 'Behold, I am against you' is that God's opposition is based on His righteous character and response to sin. This powerful statement in Nahum 2:13 and 3:5 (הִנְנִי אֵלַיִךְ, hineni elayikh, 'behold, I am against you') establishes that divine opposition isn't arbitrary but grounded in moral response to Nineveh's violence, idolatry, and oppression. The declaration's repetition (appearing three times in Nahum) emphasizes its theological significance as the foundational basis for the coming judgment. The claim that God arbitrarily chooses enemies based on preferences (option A) mischaracterizes divine justice as capricious rather than principled. The assertion that God opposes all national powers (option B) overgeneralizes beyond the specific judgment of Nineveh. The suggestion that God's opposition is merely symbolic (option D) undermines the text's emphasis on actual historical judgment. This declaration creates theological tension regarding how a loving God can be 'against' anyone. The resolution emerges through understanding that divine opposition to evil is precisely the expression of a loving God's character—true love must oppose what destroys and corrupts. This theological principle contributes significantly to biblical theology by establishing that divine judgment isn't arbitrary but flows from God's consistent moral character. Similar declarations of divine opposition appear throughout prophetic literature (especially in Ezekiel), creating a consistent theological framework for understanding divine judgment. The repeated phrase 'I am against you' establishes important theological continuity between God's character and actions—judgment isn't divorced from divine nature but expresses it. This theological framework ultimately informs New Testament concepts of divine wrath as God's principled response to evil rather than arbitrary punishment, maintaining the consistent biblical witness that God's judgments are 'true and just' (Revelation 16:7)."
+    },
+    {
+      "id": "nahum-theologian-9",
+      "text": "What does the reference to No-amon (Thebes) in Nahum 3:8-10 reveal about the prophet's theological understanding of history?",
+      "options": [
+        "All empires eventually fall regardless of their religious practices",
+        "Divine judgment operates according to consistent moral principles across nations",
+        "Egyptian religion was superior to Assyrian beliefs",
+        "God's judgment is random and unpredictable"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 3:8-10",
+      "explanation": "The reference to No-amon (Thebes) in Nahum 3:8-10 reveals that divine judgment operates according to consistent moral principles across nations. By citing the fall of Thebes (Egypt's capital) to Assyrian forces in 663 BC, Nahum establishes that the same principles governing Thebes' judgment will now apply to Nineveh. The Hebrew phrase הֲתֵיטְבִי מִנֹּא אָמוֹן (hateitvi minno amon, 'Are you better than No-amon?') creates a comparative framework that emphasizes universal moral accountability regardless of national identity. The suggestion that all empires eventually fall regardless of religious practices (option A) generalizes beyond the text's emphasis on moral causality. The claim that Egyptian religion was superior to Assyrian beliefs (option C) contradicts the passage's theme of similar accountability. The assertion that God's judgment is random and unpredictable (option D) directly opposes the passage's emphasis on consistent principles. This historical comparison creates theological tension regarding divine fairness—how can God use Assyria to punish Egypt, then later punish Assyria? The resolution emerges through understanding that being God's instrument of judgment doesn't exempt one from moral accountability; in fact, it may increase responsibility. This theological perspective contributes significantly to biblical theology by establishing that divine judgment operates according to universal moral principles rather than national favoritism. The specific mention of Ethiopia, Egypt, Put and Libya as Thebes' allies creates a comprehensive picture of human power and alliances that ultimately failed to prevent judgment, emphasizing that no human power escapes divine moral accountability. The passage makes an important theological contribution by demonstrating how historical examples function as moral precedents—Nineveh should have recognized from Thebes' fall that military might doesn't exempt one from judgment. This theological framework ultimately informs New Testament teachings about impartial divine judgment, where 'God does not show favoritism' (Romans 2:11) but holds all accountable to consistent moral principles."
+    },
+    {
+      "id": "nahum-theologian-10",
+      "text": "How does Nahum's prophecy contribute to the theological concept of the 'Day of the Lord'?",
+      "options": [
+        "It redefines it as a day of blessing rather than judgment",
+        "It applies the concept to specific nations rather than a universal judgment",
+        "It removes the concept's eschatological dimensions",
+        "It presents the Day as already fulfilled rather than future"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:7-15",
+      "explanation": "Nahum's prophecy contributes to the theological concept of the 'Day of the Lord' by applying the concept to specific nations rather than a universal judgment. While many prophets use the Day of the Lord imagery to describe a universal, eschatological judgment affecting all nations simultaneously, Nahum focuses this concept specifically on Nineveh and Assyria. The Hebrew phrase יוֹם צָרָה (yom tsarah, 'day of trouble/distress') in Nahum 1:7 and the declaration 'their end has come' (1:9) particularize the judgment to a specific historical context. The claim that Nahum redefines the Day as blessing rather than judgment (option A) contradicts the book's focus on destruction. The assertion that Nahum removes eschatological dimensions (option C) oversimplifies the complex interplay between historical and eschatological elements in the prophecy. The suggestion that Nahum presents the Day as already fulfilled (option D) mischaracterizes the prophecy's future orientation. This particularized application creates theological tension regarding the nature of the Day of the Lord—is it one universal event or multiple historical manifestations? The resolution emerges through understanding that prophetic literature presents the Day of the Lord as both particular historical judgments and a final universal judgment, with the former foreshadowing the latter. This theological perspective contributes significantly to biblical theology by demonstrating how eschatological concepts can have multiple historical manifestations while pointing toward an ultimate fulfillment. The specific declaration 'the wicked will no longer invade you' (1:15) combines historical particularity with enduring promise, creating theological layers that encompass both Nineveh's historical fall and broader eschatological themes. The passage creates important theological connections between historical divine interventions and eschatological expectations, establishing how each historical 'day of the Lord' serves as both judgment in itself and a preview of final judgment. This theological framework ultimately informs New Testament presentations of Christ's first coming as inaugurating eschatological realities while his second coming brings their complete fulfillment."
+    },
+    {
+      "id": "nahum-theologian-11",
+      "text": "What theological principle regarding divine justice is illustrated by the statement 'There is no healing for your wound, your injury is fatal'?",
+      "options": [
+        "God's judgment is always reversible",
+        "Some sins are beyond divine forgiveness",
+        "Some judgments are final and irreversible",
+        "All divine punishment is temporary"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 3:19",
+      "explanation": "The theological principle regarding divine justice illustrated by the statement 'There is no healing for your wound, your injury is fatal' is that some judgments are final and irreversible. This devastating declaration in Nahum 3:19 establishes that divine judgment can reach a point of no return where restoration becomes impossible. The Hebrew terms אֵין כֵּהָה לְשִׁבְרֶךָ (ein kehah l'shivrecha, 'no healing for your wound') and נַחְלָה מַכָּתֶךָ (nachlah makkatecha, 'your injury is fatal/incurable') create a medical metaphor emphasizing the irreversible nature of Nineveh's judgment. The claim that God's judgment is always reversible (option A) directly contradicts the text's emphasis on finality. The assertion that some sins are beyond divine forgiveness (option B) shifts focus from judgment to forgiveness, which isn't the passage's emphasis. The suggestion that all divine punishment is temporary (option D) contradicts the text's emphasis on permanence. This declaration creates theological tension with biblical themes of divine mercy and restoration. The resolution emerges through understanding that while God's character includes mercy, persistent rejection of that mercy can lead to judgment beyond restoration in the historical realm. This theological principle contributes significantly to biblical theology by establishing limits to divine patience within history, while maintaining the broader truth that God's redemptive purposes ultimately prevail. The concluding question 'Who has not felt your endless cruelty?' grounds this judgment in Assyria's historical actions, establishing that final judgment comes in response to persistent evil rather than arbitrary divine decision. The passage creates important theological distinctions between potentially temporary disciplinary judgments and final destructive judgments, with Nineveh's case representing the latter. This theological framework ultimately informs New Testament concepts like the 'second death' (Revelation 20:14) and Jesus' warnings about judgment where 'their worm does not die, and the fire is not quenched' (Mark 9:48)—establishing continuity in the biblical witness regarding the potential finality of divine judgment."
+    },
+    {
+      "id": "nahum-theologian-12",
+      "text": "How does Nahum's depiction of God's character compare with the Exodus 34:6-7 revelation of divine attributes?",
+      "options": [
+        "Nahum contradicts the Exodus attributes",
+        "Nahum emphasizes the justice aspects over the mercy aspects",
+        "Nahum presents completely new attributes not found in Exodus",
+        "Nahum balances the attributes equally"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:2-3, Exodus 34:6-7",
+      "explanation": "Nahum's depiction of God's character compared with the Exodus 34:6-7 revelation of divine attributes emphasizes the justice aspects over the mercy aspects. Both passages draw from the same theological tradition regarding divine attributes, but with different emphasis. Nahum 1:2-3 begins with 'The LORD is a jealous and avenging God' before acknowledging He is 'slow to anger,' while Exodus 34:6-7 begins with 'The LORD, the LORD, the compassionate and gracious God, slow to anger, abounding in love' before mentioning He 'does not leave the guilty unpunished.' The Hebrew phrases אֵל קַנּוֹא וְנֹקֵם (El kanno v'nokeim, 'jealous and avenging God') in Nahum and רַחוּם וְחַנּוּן (rachum v'chanun, 'merciful and gracious') in Exodus highlight this different emphasis. The claim that Nahum contradicts Exodus attributes (option A) mischaracterizes the relationship between the texts, which share the same theological foundation. The assertion that Nahum presents completely new attributes (option C) ignores the clear textual connections to Exodus. The suggestion that Nahum balances attributes equally (option D) overlooks the text's emphasis on justice. This different emphasis creates theological tension regarding the consistency of divine character. The resolution emerges through understanding that these aren't contradictory portraits but complementary emphases appropriate to different contexts—Exodus occurs as God renews covenant with Israel, while Nahum addresses an unrepentant enemy of God's people. This theological perspective contributes significantly to biblical theology by demonstrating how the same divine attributes operate differently in different contexts, without compromising the unity of divine character. The specific phrases shared between the texts (particularly 'slow to anger') create explicit intertextual connections, establishing theological continuity while allowing contextual emphasis. The passage establishes important principles for theological interpretation—divine attributes aren't isolated traits but an integrated character that emphasizes different aspects in different situations. This theological framework ultimately informs New Testament presentations of God as both 'kind and stern' (Romans 11:22), maintaining the biblical witness to a complex divine character that integrates seemingly opposing attributes."
+    },
+    {
+      "id": "nahum-theologian-13",
+      "text": "What theological position on divine retribution is expressed in Nahum's declaration that the wicked will be 'cut off'?",
+      "options": [
+        "Retribution is proportional to the crime",
+        "Retribution is primarily corrective",
+        "Retribution is total and irreversible",
+        "Retribution is merely symbolic"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:15",
+      "explanation": "The theological position on divine retribution expressed in Nahum's declaration that the wicked will be 'cut off' is that retribution is total and irreversible. The Hebrew term כָּרַת (karat, 'cut off') in Nahum 1:15 carries strong connotations of complete separation or elimination, emphasizing the thoroughness and finality of divine judgment on Nineveh. This term appears frequently in covenant contexts where it indicates complete exclusion from covenant blessings or community. The claim that retribution is proportional to the crime (option A) addresses the measure of punishment rather than its finality, which is the passage's emphasis. The assertion that retribution is primarily corrective (option B) contradicts the text's emphasis on elimination rather than reformation. The suggestion that retribution is merely symbolic (option D) undermines the text's emphasis on actual historical judgment. This declaration creates theological tension with biblical themes of redemption and restoration. The resolution emerges through understanding that while divine mercy offers ongoing opportunity for repentance, persistent rejection of that opportunity can lead to final judgment without further possibility of restoration. This theological position contributes significantly to biblical theology by establishing that divine patience has limits—there comes a point when judgment becomes final rather than corrective. The declaration's position within the larger promise of good news and peace for Judah (1:15) creates an important theological juxtaposition—the same divine action brings both judgment to enemies and deliverance to the faithful. The passage establishes important theological distinctions between temporary discipline (which aims at correction) and final judgment (which aims at elimination of evil), with Nineveh's case representing the latter. This theological framework ultimately informs New Testament concepts of final judgment, particularly in passages that use similar language of being 'cut off' or 'thrown away' (Matthew 3:10, John 15:6)—establishing continuity in the biblical witness regarding the potential finality of divine judgment."
+    },
+    {
+      "id": "nahum-theologian-14",
+      "text": "How does Nahum's portrayal of Nineveh as a harlot contribute to biblical theology regarding idolatry?",
+      "options": [
+        "It introduces the concept of spiritual adultery",
+        "It extends the marriage metaphor beyond Israel to pagan nations",
+        "It suggests idolatry is primarily a female sin",
+        "It indicates idol worship involves literal prostitution"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 3:4",
+      "explanation": "Nahum's portrayal of Nineveh as a harlot contributes to biblical theology regarding idolatry by extending the marriage metaphor beyond Israel to pagan nations. While prophets like Hosea and Ezekiel frequently apply the harlotry metaphor to Israel and Judah's unfaithfulness to their covenant with God, Nahum innovatively applies this metaphor to Nineveh, a pagan nation never in covenant relationship with Yahweh. The Hebrew phrase זְנוּנֵי זוֹנָה (z'nunei zonah, 'harlotries of a harlot') in Nahum 3:4 emphasizes extreme promiscuity, but in this context refers to Nineveh's idolatry, sorcery, and seductive political alliances. The claim that Nahum introduces the concept of spiritual adultery (option A) overlooks earlier prophetic use of this metaphor for Israel. The assertion that idolatry is primarily a female sin (option C) misinterprets the metaphorical use of feminine imagery. The suggestion that idol worship involves literal prostitution (option D) confuses metaphorical language with literal practice. This extended application creates theological tension regarding the relationship between pagan nations and God. The resolution emerges through understanding that while pagan nations aren't in covenant relationship with God, they remain morally accountable to Him as creator and are judged according to universal moral standards. This theological innovation contributes significantly to biblical theology by establishing that the spiritual adultery metaphor applies beyond covenant violation to include any nation that seduces others into evil through idolatry, violence, or exploitation. The specific accusation that Nineveh 'betrayed nations with her harlotries' creates an important theological distinction between simple idolatry and the aggressive propagation of idolatry to others. The passage establishes important theological principles regarding universal moral accountability while maintaining the special nature of Israel's covenant relationship. This theological framework ultimately informs New Testament presentations of 'Babylon the Great, the mother of prostitutes' in Revelation 17:5—establishing continuity in how biblical theology uses the harlotry metaphor for corrupting spiritual and political powers."
+    },
+    {
+      "id": "nahum-theologian-15",
+      "text": "What is the theological significance of the image of God exposing Nineveh's nakedness to the nations?",
+      "options": [
+        "Divine judgment includes public humiliation",
+        "Sin always leads to personal exposure",
+        "The hidden aspects of national sin will be revealed",
+        "Ancient Near Eastern conquest rituals reflect divine judgment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Nahum 3:5-6",
+      "explanation": "The theological significance of the image of God exposing Nineveh's nakedness to the nations is that divine judgment includes public humiliation. This powerful metaphor in Nahum 3:5-6 employs the language of sexual humiliation to describe the public nature of Nineveh's judgment—the once-proud empire will be exposed and disgraced before the watching world. The Hebrew terms וְגִלֵּיתִי שׁוּלַיִךְ (v'gilleti shulayikh, 'I will lift your skirts') and הַרְאֵיתִי גוֹיִם מַעְרֵךְ (har'eiti goyim ma'rekh, 'I will show the nations your nakedness') create a visceral image of shameful exposure as divine punishment. While sin does lead to personal exposure (option B), the emphasis here is on public humiliation rather than self-discovery. Though hidden aspects of national sin will be revealed (option C), the focus is on the punitive exposure rather than revelation itself. While ancient conquest rituals may be reflected (option D), the theological significance transcends historical parallels. This graphic imagery creates theological tension regarding divine methods of judgment—how can a holy God employ such seemingly degrading measures? The resolution emerges through understanding that the punishment appropriately fits Nineveh's crime; as they publicly humiliated conquered peoples, so they will experience public humiliation. This theological perspective contributes significantly to biblical theology by establishing that divine justice often operates through appropriate reversal—the proud are humbled, the violent experience violence, the deceitful are exposed. The specific phrase 'treat you with contempt' (וְנִבַּלְתִּיךְ, v'nibbaltikh) emphasizes that public dishonor is an integral part of divine judgment, not merely a side effect. The passage establishes important theological principles regarding shame as an aspect of divine judgment, particularly for sins motivated by pride. This theological framework ultimately informs New Testament concepts like 'God opposes the proud but shows favor to the humble' (James 4:6) and warnings that what is done in secret will be exposed (Luke 12:2-3)."
+    },
+    {
+      "id": "nahum-theologian-16",
+      "text": "What does Nahum's use of mocking tones toward Nineveh reveal about the theological concept of divine justice?",
+      "options": [
+        "God takes pleasure in the suffering of the wicked",
+        "Justice sometimes includes the reversal of prideful boasting",
+        "Mockery is an essential component of divine judgment",
+        "God's judgment is fundamentally emotional rather than judicial"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Nahum 3:7, 18-19",
+      "explanation": "Nahum's use of mocking tones toward Nineveh reveals that divine justice sometimes includes the reversal of prideful boasting. Throughout the book, particularly in 3:7 and 3:18-19, Nahum employs taunting language that turns Nineveh's former pride into objects of mockery. The Hebrew phrase מִי יָנוּד לָךְ (mi yanud lakh, 'who will mourn for you?') in 3:7 and the declaration that people will 'clap their hands' at Nineveh's fall create a vivid portrait of public rejoicing over the oppressor's demise. The claim that God takes pleasure in suffering (option A) mischaracterizes divine justice as sadistic rather than appropriately responsive to evil. The assertion that mockery is an essential component of judgment (option C) overstates the case, as not all divine judgments involve mockery. The suggestion that God's judgment is fundamentally emotional rather than judicial (option D) creates a false dichotomy, as divine judgment encompasses both moral response and emotional reaction to evil. This mocking tone creates theological tension regarding the seeming incongruity between divine holiness and taunting language. The resolution emerges through understanding that mockery functions as appropriate reversal—those who mocked others experience mockery themselves, establishing the principle that 'God cannot be mocked' (Galatians 6:7). This theological perspective contributes significantly to biblical theology by establishing that divine justice often operates through appropriate reversal—the proud are humbled through the very pride they exhibited. The specific imagery of shepherds sleeping and scattered sheep (3:18) mockingly reverses Assyria's self-image as powerful leaders, demonstrating how divine justice poetically undermines the very claims that motivated oppression. The passage establishes important theological principles regarding pride as particularly offensive to God and subject to proportional humiliation. This theological framework ultimately informs Jesus' teachings about reversal, where 'those who exalt themselves will be humbled, and those who humble themselves will be exalted' (Matthew 23:12)—establishing continuity in how biblical theology addresses human pride."
+    },
+    {
+      "id": "nahum-theologian-17",
+      "text": "What theological principle regarding divine omnipotence is illustrated by the natural phenomena described in Nahum 1:3-6?",
+      "options": [
+        "God's power is limited to natural forces",
+        "God's power operates through natural laws rather than against them",
+        "Nature itself responds to and reveals God's presence and power",
+        "Divine power is primarily demonstrated through miraculous interventions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:3-6",
+      "explanation": "The theological principle regarding divine omnipotence illustrated by the natural phenomena described in Nahum 1:3-6 is that nature itself responds to and reveals God's presence and power. This powerful passage depicts storms, drought, earthquakes, and volcanic activity as manifestations of divine presence: 'His way is in the whirlwind and the storm,' 'the mountains quake before him,' 'the earth trembles at his presence.' The Hebrew phrases בְּסוּפָה וּבִשְׂעָרָה דַּרְכּוֹ (b'sufah uvis'arah darko, 'His way is in the whirlwind and storm') and הָרִים רָעֲשׁוּ מִמֶּנּוּ (harim ra'ashu mimmennu, 'mountains quake before him') personify nature as responsive to divine presence. The claim that God's power is limited to natural forces (option A) contradicts the text's portrayal of God commanding these forces rather than being limited to them. The assertion that God's power operates through natural laws (option B) imposes a modern scientific framework foreign to the text's theophanic emphasis. The suggestion that divine power is primarily demonstrated through miraculous interventions (option D) creates a false dichotomy between 'natural' and 'supernatural' that the text doesn't maintain. This portrayal creates theological tension regarding the relationship between God and nature. The resolution emerges through understanding that the biblical worldview doesn't separate natural processes from divine action but sees creation as continuously responsive to its Creator. This theological perspective contributes significantly to biblical theology by establishing that divine omnipotence doesn't operate apart from natural processes but rather through them—nature itself becomes the medium of divine self-revelation. The accumulation of natural phenomena (whirlwind, drought, earthquakes, volcanic imagery) creates a comprehensive picture of creation's responsiveness to divine presence. The passage establishes important theological principles regarding divine immanence—God isn't distant from creation but intimately present within it, even while transcending it. This theological framework ultimately informs biblical concepts of creation's witness to divine attributes (Romans 1:20) and anticipates creation's response to eschatological divine presence (Revelation 6:12-17)."
+    },
+    {
+      "id": "nahum-theologian-18",
+      "text": "How does the concept of God knowing 'those who trust in him' in Nahum 1:7 relate to covenant theology?",
+      "options": [
+        "It extends covenant promises beyond Israel to all who trust God",
+        "It limits covenant blessings to Israel alone",
+        "It introduces a new covenant relationship",
+        "It nullifies previous covenant obligations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Nahum 1:7",
+      "explanation": "The concept of God knowing 'those who trust in him' in Nahum 1:7 extends covenant promises beyond Israel to all who trust God. This remarkable statement—'The LORD is good, a refuge in times of trouble. He cares for those who trust in him'—appears within a prophecy addressed primarily to a pagan nation, suggesting that divine care extends to anyone who trusts in God, regardless of national identity. The Hebrew phrase יֹדֵעַ חֹסֵי בוֹ (yodea' chosei vo, 'knows those who trust in him') employs covenant language of divine knowing typically reserved for Israel but applies it based on trust rather than ethnic identity. The claim that this limits covenant blessings to Israel alone (option B) contradicts the text's inclusive language. The assertion that this introduces a new covenant relationship (option C) overstates the case, as the principle builds on existing covenant theology rather than replacing it. The suggestion that this nullifies previous covenant obligations (option D) mischaracterizes the relationship between universal and particular aspects of covenant. This inclusive statement creates theological tension regarding the relationship between Israel's special covenant status and universal divine care. The resolution emerges through understanding that while Israel's covenant remains distinctive, certain divine blessings extend to anyone who trusts in God, creating concentric circles of covenant relationship. This theological perspective contributes significantly to biblical theology by establishing an important principle: while covenant contexts differ, trust in God remains the fundamental human response that activates divine care. The specific contrast between God as 'refuge' (מָעוֹז, ma'oz) for those who trust Him and an 'overwhelming flood' for His enemies creates a powerful theological framework where divine attributes operate differently based on one's relationship to God. The passage establishes important theological continuity with wisdom literature's emphasis on trust (especially Psalms and Proverbs) while anticipating New Testament expansion of covenant blessings to all who trust in Christ. This theological framework ultimately informs Pauline theology where 'there is neither Jew nor Gentile' (Galatians 3:28) regarding access to covenant blessings through faith."
+    },
+    {
+      "id": "nahum-theologian-19",
+      "text": "What historical-theological insight does Nahum provide about the relationship between prophecy and historical fulfillment?",
+      "options": [
+        "Prophecies are primarily metaphorical rather than predictive",
+        "The details of prophetic fulfillment are generally symbolic",
+        "Prophecies can have multiple fulfillments over time",
+        "Specific prophecies about nations are fulfilled in specific historical events"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Nahum and historical fulfillment",
+      "explanation": "The historical-theological insight Nahum provides about the relationship between prophecy and historical fulfillment is that specific prophecies about nations are fulfilled in specific historical events. Nahum's detailed predictions about Nineveh's fall—including flooding (2:6), fire (3:13), and the city becoming uninhabited (3:7)—were fulfilled with remarkable precision when Nineveh fell to the combined forces of Babylonians, Medes, and Scythians in 612 BC. Archaeological excavations confirm details like water-based invasion strategies and evidence of fire, validating the specificity of prophetic fulfillment. The claim that prophecies are primarily metaphorical rather than predictive (option A) contradicts the text's demonstrable predictive accuracy. The assertion that prophetic fulfillment details are generally symbolic (option B) undermines the historical specificity evident in Nahum's predictions. The suggestion that prophecies have multiple fulfillments over time (option C), while true of some prophecies, doesn't accurately characterize Nahum's focused prediction about Nineveh's specific historical demise. This historical specificity creates theological tension regarding divine foreknowledge and human freedom. The resolution emerges through understanding that prophetic specificity doesn't eliminate human agency but rather incorporates it within divine purposes—Babylonians and Medes freely chose their actions while fulfilling divine pronouncements. This theological insight contributes significantly to biblical theology by establishing that prophetic literature isn't merely abstract theological reflection but includes genuine predictive elements that demonstrate divine sovereignty over history. The specific correlation between prophetic details and historical events creates a powerful apologetic for divine inspiration, as such precise prediction exceeds human foresight. The passage establishes important theological principles regarding divine providence—God doesn't merely predict the future but actively shapes historical outcomes while working through human agents. This theological framework ultimately informs New Testament understandings of prophecy, particularly in how specific Old Testament predictions find precise fulfillment in Christ's life and ministry."
+    },
+    {
+      "id": "nahum-theologian-20",
+      "text": "What theological understanding of divine providence is reflected in Nahum's detailed description of Nineveh's fall?",
+      "options": [
+        "God micromanages every detail of historical events",
+        "God establishes the end but not the means of judgment",
+        "God sovereignly works through human agencies and natural causes",
+        "Historical events unfold apart from divine intervention"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Nahum 2:3-10",
+      "explanation": "The theological understanding of divine providence reflected in Nahum's detailed description of Nineveh's fall is that God sovereignly works through human agencies and natural causes. Nahum 2:3-10 provides vivid details of the invasion—shields, chariots, soldiers, flooding, and panic—all presented as fulfilling divine judgment while operating through recognizable military tactics and natural phenomena. The Hebrew terms describing military preparations like מָגֵן גִּבֹּרֵיהוּ מְאָדָּם (magen gibboreihu m'addam, 'the shields of his mighty men are red') and specific tactical details reflect historical realities through which divine purposes are accomplished. The claim that God micromanages every detail (option A) overstates the case, as the text presents human actors exercising agency within divine purposes. The assertion that God establishes only the end but not the means (option B) understates the text's portrayal of divine involvement in specific details. The suggestion that events unfold apart from divine intervention (option D) contradicts the text's explicit attribution of Nineveh's fall to divine judgment. This detailed portrayal creates theological tension regarding the relationship between divine sovereignty and secondary causes. The resolution emerges through understanding that divine providence operates through rather than against natural processes and human decisions—God accomplishes His purposes without violating the integrity of created order or human agency. This theological understanding contributes significantly to biblical theology by establishing a nuanced view of providence that avoids both deism (where God is uninvolved in details) and occasionalism (where secondary causes have no real efficacy). The specific military details, combined with the declaration 'I am against you' (2:13), creates a theological framework where divine purposes are accomplished through rather than apart from historical processes. The passage establishes important theological principles regarding concurrence—how divine and human agency operate simultaneously without competition. This theological framework ultimately informs biblical understandings of providence throughout Scripture, where God accomplishes his purposes through ordinary means like Persian policy (Ezra 1:1), human decisions (Genesis 50:20), and natural processes, establishing continuity in how biblical theology portrays divine action in history."
+    }
+  ]
+}

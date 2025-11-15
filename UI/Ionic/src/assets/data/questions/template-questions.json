@@ -1,0 +1,55 @@
+{
+  "bookId": "template",
+  "questions": [
+    {
+      "id": "book-easy-1",
+      "text": "Question text here?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Book 1:1"
+    },
+    {
+      "id": "book-easy-2",
+      "text": "Question text here?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Book 1:2"
+    },
+    
+    {
+      "id": "book-medium-1",
+      "text": "More difficult question text here?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Book 2:1"
+    },
+    {
+      "id": "book-medium-2",
+      "text": "More difficult question text here?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Book 2:2"
+    },
+    
+    {
+      "id": "book-hard-1",
+      "text": "Challenging question text here?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Book 3:1"
+    },
+    {
+      "id": "book-hard-2",
+      "text": "Challenging question text here?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Book 3:2"
+    }
+  ]
+}

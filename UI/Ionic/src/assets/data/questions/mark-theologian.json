@@ -1,0 +1,286 @@
+{
+  "bookId": "mark",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "mark-theologian-1",
+      "text": "Which two Old Testament prophets does Mark blend together in his opening quotation?",
+      "options": [
+        "Isaiah and Jeremiah",
+        "Isaiah and Malachi",
+        "Malachi and Ezekiel",
+        "Joel and Amos"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 1:2-3",
+      "explanation": "Mark's opening quotation combines prophecies from two different Old Testament sources: Malachi 3:1 ('I will send my messenger ahead of you, who will prepare your way') and Isaiah 40:3 ('a voice of one calling in the wilderness, Prepare the way for the Lord'). This blending of prophecies was a common Jewish interpretive technique called 'conflation.' By combining these texts and attributing them primarily to Isaiah (the more prominent prophet), Mark establishes that John the Baptist's preparatory ministry was the fulfillment of prophetic expectations about a messenger who would prepare for the Lord's coming."
+    },
+    {
+      "id": "mark-theologian-2",
+      "text": "What theological significance does the tearing of the heavens at Jesus' baptism have?",
+      "options": [
+        "It symbolizes God's anger at human sin",
+        "It represents the breaking of the barrier between heaven and earth",
+        "It signifies the end of the Old Covenant",
+        "It indicates Jesus' divine authority"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 1:10",
+      "explanation": "Mark uniquely describes the heavens being 'torn open' (schizomenous in Greek) at Jesus' baptism, using violent imagery that suggests a dramatic divine intervention. This symbolizes the breaking of the barrier between heaven and earth, indicating that God's realm is now accessible through Jesus. This same verb is used again in Mark 15:38 when the temple veil is 'torn' at Jesus' death, creating a theological inclusio (bookend structure) that frames Jesus' ministry as opening access to God. The image also echoes Isaiah 64:1 where the prophet pleads for God to 'tear open the heavens and come down.'"
+    },
+    {
+      "id": "mark-theologian-3",
+      "text": "What is the \"Messianic Secret\" in Mark's Gospel?",
+      "options": [
+        "Jesus' true identity known only to the disciples",
+        "Jesus' instructions not to tell others about his miracles",
+        "Jesus' pattern of commanding silence about his identity until after the resurrection",
+        "Jesus' private teachings given only to his inner circle"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Mark 1:44, 3:12, 5:43, 7:36, 8:30, 9:9",
+      "explanation": "The 'Messianic Secret' is a prominent theme in Mark where Jesus repeatedly commands people (demons, healed individuals, and even disciples) to keep silent about his identity and miracles. This pattern culminates in Mark 9:9 where Jesus explicitly tells his disciples not to tell anyone what they had seen until after his resurrection. This theological motif suggests that Jesus' messiahship could not be properly understood apart from his suffering, death, and resurrection. Without this complete picture, people might misinterpret Jesus as merely a political or military messiah rather than understanding his true mission of redemptive suffering."
+    },
+    {
+      "id": "mark-theologian-4",
+      "text": "What theological statement was Jesus making by forgiving sins in the healing of the paralytic?",
+      "options": [
+        "That physical healing is more important than spiritual healing",
+        "That he had authority equal to God",
+        "That the scribes had no authority to forgive sins",
+        "That sin causes physical ailments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 2:5-10",
+      "explanation": "When Jesus forgave the paralytic's sins, the scribes immediately recognized the theological implications, thinking, 'Why does this fellow speak in this way? It is blasphemy! Who can forgive sins but God alone?' Their reaction was based on the Jewish understanding that only God had the authority to forgive sins committed against His law. By claiming this divine prerogative, Jesus was implicitly claiming authority equal to God's. Jesus then reinforces this claim by healing the man physically, providing visible proof of his invisible authority to forgive sins. This pericope is a key Christological passage in Mark that points to Jesus' divine identity."
+    },
+    {
+      "id": "mark-theologian-5",
+      "text": "What is the significance of Jesus eating with tax collectors and sinners?",
+      "options": [
+        "He was showing contempt for the Pharisees",
+        "He was demonstrating God's grace extends to those deemed unworthy by society",
+        "He was unaware of their reputation",
+        "He was trying to recruit disciples from all social classes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 2:15-17",
+      "explanation": "In Jewish culture of Jesus' time, sharing a meal was a sign of acceptance and fellowship. By deliberately eating with tax collectors (considered traitors to Israel for collecting taxes for Rome) and 'sinners' (those who failed to keep ritual purity laws), Jesus was enacting a powerful theological statement about God's inclusive grace. When challenged, Jesus responds with the profound statement, 'It is not the healthy who need a doctor, but the sick. I have not come to call the righteous, but sinners.' This reveals Jesus' understanding of his mission as extending God's mercy to those considered outside the boundaries of religious acceptability."
+    },
+    {
+      "id": "mark-theologian-6",
+      "text": "What does Jesus mean when he says \"The Sabbath was made for man, not man for the Sabbath\"?",
+      "options": [
+        "The Sabbath should be abolished",
+        "Human needs take precedence over ritual observance",
+        "People should choose when to observe the Sabbath",
+        "The Sabbath was a Jewish invention"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 2:27",
+      "explanation": "Jesus' statement about the Sabbath challenges a legalistic understanding that prioritized strict adherence to Sabbath regulations over human welfare. By declaring 'The Sabbath was made for man, not man for the Sabbath,' Jesus returns to the original purpose of this divine institution: to benefit humanity with rest and worship. The Sabbath was God's gift to humanity (as in Genesis 2:1-3), not a burden. Jesus follows this with the claim to be 'Lord of the Sabbath,' asserting his authority to correctly interpret Sabbath law. This establishes a key principle in Jesus' ethical teaching: ritual observances are means to human flourishing, not ends in themselves."
+    },
+    {
+      "id": "mark-theologian-7",
+      "text": "What is the significance of Jesus appointing twelve apostles?",
+      "options": [
+        "It's a practical number for management",
+        "It corresponds to the twelve signs of the zodiac",
+        "It symbolizes the twelve tribes of Israel and the reconstitution of God's people",
+        "It was the traditional number of disciples for Jewish rabbis"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Mark 3:14-19",
+      "explanation": "Jesus' deliberate selection of twelve apostles carries profound symbolic significance in Jewish context. The number twelve directly parallels the twelve tribes of Israel, suggesting Jesus is forming a new Israel, a reconstituted people of God centered around himself. This symbolic action would have been understood as a claim that God's restoration of Israel was beginning through Jesus' ministry. Mark 3:14 emphasizes Jesus 'appointed' (or 'made') the Twelve, using language that echoes creation. This appointive act, along with giving them authority, indicates Jesus is establishing a new covenant community that will continue his mission."
+    },
+    {
+      "id": "mark-theologian-8",
+      "text": "What does Jesus mean by the statement \"If a house is divided against itself, that house cannot stand\"?",
+      "options": [
+        "Family unity is essential for prosperity",
+        "Internal conflict will destroy any organization",
+        "Satan would not cast out his own demons, proving Jesus' power is from God",
+        "The temple in Jerusalem will be destroyed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Mark 3:25",
+      "explanation": "Jesus makes this statement in response to the accusation that he casts out demons by the power of Beelzebul (Satan). His argument employs simple logical reasoning: Satan would not work against his own interests by empowering Jesus to drive out demons, which are part of Satan's realm. Such self-defeating action would be like a kingdom or house divided against itself, which cannot stand. This logical defense establishes that Jesus must be operating by a power opposed to Satan—namely, the power of God. This passage is significant in establishing Jesus' authority as coming from God rather than demonic sources, a crucial distinction in Mark's presentation of Jesus' identity."
+    },
+    {
+      "id": "mark-theologian-9",
+      "text": "What theological point is Mark making by placing the parables of growth in chapter 4?",
+      "options": [
+        "That Jesus was a skilled agricultural teacher",
+        "That the kingdom grows slowly and sometimes invisibly despite opposition",
+        "That farming was the most noble profession",
+        "That spiritual growth depends entirely on human effort"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 4:1-34",
+      "explanation": "Mark strategically places several growth parables (sower, seed growing secretly, mustard seed) in chapter 4, addressing a theological challenge: If Jesus is truly inaugurating God's kingdom, why isn't it more visible and triumphant? These parables explain that the kingdom grows gradually, often imperceptibly, and despite opposition. The sower parable shows varied responses to the message; the seed growing secretly reveals growth happens by God's power even when unobserved; and the mustard seed illustrates how something seemingly insignificant grows into something substantial. These parables provide theological reassurance that despite apparent weakness and opposition, God's kingdom advances according to His timing and power, not human expectations."
+    },
+    {
+      "id": "mark-theologian-10",
+      "text": "What is the theological significance of Jesus calming the storm?",
+      "options": [
+        "It demonstrates Jesus' control over nature, a divine attribute",
+        "It proves Jesus cares about physical safety",
+        "It shows Jesus can perform weather miracles",
+        "It demonstrates Jesus' connection to Moses who parted the Red Sea"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Mark 4:35-41",
+      "explanation": "In the Old Testament, controlling the chaotic waters was an attribute reserved for God alone (Psalm 65:7, 89:9, 107:29). When Jesus calms the storm with just a word, he demonstrates authority over natural forces that the Old Testament attributes exclusively to God. The disciples' fearful question, 'Who is this? Even the wind and the waves obey him!' points to the Christological significance of this miracle. Mark places this account strategically after Jesus' teaching about the kingdom, showing that the same authority with which Jesus teaches also extends over creation itself. This miracle serves as an implicit revelation of Jesus' divine identity within Mark's careful unfolding of Jesus' nature."
+    },
+    {
+      "id": "mark-theologian-11",
+      "text": "What is the theological significance of the demon-possessed man living in tombs?",
+      "options": [
+        "It shows demons prefer dark places",
+        "It illustrates the connection between demons and death/impurity in Jewish thought",
+        "It indicates the man was suicidal",
+        "It demonstrates the man's rejection from society"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 5:2-5",
+      "explanation": "Mark's description of the demon-possessed man living among tombs carries deep theological significance in Jewish context. Tombs were considered ritually unclean places (Numbers 19:16), and contact with the dead caused ritual impurity. By emphasizing that the man lived among tombs, cut himself, and couldn't be restrained, Mark portrays him as the embodiment of impurity and death. This connection between demons and death/impurity reflects Jewish theological understanding that demonic forces were opposed to God's life-giving purposes. Jesus' subsequent exorcism and restoration of the man thus represents not just physical healing but victory over death and impurity, demonstrating Jesus' power to restore people to ritual and social wholeness."
+    },
+    {
+      "id": "mark-theologian-12",
+      "text": "Why does Mark place the healing of Jairus's daughter and the woman with bleeding together?",
+      "options": [
+        "They happened on the same day",
+        "Both involved women",
+        "Both demonstrate Jesus' power over death and impurity",
+        "Both were healings of incurable conditions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Mark 5:21-43",
+      "explanation": "Mark's interweaving of these two healing stories creates a powerful theological sandwich structure (a Markan literary technique). Both stories involve ritual impurity in Jewish law: the woman's bleeding made her perpetually unclean (Leviticus 15:25-27), while contact with a dead body caused impurity (Numbers 19:11). Both healings demonstrate Jesus' authority over two fundamental boundaries: death and ritual impurity. The stories share symbolic numbers (twelve years of bleeding; twelve-year-old girl) and involve female subjects in a patriarchal society. Together, they reveal Jesus' power to restore not just physical health but also social and religious standing, bringing wholeness to those marginalized by illness, gender, or ritual status."
+    },
+    {
+      "id": "mark-theologian-13",
+      "text": "What theological theme is illustrated by Jesus' rejection in his hometown?",
+      "options": [
+        "The prophet without honor theme",
+        "The importance of faith for miracles",
+        "The danger of familiarity breeding contempt",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Mark 6:1-6",
+      "explanation": "Jesus' rejection in Nazareth illustrates multiple theological themes that Mark emphasizes. First, it demonstrates the 'prophet without honor' motif (Mark 6:4), placing Jesus in the line of rejected prophets and foreshadowing his ultimate rejection. Second, it highlights the crucial role of faith, as Mark explicitly states Jesus 'could not do any miracles there' except a few healings, linking the townspeople's unbelief to the limitation of miraculous activity. Third, it shows how familiarity prevented people from recognizing Jesus' true identity ('Isn't this the carpenter?'). This account serves as a theological explanation for why some reject Jesus despite compelling evidence and introduces the pattern of misunderstanding that continues throughout Mark's Gospel."
+    },
+    {
+      "id": "mark-theologian-14",
+      "text": "What parallels exist between Herod's banquet and Jesus' feeding of the five thousand?",
+      "options": [
+        "Both involve bread",
+        "Both feature a king figure",
+        "Both are demonstrations of power, one leading to death and one to life",
+        "There are no intentional parallels"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Mark 6:14-44",
+      "explanation": "Mark deliberately juxtaposes Herod's banquet with Jesus' feeding miracle, creating a striking theological contrast. Both scenes involve leaders providing food for groups, but with dramatically different outcomes. Herod's lavish banquet for the elite results in death (John the Baptist's execution) while Jesus' simple meal for the masses brings life and sustenance. Herod, a supposed king, demonstrates corrupted power motivated by pride and lust, while Jesus, the true king, exercises compassionate power motivated by mercy. This contrast exemplifies Mark's broader theme of the kingdom of God versus the kingdoms of this world, showing how divine power serves and sustains life while worldly power often destroys and corrupts."
+    },
+    {
+      "id": "mark-theologian-15",
+      "text": "What is the theological significance of the twelve baskets of leftovers after feeding the five thousand?",
+      "options": [
+        "It shows Jesus was concerned about waste",
+        "It symbolizes the twelve tribes of Israel and God's abundant provision",
+        "It was merely a practical detail Mark included",
+        "It demonstrates that Jesus could perform multiple miracles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 6:43",
+      "explanation": "The twelve baskets of leftovers carry rich symbolic significance beyond a mere practical detail. The number twelve in Jewish context immediately evokes the twelve tribes of Israel, suggesting Jesus' provision is sufficient for all God's people. This abundance echoes Old Testament provision narratives like the manna in the wilderness (Exodus 16) and Elisha's multiplication of food (2 Kings 4:42-44). The leftovers dramatically illustrate God's superabundant provision—Jesus not only meets immediate needs but provides excess. This symbolic detail reinforces Mark's presentation of Jesus as fulfilling and surpassing the Old Testament pattern of God's provision, and connects to the earlier appointment of the twelve apostles who will later distribute spiritual food to Israel and beyond."
+    },
+    {
+      "id": "mark-theologian-16",
+      "text": "What is the significance of Jesus' critique of the Pharisees' hand-washing traditions?",
+      "options": [
+        "Jesus was against personal hygiene",
+        "Jesus was demonstrating that ritual purity is less important than moral purity",
+        "Jesus was rejecting all Jewish traditions",
+        "Jesus was establishing new Christian rituals"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 7:1-23",
+      "explanation": "Jesus' critique of the Pharisees' hand-washing traditions establishes a crucial theological principle about the nature of true purity. Jesus isn't rejecting Jewish law but distinguishing between God's commandments and human traditions that had been elevated to equal status. His statement 'Nothing outside a person can defile them by going in, but what comes out of a person is what defiles them' (Mark 7:15) radically reorients understanding of purity from external ritual acts to internal moral character. Mark explicitly adds that Jesus declared all foods clean (7:19), showing the theological significance of this teaching for Gentile inclusion. This passage establishes the principle that God's concern is primarily with moral purity of heart rather than ritual purity of hands."
+    },
+    {
+      "id": "mark-theologian-17",
+      "text": "What theological point is Mark making through Jesus' healing of the Syrophoenician woman's daughter?",
+      "options": [
+        "Gentiles are second-class citizens in God's kingdom",
+        "Jesus initially restricted his ministry to Jews but later expanded to include Gentiles",
+        "Women should be persistent in prayer",
+        "Demon possession was common among Gentiles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 7:24-30",
+      "explanation": "The account of the Syrophoenician woman is theologically significant in Mark's presentation of Jesus' mission. Jesus initially responds to her request with the statement that 'the children' (Jews) should be fed first before 'the dogs' (Gentiles), reflecting the historical priority of Jesus' ministry to Israel. However, the woman's clever response about even dogs eating crumbs leads Jesus to grant her request. This narrative illustrates the progressive unfolding of God's plan—first to the Jews, then to Gentiles—that would later characterize the early church's mission (Romans 1:16). Mark places this account immediately after Jesus' teaching about clean and unclean foods, forming a theological unit that addresses the inclusion of Gentiles in God's redemptive plan."
+    },
+    {
+      "id": "mark-theologian-18",
+      "text": "Why does Jesus warn against \"the yeast of the Pharisees and the yeast of Herod\"?",
+      "options": [
+        "Because yeast was considered impure",
+        "Because their teaching and influence spreads like yeast and corrupts",
+        "Because they were planning to poison Jesus",
+        "Because they controlled the bread market"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Mark 8:15",
+      "explanation": "Jesus uses yeast (leaven) as a metaphor for the pervasive, corrupting influence of the Pharisees and Herod. In Jewish symbolism, yeast often represented corruption or evil influence because of how it works invisibly through dough, gradually transforming it. The warning combines religious and political dangers: the Pharisees' legalism and hypocrisy, and Herod's worldliness and moral corruption. Mark places this warning immediately after the feeding miracle and the Pharisees' demand for a sign, contextualizing it as a critique of their spiritual blindness and hardness of heart. The metaphor illustrates how dangerous teachings and attitudes can spread subtly yet powerfully through communities, contaminating their spiritual perception."
+    },
+    {
+      "id": "mark-theologian-19",
+      "text": "What is the theological significance of the Transfiguration in Mark's Gospel?",
+      "options": [
+        "It confirms Jesus' divinity after Peter's confession",
+        "It shows Jesus is superior to Moses and Elijah",
+        "It prepares the disciples for Jesus' suffering by revealing his glory",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Mark 9:2-13",
+      "explanation": "The Transfiguration serves multiple theological purposes in Mark's narrative. Coming just after Peter's confession and Jesus' first prediction of his suffering, it confirms Jesus' divine identity through the visible manifestation of his glory and the Father's declaration, 'This is my Son, whom I love.' It also establishes Jesus' superiority to Moses (representing the Law) and Elijah (representing the Prophets), showing Jesus as the fulfillment of both. Additionally, by revealing Jesus' glory before his suffering, it provides encouragement to disciples who will soon face the scandal of the cross. Mark strategically places this event between predictions of suffering, creating a theological balance between Jesus' glory and his coming humiliation, helping readers understand both aspects of his messianic identity."
+    },
+    {
+      "id": "mark-theologian-20",
+      "text": "What is the significance of Jesus' teaching on servant leadership in Mark's Gospel?",
+      "options": [
+        "It contradicts typical Roman and Jewish leadership models of the time",
+        "It prepares the disciples for persecution",
+        "It establishes church government structures",
+        "It applies only to the original disciples"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Mark 9:35, 10:42-45",
+      "explanation": "Jesus' teaching on servant leadership represents a radical theological reorientation of power and authority. When he states, 'Whoever wants to be first must be last of all and servant of all' and 'the Son of Man came not to be served but to serve,' Jesus directly challenges the dominant leadership paradigms of both Roman and Jewish society where leadership meant exercising power over others. This counter-cultural model reaches its climax in Jesus' own sacrificial death. Mark's emphasis on this theme addresses power struggles among the disciples (arguing about who was greatest; James and John seeking positions of honor) and establishes a foundational Christian ethic where greatness is measured by service rather than dominance. This servant-leadership model becomes central to early Christian community formation."
+    }
+  ]
+}

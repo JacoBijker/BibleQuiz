@@ -1,0 +1,266 @@
+{
+  "bookId": "1kings",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "1kings-hard-1",
+      "text": "Who interceded with King Solomon on behalf of Adonijah when he requested Abishag as his wife?",
+      "options": [
+        "Nathan",
+        "Bathsheba",
+        "Zadok",
+        "Benaiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 2:13-18"
+    },
+    {
+      "id": "1kings-hard-2",
+      "text": "Which month in the Hebrew calendar is identified as the month when Solomon began building the temple?",
+      "options": [
+        "Abib (Nisan)",
+        "Ziv",
+        "Ethanim",
+        "Bul"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 6:1"
+    },
+    {
+      "id": "1kings-hard-3",
+      "text": "How many years had passed since the Exodus when Solomon began building the temple?",
+      "options": [
+        "480 years",
+        "490 years",
+        "500 years",
+        "450 years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 6:1"
+    },
+    {
+      "id": "1kings-hard-4",
+      "text": "What was the name of the two bronze pillars at the entrance of the temple?",
+      "options": [
+        "Boaz and Ruth",
+        "Jachin and Boaz",
+        "Urim and Thummim",
+        "Gershom and Eliezer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 7:21"
+    },
+    {
+      "id": "1kings-hard-5",
+      "text": "What was the capacity of the large bronze basin (Sea) in the temple?",
+      "options": [
+        "1,000 baths",
+        "2,000 baths",
+        "3,000 baths",
+        "5,000 baths"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 7:26"
+    },
+    {
+      "id": "1kings-hard-6",
+      "text": "How many gold lampstands did Solomon place in the temple?",
+      "options": [
+        "One",
+        "Five",
+        "Seven",
+        "Ten"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Kings 7:49"
+    },
+    {
+      "id": "1kings-hard-7",
+      "text": "In which month was Solomon's temple dedicated?",
+      "options": [
+        "Ziv",
+        "Ethanim",
+        "Bul",
+        "Abib"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 8:2"
+    },
+    {
+      "id": "1kings-hard-8",
+      "text": "What festival was being celebrated when Solomon dedicated the temple?",
+      "options": [
+        "Passover",
+        "Festival of Booths (Tabernacles)",
+        "Festival of Weeks (Pentecost)",
+        "Day of Atonement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 8:2, 65"
+    },
+    {
+      "id": "1kings-hard-9",
+      "text": "How many animals did Solomon sacrifice at the dedication of the temple?",
+      "options": [
+        "22,000 cattle and 120,000 sheep and goats",
+        "12,000 cattle and 144,000 sheep and goats",
+        "7,000 cattle and 70,000 sheep and goats",
+        "1,000 cattle and 10,000 sheep and goats"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 8:63"
+    },
+    {
+      "id": "1kings-hard-10",
+      "text": "What was the name of Solomon's Egyptian wife's father?",
+      "options": [
+        "Rameses",
+        "Shishak",
+        "Pharaoh (not named)",
+        "Thutmose"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Kings 3:1, 7:8, 9:16"
+    },
+    {
+      "id": "1kings-hard-11",
+      "text": "What city did Pharaoh give to Solomon as a dowry?",
+      "options": [
+        "Gaza",
+        "Gezer",
+        "Joppa",
+        "Ashkelon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 9:16"
+    },
+    {
+      "id": "1kings-hard-12",
+      "text": "How much gold did Solomon receive yearly?",
+      "options": [
+        "450 talents",
+        "666 talents",
+        "777 talents",
+        "1,000 talents"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 10:14"
+    },
+    {
+      "id": "1kings-hard-13",
+      "text": "What was the name of Jeroboam's son who became ill?",
+      "options": [
+        "Nadab",
+        "Ahijah",
+        "Abijah",
+        "Rehoboam"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Kings 14:1"
+    },
+    {
+      "id": "1kings-hard-14",
+      "text": "Who was king of Egypt when Jeroboam fled there from Solomon?",
+      "options": [
+        "Pharaoh",
+        "Shishak",
+        "Neco",
+        "Hophra"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 11:40"
+    },
+    {
+      "id": "1kings-hard-15",
+      "text": "How did King Baasha of Israel die?",
+      "options": [
+        "In battle",
+        "By assassination",
+        "By natural causes",
+        "By suicide"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Kings 16:6"
+    },
+    {
+      "id": "1kings-hard-16",
+      "text": "How long did Zimri reign over Israel?",
+      "options": [
+        "7 days",
+        "7 months",
+        "7 years",
+        "17 years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 16:15"
+    },
+    {
+      "id": "1kings-hard-17",
+      "text": "What was the name of the city that King Omri built as the capital of Israel?",
+      "options": [
+        "Shechem",
+        "Tirzah",
+        "Samaria",
+        "Penuel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Kings 16:24"
+    },
+    {
+      "id": "1kings-hard-18",
+      "text": "From whom did Omri buy the hill of Samaria?",
+      "options": [
+        "Shemer",
+        "Tibni",
+        "Arza",
+        "Elan"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 16:24"
+    },
+    {
+      "id": "1kings-hard-19",
+      "text": "How much did Omri pay for the hill where he built Samaria?",
+      "options": [
+        "Two talents of silver",
+        "Ten talents of silver",
+        "Two thousand shekels of silver",
+        "A hundred talents of gold"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 16:24"
+    },
+    {
+      "id": "1kings-hard-20",
+      "text": "Who was Obadiah in King Ahab's administration?",
+      "options": [
+        "The captain of his army",
+        "His chief priest",
+        "The palace administrator",
+        "His chief prophet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Kings 18:3"
+    }
+  ]
+}

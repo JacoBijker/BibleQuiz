@@ -1,0 +1,266 @@
+{
+  "bookId": "numbers",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "num-easy-1",
+      "text": "What does the book of Numbers primarily record?",
+      "options": [
+        "The Ten Commandments",
+        "Israel's journey in the wilderness",
+        "Creation of the world",
+        "King David's reign"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 1-36"
+    },
+    {
+      "id": "num-easy-2",
+      "text": "Who led the census of the Israelites?",
+      "options": [
+        "Aaron",
+        "Joshua",
+        "Moses",
+        "Caleb"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 1:1-3"
+    },
+    {
+      "id": "num-easy-3",
+      "text": "How many men age 20 and older who could serve in Israel's army were counted in the first census?",
+      "options": [
+        "About 3,000",
+        "About 60,000",
+        "About 600,000",
+        "About 6,000,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 1:45-46"
+    },
+    {
+      "id": "num-easy-4",
+      "text": "What tribe was not counted in the military census?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Benjamin",
+        "Reuben"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 1:47-49"
+    },
+    {
+      "id": "num-easy-5",
+      "text": "What was the special responsibility of the Levites?",
+      "options": [
+        "Fighting in battle",
+        "Farming and agriculture",
+        "Taking care of the tabernacle",
+        "Building cities"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 1:50-53"
+    },
+    {
+      "id": "num-easy-6",
+      "text": "How did God appear to the Israelites while they traveled?",
+      "options": [
+        "As an angel",
+        "As a cloud by day and fire by night",
+        "As a burning bush",
+        "As a strong wind"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 9:15-23"
+    },
+    {
+      "id": "num-easy-7",
+      "text": "What food did the Israelites complain about eating?",
+      "options": [
+        "Bread",
+        "Meat",
+        "Manna",
+        "Vegetables"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 11:4-6"
+    },
+    {
+      "id": "num-easy-8",
+      "text": "What food did God send when the Israelites complained about manna?",
+      "options": [
+        "Bread",
+        "Quail",
+        "Fish",
+        "Fruit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 11:31-33"
+    },
+    {
+      "id": "num-easy-9",
+      "text": "How many spies did Moses send to explore Canaan?",
+      "options": [
+        "2",
+        "10",
+        "12",
+        "40"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 13:1-16"
+    },
+    {
+      "id": "num-easy-10",
+      "text": "What did the spies bring back from Canaan?",
+      "options": [
+        "Gold and silver",
+        "Weapons",
+        "Fruit including grapes",
+        "Livestock"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 13:23-26"
+    },
+    {
+      "id": "num-easy-11",
+      "text": "Which two spies gave a positive report about conquering Canaan?",
+      "options": [
+        "Moses and Aaron",
+        "Joshua and Caleb",
+        "Nadab and Abihu",
+        "Korah and Dathan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 14:6-9"
+    },
+    {
+      "id": "num-easy-12",
+      "text": "What was God's punishment for Israel's lack of faith after the spies' report?",
+      "options": [
+        "Immediate death",
+        "Return to Egypt",
+        "40 years of wandering in the wilderness",
+        "Famine"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 14:33-34"
+    },
+    {
+      "id": "num-easy-13",
+      "text": "What was Moses' sin that prevented him from entering the Promised Land?",
+      "options": [
+        "He killed an Egyptian",
+        "He struck the rock instead of speaking to it",
+        "He built a golden calf",
+        "He married a foreign woman"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 20:7-12"
+    },
+    {
+      "id": "num-easy-14",
+      "text": "What did Moses make to save the Israelites from deadly snake bites?",
+      "options": [
+        "A bronze snake",
+        "A wooden staff",
+        "A golden altar",
+        "A silver trumpet"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 21:8-9"
+    },
+    {
+      "id": "num-easy-15",
+      "text": "Who was hired to curse the Israelites but couldn't?",
+      "options": [
+        "Eglon",
+        "Sihon",
+        "Balaam",
+        "Og"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 22-24"
+    },
+    {
+      "id": "num-easy-16",
+      "text": "What animal spoke to Balaam?",
+      "options": [
+        "A lion",
+        "A donkey",
+        "A snake",
+        "A camel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 22:28-30"
+    },
+    {
+      "id": "num-easy-17",
+      "text": "Who was appointed to succeed Moses as leader?",
+      "options": [
+        "Aaron",
+        "Eleazar",
+        "Joshua",
+        "Caleb"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 27:18-23"
+    },
+    {
+      "id": "num-easy-18",
+      "text": "Which tribes asked to settle east of the Jordan River?",
+      "options": [
+        "Judah and Benjamin",
+        "Reuben and Gad",
+        "Ephraim and Manasseh",
+        "Dan and Naphtali"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 32:1-5"
+    },
+    {
+      "id": "num-easy-19",
+      "text": "How many cities of refuge were established?",
+      "options": [
+        "3",
+        "6",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Numbers 35:6-14"
+    },
+    {
+      "id": "num-easy-20",
+      "text": "What was the purpose of cities of refuge?",
+      "options": [
+        "For Levites to live in",
+        "For storing grain",
+        "For protection of accidental killers",
+        "For worship gatherings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Numbers 35:9-15"
+    }
+  ]
+}

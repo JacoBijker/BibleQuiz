@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-prophecy-001",
+      "text": "What contradiction exists between Daniel's prophecy about the timeline of events and historical reality?",
+      "options": [
+        "Daniel predicted events would occur within specific timeframes that don't match historical records",
+        "Daniel's timeline perfectly matches all historical records",
+        "Daniel never gave specific timeframes for prophecies",
+        "Historical records are completely unreliable for comparison"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Daniel 9:24-27"
+    },
+    {
+      "id": "cont-prophecy-002",
+      "text": "What contradiction exists regarding Jesus' predictions about his return timing?",
+      "options": [
+        "Jesus said he would return within the lifetime of his disciples, but this did not happen",
+        "Jesus never gave any timing predictions about his return",
+        "Jesus said he would return after 2000 years",
+        "All of Jesus' timing predictions were fulfilled exactly as stated"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 16:28, Matthew 24:34, Mark 9:1"
+    },
+    {
+      "id": "cont-prophecy-003",
+      "text": "What contradiction exists between prophecies about Israel's permanent possession of the land and historical reality?",
+      "options": [
+        "Israel was promised permanent possession but was repeatedly exiled from the land",
+        "Israel has continuously occupied the promised land without interruption",
+        "No prophecies mentioned permanent possession of land",
+        "The exile periods were exactly as prophesied"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 17:8, Deuteronomy 4:25-27"
+    },
+    {
+      "id": "cont-prophecy-004",
+      "text": "What timing issue exists with Messianic prophecies in the Old Testament?",
+      "options": [
+        "Some prophecies suggest the Messiah would establish an earthly kingdom immediately, which didn't happen",
+        "All Messianic prophecies had perfect timing fulfillment",
+        "No Messianic prophecies mentioned timing",
+        "The Messiah came exactly when all prophecies predicted"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 9:6-7, Daniel 7:13-14"
+    },
+    {
+      "id": "cont-prophecy-005",
+      "text": "What contradiction exists in prophecies about the Temple's destruction and rebuilding?",
+      "options": [
+        "Some prophecies suggested the Temple would be rebuilt immediately after destruction, but long periods passed",
+        "All Temple prophecies were fulfilled with perfect timing",
+        "No prophecies mentioned Temple rebuilding",
+        "The Temple was rebuilt exactly as prophesied without delay"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 25:11-12, Haggai 2:6-9"
+    },
+    {
+      "id": "cont-prophecy-006",
+      "text": "What discrepancy exists regarding the prophesied duration of Babylonian captivity?",
+      "options": [
+        "Different prophets gave different durations for the captivity period",
+        "All prophets agreed on exactly 70 years",
+        "No prophets mentioned specific durations",
+        "The captivity lasted exactly as all prophets predicted"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 25:11, Daniel 9:2"
+    },
+    {
+      "id": "cont-prophecy-007",
+      "text": "What issue exists with Ezekiel's prophecy about Egypt's desolation?",
+      "options": [
+        "Ezekiel prophesied Egypt would be completely desolate for 40 years, but this didn't occur as described",
+        "Egypt was desolate for exactly 40 years as prophesied",
+        "Ezekiel never prophesied about Egypt's desolation",
+        "Egypt has been continuously desolate since Ezekiel's time"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 29:10-12"
+    },
+    {
+      "id": "cont-prophecy-008",
+      "text": "What contradiction exists in prophecies about Tyre's destruction?",
+      "options": [
+        "Ezekiel prophesied Tyre would never be rebuilt, but it was rebuilt multiple times",
+        "Tyre was completely destroyed and never rebuilt as prophesied",
+        "No prophecies mentioned Tyre's destruction",
+        "Tyre has remained continuously destroyed since the prophecy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 26:14, 26:21"
+    },
+    {
+      "id": "cont-prophecy-009",
+      "text": "What issue exists with Isaiah's prophecy about Damascus?",
+      "options": [
+        "Isaiah prophesied Damascus would cease to be a city, but it continues to exist today",
+        "Damascus was completely destroyed as prophesied",
+        "Isaiah never prophesied about Damascus",
+        "Damascus ceased to be a city exactly as prophesied"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 17:1"
+    },
+    {
+      "id": "cont-prophecy-010",
+      "text": "What contradiction exists regarding New Testament predictions about end times timing?",
+      "options": [
+        "Several passages suggest the end would come quickly or soon, but 2000+ years have passed",
+        "All end times predictions specified they would take over 2000 years",
+        "No New Testament passages mention timing for end times",
+        "The end times occurred exactly when predicted"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Revelation 1:1, Revelation 22:20, James 5:8"
+    }
+  ]
+}

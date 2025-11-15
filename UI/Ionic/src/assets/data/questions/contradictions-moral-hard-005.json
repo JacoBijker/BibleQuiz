@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral", 
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-moral-041",
+      "text": "What contradiction exists between Mesopotamian resource ethics emphasizing accumulation for clan survival and biblical sharing morality regarding material possessions?",
+      "options": [
+        "Ancient Near Eastern clan-based resource hoarding contradicts biblical calls for generous sharing with the poor and needy",
+        "Both systems equally prioritize community welfare over individual accumulation",
+        "Biblical stewardship allows unlimited accumulation for family security like ancient practices",
+        "Resource sharing only applied to religious contexts, not economic systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 15:7-11; 1 John 3:17; Mesopotamian clan economic practices"
+    },
+    {
+      "id": "cont-moral-042",
+      "text": "How does ancient settlement ethics based on territorial conquest conflict with biblical community morality regarding land occupation?",
+      "options": [
+        "Ancient conquest rights through military victory contradict biblical calls for welcoming strangers and sharing land",
+        "Both systems equally supported territorial expansion through warfare",
+        "Biblical conquest commands align perfectly with ancient Near Eastern conquest ethics",
+        "Land ownership was purely religious and had no ethical implications"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 19:33-34; Hebrew 13:2; Ancient conquest narratives vs hospitality commands"
+    },
+    {
+      "id": "cont-moral-043",
+      "text": "What tension exists between Egyptian governance ethics emphasizing absolute pharaonic authority and biblical justice morality regarding leadership accountability?",
+      "options": [
+        "Egyptian divine kingship model contradicts biblical requirements for leaders to serve under God's law and be accountable",
+        "Both systems equally supported absolute monarchical authority",
+        "Biblical kingship adopted Egyptian absolute authority without modification",
+        "Leadership accountability was identical in both Egyptian and biblical systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 17:14-20; 1 Samuel 8:10-18; Egyptian pharaonic divine authority concepts"
+    },
+    {
+      "id": "cont-moral-044",
+      "text": "How do ancient international ethics based on treaty advantages conflict with biblical peace morality regarding relations between nations?",
+      "options": [
+        "Ancient treaty systems prioritizing national advantage contradict biblical calls for justice and peace among all peoples",
+        "Both systems equally promoted peaceful international cooperation",
+        "Biblical international relations were identical to ancient Near Eastern treaty practices",
+        "Peace and justice were purely internal concerns with no international application"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 2:2-4; Micah 4:1-5; Ancient suzerainty treaties vs prophetic peace visions"
+    },
+    {
+      "id": "cont-moral-045",
+      "text": "What contradiction arises between Mesopotamian religious ethics emphasizing ritual precision and biblical worship morality prioritizing heart attitude?",
+      "options": [
+        "Mesopotamian focus on exact ritual performance contradicts biblical emphasis on sincere worship and justice over ceremony",
+        "Both systems equally balanced ritual precision with sincere heart attitude",
+        "Biblical worship required the same ritual precision as Mesopotamian practices",
+        "Heart attitude was irrelevant in both Mesopotamian and biblical worship systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 15:22; Isaiah 1:11-17; Mesopotamian ritual precision requirements"
+    },
+    {
+      "id": "cont-moral-046",
+      "text": "How does ancient family ethics based on patriarchal honor protection conflict with biblical kinship morality regarding family relationships?",
+      "options": [
+        "Ancient honor-shame family systems emphasizing patriarchal authority contradict biblical calls for mutual love and service",
+        "Both systems equally emphasized patriarchal honor as the highest family value",
+        "Biblical family ethics maintained identical honor-protection mechanisms",
+        "Family honor was completely absent from biblical kinship morality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ephesians 5:21-6:4; Mark 10:42-45; Ancient patriarchal honor systems"
+    },
+    {
+      "id": "cont-moral-047",
+      "text": "What tension exists between Egyptian gender ethics defining rigid social roles and biblical equality theology regarding male-female relationships?",
+      "options": [
+        "Egyptian strict gender role definitions contradict biblical vision of spiritual equality and mutual partnership",
+        "Both systems maintained identical rigid gender role definitions",
+        "Biblical gender roles were exactly parallel to Egyptian social structures",
+        "Gender equality was equally developed in both Egyptian and biblical systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 3:28; Genesis 1:27; Egyptian gender role hierarchy systems"
+    },
+    {
+      "id": "cont-moral-048",
+      "text": "How do ancient age ethics emphasizing elder absolute authority conflict with biblical wisdom morality regarding intergenerational relationships?",
+      "options": [
+        "Ancient gerontocracy granting unlimited elder authority contradicts biblical teaching on honoring elders while maintaining divine authority",
+        "Both systems equally granted absolute authority to elderly community members",
+        "Biblical elder honor required identical absolute submission to ancient systems",
+        "Age-based authority was completely absent from biblical moral frameworks"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:12; Ephesians 6:1-4; Ancient gerontocratic authority systems"
+    },
+    {
+      "id": "cont-moral-049",
+      "text": "What contradiction arises between Mesopotamian seasonal ethics tied to cosmic determinism and biblical sabbath morality emphasizing freedom and rest?",
+      "options": [
+        "Mesopotamian cosmic seasonal determinism contradicts biblical sabbath freedom from work and emphasis on human dignity",
+        "Both systems equally emphasized cosmic seasonal determination of human activity",
+        "Biblical sabbath adopted identical cosmic seasonal determinism",
+        "Rest and work patterns were purely practical with no moral implications"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:8-11; Deuteronomy 5:12-15; Mesopotamian cosmic seasonal determinism"
+    },
+    {
+      "id": "cont-moral-050",
+      "text": "How does ancient memorial ethics focused on perpetuating elite achievements conflict with biblical remembrance morality emphasizing God's redemptive acts?",
+      "options": [
+        "Ancient elite achievement memorialization contradicts biblical focus on remembering God's liberation and calling for justice",
+        "Both systems equally emphasized memorializing elite achievements and power",
+        "Biblical remembrance focused identically on commemorating human achievements",
+        "Memorial practices were purely ceremonial with no moral significance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 8:2-18; Psalm 103:1-5; Ancient elite memorialization practices"
+    }
+  ]
+}

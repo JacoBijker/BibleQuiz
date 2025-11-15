@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new-hard-001",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-hard-001",
+      "text": "What critical contradiction emerges when analyzing Ancient Near Eastern covenant treaty patterns versus biblical theological evolution regarding conditional versus unconditional divine promises?",
+      "options": [
+        "ANE suzerainty treaties consistently feature conditional terms while biblical covenants progressively shift from conditional (Mosaic) to unconditional (Abrahamic/Davidic/New), creating theological tension about divine consistency",
+        "Both ANE treaties and biblical covenants maintain consistent conditionality throughout, showing theological continuity",
+        "Biblical covenants are purely unconditional while ANE treaties are conditional, demonstrating complete biblical distinctiveness",
+        "The progression represents natural theological development without contradiction, as context determines covenant type"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 15:18; Exodus 19:5-6; 2 Samuel 7:13; Jeremiah 31:31-34"
+    },
+    {
+      "id": "cont-old-vs-new-hard-002",
+      "text": "How does the concept of progressive revelation create interpretive contradictions when examining the development from particularistic Old Testament election to universalistic New Testament inclusion?",
+      "options": [
+        "Progressive revelation theory attempts to harmonize contradictory texts but fails to address the fundamental tension between exclusive ethnic election (Deuteronomy 7:6) and inclusive spiritual adoption (Galatians 3:28-29)",
+        "Progressive revelation successfully explains the transition without contradiction by showing natural theological development",
+        "The Old Testament is universalistic and New Testament particularistic, creating the opposite problem",
+        "Both testaments maintain identical views on election and inclusion throughout"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 7:6; Galatians 3:28-29; Romans 9-11"
+    },
+    {
+      "id": "cont-old-vs-new-hard-003",
+      "text": "What manuscript and textual evidence complications arise when comparing Ancient Near Eastern law codes with biblical legal development regarding the continuity of divine legal authority?",
+      "options": [
+        "Hammurabi's Code and other ANE legal texts show evolutionary legal development through cultural adaptation, while biblical texts claim divine, unchanging legal authority despite evident development from casuistic law (Exodus 21-23) to Deuteronomic reformulation to New Testament abrogation",
+        "Biblical law remains completely unchanged throughout all periods, unlike ANE legal development",
+        "ANE law codes are divinely inspired while biblical law is purely human, creating the opposite relationship",
+        "Both biblical and ANE laws show identical patterns of human legal evolution without divine claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 21-23; Deuteronomy 5-26; Matthew 5:17-20; Romans 10:4"
+    },
+    {
+      "id": "cont-old-vs-new-hard-004",
+      "text": "How do Second Temple period theological developments problematize the relationship between Old Testament temple theology and New Testament ecclesiological innovations?",
+      "options": [
+        "Second Temple Judaism developed complex temple theology emphasizing divine presence localization (Shekinah), ritual purity systems, and priestly mediation, while New Testament theology claims continuity yet fundamentally contradicts these concepts through temple symbolism spiritualization and universal priesthood",
+        "Second Temple and New Testament theology are completely identical without development or contradiction",
+        "New Testament theology completely rejects Second Temple developments without claiming continuity",
+        "Second Temple theology is non-biblical while New Testament theology returns to pure Old Testament concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 40-48; 1 Corinthians 3:16; Ephesians 2:19-22; 1 Peter 2:5"
+    },
+    {
+      "id": "cont-old-vs-new-hard-005",
+      "text": "What contradictions emerge from analyzing Hellenistic philosophical influence on New Testament theology versus claims of Old Testament Jewish theological preservation?",
+      "options": [
+        "New Testament texts demonstrate significant Hellenistic philosophical influence (especially Platonic dualism in Paul and Stoic concepts in Luke-Acts) while simultaneously claiming to preserve pure Old Testament Jewish monotheistic and materialistic worldview, creating fundamental philosophical contradictions",
+        "New Testament theology shows no Hellenistic influence and maintains pure Jewish theological preservation",
+        "Old Testament theology is Hellenistic while New Testament returns to pre-Hellenistic concepts",
+        "Hellenistic and Jewish philosophical concepts are identical, eliminating any possibility of contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 1:20; 1 Corinthians 15:44; Colossians 1:15-20; Hebrews 11:1"
+    },
+    {
+      "id": "cont-old-vs-new-hard-006",
+      "text": "How do Qumran community theological developments reveal contradictions between sectarian Jewish interpretation and New Testament claims to Old Testament fulfillment?",
+      "options": [
+        "Qumran texts show sophisticated Old Testament interpretive methods (pesher) that often contradict New Testament hermeneutical approaches, particularly regarding messianic expectations (two messiahs vs. one) and eschatological timing, undermining claims to authentic Old Testament interpretation",
+        "Qumran and New Testament interpretations are completely identical in all respects",
+        "Qumran interpretations are completely invalid while New Testament interpretations are completely accurate",
+        "Both Qumran and New Testament avoid interpretation, preferring literal reading only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "4QFlorilegium; 1QS; Romans 1:17; Hebrews 1:5-14"
+    },
+    {
+      "id": "cont-old-vs-new-hard-007",
+      "text": "What textual and theological contradictions arise from comparing Pharisaic halakhic development with New Testament legal interpretation regarding Torah observance?",
+      "options": [
+        "Pharisaic halakha represents systematic development of Old Testament legal principles through detailed case law, while New Testament simultaneously claims Torah fulfillment (Matthew 5:17) yet advocates practical Torah abandonment (Galatians 3:19), creating contradictory approaches to legal continuity",
+        "Pharisaic halakha and New Testament interpretation are completely identical in method and conclusion",
+        "New Testament completely rejects all legal interpretation while Pharisaism completely rejects scriptural authority",
+        "Both traditions avoid detailed legal interpretation, preferring general principles only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:17-20; Galatians 3:19-25; Romans 7:6; Acts 15:1-29"
+    },
+    {
+      "id": "cont-old-vs-new-hard-008",
+      "text": "How do apocalyptic literature influences create contradictions between Old Testament prophetic expectations and New Testament eschatological fulfillment claims?",
+      "options": [
+        "Intertestamental apocalyptic literature (1 Enoch, 4 Ezra, 2 Baruch) developed elaborate eschatological schemes that heavily influenced New Testament writers, yet New Testament claims direct Old Testament fulfillment despite using apocalyptic frameworks absent from Hebrew prophets",
+        "Apocalyptic literature has no influence on New Testament eschatology, which derives purely from Old Testament prophets",
+        "Old Testament prophets are apocalyptic while New Testament writers reject all apocalyptic concepts",
+        "Apocalyptic and prophetic literature are identical in all theological concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 12:1-3; 1 Enoch 46-48; Mark 13:24-27; Revelation 1:7"
+    },
+    {
+      "id": "cont-old-vs-new-hard-009",
+      "text": "What contradictions emerge from analyzing Wisdom literature traditions versus New Testament sapiential integration regarding the source and nature of divine wisdom?",
+      "options": [
+        "Old Testament wisdom literature presents wisdom as created divine attribute (Proverbs 8:22-31) and human intellectual pursuit (Ecclesiastes), while New Testament identifies wisdom with pre-existent Christ (1 Corinthians 1:24), creating fundamental contradictions about wisdom's ontological status",
+        "Old Testament and New Testament present identical concepts of wisdom without development or contradiction",
+        "Old Testament rejects wisdom while New Testament embraces it completely",
+        "New Testament rejects all wisdom concepts while Old Testament makes them central"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 8:22-31; Ecclesiastes 1:18; 1 Corinthians 1:24; Colossians 2:3"
+    },
+    {
+      "id": "cont-old-vs-new-hard-010",
+      "text": "How do ancient prophecy fulfillment patterns versus New Testament hermeneutical methods create contradictions regarding predictive prophecy interpretation?",
+      "options": [
+        "Old Testament prophecy typically functions as conditional covenant lawsuit language addressing immediate historical contexts, while New Testament hermeneutics treats the same texts as predictive messianic prophecy, creating contradictory interpretive frameworks that ignore original historical context",
+        "Old Testament prophecy is purely predictive while New Testament interpretation correctly identifies all fulfillments",
+        "New Testament interpretation maintains complete fidelity to original Old Testament prophetic context and meaning",
+        "Both Old Testament prophecy and New Testament interpretation avoid any reference to future events"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 7:14; Hosea 11:1; Matthew 1:23; Matthew 2:15"
+    }
+  ]
+}

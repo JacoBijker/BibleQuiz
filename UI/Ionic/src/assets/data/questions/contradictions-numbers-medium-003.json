@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-num-med-021",
+      "text": "What mathematical contradiction exists regarding battle casualties when comparing 'realistic vs reported numbers' in biblical warfare accounts?",
+      "options": [
+        "Ancient armies couldn't sustain the massive casualty numbers frequently reported without complete destruction",
+        "All biblical battle reports are proportionally accurate to army sizes",
+        "Casualty numbers were inflated for propaganda purposes but remain mathematically possible",
+        "Ancient warfare was more deadly than modern warfare, explaining high casualty rates"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 13:17; 1 Chronicles 5:22; 2 Chronicles 28:6"
+    },
+    {
+      "id": "cont-num-med-022",
+      "text": "What demographic impossibility exists in the 'population growth from Abraham to Exodus' according to mathematical analysis?",
+      "options": [
+        "Going from 70 people to 2+ million in 430 years requires unrealistic birth rates and survival",
+        "The growth rate perfectly matches ancient demographic patterns",
+        "Egyptian slavery conditions would have accelerated population growth",
+        "Intermarriage with Egyptians explains the rapid population increase"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 46:27; Exodus 12:37; Deuteronomy 10:22"
+    },
+    {
+      "id": "cont-num-med-023",
+      "text": "What contradiction appears in 'land inheritance tribal vs family portion calculations' when analyzing the mathematics of territorial distribution?",
+      "options": [
+        "The total land area cannot accommodate all the tribal portions as described",
+        "Each tribe received exactly proportional land to their population",
+        "Family portions were calculated using a different measurement system",
+        "Some tribes received coastal territory which was more valuable per unit area"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 13-19; Numbers 26:52-56; Ezekiel 47:13-48:29"
+    },
+    {
+      "id": "cont-num-med-024",
+      "text": "What numerical inconsistency exists regarding 'tithe calculations' between theoretical requirements and practical implementation?",
+      "options": [
+        "Multiple competing tithe requirements would consume more than 100% of agricultural production",
+        "Tithes were calculated on gross rather than net agricultural output",
+        "Different crops had different tithing percentages based on difficulty of cultivation",
+        "Tithing was suspended during sabbatical years to allow for land rest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 27:30; Numbers 18:26; Deuteronomy 14:22-29"
+    },
+    {
+      "id": "cont-num-med-025",
+      "text": "What accounting contradiction appears in 'Temple treasury incoming vs outgoing amounts' during Solomon's reign?",
+      "options": [
+        "The reported expenditures for temple construction exceed the described incoming revenues",
+        "Gold and silver weights were measured using different standards for income and expenses",
+        "International trade revenues were not included in temple treasury calculations",
+        "Temple treasury accounts included both religious and royal spending"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 6:38; 1 Kings 7:51; 1 Chronicles 22:14; 2 Chronicles 1:15"
+    },
+    {
+      "id": "cont-num-med-026",
+      "text": "What logistical impossibility exists regarding 'feast attendance' when comparing Jerusalem's capacity to reported crowd sizes?",
+      "options": [
+        "Ancient Jerusalem could not accommodate the millions reportedly attending major festivals",
+        "Crowd estimates included people camping in surrounding areas for many miles",
+        "Festival attendance was rotated among different regions each year",
+        "Underground caverns and tunnels provided additional accommodation space"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 30:13; 2 Chronicles 35:7-9; Ezra 6:17"
+    },
+    {
+      "id": "cont-num-med-027",
+      "text": "What demographic contradiction exists in 'military drafts' comparing available vs reported army sizes in ancient Israel?",
+      "options": [
+        "The military forces described exceed the total male population available for service",
+        "Military service was voluntary, explaining variations in army sizes",
+        "Foreign mercenaries were included in biblical army counts",
+        "Different age ranges were used for military service in different periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 21:5; 2 Chronicles 14:8; 2 Chronicles 17:14-18"
+    },
+    {
+      "id": "cont-num-med-028",
+      "text": "What economic contradiction appears in 'construction costs' when analyzing materials vs labor calculations for biblical building projects?",
+      "options": [
+        "The labor costs for major construction projects would bankrupt the kingdom's treasury",
+        "Foreign workers were paid in goods rather than precious metals",
+        "Construction materials were provided as tribute from conquered nations",
+        "Skilled craftsmen worked in exchange for permanent tax exemptions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 5:13-16; 2 Chronicles 2:17-18; 1 Chronicles 22:2"
+    },
+    {
+      "id": "cont-num-med-029",
+      "text": "What mathematical inconsistency exists in 'Solomon's trade revenues' when compared to archaeological evidence of ancient economic capacity?",
+      "options": [
+        "The annual gold income reported exceeds the total gold production capacity of known ancient sources",
+        "Trade revenues were calculated in different currencies without proper conversion",
+        "Archaeological evidence only captures a fraction of ancient trade activity",
+        "Solomon's trade network included sources unknown to modern archaeology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:14; 2 Chronicles 9:13; 1 Kings 10:22"
+    },
+    {
+      "id": "cont-num-med-030",
+      "text": "What agricultural contradiction exists regarding 'promised vs natural limitations' in the biblical descriptions of land productivity?",
+      "options": [
+        "The promised agricultural yields exceed the natural carrying capacity of the described territory",
+        "Ancient agricultural techniques were more productive than modern methods",
+        "Divine blessing suspended natural agricultural limitations in the promised land",
+        "The biblical descriptions refer to potential rather than sustained productivity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 8:7-9; Leviticus 26:4-5; Numbers 13:27"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-laws-011",
+      "text": "What contradiction exists between Leviticus 11:7 (pigs are unclean) and Acts 10:13-15 (Peter's vision declaring all animals clean)?",
+      "options": [
+        "The dietary laws were permanently abolished by Peter's vision",
+        "Pigs remain unclean despite Peter's vision",
+        "The vision only applied to Peter personally",
+        "Both passages agree that context determines cleanliness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11:7; Acts 10:13-15"
+    },
+    {
+      "id": "cont-laws-012",
+      "text": "How do the purification laws in Leviticus 12:1-8 (40-80 days for women after childbirth) conflict with Luke 2:22 (Mary's purification after 33 days)?",
+      "options": [
+        "Luke incorrectly states the timing of Mary's purification",
+        "The laws had different applications for different social classes",
+        "Mary followed a shortened purification period as the mother of the Messiah",
+        "The Gospel writer was using inclusive counting methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 12:1-8; Luke 2:22"
+    },
+    {
+      "id": "cont-laws-013",
+      "text": "What inconsistency exists between Numbers 5:11-31 (trial by ordeal for suspected adultery) and Jesus' handling of the adulteress in John 8:1-11?",
+      "options": [
+        "Jesus rejected the Mosaic law's approach to adultery accusations",
+        "The woman in John 8 was not married, so different laws applied",
+        "Jesus was following a different interpretation of the same law",
+        "The trial by ordeal was no longer practiced in Jesus' time"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 5:11-31; John 8:1-11"
+    },
+    {
+      "id": "cont-laws-014",
+      "text": "How do the inheritance laws in Numbers 27:1-11 (daughters inherit when no sons) conflict with the practice described in Ruth 4:1-12 (nearest male relative inherits)?",
+      "options": [
+        "Different inheritance systems existed for different situations",
+        "The law in Numbers was later overruled by custom",
+        "Ruth's case involved marriage inheritance, not direct inheritance",
+        "Both passages describe the same inheritance principle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 27:1-11; Ruth 4:1-12"
+    },
+    {
+      "id": "cont-laws-015",
+      "text": "What contradiction exists between Deuteronomy 14:21 (may sell unclean meat to foreigners) and Leviticus 17:15 (foreigners must also avoid unclean meat)?",
+      "options": [
+        "The laws gave conflicting instructions about foreigners and unclean meat",
+        "Deuteronomy refers to temporary visitors, Leviticus to permanent residents",
+        "The passages refer to different types of unclean meat",
+        "Both passages actually agree on the treatment of foreigners"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 14:21; Leviticus 17:15"
+    },
+    {
+      "id": "cont-laws-016",
+      "text": "How do the debt forgiveness laws in Deuteronomy 15:1-2 (every 7 years) conflict with the Jubilee laws in Leviticus 25:8-17 (every 50 years)?",
+      "options": [
+        "Two different debt forgiveness systems with different timing were prescribed",
+        "The 7-year cycle was for interest, the 50-year cycle for principal",
+        "The Jubilee superseded and replaced the 7-year cycle",
+        "Both systems operated simultaneously for different types of debt"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 15:1-2; Leviticus 25:8-17"
+    },
+    {
+      "id": "cont-laws-017",
+      "text": "What inconsistency exists between Exodus 21:2-6 (Hebrew slaves freed after 6 years) and Leviticus 25:39-46 (Hebrew slaves serve until Jubilee year)?",
+      "options": [
+        "Conflicting time limits were given for Hebrew slavery",
+        "Exodus refers to debt slavery, Leviticus to voluntary slavery",
+        "The laws applied to different social classes",
+        "Both passages describe the same 6-year period"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 21:2-6; Leviticus 25:39-46"
+    },
+    {
+      "id": "cont-laws-018",
+      "text": "How do the commercial transaction laws in Leviticus 19:35-36 (honest weights and measures) conflict with the practice implied in Amos 8:5 (merchants using dishonest scales)?",
+      "options": [
+        "The law was clear but widely violated in practice",
+        "Different standards applied to different types of commerce",
+        "Amos was describing foreign merchants, not Israelites",
+        "The laws had changed between the times of Moses and Amos"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 19:35-36; Amos 8:5"
+    },
+    {
+      "id": "cont-laws-019",
+      "text": "What contradiction exists between Deuteronomy 22:13-21 (death penalty for non-virginity) and Hosea 1:2-3 (God commanding marriage to a promiscuous woman)?",
+      "options": [
+        "God's command to Hosea contradicted the Mosaic law on marriage",
+        "The law only applied to cases of deception about virginity",
+        "Hosea's marriage was symbolic and not subject to normal laws",
+        "The law had been abolished by the time of Hosea"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 22:13-21; Hosea 1:2-3"
+    },
+    {
+      "id": "cont-laws-020",
+      "text": "How do the social justice requirements in Deuteronomy 24:17-22 (care for orphans, widows, and foreigners) conflict with Ezra 10:3 (sending away foreign wives and children)?",
+      "options": [
+        "The law required care for foreigners but Ezra expelled them",
+        "Foreign wives were in a different category than foreign orphans",
+        "Ezra's action was temporary emergency measure, not permanent policy",
+        "Both passages actually show the same concern for proper relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 24:17-22; Ezra 10:3"
+    }
+  ]
+}

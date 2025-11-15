@@ -1,0 +1,266 @@
+{
+  "bookId": "1john",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "1john-medium-1",
+      "text": "What three things does John claim about 'that which was from the beginning' in 1 John 1:1?",
+      "options": [
+        "We have heard, seen, and believed",
+        "We have heard, seen with our eyes, and touched with our hands",
+        "We have heard, believed, and proclaimed",
+        "We have seen, touched, and worshipped"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 1:1"
+    },
+    {
+      "id": "1john-medium-2",
+      "text": "According to 1 John 1:7, what happens when we walk in the light?",
+      "options": [
+        "We see God face to face",
+        "We have fellowship with one another and are cleansed by Jesus' blood",
+        "We become light ourselves",
+        "We never stumble or fall"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 1:7"
+    },
+    {
+      "id": "1john-medium-3",
+      "text": "What does John say makes a person a liar according to 1 John 1:10?",
+      "options": [
+        "Saying we love God but hate our brother",
+        "Saying we have fellowship with God while walking in darkness",
+        "Saying we have not sinned",
+        "Saying we know God but don't keep His commandments"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 1:10"
+    },
+    {
+      "id": "1john-medium-4",
+      "text": "In 1 John 2:2, what does John call Jesus?",
+      "options": [
+        "Our Mediator",
+        "The propitiation for our sins",
+        "Our High Priest",
+        "The Lamb of God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 2:2"
+    },
+    {
+      "id": "1john-medium-5",
+      "text": "According to 1 John 2:6, what should those who abide in Christ do?",
+      "options": [
+        "Believe in Him completely",
+        "Walk in the same way as He walked",
+        "Love one another as He loved us",
+        "Pray without ceasing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 2:6"
+    },
+    {
+      "id": "1john-medium-6",
+      "text": "In 1 John 2:12-14, John addresses three groups. Who are they?",
+      "options": [
+        "Children, young men, and fathers",
+        "Disciples, apostles, and teachers",
+        "Brothers, sisters, and elders",
+        "Beginners, disciples, and mature believers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 John 2:12-14"
+    },
+    {
+      "id": "1john-medium-7",
+      "text": "According to 1 John 2:15, what happens if anyone loves the world?",
+      "options": [
+        "They become worldly and lose their salvation",
+        "The love of the Father is not in them",
+        "They cannot love their brothers",
+        "They become enslaved to sin"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 2:15"
+    },
+    {
+      "id": "1john-medium-8",
+      "text": "What does John call those who deny that Jesus is the Christ in 1 John 2:22?",
+      "options": [
+        "Unbelievers",
+        "Sinners",
+        "The antichrist",
+        "Children of the devil"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 2:22"
+    },
+    {
+      "id": "1john-medium-9",
+      "text": "What does John say abides in us according to 1 John 2:27?",
+      "options": [
+        "The Holy Spirit",
+        "The love of God",
+        "The word of God",
+        "The anointing"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "1 John 2:27"
+    },
+    {
+      "id": "1john-medium-10",
+      "text": "According to 1 John 3:2, what will happen when Christ appears?",
+      "options": [
+        "We will judge the world",
+        "We will be like Him",
+        "We will receive our rewards",
+        "We will enter the kingdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 3:2"
+    },
+    {
+      "id": "1john-medium-11",
+      "text": "What does John say about those who practice sin in 1 John 3:8?",
+      "options": [
+        "They are children of Adam",
+        "They are of the devil",
+        "They are ignorant of God's law",
+        "They will be forgiven if they repent"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 3:8"
+    },
+    {
+      "id": "1john-medium-12",
+      "text": "What does John say is a sign that we have passed from death to life in 1 John 3:14?",
+      "options": [
+        "We speak in tongues",
+        "We have been baptized",
+        "We love the brothers",
+        "We keep God's commandments"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 3:14"
+    },
+    {
+      "id": "1john-medium-13",
+      "text": "According to 1 John 3:23, what is God's commandment?",
+      "options": [
+        "To worship Him alone",
+        "To keep the Sabbath holy",
+        "To believe in Jesus Christ and love one another",
+        "To pray without ceasing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 3:23"
+    },
+    {
+      "id": "1john-medium-14",
+      "text": "How does John say we can know if a spirit is from God in 1 John 4:2-3?",
+      "options": [
+        "It confesses Jesus Christ has come in the flesh",
+        "It speaks in tongues",
+        "It performs miracles",
+        "It quotes Scripture accurately"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 John 4:2-3"
+    },
+    {
+      "id": "1john-medium-15",
+      "text": "According to 1 John 4:4, why have believers overcome false prophets?",
+      "options": [
+        "Because they are more intelligent",
+        "Because they have studied Scripture diligently",
+        "Because He who is in them is greater than he who is in the world",
+        "Because they have strong faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 4:4"
+    },
+    {
+      "id": "1john-medium-16",
+      "text": "What reason does John give for loving one another in 1 John 4:7?",
+      "options": [
+        "It fulfills the law",
+        "Love is from God",
+        "It proves we are disciples",
+        "It leads to rewards in heaven"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 4:7"
+    },
+    {
+      "id": "1john-medium-17",
+      "text": "According to 1 John 4:12, what happens when we love one another?",
+      "options": [
+        "We will be blessed",
+        "We will be saved",
+        "God abides in us and His love is perfected in us",
+        "We will have peace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 4:12"
+    },
+    {
+      "id": "1john-medium-18",
+      "text": "What three things bear witness according to 1 John 5:8?",
+      "options": [
+        "The Father, the Son, and the Holy Spirit",
+        "The Spirit, the water, and the blood",
+        "The word, the church, and the apostles",
+        "Heaven, earth, and the sea"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 5:8"
+    },
+    {
+      "id": "1john-medium-19",
+      "text": "What does John say God has given us according to 1 John 5:20?",
+      "options": [
+        "Spiritual gifts",
+        "Understanding to know Him who is true",
+        "Freedom from the law",
+        "Victory over the world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 John 5:20"
+    },
+    {
+      "id": "1john-medium-20",
+      "text": "What sin does John say we should not pray for in 1 John 5:16?",
+      "options": [
+        "The sin of apostasy",
+        "The sin against the Holy Spirit",
+        "The sin that leads to death",
+        "The sin of idolatry"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 John 5:16"
+    }
+  ]
+}

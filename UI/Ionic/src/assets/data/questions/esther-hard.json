@@ -1,0 +1,266 @@
+{
+  "bookId": "esther",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "esther-hard-1",
+      "text": "In which city was King Xerxes' palace located?",
+      "options": [
+        "Babylon",
+        "Persepolis",
+        "Susa",
+        "Ecbatana"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 1:2"
+    },
+    {
+      "id": "esther-hard-2",
+      "text": "How many provinces were in King Xerxes' empire?",
+      "options": [
+        "107",
+        "120",
+        "127",
+        "150"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 1:1"
+    },
+    {
+      "id": "esther-hard-3",
+      "text": "Name the seven eunuchs who served King Xerxes.",
+      "options": [
+        "Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar and Karkas",
+        "Carshena, Shethar, Admatha, Tarshish, Meres, Marsena and Memucan",
+        "Bigthan, Teresh, Hegai, Shaashgaz, Hathak, Harbona and Zethar",
+        "Bigtha, Abagtha, Zethar, Karkas, Haman, Zeresh and Harbona"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Esther 1:10"
+    },
+    {
+      "id": "esther-hard-4",
+      "text": "How many wise men did King Xerxes consult about Queen Vashti?",
+      "options": [
+        "Five",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Esther 1:14"
+    },
+    {
+      "id": "esther-hard-5",
+      "text": "What were the names of the seven nobles of Persia and Media who had special access to the king?",
+      "options": [
+        "Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar and Karkas",
+        "Carshena, Shethar, Admatha, Tarshish, Meres, Marsena and Memucan",
+        "Bigthan, Teresh, Hegai, Shaashgaz, Hathak, Harbona and Zethar",
+        "Mordecai, Haman, Zeresh, Hegai, Hathak, Harbona and Shaashgaz"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Esther 1:14"
+    },
+    {
+      "id": "esther-hard-6",
+      "text": "What was the name of Mordecai's father?",
+      "options": [
+        "Shimei",
+        "Jair",
+        "Kish",
+        "Abihail"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Esther 2:5"
+    },
+    {
+      "id": "esther-hard-7",
+      "text": "From which tribe of Israel was Mordecai?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Benjamin",
+        "Ephraim"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 2:5"
+    },
+    {
+      "id": "esther-hard-8",
+      "text": "What was the name of the king's eunuch in charge of the harem?",
+      "options": [
+        "Hathak",
+        "Hegai",
+        "Harbona",
+        "Shaashgaz"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Esther 2:3"
+    },
+    {
+      "id": "esther-hard-9",
+      "text": "What was the name of the king's eunuch who was in charge of the concubines?",
+      "options": [
+        "Hathak",
+        "Hegai",
+        "Harbona",
+        "Shaashgaz"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Esther 2:14"
+    },
+    {
+      "id": "esther-hard-10",
+      "text": "In what year of King Xerxes' reign did Esther become queen?",
+      "options": [
+        "Third year",
+        "Fifth year",
+        "Seventh year",
+        "Tenth year"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 2:16"
+    },
+    {
+      "id": "esther-hard-11",
+      "text": "What was the name of Esther's father?",
+      "options": [
+        "Mordecai",
+        "Abihail",
+        "Jair",
+        "Shimei"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Esther 2:15"
+    },
+    {
+      "id": "esther-hard-12",
+      "text": "In what month was Pur (the lot) cast before Haman?",
+      "options": [
+        "First month (Nisan)",
+        "Tenth month (Tebeth)",
+        "Eleventh month (Shebat)",
+        "Twelfth month (Adar)"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Esther 3:7"
+    },
+    {
+      "id": "esther-hard-13",
+      "text": "What was the name of the eunuch Esther sent to speak with Mordecai?",
+      "options": [
+        "Hathak",
+        "Hegai",
+        "Harbona",
+        "Shaashgaz"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Esther 4:5"
+    },
+    {
+      "id": "esther-hard-14",
+      "text": "What color were the royal robes Mordecai wore after being honored?",
+      "options": [
+        "Blue and white",
+        "Purple",
+        "Scarlet",
+        "Gold"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Esther 8:15"
+    },
+    {
+      "id": "esther-hard-15",
+      "text": "On what day did the Jews in the provinces rest after defeating their enemies?",
+      "options": [
+        "13th of Adar",
+        "14th of Adar",
+        "15th of Adar",
+        "16th of Adar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Esther 9:17"
+    },
+    {
+      "id": "esther-hard-16",
+      "text": "On what day did the Jews in Susa rest after defeating their enemies?",
+      "options": [
+        "13th of Adar",
+        "14th of Adar",
+        "15th of Adar",
+        "16th of Adar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 9:18"
+    },
+    {
+      "id": "esther-hard-17",
+      "text": "List the names of Haman's ten sons in the correct order.",
+      "options": [
+        "Parshandatha, Dalphon, Aspatha, Poratha, Adalia, Aridatha, Parmashta, Arisai, Aridai and Vaizatha",
+        "Adalia, Aridai, Aridatha, Arisai, Aspatha, Dalphon, Parmashta, Parshandatha, Poratha and Vaizatha",
+        "Vaizatha, Aridai, Arisai, Parmashta, Aridatha, Adalia, Poratha, Aspatha, Dalphon and Parshandatha",
+        "Aspatha, Parshandatha, Dalphon, Poratha, Aridatha, Adalia, Parmashta, Arisai, Aridai and Vaizatha"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Esther 9:7-9"
+    },
+    {
+      "id": "esther-hard-18",
+      "text": "What month is called the month of Adar in the book of Esther?",
+      "options": [
+        "First month",
+        "Sixth month",
+        "Tenth month",
+        "Twelfth month"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Esther 3:7"
+    },
+    {
+      "id": "esther-hard-19",
+      "text": "What is the meaning of the word 'Purim'?",
+      "options": [
+        "Feasting",
+        "Deliverance",
+        "Lots",
+        "Victory"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 9:26"
+    },
+    {
+      "id": "esther-hard-20",
+      "text": "According to the book of Esther, what other name was given to the feast of Purim?",
+      "options": [
+        "The Feast of Lots",
+        "The Day of Mordecai",
+        "No other name is given",
+        "The Feast of Deliverance"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Esther 9:26-32"
+    }
+  ]
+}

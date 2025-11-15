@@ -1,0 +1,266 @@
+{
+  "bookId": "2thessalonians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2thess-hard-1",
+      "text": "In 2 Thessalonians 1:5, what is the specific reason Paul gives for why the Thessalonians' perseverance in persecution is evidence of God's righteous judgment?",
+      "options": [
+        "It shows they deserve punishment for past sins",
+        "It proves they are being considered worthy of the kingdom of God",
+        "It demonstrates God's vengeance against their enemies",
+        "It reveals their election before the foundation of the world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 1:5"
+    },
+    {
+      "id": "2thess-hard-2",
+      "text": "According to 2 Thessalonians 1:6-7, when will God repay with affliction those who afflict the church?",
+      "options": [
+        "During their lifetime",
+        "At the final judgment",
+        "When the Lord Jesus is revealed from heaven with his mighty angels",
+        "After the millennium"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 1:6-7"
+    },
+    {
+      "id": "2thess-hard-3",
+      "text": "In 2 Thessalonians 1:8, who specifically are the two groups that will face judgment when Christ returns?",
+      "options": [
+        "Those who persecute Christians and those who worship idols",
+        "Those who don't know God and those who don't obey the gospel of Jesus",
+        "Jews who reject Christ and Gentiles who follow false gods",
+        "Political leaders who oppose the church and religious leaders who teach falsehood"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 1:8"
+    },
+    {
+      "id": "2thess-hard-4",
+      "text": "What specific phrase does Paul use in 2 Thessalonians 1:9 to describe the eternal punishment of the wicked?",
+      "options": [
+        "Lake of fire",
+        "Eternal destruction away from the presence of the Lord and from the glory of his might",
+        "Outer darkness where there is weeping and gnashing of teeth",
+        "Second death"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 1:9"
+    },
+    {
+      "id": "2thess-hard-5",
+      "text": "According to 2 Thessalonians 1:10, what will happen when Christ comes on 'that day'?",
+      "options": [
+        "He will judge the nations",
+        "He will be glorified in his saints and marveled at among all who have believed",
+        "He will establish his millennial kingdom",
+        "He will resurrect the dead"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 1:10"
+    },
+    {
+      "id": "2thess-hard-6",
+      "text": "What specific Greek term is translated as 'gathering together' in 2 Thessalonians 2:1 regarding believers meeting Christ?",
+      "options": [
+        "Parousia",
+        "Episynagoge",
+        "Harpazo",
+        "Apokalypsis"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:1"
+    },
+    {
+      "id": "2thess-hard-7",
+      "text": "What specific term does Paul use in 2 Thessalonians 2:3 for the great falling away that will precede the day of the Lord?",
+      "options": [
+        "Apostasia",
+        "Parapipto",
+        "Skandalon",
+        "Hamartia"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:3"
+    },
+    {
+      "id": "2thess-hard-8",
+      "text": "What specific titles does Paul use to describe the evil figure in 2 Thessalonians 2:3-4?",
+      "options": [
+        "The antichrist and the beast",
+        "The son of perdition and the one who opposes",
+        "The man of lawlessness and the son of destruction",
+        "The false prophet and the dragon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:3-4"
+    },
+    {
+      "id": "2thess-hard-9",
+      "text": "According to 2 Thessalonians 2:7, what is currently restraining the man of lawlessness?",
+      "options": [
+        "The Holy Spirit",
+        "The archangel Michael",
+        "The Roman Empire",
+        "Paul doesn't specifically identify the restrainer"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:7"
+    },
+    {
+      "id": "2thess-hard-10",
+      "text": "In 2 Thessalonians 2:8, how specifically will the Lord Jesus kill the lawless one?",
+      "options": [
+        "With a sword coming from his mouth",
+        "With the breath of his mouth and the appearance of his coming",
+        "By casting him into the lake of fire",
+        "By sending his angels to bind him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:8"
+    },
+    {
+      "id": "2thess-hard-11",
+      "text": "According to 2 Thessalonians 2:9, whose power enables the coming of the lawless one?",
+      "options": [
+        "Political powers",
+        "Demonic forces",
+        "Satan",
+        "Human ambition"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:9"
+    },
+    {
+      "id": "2thess-hard-12",
+      "text": "In 2 Thessalonians 2:10-12, what is the sequence of events that leads to people believing the lie?",
+      "options": [
+        "God sends delusion → they believe the lie → they take pleasure in unrighteousness",
+        "They refuse to love the truth → God sends delusion → they believe the lie",
+        "They believe the lie → they refuse the truth → God confirms their delusion",
+        "They take pleasure in unrighteousness → they reject truth → they believe the lie"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:10-12"
+    },
+    {
+      "id": "2thess-hard-13",
+      "text": "According to 2 Thessalonians 2:13, what specific phrase does Paul use to describe when God chose the Thessalonians for salvation?",
+      "options": [
+        "Before the foundation of the world",
+        "In the fullness of time",
+        "From the beginning",
+        "When you first believed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:13"
+    },
+    {
+      "id": "2thess-hard-14",
+      "text": "In 2 Thessalonians 2:15, Paul instructs believers to hold fast to the traditions taught by word of mouth or by letter. What Greek word does he use for 'traditions'?",
+      "options": [
+        "Dogma",
+        "Didache",
+        "Paradosis",
+        "Nomos"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 2:15"
+    },
+    {
+      "id": "2thess-hard-15",
+      "text": "According to 2 Thessalonians 3:1, what specific request does Paul make regarding the word of the Lord?",
+      "options": [
+        "That it may be clearly understood",
+        "That it may speed ahead and be honored",
+        "That it may convict the hearts of unbelievers",
+        "That it may be preached throughout the world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 3:1"
+    },
+    {
+      "id": "2thess-hard-16",
+      "text": "In 2 Thessalonians 3:5, what two specific things does Paul pray the Lord will direct the Thessalonians' hearts into?",
+      "options": [
+        "Faith and hope",
+        "Love and joy",
+        "Patience and perseverance",
+        "God's love and Christ's steadfastness"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 3:5"
+    },
+    {
+      "id": "2thess-hard-17",
+      "text": "According to 2 Thessalonians 3:6, in whose name does Paul command the Thessalonians to keep away from idle brothers?",
+      "options": [
+        "In the name of God",
+        "In the name of the Lord Jesus Christ",
+        "In his own apostolic authority",
+        "In the name of the church elders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 3:6"
+    },
+    {
+      "id": "2thess-hard-18",
+      "text": "In 2 Thessalonians 3:8, what specific phrase does Paul use to describe how he worked while with the Thessalonians?",
+      "options": [
+        "With joy and thanksgiving",
+        "Under persecution and hardship",
+        "With toil and labor, night and day",
+        "As a servant of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 3:8"
+    },
+    {
+      "id": "2thess-hard-19",
+      "text": "What specific command does Paul give in 2 Thessalonians 3:12 to those who are idle?",
+      "options": [
+        "To repent of their sins",
+        "To work quietly and earn their own living",
+        "To submit to church discipline",
+        "To seek employment from fellow believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 3:12"
+    },
+    {
+      "id": "2thess-hard-20",
+      "text": "According to 2 Thessalonians 3:17-18, what are the final two elements Paul includes to close his letter?",
+      "options": [
+        "A blessing and a doxology",
+        "A greeting and a blessing",
+        "A personal note and a prayer request",
+        "A warning and an encouragement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Thessalonians 3:17-18"
+    }
+  ]
+}

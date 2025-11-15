@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy", 
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-prophecy-031",
+      "text": "How does archaeological evidence of ancient settlement patterns challenge biblical prophetic visions of permanent habitation in the Promised Land?",
+      "options": [
+        "Archaeological data shows continuous displacement patterns contradicting prophecies of eternal settlement",
+        "Settlement archaeology confirms all biblical prophetic habitation claims",
+        "Archaeological evidence is irrelevant to prophetic interpretation", 
+        "Settlement patterns only apply to non-prophetic biblical texts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jeremiah 25:11-12; Isaiah 65:17-25; Ezekiel 36:33-36"
+    },
+    {
+      "id": "cont-prophecy-032",
+      "text": "What contradiction exists between historical governance patterns and biblical prophetic visions of divine justice administration?",
+      "options": [
+        "Historical evidence shows persistent injustice contradicting prophetic claims of divine judicial intervention",
+        "All historical governance perfectly aligns with prophetic justice visions",
+        "Governance patterns have no bearing on prophetic interpretation",
+        "Divine justice operates independently of human historical patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 9:6-7; Daniel 2:44; Micah 4:1-4"
+    },
+    {
+      "id": "cont-prophecy-033", 
+      "text": "How do ancient international relations contradict biblical prophetic visions of universal peace and cooperation?",
+      "options": [
+        "Historical patterns of continuous conflict contradict prophetic claims of coming universal peace",
+        "Ancient international relations demonstrate progressive movement toward prophetic peace",
+        "International relations are separate from prophetic fulfillment",
+        "Prophetic peace visions only apply to spiritual rather than political realms"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 2:2-4; Ezekiel 38-39; Joel 3:1-21"
+    },
+    {
+      "id": "cont-prophecy-034",
+      "text": "What manuscript variant problems affect the reliability of prophetic chronological calculations in Daniel's seventy weeks prophecy?",
+      "options": [
+        "Significant textual variants in chronological markers undermine precise prophetic dating calculations",
+        "All manuscript traditions agree perfectly on Daniel's chronological specifications",
+        "Textual variants only affect non-prophetic portions of Daniel",
+        "Prophetic chronology transcends manuscript transmission issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 9:24-27; Theodotian vs. LXX variants"
+    },
+    {
+      "id": "cont-prophecy-035",
+      "text": "How does archaeological evidence of religious practices contradict biblical prophetic visions of universal worship transformation?",
+      "options": [
+        "Archaeological continuity in polytheistic practices contradicts prophecies of universal monotheistic worship",
+        "Archaeological evidence confirms complete fulfillment of worship transformation prophecies",
+        "Religious archaeological data is unrelated to prophetic interpretation",
+        "Prophetic worship visions only concern future rather than historical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zechariah 14:16-21; Isaiah 56:6-8; Malachi 1:11"
+    },
+    {
+      "id": "cont-prophecy-036",
+      "text": "What contradictions emerge between historical family organization patterns and biblical prophetic kinship restoration visions?",
+      "options": [
+        "Historical evidence shows persistent family fragmentation contradicting prophetic kinship restoration claims",
+        "Family organization patterns perfectly fulfill all biblical kinship prophecies",
+        "Historical family patterns are irrelevant to prophetic kinship visions",
+        "Prophetic kinship restoration operates purely in spiritual dimensions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Malachi 4:5-6; Ezekiel 36:37-38; Isaiah 49:6"
+    },
+    {
+      "id": "cont-prophecy-037",
+      "text": "How do ancient gender role archaeological findings challenge biblical prophetic equality visions?",
+      "options": [
+        "Archaeological gender stratification evidence contradicts prophetic claims of coming gender equality",
+        "Archaeological findings demonstrate progressive fulfillment of gender equality prophecies",
+        "Gender archaeological data has no connection to prophetic interpretation",
+        "Prophetic gender equality visions only apply to eschatological rather than historical contexts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 2:28-29; Galatians 3:28; Isaiah 32:9-20"
+    },
+    {
+      "id": "cont-prophecy-038",
+      "text": "What problems arise from archaeological age demographics contradicting biblical prophetic longevity claims?",
+      "options": [
+        "Archaeological lifespan data shows persistent mortality patterns contradicting prophetic longevity visions",
+        "Demographic archaeological evidence confirms all biblical longevity prophecies",
+        "Age demographic data is unrelated to prophetic longevity interpretation",
+        "Prophetic longevity claims only concern post-resurrection rather than historical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 65:20; Revelation 20:1-6; 1 Corinthians 15:26"
+    },
+    {
+      "id": "cont-prophecy-039",
+      "text": "How does archaeological evidence of seasonal agricultural patterns contradict biblical prophetic eternal abundance visions?",
+      "options": [
+        "Archaeological crop failure and famine evidence contradicts prophecies of perpetual agricultural abundance",
+        "Agricultural archaeological data confirms continuous fulfillment of abundance prophecies",
+        "Seasonal archaeological patterns are irrelevant to prophetic abundance interpretation",
+        "Prophetic abundance visions transcend natural agricultural limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 9:13-15; Isaiah 35:1-2; Joel 3:18"
+    },
+    {
+      "id": "cont-prophecy-040",
+      "text": "What contradictions exist between archaeological memorial traditions and biblical prophetic remembrance transformation visions?",
+      "options": [
+        "Archaeological memorial continuity contradicts prophetic claims of transformed remembrance practices",
+        "Memorial archaeological evidence demonstrates perfect fulfillment of remembrance prophecies", 
+        "Archaeological memorial data has no bearing on prophetic remembrance interpretation",
+        "Prophetic remembrance transformation only applies to spiritual rather than material memorial practices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jeremiah 31:31-34; Zechariah 13:2; Hebrews 8:7-13"
+    }
+  ]
+}

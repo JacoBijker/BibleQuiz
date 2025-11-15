@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-gene-hard-041",
+      "text": "What critical issue emerges when comparing archaeological population genetics data with biblical genealogical claims about post-flood population growth?",
+      "options": [
+        "Archaeological evidence suggests insufficient time for the population diversity described in Genesis 10-11 genealogies",
+        "Genetic bottleneck studies support the genealogical population expansion rates described in biblical accounts",
+        "Archaeological population data perfectly aligns with biblical genealogical mathematics",
+        "Population genetics is irrelevant to evaluating biblical genealogical historical accuracy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 10:1-32; 11:10-32",
+      "explanation": "Archaeological population genetics indicates that the time frame and bottleneck described in biblical genealogies would be insufficient for the genetic diversity and population sizes claimed in subsequent biblical accounts, creating a tension between scientific evidence and genealogical claims."
+    },
+    {
+      "id": "cont-gene-hard-042",
+      "text": "How do comparative Semitic genealogical systems challenge claims about Israelite genealogical uniqueness in the ancient Near East?",
+      "options": [
+        "Other Semitic cultures show identical genealogical patterns, suggesting common literary conventions rather than unique historical accuracy",
+        "Israelite genealogies are completely unique and show no parallels with other ancient cultures",
+        "Semitic genealogies all derive from Israelite sources, confirming biblical priority",
+        "Comparative analysis supports the historical superiority of biblical genealogical records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 5:1-32; 11:10-32; 1 Chronicles 1:1-27",
+      "explanation": "Comparative studies reveal that other ancient Semitic cultures employed similar genealogical structures, numerical patterns, and selective recording practices, suggesting these were common literary and cultural conventions rather than uniquely accurate historical records."
+    },
+    {
+      "id": "cont-gene-hard-043",
+      "text": "What fundamental problem arises when examining pseudepigraphic genealogies in 1 Enoch and Jubilees compared to canonical genealogical accounts?",
+      "options": [
+        "These texts expand genealogies with additional generations and alternative chronologies that contradict canonical accounts",
+        "Pseudepigraphic texts perfectly match canonical genealogies, confirming their accuracy",
+        "1 Enoch and Jubilees contain no genealogical material relevant to biblical comparison",
+        "These texts support biblical genealogies by providing independent corroboration"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 5:1-32; 1 Chronicles 1:1-4; 1 Enoch 6-11; Jubilees 4-10",
+      "explanation": "Second Temple period pseudepigraphic literature like 1 Enoch and Jubilees contains significantly expanded genealogical traditions with additional patriarchs, altered lifespans, and different chronological frameworks that contradict the genealogical data in canonical biblical texts."
+    },
+    {
+      "id": "cont-gene-hard-044",
+      "text": "How do rabbinic genealogical traditions preserved in the Talmud conflict with biblical textual genealogical evidence?",
+      "options": [
+        "Rabbinic sources often preserve alternative genealogical traditions that contradict the biblical text",
+        "Talmudic genealogies exactly mirror biblical genealogical accounts without variation",
+        "Rabbinic traditions contain no genealogical information relevant to biblical studies",
+        "The Talmud consistently supports biblical genealogical accuracy through independent sources"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Chronicles 2:1-55; Matthew 1:1-17; Babylonian Talmud Bava Batra 91a",
+      "explanation": "Rabbinic literature preserves genealogical traditions that often differ from biblical accounts, including alternative lineages for major figures, different generational counts, and variant name forms that suggest multiple competing genealogical traditions existed in antiquity."
+    },
+    {
+      "id": "cont-gene-hard-045",
+      "text": "What critical issue emerges from comparing Samaritan Pentateuch genealogical variants with Jewish textual genealogical traditions?",
+      "options": [
+        "Significant numerical and generational differences between Samaritan and Jewish genealogical traditions suggest textual instability",
+        "Samaritan and Jewish genealogies are identical, confirming textual stability",
+        "Samaritan Pentateuch contains no genealogical material for comparison",
+        "Samaritan variants always represent later corruptions of the original Jewish text"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 5:1-32; 11:10-32; Samaritan Pentateuch variants",
+      "explanation": "The Samaritan Pentateuch preserves genealogical traditions with different lifespans, generational spans, and chronological calculations compared to the Masoretic text, indicating that genealogical data was not uniformly transmitted and underwent textual variation during transmission."
+    },
+    {
+      "id": "cont-gene-hard-046",
+      "text": "How do ancient chronographical systems challenge biblical genealogical mathematical frameworks?",
+      "options": [
+        "Ancient chronographies used different mathematical systems that make biblical genealogical calculations incompatible with contemporary records",
+        "All ancient chronographical systems perfectly align with biblical genealogical mathematics",
+        "Biblical genealogies are superior to all other ancient chronographical methods",
+        "Chronographical differences are irrelevant to genealogical historical accuracy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 5:1-32; 11:10-32; 1 Kings 6:1",
+      "explanation": "Ancient Near Eastern chronographical systems employed different mathematical approaches, calendar systems, and regnal counting methods that create systematic incompatibilities with biblical genealogical calculations, suggesting different cultural approaches to time reckoning rather than objective historical accuracy."
+    },
+    {
+      "id": "cont-gene-hard-047",
+      "text": "What fundamental tension exists between Hellenistic biographical conventions and Hebrew genealogical purposes in biblical literature?",
+      "options": [
+        "Hellenistic biographical writing emphasized individual achievement while Hebrew genealogies served theological and tribal identity functions",
+        "Hellenistic and Hebrew genealogical purposes were identical in all respects",
+        "Biblical genealogies adopted all Hellenistic biographical conventions without adaptation",
+        "Hebrew genealogical purposes were superior to Hellenistic biographical methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 1:1-17; Luke 3:23-38; 1 Chronicles 1-9",
+      "explanation": "Hellenistic biographical literature focused on individual accomplishments and character development, while Hebrew genealogies primarily served to establish tribal identity, inheritance rights, and theological continuity, creating different criteria for inclusion and accuracy that affect historical evaluation."
+    },
+    {
+      "id": "cont-gene-hard-048",
+      "text": "How does Roman imperial genealogical propaganda challenge the neutrality of Jewish genealogical theology during the Second Temple period?",
+      "options": [
+        "Roman genealogical practices influenced Jewish genealogical construction to emphasize political legitimacy over historical accuracy",
+        "Roman and Jewish genealogical practices developed completely independently without mutual influence",
+        "Jewish genealogies remained unaffected by any Roman political or cultural influences",
+        "Roman genealogical propaganda supported the accuracy of all Jewish genealogical claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 1:1-17; Luke 3:23-38; Josephus Antiquities",
+      "explanation": "The Roman emphasis on genealogical legitimacy for political authority influenced Second Temple period Jewish genealogical construction, particularly in texts like Matthew's Gospel, where genealogies serve to establish Jesus' political and royal credentials within Roman imperial cultural expectations."
+    },
+    {
+      "id": "cont-gene-hard-049",
+      "text": "What critical problem emerges when examining Mesopotamian genealogical literature against biblical ancestral narrative accuracy claims?",
+      "options": [
+        "Mesopotamian genealogical texts show similar patterns of selectivity and theological purpose, questioning biblical claims to unique historical accuracy",
+        "Mesopotamian genealogies are consistently less accurate than biblical genealogical accounts",
+        "Biblical genealogies show complete independence from all Mesopotamian genealogical influences",
+        "Mesopotamian genealogical literature confirms the superior accuracy of all biblical ancestral narratives"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 5:1-32; 11:10-32; Mesopotamian King Lists; Sumerian genealogical texts",
+      "explanation": "Mesopotamian genealogical literature demonstrates similar practices of selective recording, theological shaping, and numerical symbolism found in biblical genealogies, suggesting these were common ancient literary conventions rather than unique marks of biblical historical accuracy."
+    },
+    {
+      "id": "cont-gene-hard-050",
+      "text": "How do Egyptian chronological systems fundamentally challenge biblical patriarchal dating frameworks?",
+      "options": [
+        "Egyptian chronological records create systematic conflicts with biblical patriarchal dating that cannot be easily harmonized",
+        "Egyptian and biblical chronological systems perfectly align without any conflicts",
+        "Egyptian chronological records consistently support all biblical patriarchal dating claims",
+        "Biblical patriarchal dating is superior to all Egyptian chronological evidence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 12:10; 46:1-7; Exodus 12:40; Egyptian chronological records",
+      "explanation": "Egyptian chronological systems, based on regnal years, astronomical observations, and administrative records, create systematic conflicts with biblical patriarchal dating schemes, particularly regarding the length of Israelite sojourn in Egypt and the timing of major patriarchal events relative to known Egyptian historical periods."
+    }
+  ]
+}

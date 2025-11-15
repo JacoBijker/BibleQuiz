@@ -1,0 +1,266 @@
+{
+  "bookId": "isaiah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "isaiah-medium-1",
+      "text": "In Isaiah 20, what did God tell Isaiah to remove as a sign against Egypt and Cush?",
+      "options": [
+        "His sandals only",
+        "His outer cloak",
+        "His sackcloth and sandals",
+        "His prophet's mantle"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 20:2"
+    },
+    {
+      "id": "isaiah-medium-2",
+      "text": "According to Isaiah 22, who was supposed to replace Shebna as the steward over the household?",
+      "options": [
+        "Eliakim",
+        "Hilkiah",
+        "Joah",
+        "Asaph"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 22:20-21"
+    },
+    {
+      "id": "isaiah-medium-3",
+      "text": "In Isaiah 28, what does God say he will make justice and righteousness?",
+      "options": [
+        "A crown and a diadem",
+        "A sword and a shield",
+        "A measuring line and a plumb line",
+        "A light and a lamp"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 28:17"
+    },
+    {
+      "id": "isaiah-medium-4",
+      "text": "According to Isaiah 30, what does God say will be the bread of adversity and the water of affliction?",
+      "options": [
+        "The Assyrian invasion",
+        "The Egyptian alliance",
+        "The Babylonian captivity",
+        "The idolatry of Israel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Isaiah 30:20"
+    },
+    {
+      "id": "isaiah-medium-5",
+      "text": "In Isaiah 36, what language did Eliakim ask Rabshakeh to speak in?",
+      "options": [
+        "Hebrew",
+        "Aramaic",
+        "Egyptian",
+        "Assyrian"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Isaiah 36:11"
+    },
+    {
+      "id": "isaiah-medium-6",
+      "text": "According to Isaiah 38, what sign did God give Hezekiah that he would be healed?",
+      "options": [
+        "A rainbow in the sky",
+        "Fire from heaven consuming a sacrifice",
+        "The shadow going back ten steps",
+        "A star appearing at midday"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 38:7-8"
+    },
+    {
+      "id": "isaiah-medium-7",
+      "text": "In Isaiah 44, what craftsman is described as using part of a tree for fuel and part to make an idol?",
+      "options": [
+        "The potter",
+        "The metalworker",
+        "The carpenter",
+        "The stonemason"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 44:14-17"
+    },
+    {
+      "id": "isaiah-medium-8",
+      "text": "According to Isaiah 45, who does God call \"my shepherd\" and \"his anointed\"?",
+      "options": [
+        "David",
+        "Hezekiah",
+        "Cyrus",
+        "Isaiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 44:28, 45:1"
+    },
+    {
+      "id": "isaiah-medium-9",
+      "text": "In Isaiah 49, to what does God compare his remembrance of Zion?",
+      "options": [
+        "A mother's love for her nursing child",
+        "A shepherd's care for his flock",
+        "A father's instruction to his son",
+        "A king's protection of his subjects"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 49:15"
+    },
+    {
+      "id": "isaiah-medium-10",
+      "text": "According to Isaiah 53, for whose transgressions was the suffering servant wounded?",
+      "options": [
+        "His own",
+        "The priests'",
+        "The king's",
+        "Ours"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Isaiah 53:5"
+    },
+    {
+      "id": "isaiah-medium-11",
+      "text": "In Isaiah 56, what blessing does God promise to eunuchs who keep his covenant?",
+      "options": [
+        "They will be made whole",
+        "They will become fathers",
+        "A monument and name better than sons and daughters",
+        "They will become priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 56:4-5"
+    },
+    {
+      "id": "isaiah-medium-12",
+      "text": "According to Isaiah 58, what kind of fast has God chosen?",
+      "options": [
+        "Abstaining from all food for forty days",
+        "Wearing sackcloth and ashes",
+        "Loosing the bonds of wickedness and letting the oppressed go free",
+        "Praying three times daily in the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 58:6"
+    },
+    {
+      "id": "isaiah-medium-13",
+      "text": "In Isaiah 11, what animals are described as living together peacefully in the messianic age?",
+      "options": [
+        "Lion and lamb",
+        "Wolf and lamb",
+        "Bear and cow",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Isaiah 11:6-7"
+    },
+    {
+      "id": "isaiah-medium-14",
+      "text": "According to Isaiah 14, what metaphorical name is given to the king of Babylon?",
+      "options": [
+        "Morning Star, Son of the Dawn",
+        "The Great Dragon",
+        "The Prince of Darkness",
+        "The King of the North"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 14:12"
+    },
+    {
+      "id": "isaiah-medium-15",
+      "text": "In Isaiah 19, what country is referred to as \"the land of whirring wings\"?",
+      "options": [
+        "Assyria",
+        "Babylon",
+        "Egypt",
+        "Cush (Ethiopia)"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Isaiah 18:1"
+    },
+    {
+      "id": "isaiah-medium-16",
+      "text": "According to Isaiah 22, what city is called the \"Valley of Vision\"?",
+      "options": [
+        "Samaria",
+        "Jerusalem",
+        "Damascus",
+        "Babylon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Isaiah 22:1"
+    },
+    {
+      "id": "isaiah-medium-17",
+      "text": "In Isaiah 63, what is said to be on the garments of the one coming from Edom?",
+      "options": [
+        "Oil",
+        "Blood",
+        "Dust",
+        "Gold"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Isaiah 63:1-3"
+    },
+    {
+      "id": "isaiah-medium-18",
+      "text": "According to Isaiah 7, what would the child Immanuel eat?",
+      "options": [
+        "Bread and water",
+        "Milk and honey",
+        "Curds and honey",
+        "Fruit and grain"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 7:15"
+    },
+    {
+      "id": "isaiah-medium-19",
+      "text": "In Isaiah 8, what does God tell Isaiah to name his son?",
+      "options": [
+        "Immanuel",
+        "Shear-Jashub",
+        "Maher-Shalal-Hash-Baz",
+        "Wonderful-Counselor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Isaiah 8:3"
+    },
+    {
+      "id": "isaiah-medium-20",
+      "text": "According to Isaiah 66, what does God say is his throne and his footstool?",
+      "options": [
+        "The temple and the ark",
+        "The heavens and the earth",
+        "The sun and the moon",
+        "The mountains and the valleys"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Isaiah 66:1"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "bookId": "deuteronomy",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "deu-theologian-1",
+      "text": "What theological concept is central to the Shema in Deuteronomy 6:4-5?",
+      "options": [
+        "Monotheism versus polytheism",
+        "Heart devotion versus ritual observance",
+        "Covenantal love versus legal obligation",
+        "All of these are key theological concepts"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 6:4-5",
+      "explanation": "The Shema ('Hear, O Israel: The LORD our God, the LORD is one. Love the LORD your God with all your heart and with all your soul and with all your strength') contains multiple foundational theological concepts. First, it establishes strict monotheism—there is one God, not many—distinguishing Israel's faith from surrounding polytheistic cultures. Second, it emphasizes that true religion begins with internal heart devotion, not merely external observance. Third, it frames the relationship with God in terms of covenantal love (Hebrew: ahav), not just legal obligation—Israel is to respond to God's prior love with wholehearted love in return. Jesus later identifies this passage as the greatest commandment (Mark 12:29-30), showing its enduring theological significance. The Shema represents the core of biblical faith: exclusive devotion to the one true God expressed through wholehearted love."
+    },
+    {
+      "id": "deu-theologian-2",
+      "text": "What theological principle underlies the command to destroy Canaanite religious objects?",
+      "options": [
+        "Monotheism requires rejection of competing religious systems",
+        "Spiritual contamination can occur through religious syncretism",
+        "Covenant faithfulness demands exclusive worship",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 7:5-6, 12:1-3",
+      "explanation": "The command to destroy Canaanite religious objects (מִזְבְּחֹתֵיהֶם, altars; מַצֵּבֹתָם, sacred pillars; אֲשֵׁרֵיהֶם, Asherah poles) reflects multiple theological principles. First, it demonstrates that monotheism requires the active rejection of competing religious systems—Israel's affirmation of YHWH as the only true God necessitated eliminating alternative worship objects that represented false deities. Second, it acknowledges that spiritual contamination occurs through religious syncretism—the text warns that these objects would become a 'snare' (מוֹקֵשׁ) to Israel, recognizing that material religious culture powerfully shapes spiritual identity and practice. Third, it establishes that covenant faithfulness demands exclusive worship—the destruction of competing religious symbols was a tangible expression of Israel's exclusive commitment to YHWH. The geographical centralization of worship ('the place that the LORD your God will choose,' 12:5) further reinforced this theological principle of exclusivity. This command established a fundamental theological boundary between legitimate and illegitimate religious expression that continues to raise questions about religious pluralism, tolerance, and the material dimensions of faith. While modern application differs significantly from ancient practice, the theological principles of exclusive devotion to God and resistance to syncretism remain relevant across traditions."
+    },
+    {
+      "id": "deu-theologian-3",
+      "text": "What theological tension exists in God choosing Israel 'not because you were more numerous'?",
+      "options": [
+        "Divine election versus human merit",
+        "Unconditional love versus conditional obedience",
+        "National privilege versus moral responsibility",
+        "All of these represent theological tensions in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 7:6-11",
+      "explanation": "God's statement that He chose Israel 'not because you were more numerous' (לֹא מֵרֻבְּכֶם) creates multiple profound theological tensions. First, it establishes the tension between divine election and human merit—Israel's selection was explicitly not based on their numerical strength, military power, cultural achievements, or moral superiority, but solely on God's sovereign choice and covenant faithfulness to their ancestors. This creates an inherent tension between human desire for meritocracy and the biblical concept of unmerited divine favor. Second, it exposes the paradoxical relationship between unconditional love and conditional obedience—the passage juxtaposes God's unprompted election with calls for covenant faithfulness: 'Know therefore that the LORD your God is God, the faithful God who keeps covenant...with those who love him and keep his commandments' (7:9). This creates theological space where divine initiative and human response coexist in dynamic tension. Third, it highlights the tension between national privilege and moral responsibility—Israel's special status as God's 'treasured possession' (סְגֻלָּה) carried heightened accountability rather than license for moral superiority or exploitation of others. The passage's theological complexity influenced later Jewish understanding of election as responsibility and Christian doctrines of grace, while raising perennial questions about the relationship between divine sovereignty and human freedom that continue to shape theological discussion across traditions."
+    },
+    {
+      "id": "deu-theologian-4",
+      "text": "What theological principle is illustrated by the laws of warfare in Deuteronomy 20?",
+      "options": [
+        "Divine sovereignty extends to international relations",
+        "Even warfare is governed by ethical constraints",
+        "Different ethical standards apply to different national groups",
+        "All of these are theological issues raised by the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 20:1-20",
+      "explanation": "The warfare laws in Deuteronomy 20 establish multiple theological principles regarding divine sovereignty, ethics, and international relations. First, they demonstrate that divine sovereignty extends to international relations—the text begins with 'When you go to war...do not be afraid of them, for the LORD your God, who brought you up out of Egypt, will be with you' (20:1), establishing warfare as an arena of divine activity rather than autonomous human conflict. Second, they show that even warfare is governed by ethical constraints—provisions for offering peace, preserving fruit trees, and exempting certain individuals from military service create boundaries around warfare that resist total violence. The Hebrew term שָׁלוֹם (peace) appears prominently, indicating that peace remains the ideal even in contexts of conflict. Third, they create a complex ethical distinction between 'cities that are very far from you' versus 'the cities of these peoples that the LORD your God is giving you as an inheritance' (20:15-16), raising profound theological questions about differing ethical standards for different groups. This distinction has troubled interpreters throughout history and raises theological tensions regarding divine justice, contextual ethics, and the historical particularity of certain commands. The preservation of fruit trees (לֹא־תַשְׁחִית אֶת־עֵצָהּ, 'you shall not destroy its trees,' 20:19) establishes an early ecological principle that distinguishes between legitimate and illegitimate destruction even in warfare. These warfare laws ultimately established that even in humanity's darkest hour—armed conflict—divine sovereignty, ethical restraint, and moral distinction remain operative theological principles."
+    },
+    {
+      "id": "deu-theologian-5",
+      "text": "What theological concept is reflected in the covenant renewal at Moab?",
+      "options": [
+        "Each generation must personally appropriate covenant promises",
+        "Divine-human relationship requires periodic reaffirmation",
+        "Covenant includes both present and future generations",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 29:1-29",
+      "explanation": "The covenant renewal at Moab establishes multiple theological principles regarding covenant relationship across time. First, it demonstrates that each generation must personally appropriate covenant promises—Moses addresses the entire community: 'You are standing here today, all of you, before the LORD your God' (29:10), creating a moment of present commitment rather than merely referencing past events. This creates a theology where covenant is both historical and immediate, requiring fresh personal engagement from each generation. Second, it establishes that divine-human relationship requires periodic reaffirmation—this ceremony supplements the Sinai covenant ('besides the covenant he made with them at Horeb,' 29:1), suggesting that covenant relationship needs renewed articulation at key transition points. Third, it explicitly extends covenant inclusion to both present and future generations—'Neither with you only do I make this covenant...but with those who are not here with us this day' (29:14-15), creating a theological framework where covenant transcends temporal boundaries. The Hebrew term בְּרִית (covenant) appears twelve times in this chapter, emphasizing its centrality. The text's stark warnings about covenant violation create theological tension between divine invitation and accountability, while the statement that 'the secret things belong to the LORD our God, but the revealed things belong to us and our children forever' (29:29) establishes a theology of revelation where divine disclosure is partial yet sufficient for faithful response. This covenant renewal established theological patterns influencing both Jewish renewal ceremonies and Christian practices of confirmation and covenant renewal services across various traditions."
+    },
+    {
+      "id": "deu-theologian-6",
+      "text": "What theological principle is illustrated by the law of the king in Deuteronomy 17?",
+      "options": [
+        "Political power must be limited by divine law",
+        "Leaders should not accumulate excessive wealth or power",
+        "Rulers must personally know and follow divine instruction",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 17:14-20",
+      "explanation": "The law of the king (תּוֹרַת הַמֶּלֶךְ) establishes multiple groundbreaking theological principles regarding political authority. First, it demonstrates that political power must be limited by divine law—the king is explicitly placed under Torah rather than above it, creating a theological framework where no human authority stands outside moral accountability to God's revelation. This contrasts sharply with ancient Near Eastern concepts of divine kingship where rulers were seen as law-givers rather than law-subjects. Second, it mandates that leaders should not accumulate excessive wealth or power—specific prohibitions against multiplying horses, wives, and wealth create theological boundaries against the concentration of military might, political alliances through marriages, and economic exploitation. Third, it requires rulers to personally know and follow divine instruction—the king must write his own Torah scroll and 'read in it all the days of his life' (17:19), establishing that political leadership requires ongoing spiritual formation and Scripture engagement. The warning against the king's heart being 'lifted up above his brothers' (17:20) establishes a theological principle of servant leadership that radically challenged ancient concepts of hierarchical authority. This constitutional limitation on monarchy influenced later Jewish political thought, informed biblical critiques of kings who violated these principles, and shaped Christian political theology regarding the relationship between divine and human authority. The passage established early principles of constitutional monarchy and accountability of rulers to transcendent moral standards that profoundly influenced Western political development."
+    },
+    {
+      "id": "deu-theologian-7",
+      "text": "What theological tension exists in the promise that there will be no poor among you, yet the poor will never cease?",
+      "options": [
+        "The ideal versus the reality of fallen human society",
+        "Divine provision versus human responsibility",
+        "Conditional promise versus empirical observation",
+        "All of these represent theological tensions in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 15:4, 15:11",
+      "explanation": "The apparent contradiction between 'there will be no poor among you' (אֶפֶס כִּי לֹא יִהְיֶה־בְּךָ אֶבְיוֹן, 15:4) and 'the poor will never cease from the land' (כִּי לֹא־יֶחְדַּל אֶבְיוֹן מִקֶּרֶב הָאָרֶץ, 15:11) creates multiple theological tensions. First, it highlights the gap between divine ideal and fallen reality—the elimination of poverty represents God's intention for creation, while its persistence reflects the broken nature of human society. Second, it exposes the relationship between divine provision and human responsibility—the absence of poverty is connected to blessing contingent on obedience (15:5), while ongoing poverty necessitates human compassion ('open wide your hand to your brother,' 15:11). This creates theological space where both divine action and human participation are necessary. Third, it juxtaposes conditional promise with empirical observation—the theoretical possibility of poverty's elimination through covenant faithfulness against the practical reality that poverty persists due to human sinfulness. The Hebrew term אֶבְיוֹן (poor/needy) appears repeatedly, emphasizing the centrality of care for the vulnerable in covenant community. The sabbatical year provisions surrounding these statements create a theological framework where regular debt forgiveness, servant release, and economic reset establish structural approaches to poverty reduction rather than merely individual charity. Jesus later referenced 15:11 when saying 'the poor you always have with you' (Mark 14:7), not as fatalistic resignation but as ongoing call to responsibility. This tension between poverty's ideal elimination and practical persistence has shaped theological approaches to economic justice across traditions, resisting both utopian naivety and cynical inaction."
+    },
+    {
+      "id": "deu-theologian-8",
+      "text": "What theological concept is reflected in the command to read the law publicly every seven years?",
+      "options": [
+        "Community knowledge of divine instruction is essential",
+        "Public proclamation creates communal accountability",
+        "Regular repetition prevents forgetting or distortion",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 31:10-13",
+      "explanation": "The septennial public reading of the Torah (מִקֵּץ שֶׁבַע שָׁנִים, 'at the end of seven years') during the Feast of Booths establishes multiple theological principles regarding Scripture in community life. First, it demonstrates that community knowledge of divine instruction is essential—the explicit inclusion of 'men, women, children, and the sojourner within your towns' (31:12) creates a theology where divine revelation is intended for the entire community rather than religious specialists alone. This radically democratic approach to sacred text contrasted with other ancient cultures that restricted religious knowledge. Second, it establishes that public proclamation creates communal accountability—hearing the law together meant no one could claim ignorance of divine requirements, creating shared responsibility for covenant faithfulness. Third, it acknowledges that regular repetition prevents forgetting or distortion—the seven-year cycle ensured that no generation would grow up without hearing the complete Torah, preserving textual integrity across time. The stated purposes—'that they may hear and learn to fear the LORD...and be careful to do all the words of this law' (31:12-13)—create a theological progression from hearing to learning to reverence to obedience. The timing during the Feast of Booths (הַסֻּכּוֹת) added theological significance, as this harvest festival commemorated Israel's wilderness wandering, connecting law observance to both agricultural blessing and historical memory. This practice influenced later Jewish public Torah reading traditions, early Christian Scripture reading in worship, and the Reformation emphasis on Scripture accessibility for all believers."
+    },
+    {
+      "id": "deu-theologian-9",
+      "text": "What theological principle is illustrated by the law of the rebellious son?",
+      "options": [
+        "Family order reflects covenant faithfulness",
+        "Extreme rebellion threatens community stability",
+        "Parental authority has divinely established limits",
+        "All of these raise theological questions in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 21:18-21",
+      "explanation": "The law of the rebellious son (בֵּן סוֹרֵר וּמוֹרֶה, 'stubborn and rebellious son') raises multiple theological questions regarding family, community, and authority. First, it establishes that family order reflects covenant faithfulness—the fifth commandment's honor of parents is given serious legal weight, creating a theological connection between family relationships and broader covenant obligations. Second, it demonstrates that extreme rebellion threatens community stability—the son is characterized not merely as disobedient but as 'stubborn and rebellious...a glutton and a drunkard' (21:20), suggesting behavior that undermines social fabric beyond the family unit. Third, it shows that parental authority has divinely established limits—parents cannot unilaterally execute punishment but must bring the case to community elders and witnesses, creating theological boundaries around parental power. The required participation of both father and mother prevents unilateral parental action, while the community's role in judgment and execution creates a theological framework where family discipline exists within broader social accountability. Jewish tradition interpreted the multiple stringent conditions so narrowly that the Talmud declared 'there never has been a stubborn and rebellious son and never will be' (Sanhedrin 71a), suggesting the law functioned more as deterrent than literal practice. The law's severity highlights the theological significance of honoring parents as foundation for covenant community, while its procedural requirements establish boundaries around that authority. This creates theological tension between the gravity of familial rebellion and the complexity of addressing it justly, raising enduring questions about the relationship between family discipline and community standards."
+    },
+    {
+      "id": "deu-theologian-10",
+      "text": "What theological concept is reflected in Moses' exclusion from the Promised Land?",
+      "options": [
+        "Leadership failures have significant consequences",
+        "God's holiness requires complete obedience",
+        "Divine judgment and mercy operate simultaneously",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 3:23-29, 32:48-52",
+      "explanation": "Moses' exclusion from the Promised Land illustrates multiple theological principles regarding leadership, divine holiness, and the nature of judgment. First, it demonstrates that leadership failures have significant consequences—Moses' single act of disobedience at Meribah (striking the rock instead of speaking to it, Numbers 20:8-12) results in severe punishment precisely because of his elevated responsibility. God explicitly states: 'you broke faith with me...you did not uphold my holiness among the Israelites' (32:51), establishing a theology where greater leadership carries greater accountability. Second, it reveals that God's holiness requires complete obedience—the seemingly disproportionate punishment underscores the absolute standard of divine holiness, particularly regarding public representation of God's character. Third, it shows how divine judgment and mercy operate simultaneously—while Moses faces the judgment of exclusion, he receives the mercy of seeing the land from Mount Nebo and the assurance that his life's work will reach completion through Joshua. The Hebrew phrase וְלֹא תַעֲבֹר ('you shall not cross over') becomes a poignant refrain, establishing a theological boundary that even Moses cannot traverse. Moses' repeated pleading and God's response, 'Enough from you! Speak no more to me of this matter' (3:26), creates theological tension between persistent prayer and divine decision. Rabbinic tradition found this judgment troubling and developed multiple explanations, while Christian interpretation often viewed Moses' exclusion typologically—the law (represented by Moses) can bring God's people to the border of promise but not into full inheritance, which requires Joshua (Hebrew form of 'Jesus'). This narrative established the theological principle that leadership before God combines extraordinary privilege with extraordinary responsibility."
+    },
+    {
+      "id": "deu-theologian-11",
+      "text": "What theological tension exists in the concept of Israel as God's treasured possession?",
+      "options": [
+        "Divine favoritism versus universal love",
+        "Particular election versus universal mission",
+        "Special privilege versus special responsibility",
+        "All of these represent theological tensions in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 7:6, 14:2, 26:18",
+      "explanation": "The concept of Israel as God's treasured possession (עַם סְגֻלָּה, am segullah) creates multiple theological tensions that have shaped religious thought across traditions. First, it raises questions about divine favoritism versus universal love—how can God claim special relationship with one nation while remaining God of all creation? This apparent particularity challenges notions of divine impartiality. Second, it creates tension between particular election and universal mission—Israel's selection as 'chosen' seems exclusive, yet passages like 'in you all families of the earth shall be blessed' (Genesis 12:3) suggest this particularity serves universal purposes. Third, it juxtaposes special privilege with special responsibility—being 'set apart' (קָדוֹשׁ) as treasured creates both unique blessing and heightened accountability, not mere favoritism. The recurring phrase 'from all the peoples on the face of the earth' highlights the theological tension between particularity and universality in divine action. This segullah language draws from ancient Near Eastern treaty terminology where monarchs would designate certain valued possessions as their special treasure, creating a theological framework where divine election expresses relationship rather than mere utility. The New Testament reapplies this treasured possession language to the church (1 Peter 2:9), suggesting a theological trajectory where particularity expands while maintaining distinctive identity. This tension between divine special relationship with particular communities and universal divine love continues to shape theological discussions about religious identity, exclusivity claims, and the relationship between distinct faith traditions and shared humanity."
+    },
+    {
+      "id": "deu-theologian-12",
+      "text": "What theological principle is illustrated by the law of the unsolved murder?",
+      "options": [
+        "Community bears responsibility for violence in its midst",
+        "Ritual can address moral pollution when direct justice is impossible",
+        "Blood guilt requires purification even when perpetrator is unknown",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 21:1-9",
+      "explanation": "The ritual for addressing an unsolved murder (עֶגְלָה עֲרוּפָה, the broken-necked heifer) establishes multiple theological principles regarding community responsibility and blood guilt. First, it demonstrates that community bears responsibility for violence in its midst—the nearest town's elders must actively respond to the crime through the prescribed ritual, establishing collective accountability rather than mere individual guilt. Second, it shows that ritual can address moral pollution when direct justice is impossible—when the murderer cannot be identified, symbolic action provides a means of maintaining moral order and community conscience. The ritual washing of hands while declaring 'Our hands did not shed this blood' (21:7) creates a theological framework where symbolic actions address invisible moral realities. Third, it establishes that blood guilt requires purification even when the perpetrator remains unknown—the statement 'Do not let guilt for innocent blood remain in your land' (21:8) reflects the theological concept that unaddressed bloodshed creates ongoing moral contamination affecting the entire community. The Hebrew term כַּפֵּר (to atone/cover) appears in the elders' prayer, connecting this civil ceremony to the broader sacrificial system and emphasizing the need for atonement even when direct justice is impossible. The geographical elements—measuring distance to determine responsibility and performing the ritual in an uncultivated wadi—create a theological geography where physical space connects to moral obligation. This ritual established principles that continue to shape theological approaches to collective responsibility, restorative justice, and community responses to unsolved crimes."
+    },
+    {
+      "id": "deu-theologian-13",
+      "text": "What theological concept is reflected in the prohibition against moving boundary stones?",
+      "options": [
+        "Property rights have divine sanction",
+        "Social justice includes respecting established boundaries",
+        "Covenant community requires honoring others' inheritance",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 19:14, 27:17",
+      "explanation": "The prohibition against moving boundary stones (לֹא תַסִּיג גְּבוּל רֵעֲךָ, 'You shall not move your neighbor's boundary') establishes multiple theological principles regarding property, justice, and covenant relationships. First, it demonstrates that property rights have divine sanction—the prohibition appears among fundamental covenant obligations and carries a curse for violation (27:17), establishing private property as having theological significance rather than being merely a human social convention. Second, it shows that social justice includes respecting established boundaries—the prohibition particularly protected vulnerable landowners from gradual encroachment by powerful neighbors through the secret moving of boundary markers, creating a theology where justice includes respecting established limits. Third, it establishes that covenant community requires honoring others' inheritance—the text specifically mentions that these boundaries were 'set up by your predecessors' in the land inheritance, connecting property boundaries to Israel's covenant inheritance system where land represented God's provision for each family. The Hebrew term גְּבוּל (boundary) carries theological significance beyond mere property lines, representing divinely established order in creation and society. The warning not to move 'ancient' boundaries (Proverbs 22:28) further emphasizes respect for established order across generations. The placement of this law within covenant stipulations rather than merely civil regulations establishes that respecting others' property rights is a matter of faithfulness to God, not merely human law. This commandment established theological principles regarding justice, property rights, and social relationships that continue to influence religious approaches to economic ethics across traditions."
+    },
+    {
+      "id": "deu-theologian-14",
+      "text": "What theological principle is illustrated by the law of the false prophet?",
+      "options": [
+        "Theological truth is more important than miraculous signs",
+        "Divine revelation has established boundaries",
+        "Covenant faithfulness includes doctrinal purity",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 13:1-5, 18:20-22",
+      "explanation": "The law concerning false prophets (נְבִיא שֶׁקֶר) establishes multiple theological principles regarding revelation and spiritual discernment. First, it demonstrates that theological truth is more important than miraculous signs—even if a prophet performs signs and wonders that come to pass, they must be rejected if they advocate serving other gods (13:1-3), creating a theological hierarchy where doctrinal content outranks supernatural demonstration. Second, it establishes that divine revelation has established boundaries—prophets must speak in God's name (18:20) and align with prior revelation, creating a theological framework where authentic revelation shows continuity rather than contradiction with established truth. Third, it shows that covenant faithfulness includes doctrinal purity—the prohibition appears among fundamental covenant obligations, establishing that theological fidelity is essential to the divine-human relationship, not merely an intellectual matter. The text provides two distinct tests for prophetic authenticity: theological alignment with exclusive YHWH worship (13:1-5) and predictive accuracy (18:21-22), creating a comprehensive approach to spiritual discernment combining doctrinal and empirical criteria. The severe penalty for false prophecy—death—establishes the profound theological significance of claiming to speak for God falsely. This law established enduring principles for religious authority and discernment that influenced both Jewish and Christian approaches to evaluating claimed revelation. The New Testament echoes these principles when warning about false prophets who will perform signs and wonders (Matthew 24:24) and instructing believers to 'test the spirits' (1 John 4:1), demonstrating the ongoing theological tension between openness to divine communication and protection against deception."
+    },
+    {
+      "id": "deu-theologian-15",
+      "text": "What theological tension exists in the blessings and curses of the covenant?",
+      "options": [
+        "Divine grace versus conditional blessing",
+        "National consequences versus individual responsibility",
+        "Temporal punishments versus eternal relationship",
+        "All of these represent theological tensions in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 27-28",
+      "explanation": "The covenant blessings and curses (בְּרָכוֹת וּקְלָלוֹת) create multiple theological tensions that have challenged interpreters throughout history. First, they establish tension between divine grace and conditional blessing—Israel's initial election was unconditional (7:7-8), yet ongoing blessing depends on obedience, creating theological space where both grace and conditionality operate simultaneously. Second, they generate tension between national consequences and individual responsibility—blessings and curses affect the entire community regardless of individual faithfulness, raising questions about collective versus individual accountability that later prophets like Ezekiel (18:1-32) would address. Third, they create tension between temporal punishments and eternal relationship—the severe covenant curses appear to threaten the permanent covenant relationship, raising questions about whether divine punishment is disciplinary or terminal. The dramatic staging of the ceremony—with six tribes on Mount Gerizim for blessing and six on Mount Ebal for cursing—created a physical theology where geographical space embodied spiritual reality. The comprehensive nature of blessings and curses—affecting agriculture, reproduction, warfare, health, and weather—establishes a theological worldview where covenant relationship affects every dimension of existence rather than merely spiritual matters. The disproportionate length devoted to curses (54 verses) versus blessings (14 verses) creates interpretive tension regarding divine intention—is God primarily interested in blessing or warning? The cycles of discipline described in chapter 28, where punishment intensifies with continued disobedience, established a theological pattern of progressive consequences intended to restore rather than merely punish. These blessings and curses have shaped theological discussions about prosperity, suffering, and divine justice across Jewish and Christian traditions, particularly regarding whether prosperity necessarily indicates divine favor or suffering indicates divine punishment."
+    },
+    {
+      "id": "deu-theologian-16",
+      "text": "What theological principle is illustrated by the prohibition against taking both a mother bird and her eggs?",
+      "options": [
+        "Creation care extends to animal welfare",
+        "Sustainability requires preserving reproductive capacity",
+        "Compassion should limit human exploitation of nature",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 22:6-7",
+      "explanation": "The prohibition against taking both a mother bird and her eggs (שִׁלּוּחַ הַקֵּן, shiluach haken, 'sending away the nest') establishes multiple theological principles regarding humanity's relationship with creation. First, it demonstrates that creation care extends to animal welfare—concern for the mother bird's life establishes theological boundaries around human dominion over animals, showing that divine authority over creation includes compassionate treatment. Second, it reveals that sustainability requires preserving reproductive capacity—by releasing the mother who can produce more offspring, this law creates a theological framework for resource management that prevents depletion through shortsighted exploitation. Third, it shows that compassion should limit human exploitation of nature—the command to 'let the mother go' creates a theological ethic where human need doesn't justify maximum extraction from creation. The promised blessing of long life (22:7) for observing this seemingly minor command suggests profound theological significance—Talmudic discussion (Kiddushin 39b) notes this command shares the same reward as honoring parents, elevating creation care to comparable moral significance as core human relationships. While human beings may use natural resources (taking eggs), their use must be tempered by compassion and sustainability concerns. Medieval Jewish commentator Ramban suggested this law helps develop human character by cultivating compassion, while Maimonides emphasized animal welfare directly. This seemingly modest regulation established lasting theological principles regarding environmental ethics, sustainable resource use, and compassionate treatment of non-human creatures that continue to inform religious approaches to environmental stewardship."
+    },
+    {
+      "id": "deu-theologian-17",
+      "text": "What theological concept is reflected in the promise of a prophet like Moses?",
+      "options": [
+        "Divine revelation continues beyond the Sinai covenant",
+        "Mediation between God and humans requires special calling",
+        "Prophetic succession ensures ongoing divine guidance",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 18:15-19",
+      "explanation": "The promise of a prophet like Moses (נָבִיא כָּמוֹנִי, 'a prophet like me') establishes multiple theological principles regarding divine revelation and leadership. First, it demonstrates that divine revelation continues beyond the Sinai covenant—the future tense 'the LORD your God will raise up for you a prophet' creates a theological framework where revelation is ongoing rather than completed, addressing the human need for continued divine guidance. Second, it establishes that mediation between God and humans requires special calling—the prophet will be 'raised up' by God from among the people, creating a theology of divine selection for revelatory roles. Third, it shows that prophetic succession ensures ongoing divine guidance—the promise addresses Israel's fear of direct divine encounter at Sinai ('Let me not hear again the voice of the LORD my God or see this great fire any more,' 18:16), creating a theological pattern where human mediators convey divine words. The warning that God will 'require it of him' who does not listen to the prophet's words establishes a theology of accountability to divine revelation mediated through human agents. This passage generated rich interpretive tradition—rabbinic sources often read it as promising a succession of prophets rather than a single figure, while both Samaritans and early Christians interpreted it messianically (John 1:21, Acts 3:22), seeing Jesus as the ultimate fulfillment of the 'prophet like Moses.' The phrase 'I will put my words in his mouth' creates a theology of inspiration where divine communication works through human language and personality rather than bypassing it. This promise established enduring theological principles regarding the human need for divine guidance, the authority of prophetic revelation, and the pattern of divine accommodation to human limitations."
+    },
+    {
+      "id": "deu-theologian-18",
+      "text": "What theological principle is illustrated by the law of levirate marriage?",
+      "options": [
+        "Family line preservation takes precedence over individual choice",
+        "Covenant community includes obligations to deceased relatives",
+        "Inheritance rights require special protection in certain cases",
+        "All of these are theological issues raised by the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 25:5-10",
+      "explanation": "The law of levirate marriage (יִבּוּם, yibbum) establishes multiple theological principles regarding family, covenant, and legacy. First, it demonstrates that family line preservation takes precedence over individual choice—the brother of a deceased man has an obligation to marry his widow 'so that his name may not be blotted out of Israel' (25:6), creating a theological framework where family continuation overrides personal preference. Second, it shows that covenant community includes obligations to deceased relatives—the surviving brother must 'perform the duty of a brother-in-law' (25:5), establishing theological responsibilities that extend beyond death. Third, it reveals that inheritance rights require special protection—the firstborn son from this union 'shall succeed to the name of his dead brother' (25:6), creating a theological mechanism that preserves property within family lines and prevents land consolidation. The public shaming ritual for refusing this duty—the removal of the sandal and spitting in the face—establishes the theological seriousness of family obligations within covenant community. The Hebrew phrase וְלֹא־יִמָּחֶה שְׁמוֹ ('that his name may not be blotted out') reveals the theological concern with preserving memory and identity beyond individual death. This practice appears in narrative form in the book of Ruth, where Boaz functions as a kinsman-redeemer (גֹּאֵל), showing how this law operated in practice while adding theological dimensions of redemption. The New Testament references this practice when Sadducees question Jesus about resurrection (Matthew 22:23-33), while later rabbinic tradition developed the alternative ceremony of chalitzah (release) when levirate marriage was impractical. This law established theological principles regarding family obligation, name preservation, and community responsibility that continue to influence religious approaches to family legacy across traditions."
+    },
+    {
+      "id": "deu-theologian-19",
+      "text": "What theological tension exists in Moses' statement that the law is 'not too hard for you'?",
+      "options": [
+        "Divine expectations versus human capacity",
+        "Moral clarity versus practical difficulty",
+        "External compliance versus internal transformation",
+        "All of these represent theological tensions in the text"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 30:11-14; Romans 10:6-8",
+      "explanation": "Moses' declaration that the law is 'not too hard' or 'not too difficult' (לֹא־נִפְלֵאת, lo niflet, literally 'not too wonderful/extraordinary') creates multiple theological tensions regarding divine commands and human capacity. First, it establishes tension between divine expectations and human capacity—the statement affirms human ability to fulfill divine commands, yet Israel's repeated failures throughout Scripture suggest otherwise, creating theological questions about whether God's law truly matches human capability. Second, it creates tension between moral clarity and practical difficulty—the passage emphasizes the law's accessibility ('it is very near you, in your mouth and in your heart,' 30:14), yet achieving consistent obedience proved extraordinarily challenging, raising questions about the gap between theoretical simplicity and practical complexity. Third, it highlights tension between external compliance and internal transformation—the reference to the law being 'in your mouth and in your heart' suggests more than superficial obedience, pointing toward internalized commitment that transforms desire. The poetic language that the law is neither 'in heaven' nor 'beyond the sea' creates a theological framework where divine revelation is accessible rather than esoteric or unattainable. Paul's reinterpretation in Romans 10:6-8 applies this passage to Christ, suggesting the law's nearness ultimately finds fulfillment in the incarnation—divine requirements become fully accessible through Christ's presence. This creates further theological tension between the sufficiency of the Mosaic law and its fulfillment in Christ. This passage established an enduring theological tension between affirming human moral capacity and recognizing human moral failure that has shaped Jewish and Christian approaches to divine commandments, human responsibility, and the relationship between law and grace."
+    },
+    {
+      "id": "deu-theologian-20",
+      "text": "What theological concept is reflected in the Song of Moses?",
+      "options": [
+        "Divine faithfulness contrasted with human unfaithfulness",
+        "Historical memory as spiritual formation",
+        "Poetry as theological proclamation",
+        "All of these are valid theological principles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Deuteronomy 32:1-43",
+      "explanation": "The Song of Moses (שִׁירַת הַאֲזִינוּ, Shirat Ha'azinu) establishes multiple theological principles through its poetic form and content. First, it powerfully contrasts divine faithfulness with human unfaithfulness—God is portrayed as the 'Rock' (צוּר) whose work is perfect (32:4) while Israel is 'corrupt' and 'crooked' (32:5), creating a theological framework where divine constancy stands against human fickleness. The repeated rock imagery (appearing six times) emphasizes divine reliability amid human wavering. Second, it demonstrates how historical memory functions as spiritual formation—the command to 'remember the days of old' (32:7) establishes theology as historically grounded rather than abstractly philosophical, with Israel's remembered experience of God's actions shaping their present identity and future faithfulness. Third, it exemplifies poetry as theological proclamation—complex divine truths are communicated through vivid metaphors, parallelism, and imagery, creating a theological methodology where artistic expression conveys transcendent reality. The poem's structure moves from creation to election to rebellion to judgment to restoration, establishing a theological pattern that would shape Israel's understanding of their history and God's character. Divine metaphors range from paternal ('the Rock who fathered you,' 32:18) to maternal ('the God who gave you birth') to avian ('like an eagle,' 32:11), creating a rich theological picture of God's multifaceted relationship with Israel. The song's conclusion with divine vengeance giving way to mercy ('he will avenge...and make atonement,' 32:43) establishes a theological trajectory where judgment serves restoration rather than mere punishment. This poetic theology influenced later biblical literature including psalms and prophetic writings while establishing principles of theological communication that continue to shape religious expression across traditions."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "romans",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "romans-hard-1",
+      "text": "According to Romans 1, what specific quality of God is revealed in creation?",
+      "options": [
+        "His mercy",
+        "His love",
+        "His eternal power and divine nature",
+        "His righteousness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 1:20"
+    },
+    {
+      "id": "romans-hard-2",
+      "text": "In Romans 2, Paul states that God \"will repay each person according to\" what?",
+      "options": [
+        "Their faith",
+        "What they have done",
+        "Their intentions",
+        "Their knowledge of the law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 2:6"
+    },
+    {
+      "id": "romans-hard-3",
+      "text": "According to Romans 3, what is the purpose of the law?",
+      "options": [
+        "To make people righteous",
+        "To bring awareness of sin",
+        "To provide salvation",
+        "To separate Jews from Gentiles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 3:20"
+    },
+    {
+      "id": "romans-hard-4",
+      "text": "In Romans 4, what happened to Abraham's faith when he considered his aged body and Sarah's barrenness?",
+      "options": [
+        "He doubted momentarily",
+        "He did not weaken in faith",
+        "He asked God for a sign",
+        "He sought alternative solutions"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 4:19-20"
+    },
+    {
+      "id": "romans-hard-5",
+      "text": "According to Romans 5, what specific characteristic did Christ demonstrate by dying for us while we were still sinners?",
+      "options": [
+        "His righteousness",
+        "His sovereignty",
+        "His love",
+        "His wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 5:8"
+    },
+    {
+      "id": "romans-hard-6",
+      "text": "In Romans 6, what does Paul call the 'benefit' or 'fruit' you had from the things of which you are now ashamed?",
+      "options": [
+        "Nothing",
+        "Temporary pleasure",
+        "Death",
+        "Worldly wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 6:21"
+    },
+    {
+      "id": "romans-hard-7",
+      "text": "In Romans 7, how does Paul describe the law?",
+      "options": [
+        "A burden impossible to bear",
+        "Holy, righteous, and good",
+        "The power of sin",
+        "Spiritual bondage"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 7:12"
+    },
+    {
+      "id": "romans-hard-8",
+      "text": "According to Romans 8, what do we groan inwardly for?",
+      "options": [
+        "The coming of Christ",
+        "The redemption of our bodies",
+        "The end of suffering",
+        "The defeat of Satan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 8:23"
+    },
+    {
+      "id": "romans-hard-9",
+      "text": "In Romans 8, when the Spirit helps us in our weakness, what does He do?",
+      "options": [
+        "Makes us strong",
+        "Intercedes for us with wordless groans",
+        "Gives us wisdom",
+        "Reminds us of Scripture"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 8:26"
+    },
+    {
+      "id": "romans-hard-10",
+      "text": "In Romans 9, which Old Testament prophet does Paul quote when referring to \"a remnant will be saved\"?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Hosea",
+        "Joel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 9:27-29"
+    },
+    {
+      "id": "romans-hard-11",
+      "text": "According to Romans 10, what kind of zeal did the Israelites have?",
+      "options": [
+        "Zeal for the temple",
+        "Zeal for God but not according to knowledge",
+        "Zeal for the law",
+        "Zeal for tradition"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 10:2"
+    },
+    {
+      "id": "romans-hard-12",
+      "text": "In Romans 11, what reason does Paul give for God's hardening of Israel?",
+      "options": [
+        "Their rejection of the Messiah",
+        "Their idolatry",
+        "To bring salvation to the Gentiles",
+        "Their disobedience to the law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 11:11-12"
+    },
+    {
+      "id": "romans-hard-13",
+      "text": "According to Romans 12, what should we do to our enemies?",
+      "options": [
+        "Pray for their judgment",
+        "Avoid them",
+        "Feed them if they are hungry",
+        "Confront them with truth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 12:20"
+    },
+    {
+      "id": "romans-hard-14",
+      "text": "In Romans 13, what is the fulfillment of the law?",
+      "options": [
+        "Faith",
+        "Obedience",
+        "Love",
+        "Righteousness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 13:10"
+    },
+    {
+      "id": "romans-hard-15",
+      "text": "According to Romans 16, what does Paul instruct believers to watch out for?",
+      "options": [
+        "False prophets",
+        "Those who cause divisions and create obstacles contrary to doctrine",
+        "Persecution from authorities",
+        "Financial temptations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 16:17"
+    },
+    {
+      "id": "romans-hard-16",
+      "text": "In Romans 15, what specific ministry did Paul emphasize he was called to?",
+      "options": [
+        "Apostle to the Jews",
+        "Apostle to the Gentiles",
+        "Teacher of the law",
+        "Church planter"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 15:16"
+    },
+    {
+      "id": "romans-hard-17",
+      "text": "According to Romans 15, where was Paul planning to go after visiting Rome?",
+      "options": [
+        "Jerusalem",
+        "Athens",
+        "Spain",
+        "Antioch"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 15:24, 28"
+    },
+    {
+      "id": "romans-hard-18",
+      "text": "In Romans 16, who does Paul describe as his fellow worker in Christ Jesus who risked their neck for him?",
+      "options": [
+        "Timothy",
+        "Prisca and Aquila",
+        "Phoebe",
+        "Andronicus and Junia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Romans 16:3-4"
+    },
+    {
+      "id": "romans-hard-19",
+      "text": "According to Romans 16, what role did Phoebe have in the church at Cenchreae?",
+      "options": [
+        "Apostle",
+        "Prophet",
+        "Deacon/Servant",
+        "Teacher"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Romans 16:1"
+    },
+    {
+      "id": "romans-hard-20",
+      "text": "In Romans 16, Paul warns against those who cause what?",
+      "options": [
+        "Divisions and obstacles",
+        "False teachings about Christ",
+        "Controversies about the law",
+        "Arguments about food laws"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 16:17"
+    }
+  ]
+}

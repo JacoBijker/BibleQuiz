@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-041",
+      "text": "What contradiction exists between Old Testament tribute systems and New Testament economic teaching regarding wealth accumulation?",
+      "options": [
+        "OT promoted tribute collection for temple wealth while NT teaches storing treasures in heaven",
+        "Both equally condemned material wealth accumulation",
+        "OT prohibited all tribute while NT endorsed taxation",
+        "No contradiction exists - both promote balanced stewardship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:14-15; Matthew 6:19-21; Luke 12:33-34"
+    },
+    {
+      "id": "cont-old-vs-new-042",
+      "text": "How do Old Testament administrative districts compare to New Testament teachings on earthly governance?",
+      "options": [
+        "OT established complex governmental hierarchies while NT emphasizes spiritual kingdom priorities",
+        "Both systems promoted identical administrative structures",
+        "OT rejected all government while NT embraced political power",
+        "No significant difference exists between the approaches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:7-19; Matthew 20:25-28; Romans 13:1-7"
+    },
+    {
+      "id": "cont-old-vs-new-043",
+      "text": "What tension exists between Old Testament court personnel requirements and New Testament servant leadership models?",
+      "options": [
+        "OT emphasized royal court hierarchy while NT teaches servant leadership over positional authority",
+        "Both promoted identical leadership structures",
+        "OT prohibited all court positions while NT required them",
+        "No contradiction - both equally valued humble service"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:1-6; Mark 10:42-44; Philippians 2:3-8"
+    },
+    {
+      "id": "cont-old-vs-new-044",
+      "text": "How does Old Testament international trade emphasis contradict New Testament warnings about worldly commerce?",
+      "options": [
+        "OT celebrated Solomon's vast trade networks while NT warns against love of money as root of evil",
+        "Both equally condemned international commerce",
+        "OT prohibited all trade while NT promoted business expansion",
+        "No contradiction exists - both support ethical commerce"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:22-29; 1 Timothy 6:9-10; James 4:13-16"
+    },
+    {
+      "id": "cont-old-vs-new-045",
+      "text": "What contradiction appears between Old Testament agricultural tithe collection and New Testament voluntary giving principles?",
+      "options": [
+        "OT mandated specific agricultural tithes while NT emphasizes cheerful, voluntary giving from the heart",
+        "Both required identical tithing percentages",
+        "OT prohibited all agricultural giving while NT demanded it",
+        "No contradiction - both promote the same giving principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 27:30-32; Deuteronomy 14:22-29; 2 Corinthians 9:6-7"
+    },
+    {
+      "id": "cont-old-vs-new-046",
+      "text": "How do Old Testament temple maintenance costs contrast with New Testament teachings on spiritual temple priority?",
+      "options": [
+        "OT required elaborate physical temple funding while NT emphasizes the body as God's temple needing spiritual investment",
+        "Both equally prioritized physical building maintenance",
+        "OT rejected temple maintenance while NT required building funds",
+        "No tension exists between physical and spiritual temple concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 29:1-9; 1 Corinthians 6:19-20; Ephesians 2:19-22"
+    },
+    {
+      "id": "cont-old-vs-new-047",
+      "text": "What contradiction exists between Old Testament royal succession inheritance and New Testament spiritual inheritance teaching?",
+      "options": [
+        "OT emphasized bloodline inheritance of kingship while NT teaches spiritual adoption as God's children",
+        "Both promoted identical inheritance principles",
+        "OT rejected all inheritance while NT required bloodline succession",
+        "No contradiction - both equally value spiritual and physical inheritance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 7:12-16; Romans 8:15-17; Galatians 4:4-7"
+    },
+    {
+      "id": "cont-old-vs-new-048",
+      "text": "How do Old Testament military fortification projects contradict New Testament teachings on spiritual warfare?",
+      "options": [
+        "OT emphasized physical fortress construction while NT teaches spiritual armor and heavenly weapons",
+        "Both equally promoted physical military preparedness",
+        "OT prohibited all fortifications while NT required military buildup",
+        "No contradiction exists between physical and spiritual protection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 26:9-15; Ephesians 6:10-17; 2 Corinthians 10:3-5"
+    },
+    {
+      "id": "cont-old-vs-new-049",
+      "text": "What tension appears between Old Testament educational scribal systems and New Testament warnings against scholarly pride?",
+      "options": [
+        "OT established formal scribal education for religious leadership while NT warns against scholarly pride and promotes simple faith",
+        "Both equally condemned all forms of education",
+        "OT prohibited learning while NT required advanced degrees",
+        "No tension - both equally value humble scholarship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 7:6-10; 1 Corinthians 1:18-25; Matthew 11:25"
+    },
+    {
+      "id": "cont-old-vs-new-050",
+      "text": "How do Old Testament legal proceedings contradict New Testament teachings on conflict resolution and forgiveness?",
+      "options": [
+        "OT established formal judicial courts with punitive justice while NT emphasizes reconciliation and turning the other cheek",
+        "Both promoted identical legal procedures",
+        "OT rejected all legal proceedings while NT required court systems",
+        "No contradiction - both equally balance justice and mercy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 16:18-20; Matthew 5:38-42; Matthew 18:15-17"
+    }
+  ]
+}

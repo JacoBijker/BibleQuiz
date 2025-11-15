@@ -1,0 +1,266 @@
+{
+  "bookId": "numbers",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "num-medium-1",
+      "text": "What were the clans of the tribe of Levi?",
+      "options": [
+        "Gershon, Kohath, and Merari",
+        "Reuben, Simeon, and Levi",
+        "Judah, Issachar, and Zebulun",
+        "Ephraim, Manasseh, and Benjamin"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 3:17"
+    },
+    {
+      "id": "num-medium-2",
+      "text": "Which clan of Levites was responsible for carrying the most holy things?",
+      "options": [
+        "Gershonites",
+        "Kohathites",
+        "Merarites",
+        "Aaronites"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 4:1-15"
+    },
+    {
+      "id": "num-medium-3",
+      "text": "What ceremony was established for a suspected unfaithful wife?",
+      "options": [
+        "Stoning",
+        "Trial by combat",
+        "Test of bitter water",
+        "Exile"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Numbers 5:11-31"
+    },
+    {
+      "id": "num-medium-4",
+      "text": "What special vow involves not cutting one's hair and avoiding wine?",
+      "options": [
+        "Levite vow",
+        "Priestly vow",
+        "Nazarite vow",
+        "Purification vow"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Numbers 6:1-21"
+    },
+    {
+      "id": "num-medium-5",
+      "text": "What were the Israelites supposed to do if they couldn't celebrate Passover at the appointed time?",
+      "options": [
+        "Skip it that year",
+        "Celebrate it the following month",
+        "Double their celebration the next year",
+        "Make an extra offering"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 9:9-12"
+    },
+    {
+      "id": "num-medium-6",
+      "text": "What were the silver trumpets used for?",
+      "options": [
+        "Entertainment",
+        "Military attacks only",
+        "Summoning the assembly and directing camp movement",
+        "Temple worship only"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Numbers 10:1-10"
+    },
+    {
+      "id": "num-medium-7",
+      "text": "Who complained about Moses' Cushite wife?",
+      "options": [
+        "Aaron and Miriam",
+        "Joshua and Caleb",
+        "Korah and Dathan",
+        "The elders of Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 12:1"
+    },
+    {
+      "id": "num-medium-8",
+      "text": "What happened to Miriam after she complained about Moses?",
+      "options": [
+        "She was given leadership responsibilities",
+        "She became leprous",
+        "She died immediately",
+        "She was made a prophetess"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 12:10"
+    },
+    {
+      "id": "num-medium-9",
+      "text": "How did the spies describe the inhabitants of Canaan?",
+      "options": [
+        "Weak and disorganized",
+        "Peaceful and welcoming",
+        "Numerous but cowardly",
+        "Strong and of great size"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Numbers 13:28-33"
+    },
+    {
+      "id": "num-medium-10",
+      "text": "What happened to the men who gave a bad report about Canaan?",
+      "options": [
+        "They became leaders",
+        "They died by plague",
+        "They were forgiven",
+        "They were made slaves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 14:36-37"
+    },
+    {
+      "id": "num-medium-11",
+      "text": "Who led a rebellion against Moses' leadership?",
+      "options": [
+        "Joshua and Caleb",
+        "Aaron and Miriam",
+        "Korah, Dathan, and Abiram",
+        "The Levites"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Numbers 16:1-3"
+    },
+    {
+      "id": "num-medium-12",
+      "text": "What happened to Korah and his followers?",
+      "options": [
+        "They were forgiven",
+        "The ground opened and swallowed them",
+        "They were made servants",
+        "They were exiled"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 16:31-33"
+    },
+    {
+      "id": "num-medium-13",
+      "text": "What miracle confirmed Aaron's leadership?",
+      "options": [
+        "His rod budded, blossomed, and produced almonds",
+        "Fire came down from heaven",
+        "Water came from a rock",
+        "He glowed with divine light"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 17:1-10"
+    },
+    {
+      "id": "num-medium-14",
+      "text": "Why did the Israelites complain at Meribah?",
+      "options": [
+        "Lack of food",
+        "Lack of water",
+        "Fear of enemies",
+        "Moses' leadership"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 20:2-5"
+    },
+    {
+      "id": "num-medium-15",
+      "text": "What king refused to let Israel pass through his land?",
+      "options": [
+        "King of Moab",
+        "King of Edom",
+        "King of Ammon",
+        "King of Bashan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 20:14-21"
+    },
+    {
+      "id": "num-medium-16",
+      "text": "Where did Aaron die?",
+      "options": [
+        "Mount Sinai",
+        "Mount Hor",
+        "Mount Nebo",
+        "Mount Hermon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 20:22-29"
+    },
+    {
+      "id": "num-medium-17",
+      "text": "What Canaanite king was defeated by the Israelites after attacking them?",
+      "options": [
+        "King of Jericho",
+        "King of Ai",
+        "King of Arad",
+        "King of Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Numbers 21:1-3"
+    },
+    {
+      "id": "num-medium-18",
+      "text": "What king of Moab hired Balaam to curse Israel?",
+      "options": [
+        "Eglon",
+        "Balak",
+        "Zippor",
+        "Sihon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 22:1-6"
+    },
+    {
+      "id": "num-medium-19",
+      "text": "What did the Israelite men do at Baal Peor that angered God?",
+      "options": [
+        "They worshipped idols and committed sexual immorality",
+        "They refused to fight",
+        "They stole from the tabernacle",
+        "They rebelled against Moses"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 25:1-3"
+    },
+    {
+      "id": "num-medium-20",
+      "text": "Who stopped the plague by killing an Israelite man and Midianite woman?",
+      "options": [
+        "Moses",
+        "Aaron",
+        "Joshua",
+        "Phinehas"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Numbers 25:6-13"
+    }
+  ]
+}

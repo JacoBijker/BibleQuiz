@@ -1,0 +1,266 @@
+{
+  "bookId": "amos",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "amos-hard-1",
+      "text": "According to Amos 1:1, how long before the earthquake did Amos see his vision?",
+      "options": [
+        "One year",
+        "Two years",
+        "Three years",
+        "Four years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 1:1"
+    },
+    {
+      "id": "amos-hard-2",
+      "text": "What place does Amos say will go into exile in Amos 1:5?",
+      "options": [
+        "Damascus",
+        "The Valley of Aven",
+        "Gaza",
+        "Ekron"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 1:5"
+    },
+    {
+      "id": "amos-hard-3",
+      "text": "Who does Amos say holds the scepter in Beth Eden?",
+      "options": [
+        "The king of Damascus",
+        "The king of Tyre",
+        "The king of Moab",
+        "The king of Edom"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 1:5"
+    },
+    {
+      "id": "amos-hard-4",
+      "text": "Which specific city in Philistia does Amos mention first in his prophecy against Gaza?",
+      "options": [
+        "Ashdod",
+        "Ashkelon",
+        "Ekron",
+        "Gath"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 1:8"
+    },
+    {
+      "id": "amos-hard-5",
+      "text": "What specific emotion does Amos say Edom stifled in his pursuit of his brother?",
+      "options": [
+        "Love",
+        "Compassion",
+        "Mercy",
+        "Peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 1:11"
+    },
+    {
+      "id": "amos-hard-6",
+      "text": "Which city of Ammon does Amos specifically mention will be set on fire?",
+      "options": [
+        "Rabbah",
+        "Heshbon",
+        "Beersheba",
+        "Ai"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 1:14"
+    },
+    {
+      "id": "amos-hard-7",
+      "text": "What specific city of Moab does Amos say will be destroyed?",
+      "options": [
+        "Dibon",
+        "Kerioth",
+        "Heshbon",
+        "Ar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 2:2"
+    },
+    {
+      "id": "amos-hard-8",
+      "text": "According to Amos 2:6, for how much did Israel sell the righteous?",
+      "options": [
+        "10 pieces of silver",
+        "20 pieces of silver",
+        "Silver",
+        "A pair of sandals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 2:6"
+    },
+    {
+      "id": "amos-hard-9",
+      "text": "According to Amos 2:6, for how much did Israel sell the needy?",
+      "options": [
+        "10 pieces of silver",
+        "20 pieces of silver",
+        "Silver",
+        "A pair of sandals"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Amos 2:6"
+    },
+    {
+      "id": "amos-hard-10",
+      "text": "In Amos 2:8, what does he say the people do on garments taken in pledge?",
+      "options": [
+        "Sell them",
+        "Tear them",
+        "Lie down",
+        "Burn them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 2:8"
+    },
+    {
+      "id": "amos-hard-11",
+      "text": "In Amos 2:9, how tall does he say the Amorites were?",
+      "options": [
+        "As tall as giants",
+        "As tall as cedars",
+        "As tall as oaks",
+        "As tall as towers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 2:9"
+    },
+    {
+      "id": "amos-hard-12",
+      "text": "How many young men does Amos say will be able to escape from a city that sends out a thousand?",
+      "options": [
+        "One hundred",
+        "Fifty",
+        "Ten",
+        "None"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 5:3"
+    },
+    {
+      "id": "amos-hard-13",
+      "text": "How many men does Amos say will be able to escape from a city that sends out a hundred?",
+      "options": [
+        "Fifty",
+        "Twenty",
+        "Ten",
+        "None"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 5:3"
+    },
+    {
+      "id": "amos-hard-14",
+      "text": "What celestial object does Amos say God made in 5:8?",
+      "options": [
+        "The sun",
+        "The moon",
+        "The Pleiades and Orion",
+        "The stars"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 5:8"
+    },
+    {
+      "id": "amos-hard-15",
+      "text": "What idol does Amos say Israel carried in the wilderness?",
+      "options": [
+        "Sakkuth and Kaiwan",
+        "Molech",
+        "Baal",
+        "Asherah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 5:26"
+    },
+    {
+      "id": "amos-hard-16",
+      "text": "According to Amos 6:1, what place in Zion did the complacent trust in?",
+      "options": [
+        "The temple",
+        "The king's palace",
+        "The mountain",
+        "The city walls"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 6:1"
+    },
+    {
+      "id": "amos-hard-17",
+      "text": "What cities does Amos tell Israel to look at in Amos 6:2?",
+      "options": [
+        "Jerusalem and Bethlehem",
+        "Calneh, Hamath, and Gath",
+        "Damascus and Tyre",
+        "Egypt and Assyria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 6:2"
+    },
+    {
+      "id": "amos-hard-18",
+      "text": "What does Amos say the people of Israel anoint themselves with?",
+      "options": [
+        "Perfume",
+        "Water",
+        "The finest oils",
+        "Holy oil"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 6:6"
+    },
+    {
+      "id": "amos-hard-19",
+      "text": "What was in the basket that Amos saw in his vision?",
+      "options": [
+        "Figs",
+        "Summer fruit",
+        "Locusts",
+        "Bread"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Amos 8:1"
+    },
+    {
+      "id": "amos-hard-20",
+      "text": "What does God say He will make the sun do in Amos 8:9?",
+      "options": [
+        "Stop shining",
+        "Turn red as blood",
+        "Go down at noon",
+        "Move backward"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Amos 8:9"
+    }
+  ]
+}

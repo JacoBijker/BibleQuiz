@@ -1,0 +1,286 @@
+{
+  "bookId": "ezekiel",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "ezekiel-theologian-1",
+      "text": "What theological significance does the repetition of the divine title 'Son of Man' have in Ezekiel?",
+      "options": [
+        "It emphasizes Ezekiel's prophetic authority",
+        "It stresses the prophet's human frailty before divine glory",
+        "It creates a typological connection to the Messiah",
+        "It distinguishes Ezekiel's prophecies from false prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Throughout Ezekiel",
+      "explanation": "The phrase 'Son of Man' (ben adam in Hebrew) appears approximately 93 times in Ezekiel, and correctly stresses the prophet's human frailty before divine glory. This address emphasizes the vast ontological gap between the transcendent God and the mortal prophet. Unlike option A, it actually diminishes Ezekiel's authority by highlighting his creatureliness. Option C is incorrect because in Ezekiel, the phrase does not yet carry the messianic connotations it would later develop in Daniel 7:13-14 and Jesus' self-designation, though scholars note the interesting connection in hindsight. Option D is incorrect because false prophecy is addressed through other means in Ezekiel, not through this title. Theologically, this repetitive designation serves to emphasize the proper humility required when encountering divine revelation and reinforces the theme of God's transcendence that runs throughout the book. The tension between human limitation and divine commission is central to prophetic theology in Ezekiel—God chooses to work through frail human instruments despite, or perhaps because of, their recognized weakness. This parallels Paul's later theological insight in 2 Corinthians 12:9 that divine power is made perfect in human weakness."
+    },
+    {
+      "id": "ezekiel-theologian-2",
+      "text": "What theological concept does the departure of God's glory from the temple represent?",
+      "options": [
+        "The temporary nature of ritual worship",
+        "The end of the Davidic covenant",
+        "The conditional nature of divine presence",
+        "The transition from national to individual religion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 10:18-19, 11:22-23",
+      "explanation": "The departure of God's glory (kabod) from the temple in Ezekiel 10-11 dramatically illustrates the conditional nature of divine presence. This visionary sequence—where the glory moves from the Holy of Holies to the threshold, then to the east gate, and finally to the Mount of Olives—demonstrates that God's presence is not magically bound to a sacred space but is contingent upon covenant faithfulness. Option A is incorrect because Ezekiel, as a priest, doesn't denigrate ritual worship itself but rather its corruption; indeed, his temple vision (chapters 40-48) reestablishes proper worship. Option B is incorrect because Ezekiel actually reaffirms the Davidic covenant in passages like 34:23-24 and 37:24-25. Option D contains a partial truth but oversimplifies; while Ezekiel does emphasize individual responsibility (ch. 18), he also maintains hope for national restoration. This theological moment represents a profound crisis in Israel's religious understanding—the previously unthinkable notion that Yahweh could abandon His dwelling place. The departure creates theological space for understanding exile not as God's defeat by Babylonian deities but as God's sovereign action. It also anticipates the theological development in John's Gospel where Jesus replaces the temple as the locus of divine presence (John 1:14, 2:19-21). The glory's promised return in Ezekiel 43:1-5 preserves hope that divine abandonment is disciplinary rather than final."
+    },
+    {
+      "id": "ezekiel-theologian-3",
+      "text": "How does Ezekiel's understanding of individual responsibility differ from earlier covenant theology?",
+      "options": [
+        "It rejects the concept of generational punishment completely",
+        "It emphasizes personal accountability while maintaining corporate solidarity",
+        "It introduces the concept of purgatory for individual sins",
+        "It eliminates the need for atonement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 18:1-32",
+      "explanation": "Ezekiel 18 represents a significant theological development in covenant understanding by emphasizing personal accountability while maintaining corporate solidarity. This chapter directly addresses the popular proverb, 'The fathers have eaten sour grapes, and the children's teeth are set on edge' (18:2), which reflected a deterministic view of generational punishment. Option A is incorrect because Ezekiel doesn't completely reject generational consequences—he refines their understanding within the covenant framework while maintaining that God does visit iniquity to the third and fourth generation (cf. Exodus 20:5-6). Option C is completely anachronistic as the concept of purgatory is a much later theological development absent from Hebrew thought. Option D is wrong because Ezekiel, as a priest, emphasizes the need for atonement throughout his book, particularly in his temple vision (chapters 40-48). This theological refinement was crucial for exilic Israel, providing hope that individuals could break free from the collective judgment through personal repentance. Ezekiel balances individual responsibility with communal identity, holding both in tension rather than replacing one with the other. This development anticipates Jeremiah's new covenant theology (Jer. 31:29-34) where God writes the law on individual hearts, and finds its fulfillment in the New Testament's balanced perspective on personal salvation within the corporate body of Christ. The prophet's theology responds contextually to the crisis of exile where the old corporate explanations proved insufficient for addressing individual suffering."
+    },
+    {
+      "id": "ezekiel-theologian-4",
+      "text": "What theological significance does the vision of the chariot throne (merkabah) have in Jewish mysticism?",
+      "options": [
+        "It became the foundation for apocalyptic literature",
+        "It established the concept of divine immanence",
+        "It became the basis for merkabah mysticism and contemplation of divine attributes",
+        "It provided a model for temple architecture"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 1:4-28",
+      "explanation": "Ezekiel's vision of the chariot throne (merkabah) in chapter 1 became the foundation for merkabah mysticism and contemplation of divine attributes in later Jewish tradition. This complex and mysterious vision, with its wheels within wheels, four living creatures, and the figure enthroned in sapphire, became central to Jewish mystical speculation about God's nature and presence. Option A contains partial truth since Ezekiel's vision did influence apocalyptic literature, but merkabah mysticism was its most direct and specific legacy. Option B is incorrect because the vision actually emphasizes God's transcendence and otherness rather than immanence. Option D is wrong because temple architecture followed different patterns prescribed in Torah and historical precedent. The theological significance of this vision lies in its attempt to describe the indescribable—God's glory accommodated to human perception yet still shrouded in mystery. The Talmud records that the early rabbis were cautious about interpreting this passage, considering it dangerously powerful. By the early medieval period, merkabah mysticism had developed into a full contemplative tradition focused on the divine throne and heavenly ascent, eventually evolving into the Kabbalah. This tradition sought to use Ezekiel's imagery as a ladder for mystical ascent to contemplation of God. The vision also presents a theology of divine mobility—God is not confined to the Jerusalem temple but travels with the exiles to Babylon, a profound theological comfort to the displaced community."
+    },
+    {
+      "id": "ezekiel-theologian-5",
+      "text": "What theological concept is being addressed when God states in Ezekiel 36:22, 'It is not for your sake, O house of Israel, that I am about to act, but for the sake of my holy name'?",
+      "options": [
+        "Covenant faithfulness despite Israel's unfaithfulness",
+        "Divine holiness and reputation among the nations",
+        "The priority of divine justice over mercy",
+        "The rejection of Israel as the chosen people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 36:22-23",
+      "explanation": "Ezekiel 36:22-23 addresses the theological concept of divine holiness and reputation among the nations. God declares that His restoration of Israel will occur not because of Israel's merit but for the sake of His 'holy name,' which has been profaned among the nations. The correct answer emphasizes God's concern for His reputation (literally, His 'name' or shem in Hebrew) in the international sphere. Option A contains partial truth about covenant faithfulness but misses the specific emphasis on God's reputation and holiness. Option C is incorrect because this passage actually demonstrates mercy triumphing over strict justice—Israel deserves judgment but receives restoration. Option D completely contradicts the text, which affirms Israel's election while denying that their worthiness is the basis for God's action. This theological statement reveals the ultimate purpose behind God's redemptive acts: the vindication of His character and the universal recognition of His holiness. It establishes that God's glory, not human merit, drives salvation history. This concept connects to New Testament theology where salvation is 'to the praise of his glorious grace' (Ephesians 1:6) and 'not because of works' (2 Timothy 1:9). The passage resolves the tension between Israel's continued sin and God's continued faithfulness by grounding redemption in God's character rather than human deservingness. This theological framework creates space for understanding grace as completely unmerited while maintaining God's justice and holiness."
+    },
+    {
+      "id": "ezekiel-theologian-6",
+      "text": "What theological innovation does Ezekiel introduce with the concept of God giving Israel a 'new heart and new spirit'?",
+      "options": [
+        "The possibility of gentile conversion",
+        "The concept of divine sovereignty over human will",
+        "The internalization of covenant obedience through divine enablement",
+        "The replacement of the law with grace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 36:26-27",
+      "explanation": "Ezekiel 36:26-27 introduces the theological innovation of the internalization of covenant obedience through divine enablement. God promises: 'I will give you a new heart and put a new spirit in you; I will remove from you your heart of stone and give you a heart of flesh. And I will put my Spirit in you and move you to follow my decrees and be careful to keep my laws.' This represents a profound shift from external law observance to internal transformation that enables obedience. Option A is incorrect because while gentile inclusion appears elsewhere in prophetic literature, it's not the focus of this particular innovation. Option B contains a partial truth about divine sovereignty but misses the specific innovation regarding internalized covenant faithfulness. Option D mischaracterizes the passage, which emphasizes law fulfillment rather than replacement. This theological development resolves the persistent problem of covenant violation by addressing its root cause—the human heart's inability to maintain faithfulness. By promising divine heart surgery and Spirit indwelling, Ezekiel anticipates the New Covenant theology explicitly articulated in Jeremiah 31:31-34 and finds its fulfillment in New Testament pneumatology, particularly in Paul's understanding of the Spirit-led life (Romans 8:1-17) and the new creation (2 Corinthians 5:17). The paradox of divine initiative and human responsibility is held in tension—God both gives the new heart and expects obedience. This concept represents a crucial transitional theology between Old Testament law observance and New Testament Spirit empowerment."
+    },
+    {
+      "id": "ezekiel-theologian-7",
+      "text": "How does Ezekiel's temple vision differ theologically from the Solomonic and Second Temple?",
+      "options": [
+        "It lacks the Ark of the Covenant",
+        "It emphasizes sacred space without sacrificial atonement",
+        "It includes space for gentile worship",
+        "It is centered on divine presence rather than priestly mediation"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 40-48",
+      "explanation": "Ezekiel's temple vision (chapters 40-48) differs theologically from the Solomonic and Second Temple in that it is centered on divine presence rather than priestly mediation. The climax of the vision is God's glory returning to dwell in the temple (43:1-5), with detailed measurements and procedures serving to create appropriate space for divine presence. Option A is technically correct (the Ark is indeed absent) but misses the more fundamental theological shift. Option B is incorrect because sacrificial atonement remains central in Ezekiel's temple with detailed instructions for offerings in chapters 43-46. Option C is incorrect because while there is gentile inclusion in restored Israel (47:22-23), the temple itself maintains strict boundaries of holiness. This theological vision transforms the temple from primarily a place of ritual activity to the dwelling place of God's glory, which then extends life-giving blessing to all creation (47:1-12). The vision resolves the theological crisis of God's departure (chapters 10-11) with the hope of return and renewed presence. While never physically realized, this idealized temple served as a powerful theological symbol for post-exilic Israel and influenced apocalyptic expectations. The New Testament draws on this vision when depicting Jesus as the true temple (John 2:19-21), the church as God's dwelling place (Ephesians 2:19-22), and the New Jerusalem with no temple building because God and the Lamb are its temple (Revelation 21:22). Ezekiel's temple theology emphasizes direct divine presence while maintaining proper ritual approach, holding transcendence and immanence in tension."
+    },
+    {
+      "id": "ezekiel-theologian-8",
+      "text": "What theological view of history is represented in Ezekiel's oracles against the nations?",
+      "options": [
+        "A cyclical view where empires rise and fall",
+        "A linear progression toward a messianic age",
+        "God's sovereign control over all nations for His purposes",
+        "The inevitable triumph of Israel over its enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 25-32",
+      "explanation": "Ezekiel's oracles against the nations (chapters 25-32) represent a theological view of history as under God's sovereign control, with all nations functioning as instruments for His purposes. These chapters systematically address seven nations surrounding Israel, demonstrating that Yahweh exercises authority over them just as He does over Israel. Option A presents a view more consistent with ancient Near Eastern mythologies where history eternally repeats. Option B contains partial truth about progression but lacks the emphasis on divine sovereignty central to these oracles. Option D contradicts Ezekiel's overall message where Israel itself faces severe judgment; these oracles don't promise Israel's triumph but rather God's justice for all nations. This theological framework resolves the crisis of faith triggered by Jerusalem's fall by placing even that catastrophe within God's sovereign purposes. These oracles deconstruct foreign political power (especially Egypt and Tyre) by exposing their false claims to divinity and permanence. Theologically, they demonstrate that God's covenant with Israel doesn't limit His authority over other nations—He is the universal sovereign who both judges and offers hope to all peoples. This understanding anticipates the New Testament's universalization of God's purposes to include all nations (Matthew 28:19-20; Acts 1:8). The oracles reveal a complex theology of divine purpose where even the rise and fall of empires serves God's ultimate aims, as later articulated in Romans 13:1 and Daniel's theology of kingdoms. God's control of history transcends national boundaries while still working through covenant relationship."
+    },
+    {
+      "id": "ezekiel-theologian-9",
+      "text": "What unique perspective does Ezekiel offer on the problem of evil in his lament over the king of Tyre?",
+      "options": [
+        "Evil originates from human free will alone",
+        "Evil is the absence of good rather than a positive force",
+        "Evil comes from pride and the corruption of created perfection",
+        "Evil is ultimately illusory and temporary"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 28:11-19",
+      "explanation": "In Ezekiel's lament over the king of Tyre (28:11-19), the prophet offers a unique perspective on the problem of evil as originating from pride and the corruption of created perfection. The passage describes the king as having been 'in Eden' and 'perfect in beauty' until 'wickedness was found in you' (28:13-15), suggesting that evil emerges not from an eternal dualistic principle but from the corruption of something originally good. Option A is incorrect because the text points to something deeper than mere human choice. Option B reflects a later Augustinian view not present in Ezekiel. Option D contradicts the passage's emphasis on the reality and seriousness of evil. This lament has long fascinated theologians because of its apparent allusions to a primordial fall beyond human history. Many Church Fathers and medieval commentators saw here a veiled description of Satan's fall, reading it alongside Isaiah 14. Whether intended as purely metaphorical for the Tyrian king or containing echoes of a broader cosmic narrative, the passage offers a theodicy that preserves both divine goodness in creation and the reality of evil. Theologically, it suggests that evil is not inherent in creation but represents a corruption of original perfection through pride and self-exaltation. This view influenced later Christian understandings of both human and angelic falls. The passage resolves the tension between God's perfect creation and the presence of evil by locating evil's origin in the creature's misuse of freedom rather than in God's creative intent. Evil is thus neither eternal nor necessary but a contingent corruption of the good."
+    },
+    {
+      "id": "ezekiel-theologian-10",
+      "text": "What theological concept regarding divine revelation is illustrated by Ezekiel eating the scroll?",
+      "options": [
+        "Revelation must be internalized before it can be proclaimed",
+        "The word of God is always sweet regardless of its content",
+        "Prophetic authority comes from memorizing scripture",
+        "Divine revelation should be kept secret"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 2:8-3:3",
+      "explanation": "Ezekiel's consumption of the scroll (2:8-3:3) illustrates the theological concept that divine revelation must be internalized before it can be proclaimed. God commands him to 'eat what I give you' and then 'go and speak to the people of Israel' (2:8, 3:1), establishing a clear sequence of internalization before proclamation. Option B contradicts the text, which acknowledges the scroll contains 'lamentations, mourning, and woe' (2:10), though it tastes 'sweet as honey' (3:3)—suggesting a complex relationship with divine truth. Option C misunderstands the symbolic action as literal memorization rather than internalization. Option D directly contradicts the command to proclaim the message. This powerful symbolic action reveals a theology of revelation that emphasizes the prophet's personal appropriation of God's word. The message must become part of the prophet's very being—not merely intellectual knowledge but embodied truth. This concept resolves the tension between divine and human elements in prophecy by illustrating how God's word becomes integrated with the prophet's person while maintaining its divine origin. The imagery influenced later biblical theology, including Jeremiah's similar experience (Jer. 15:16) and John's in Revelation 10:9-10, where the scroll is sweet in the mouth but bitter in the stomach. In Christian theology, this concept developed into the understanding that ministers must personally appropriate the gospel before effectively proclaiming it. The symbolism suggests that authentic prophetic ministry flows from deep personal integration of divine revelation, not merely its professional transmission."
+    },
+    {
+      "id": "ezekiel-theologian-11",
+      "text": "What theological understanding of the divine-human relationship is conveyed in the watchman metaphor?",
+      "options": [
+        "God's dependence on human agents",
+        "The prophet's delegated responsibility and accountability",
+        "The superiority of prophetic office over priestly office",
+        "The inevitability of divine judgment regardless of human response"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 3:17-21, 33:1-9",
+      "explanation": "The watchman metaphor in Ezekiel 3:17-21 and 33:1-9 conveys a theological understanding of the prophet's delegated responsibility and accountability in the divine-human relationship. God appoints Ezekiel as a watchman with the specific task of warning the wicked, holding him accountable for faithfully delivering the message while holding the hearers accountable for their response. Option A incorrectly suggests God needs human help rather than sovereignly choosing to work through human agents. Option C misses the point of the metaphor, which isn't about comparing offices but defining prophetic responsibility. Option D contradicts the passage's emphasis that human response to warning can indeed avert judgment. This metaphor resolves the theological tension between divine sovereignty and human responsibility by maintaining both God's initiative in revelation and genuine human agency in its proclamation and reception. The prophet bears responsibility for faithful warning but not for the outcome, while the hearers bear responsibility for their response to the warning. This balanced understanding influenced later biblical concepts of ministerial accountability in passages like James 3:1 and Paul's self-description as innocent of others' blood because he 'did not shrink from declaring the whole counsel of God' (Acts 20:26-27). The watchman metaphor provides a theological framework for understanding prophetic ministry that neither diminishes divine sovereignty nor eliminates human accountability. It emphasizes the seriousness of both proclaiming and receiving God's word, with eternal consequences hanging in the balance, while preserving authentic human agency within divine sovereignty."
+    },
+    {
+      "id": "ezekiel-theologian-12",
+      "text": "What theological significance does the river flowing from the temple in Ezekiel's vision have?",
+      "options": [
+        "It represents the spread of Judaism throughout the world",
+        "It symbolizes purification from ritual impurity",
+        "It portrays divine life and healing extending from God's presence",
+        "It predicts the eventual flooding of Jerusalem's enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 47:1-12",
+      "explanation": "The river flowing from the temple in Ezekiel 47:1-12 portrays divine life and healing extending from God's presence. This extraordinary river grows deeper without tributaries, transforms the Dead Sea to freshwater, causes trees with healing leaves to grow, and brings life wherever it flows—symbolizing the life-giving power of God's presence extending outward to heal and transform creation. Option A contains a partial truth about expansion but misses the central imagery of life and healing. Option B is too limited; while purification is a temple theme, this river goes far beyond ritual concerns to ecological and cosmic restoration. Option D misreads the positive imagery of healing as destructive judgment. This theological vision resolves the tension between God's transcendent holiness (requiring separation) and His restorative purposes for creation by showing how divine presence flows outward to heal rather than remaining isolated in sacred space. The river creates a powerful theological image of grace extending from the center of worship to transform even the most lifeless areas (the Dead Sea). This imagery influenced later biblical theology, including Zechariah 14:8 and culminating in Revelation 22:1-2, where John envisions 'the river of the water of life...flowing from the throne of God and of the Lamb.' Jesus draws on similar imagery in John 7:38 when he speaks of 'rivers of living water' flowing from believers. Theologically, the vision communicates that God's redemptive purpose extends beyond the temple and Israel to encompass ecological healing and universal flourishing—divine presence does not remain contained but flows outward to bring comprehensive restoration."
+    },
+    {
+      "id": "ezekiel-theologian-13",
+      "text": "What theological concept regarding resurrection is introduced in the valley of dry bones vision?",
+      "options": [
+        "Individual bodily resurrection at the end of time",
+        "The immortality of the soul",
+        "National restoration as a metaphor for resurrection",
+        "The rebirth of individuals through repentance"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 37:1-14",
+      "explanation": "The valley of dry bones vision in Ezekiel 37:1-14 introduces the theological concept of national restoration as a metaphor for resurrection. God explicitly interprets the vision for Ezekiel: 'Son of man, these bones are the whole house of Israel' (37:11), and promises to restore the nation from exile: 'I will bring you back to the land of Israel' (37:12). Option A is incorrect because while this passage later influenced individual resurrection theology, the text itself focuses on national restoration. Option B reflects Greek philosophical concepts alien to Hebrew thought. Option D individualizes what the text presents as a corporate, national reality. This powerful metaphor resolves the theological crisis of exile by offering hope that even something as seemingly final as national death can be reversed through divine power. The vision uses the imagery of resurrection—breath entering lifeless bodies—to make national restoration comprehensible, providing Israel with a theological framework for understanding their potential future despite apparent destruction. While primarily addressing national restoration, this passage does contribute to the development of resurrection theology in Judaism. As Daniel Block notes, 'The vision of dry bones coming to life provided later biblical writers with language and imagery to express the hope of individual resurrection.' It finds connections in later texts like Daniel 12:2-3 and influenced intertestamental Jewish resurrection beliefs. The New Testament extends this metaphorical understanding in Romans 11:15, where Paul describes Israel's future acceptance as 'life from the dead.' This vision thus serves as a theological bridge between the concept of national renewal and the later more developed doctrine of individual resurrection."
+    },
+    {
+      "id": "ezekiel-theologian-14",
+      "text": "What theological perspective on divine judgment is presented in Ezekiel's descriptions of Jerusalem as an unfaithful wife?",
+      "options": [
+        "Judgment as retribution proportional to the offense",
+        "Judgment as purification rather than punishment",
+        "Judgment as the natural consequence of covenant violation",
+        "Judgment as shocking and severe yet justified by the severity of sin"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 16:1-63, 23:1-49",
+      "explanation": "Ezekiel's extended allegories in chapters 16 and 23, depicting Jerusalem as an unfaithful wife, present judgment as shocking and severe yet justified by the severity of sin. These graphic and disturbing passages use explicit sexual imagery and violent language to convey the shocking nature of both Israel's betrayal and God's response. Option A is incorrect because the judgment exceeds strict proportionality to communicate moral outrage. Option B misses the punitive aspect emphasized in the text. Option C understates the active divine role in judgment portrayed in these chapters. These difficult passages serve a theological purpose through their shocking imagery. By using the metaphor of marital infidelity—universally recognized as a profound betrayal—and employing graphic language that would shock ancient listeners, Ezekiel communicates the depth of divine pain and righteous anger at covenant violation. The judgment described is brutal, yet the text insists it is justified by equally shocking sin. This theological perspective resolves the apparent disproportionality of Jerusalem's destruction by arguing that the severity of judgment corresponds to the severity of covenant violation, even if not in precise measure. The theological tension between divine love and judgment is addressed through the marriage metaphor itself—judgment occurs within a relationship of committed love. These chapters ultimately move toward hope with the promise of restoration (16:60-63), suggesting a theology where judgment, though severe, is not God's final word. This marriage metaphor influenced later biblical theology, including Revelation's depiction of the church as the Bride of Christ, creating a contrast between unfaithful Jerusalem and the faithful New Jerusalem."
+    },
+    {
+      "id": "ezekiel-theologian-15",
+      "text": "What theological concept of divine sovereignty is expressed in the vision of the four cherubim and wheels?",
+      "options": [
+        "God's transcendence beyond human comprehension",
+        "God's omnipresence in all four corners of the earth",
+        "God's mobility and freedom from geographic limitation",
+        "God's control over natural forces"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 1:4-28, 10:1-22",
+      "explanation": "The vision of the four cherubim with wheels within wheels in Ezekiel 1 and 10 expresses the theological concept of God's mobility and freedom from geographic limitation. The chariot throne with its multi-directional wheels that move without turning demonstrates divine omnidirectional mobility—God can go anywhere instantly without constraint. Option A contains truth about transcendence but misses the specific emphasis on mobility in the vision. Option B touches on omnipresence but doesn't capture the dynamic movement central to the imagery. Option D is too limited, focusing on natural forces rather than God's unrestricted movement. This vision addresses a critical theological crisis for exiled Israel: Is God still present with us in Babylon, or is He confined to Jerusalem's temple? The mobile throne chariot communicates that God's presence is not geographically constrained—He can be enthroned in Babylon as easily as in Jerusalem. This theological concept revolutionizes understanding of divine presence by separating it from a fixed sanctuary. The description of the living creatures moving 'straight ahead' without turning (1:9, 12) while the wheels could move in any direction without turning (1:17) suggests not just mobility but perfect, unhindered movement in any direction. This theology influenced later Jewish mysticism (Merkabah mysticism) and finds New Testament parallels in the understanding that God doesn't dwell in temples made by hands (Acts 7:48-50). The vision's theological significance lies in redefining divine presence in terms of sovereign freedom rather than localized constraint, providing exilic Israel with assurance of God's continued presence despite displacement from the land."
+    },
+    {
+      "id": "ezekiel-theologian-16",
+      "text": "How does the prince (nasi) in Ezekiel's restored community differ theologically from the Davidic king?",
+      "options": [
+        "The prince has more political authority",
+        "The prince functions primarily as a worship leader with limited authority",
+        "The prince is a divine rather than human figure",
+        "The prince serves as high priest as well as ruler"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 44:1-3, 45:9-17, 46:1-18",
+      "explanation": "In Ezekiel's vision of the restored community, the prince (nasi) functions primarily as a worship leader with limited authority, differing significantly from the Davidic monarchy's extensive political powers. The prince's duties center around providing offerings (45:17), observing festivals (46:1-12), and serving as a representative worshiper, with strict limitations on his property rights and powers (45:9-12, 46:16-18). Option A is incorrect because the prince actually has less political authority than the Davidic kings had. Option C is incorrect because the prince remains human, not divine. Option D is wrong because Ezekiel maintains a clear separation between princely and priestly roles. This redefined leadership model addresses the theological problem of how to restore proper governance after the failure of the monarchy that contributed to Israel's downfall. By limiting the prince's powers and emphasizing his worship responsibilities, Ezekiel's vision corrects the abuses of power that characterized many Davidic kings. This theological innovation creates a more balanced power structure that prevents the corruption that led to exile. Interestingly, the term 'nasi' (prince) was later adopted by post-exilic Jewish communities for their leaders who served under foreign rule, lacking full sovereignty but maintaining leadership within the community. In messianic interpretation, some scholars see this limited prince as distinct from the Davidic shepherd-king promised in Ezekiel 34:23-24 and 37:24-25, creating space for a dual leadership model that influenced later expectations of both a royal Messiah and a priestly Messiah. The New Testament presents Jesus as fulfilling both royal and priestly roles while rejecting political domination (John 18:36)—a theology that resonates with Ezekiel's redefined leadership."
+    },
+    {
+      "id": "ezekiel-theologian-17",
+      "text": "What theological perspective on theodicy (the problem of evil) does Ezekiel offer in explaining Jerusalem's destruction?",
+      "options": [
+        "Evil comes from God's arbitrary will",
+        "Evil is permitted but not caused by God",
+        "Evil is divine judgment in response to human sin",
+        "Evil is illusory and not real suffering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 5:5-17, 9:1-11, 14:12-23",
+      "explanation": "Ezekiel addresses the theodicy question by consistently presenting Jerusalem's destruction as divine judgment in response to human sin. Throughout the book, especially in passages like 5:5-17, 9:1-11, and 14:12-23, Ezekiel insists that Jerusalem's suffering is not arbitrary or unjust but is God's direct response to Israel's persistent covenant violations. Option A mischaracterizes Ezekiel's theology, which emphasizes God's justice rather than arbitrariness. Option B conflicts with Ezekiel's presentation of God actively sending judgment, not merely permitting it. Option D contradicts the prophet's vivid acknowledgment of real suffering. This theological perspective resolves the crisis of faith triggered by national catastrophe by providing a moral framework for understanding suffering. Rather than suggesting God has been defeated or is unjust, Ezekiel maintains that suffering serves divine justice. The repeated refrain 'they will know that I am the LORD' (appearing over 60 times) indicates that judgment serves the purpose of revealing God's character. Ezekiel's theodicy differs from simplistic retribution by recognizing the complexity of judgment—it affects the righteous alongside the wicked (21:3-4), yet maintains that God distinguishes between them (9:4-6, 18:1-32). This theological framework influenced later biblical perspectives, including Jesus' warning about Jerusalem's destruction (Luke 19:41-44) and Paul's explanation of suffering in Romans 1-3. The view that suffering can be divinely ordained judgment, while difficult, provides meaning within covenant theology—suffering is neither meaningless nor outside God's control but serves His ultimate purposes of justice and restoration. Ezekiel balances this harsh theodicy with visions of future hope (chapters 34-48), suggesting that judgment, though real and deserved, is not God's final word."
+    },
+    {
+      "id": "ezekiel-theologian-18",
+      "text": "What theological concept regarding repentance is developed in Ezekiel 18?",
+      "options": [
+        "Repentance is impossible after certain sins",
+        "Repentance must be accompanied by sacrifice",
+        "Repentance is effective regardless of past righteousness or wickedness",
+        "Repentance requires priestly mediation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 18:21-32",
+      "explanation": "Ezekiel 18 develops the radical theological concept that repentance is effective regardless of past righteousness or wickedness. The chapter states explicitly: 'If a wicked person turns away from all the sins they have committed and keeps all my decrees...none of the offenses they have committed will be remembered against them' (18:21-22). Conversely, 'If a righteous person turns from their righteousness and commits sin...none of the righteous things that person has done will be remembered' (18:24). Option A contradicts the chapter's emphasis on the possibility of turning from wickedness. Option B neglects the exilic context where temple sacrifice was impossible. Option D contradicts the direct divine-human relationship depicted in the chapter. This theological concept resolves the crisis of deterministic fatalism expressed in the proverb 'The parents have eaten sour grapes, and the children's teeth are set on edge' (18:2), which suggested that exiles were trapped by ancestral sin. Ezekiel presents a dynamic understanding of divine judgment that focuses on present orientation rather than past history. This emphasis on the efficacy of repentance regardless of past record provides hope for the exilic community while emphasizing personal responsibility. This theology anticipates New Testament teachings like Jesus' parable of the prodigal son (Luke 15:11-32) and the thief on the cross (Luke 23:39-43). Ezekiel's concept creates theological space for genuine human agency within divine sovereignty—people can change their destiny through repentance. The chapter concludes with God's declaration: 'I take no pleasure in the death of anyone...Repent and live!' (18:32), revealing divine mercy as the context for this theological understanding of repentance's power to completely transform one's standing before God."
+    },
+    {
+      "id": "ezekiel-theologian-19",
+      "text": "What theological innovation does Ezekiel present regarding the purpose of the Sabbath?",
+      "options": [
+        "The Sabbath as a sign of Israel's unique covenant relationship",
+        "The Sabbath as a universal human obligation",
+        "The Sabbath as primarily for worship rather than rest",
+        "The Sabbath as no longer binding in exile"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 20:12, 20",
+      "explanation": "In Ezekiel 20:12 and 20, the prophet presents the theological innovation of understanding the Sabbath primarily as a sign (ot) of Israel's unique covenant relationship with God: 'I gave them my Sabbaths as a sign between us, so they would know that I the LORD made them holy.' While the Sabbath existed in earlier texts, Ezekiel emphasizes its role as a covenant marker that distinguishes Israel. Option B contradicts this text's emphasis on Sabbath as specifically linked to Israel's covenant. Option C misrepresents Ezekiel's emphasis on Sabbath as a sign rather than focusing on its practical function. Option D directly contradicts 20:13-24, where Sabbath violation is condemned even outside the land. This theological perspective resolves the crisis of national identity in exile by emphasizing a portable covenant sign that could be practiced anywhere, unlike temple worship. In a foreign land where many identity markers were impossible to maintain, Sabbath observance became a crucial way of preserving covenant identity. Ezekiel builds on earlier Sabbath traditions but gives them new significance by emphasizing the sign aspect, which appears in Exodus 31:13-17 but becomes central in Ezekiel's theology. This understanding influenced post-exilic Jewish identity, where Sabbath observance became a defining boundary marker. The theological tension between universal and particular aspects of Sabbath would later develop in Christian theology, with Paul addressing whether Gentile believers needed to observe the Sabbath (Colossians 2:16-17, Romans 14:5-6). Ezekiel's emphasis on Sabbath as a covenant sign provided theological grounding for maintaining Jewish identity in diaspora settings throughout history, offering a way to embody covenant faithfulness without land, temple, or political autonomy."
+    },
+    {
+      "id": "ezekiel-theologian-20",
+      "text": "What theological concept of divine presence is conveyed by the name of the city in Ezekiel's final vision: 'The LORD is There'?",
+      "options": [
+        "The localization of God in the temple",
+        "The restoration of the Shekinah glory",
+        "The universalization of divine presence",
+        "The permanent and defining divine indwelling"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Ezekiel 48:35",
+      "explanation": "The name given to the restored city in Ezekiel's final vision—'Yahweh Shammah' or 'The LORD is There' (48:35)—conveys the theological concept of permanent and defining divine indwelling. This name suggests that God's presence becomes the essential characteristic and identity of the city, not merely a visitor or temporary resident. Option A contradicts the book's trajectory away from limited localization. Option B contains partial truth about glory restoration (43:1-5) but misses how the divine presence now defines the entire city, not just the temple. Option C overstates the universalization when the focus remains on God's special presence in this particular city. This culminating theological statement resolves the crisis that initiated the book—God's glory departing from the temple (chapters 10-11). The circular narrative moves from divine absence to divine presence so complete that it names the city itself. The name suggests that divine presence is no longer contingent or at risk of withdrawal but has become permanent and definitive. This theological vision transcends the historical reality of Jerusalem to create an eschatological hope. It influenced later apocalyptic literature and finds its ultimate expression in Revelation 21:3, 22-23, where God's dwelling with humanity becomes complete and the New Jerusalem needs no temple because God and the Lamb are directly present. The theological concept expressed in this name maintains the particularity of divine presence (in a specific city) while suggesting its permanence and centrality to community identity. The progression from Ezekiel 10-11 (glory departing) to 43:1-5 (glory returning to temple) to 48:35 (God's presence defining the city) reveals a theological trajectory toward increasingly intimate and secure divine presence, culminating in a communion where God's presence becomes the defining reality of human community."
+    }
+  ]
+}

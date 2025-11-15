@@ -1,0 +1,266 @@
+{
+  "bookId": "deuteronomy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "deut-hard-1",
+      "text": "How many cities of refuge were designated east of the Jordan?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 4:41-43"
+    },
+    {
+      "id": "deut-hard-2",
+      "text": "What were the names of the cities of refuge east of the Jordan?",
+      "options": [
+        "Hebron, Shechem, and Kedesh",
+        "Ramoth, Golan, and Bezer",
+        "Jericho, Ai, and Gilgal",
+        "Dan, Bethel, and Shiloh"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 4:43"
+    },
+    {
+      "id": "deut-hard-3",
+      "text": "Which tribe received no land inheritance?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Levi",
+        "Reuben"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 10:9"
+    },
+    {
+      "id": "deut-hard-4",
+      "text": "How often was the tithe to be brought to the central sanctuary?",
+      "options": [
+        "Every month",
+        "Every year",
+        "Every three years",
+        "Every seven years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 14:22-23"
+    },
+    {
+      "id": "deut-hard-5",
+      "text": "What was the purpose of the third-year tithe?",
+      "options": [
+        "For the priests only",
+        "For the Levites, foreigners, orphans, and widows",
+        "For temple repairs",
+        "For the king's treasury"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 14:28-29"
+    },
+    {
+      "id": "deut-hard-6",
+      "text": "How often were debts to be canceled?",
+      "options": [
+        "Every year",
+        "Every three years",
+        "Every seven years",
+        "Every fifty years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 15:1-2"
+    },
+    {
+      "id": "deut-hard-7",
+      "text": "What was given to a Hebrew servant who chose to remain with his master?",
+      "options": [
+        "Land",
+        "A mark on his ear",
+        "Special clothing",
+        "A new name"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 15:16-17"
+    },
+    {
+      "id": "deut-hard-8",
+      "text": "What were the three pilgrimage festivals mentioned in Deuteronomy?",
+      "options": [
+        "Passover, Weeks, and Tabernacles",
+        "Trumpets, Atonement, and Booths",
+        "Firstfruits, Pentecost, and Harvest",
+        "Unleavened Bread, Ingathering, and New Moon"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 16:16"
+    },
+    {
+      "id": "deut-hard-9",
+      "text": "What was the punishment for worshiping other gods?",
+      "options": [
+        "Exile",
+        "Imprisonment",
+        "Death by stoning",
+        "Loss of property"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 17:2-7"
+    },
+    {
+      "id": "deut-hard-10",
+      "text": "What three restrictions were placed on future kings of Israel?",
+      "options": [
+        "No foreign alliances, no taxation, no palaces",
+        "No multiple wives, no great wealth, no many horses",
+        "No standing army, no high officials, no trade",
+        "No personal property, no family, no travel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 17:16-17"
+    },
+    {
+      "id": "deut-hard-11",
+      "text": "What was a king of Israel required to do regarding the law?",
+      "options": [
+        "Memorize it",
+        "Write a copy of it",
+        "Teach it to others",
+        "Revise it yearly"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 17:18-19"
+    },
+    {
+      "id": "deut-hard-12",
+      "text": "What practices associated with other religions were forbidden to the Israelites?",
+      "options": [
+        "Child sacrifice, divination, sorcery, and spiritism",
+        "Vegetarianism, celibacy, and silence",
+        "Building temples, creating images, and singing",
+        "Using incense, lighting candles, and praying"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 18:9-14"
+    },
+    {
+      "id": "deut-hard-13",
+      "text": "What was the purpose of the cities of refuge?",
+      "options": [
+        "For storing grain",
+        "For leper colonies",
+        "For protection of accidental killers",
+        "For religious ceremonies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 19:1-10"
+    },
+    {
+      "id": "deut-hard-14",
+      "text": "What ceremony was performed before going to war?",
+      "options": [
+        "Sacrifice of animals",
+        "Anointing of weapons",
+        "Officers addressing the troops",
+        "Fasting and prayer"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 20:1-9"
+    },
+    {
+      "id": "deut-hard-15",
+      "text": "What was to be done with fruit trees when besieging a city?",
+      "options": [
+        "Cut them all down",
+        "Only cut down trees that weren't fruit-bearing",
+        "Harvest the fruit first",
+        "Leave them for the inhabitants"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 20:19-20"
+    },
+    {
+      "id": "deut-hard-16",
+      "text": "What rights did a firstborn son have even if his mother was less loved?",
+      "options": [
+        "Double portion of inheritance",
+        "The family priesthood",
+        "Leadership of the tribe",
+        "Control of all property"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 21:15-17"
+    },
+    {
+      "id": "deut-hard-17",
+      "text": "What was the 'law of the bird's nest'?",
+      "options": [
+        "Never disturb birds' nests",
+        "Take young but let the mother go",
+        "Take eggs but not the nest",
+        "Only take nests from certain trees"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 22:6-7"
+    },
+    {
+      "id": "deut-hard-18",
+      "text": "What was commanded regarding a brother's widow if he died childless?",
+      "options": [
+        "She must remain a widow",
+        "His brother should marry her",
+        "She should return to her father's house",
+        "She should marry outside the tribe"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 25:5-10"
+    },
+    {
+      "id": "deut-hard-19",
+      "text": "What ceremony was associated with refusing to marry a brother's widow?",
+      "options": [
+        "Cutting of hair",
+        "Removal of sandal and spitting",
+        "Burning of clothing",
+        "Breaking of pottery"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 25:7-10"
+    },
+    {
+      "id": "deut-hard-20",
+      "text": "Where was Moses buried?",
+      "options": [
+        "In a valley in Moab",
+        "On Mount Nebo",
+        "In the promised land",
+        "No one knows"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 34:6"
+    }
+  ]
+}

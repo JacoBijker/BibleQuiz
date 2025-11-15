@@ -1,0 +1,266 @@
+{
+  "bookId": "job",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "job-hard-1",
+      "text": "What did Job regularly do for his children after their feasts?",
+      "options": [
+        "Gave them additional blessings",
+        "Punished them for excess",
+        "Offered sacrifices for them in case they had sinned",
+        "Hosted a special dinner"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Job 1:4-5"
+    },
+    {
+      "id": "job-hard-2",
+      "text": "How many servants reported the disasters to Job?",
+      "options": [
+        "One",
+        "Three",
+        "Four",
+        "Seven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Job 1:13-19"
+    },
+    {
+      "id": "job-hard-3",
+      "text": "What phrase does Job repeat in his first response to calamity?",
+      "options": [
+        "\"Why has God done this?\"",
+        "\"The Lord gave, and the Lord has taken away\"",
+        "\"Woe is me\"",
+        "\"My pain is greater than I can bear\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 1:21"
+    },
+    {
+      "id": "job-hard-4",
+      "text": "What day did Satan present himself before the Lord with the sons of God?",
+      "options": [
+        "The first day",
+        "The Sabbath",
+        "Not specified",
+        "The day of atonement"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Job 1:6, 2:1"
+    },
+    {
+      "id": "job-hard-5",
+      "text": "According to Satan, what did he do before appearing before God?",
+      "options": [
+        "Roaming throughout the earth",
+        "Watching Job",
+        "Testing other faithful people",
+        "Preparing arguments"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Job 1:7"
+    },
+    {
+      "id": "job-hard-6",
+      "text": "What famous statement does Job make about death in his lament?",
+      "options": [
+        "\"There I would be at peace\"",
+        "\"I loathe my life\"",
+        "\"Naked I came from my mother's womb, and naked shall I return\"",
+        "\"Why did I not die at birth?\""
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Job 3:11"
+    },
+    {
+      "id": "job-hard-7",
+      "text": "What creature does Eliphaz describe in his night vision?",
+      "options": [
+        "A fiery serpent",
+        "A spirit or form",
+        "An angel with many wings",
+        "A beast with many horns"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 4:12-16"
+    },
+    {
+      "id": "job-hard-8",
+      "text": "According to Eliphaz, what happens to those who are wise in their own eyes?",
+      "options": [
+        "They will be blessed",
+        "God catches them in their own craftiness",
+        "They will rule over nations",
+        "They will be humbled but then exalted"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 5:13"
+    },
+    {
+      "id": "job-hard-9",
+      "text": "What metaphor does Job use to describe his friends?",
+      "options": [
+        "Broken vessels",
+        "Treacherous brook",
+        "Faithless shepherd",
+        "Poisonous plants"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 6:15"
+    },
+    {
+      "id": "job-hard-10",
+      "text": "What does Job say about his days?",
+      "options": [
+        "They are few and full of trouble",
+        "They are swifter than a weaver's shuttle",
+        "They will be long and prosperous",
+        "They are numbered by God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 7:6"
+    },
+    {
+      "id": "job-hard-11",
+      "text": "What plant does Bildad use as a metaphor for the godless person?",
+      "options": [
+        "Thorn bush",
+        "Withered grass",
+        "Papyrus",
+        "Cedar tree"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Job 8:11-13"
+    },
+    {
+      "id": "job-hard-12",
+      "text": "What constellations does Job mention that God created?",
+      "options": [
+        "The Bear, Orion, and the Pleiades",
+        "The Great Lion and the Archer",
+        "The Seven Stars and the Moon",
+        "The Morning Star and Evening Star"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Job 9:9"
+    },
+    {
+      "id": "job-hard-13",
+      "text": "What is the meaning of the name 'Jemimah'?",
+      "options": [
+        "Beautiful",
+        "Dove",
+        "Blessed",
+        "Precious jewel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 42:14"
+    },
+    {
+      "id": "job-hard-14",
+      "text": "What is the meaning of the name 'Keziah'?",
+      "options": [
+        "Beautiful",
+        "Cinnamon spice",
+        "Blessed",
+        "Precious jewel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 42:14"
+    },
+    {
+      "id": "job-hard-15",
+      "text": "What is the meaning of the name 'Keren-Happuch'?",
+      "options": [
+        "Horn of beauty",
+        "Crown of joy",
+        "Vessel of praise",
+        "Light of dawn"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Job 42:14"
+    },
+    {
+      "id": "job-hard-16",
+      "text": "What specific animal does God first mention when questioning Job?",
+      "options": [
+        "Lion",
+        "Eagle",
+        "Leviathan",
+        "Wild donkey"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Job 39:5"
+    },
+    {
+      "id": "job-hard-17",
+      "text": "What was the name of Elihu's father?",
+      "options": [
+        "Zophar",
+        "Barachel",
+        "Eliphaz",
+        "Bildad"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Job 32:2"
+    },
+    {
+      "id": "job-hard-18",
+      "text": "From which clan was Elihu?",
+      "options": [
+        "Buzite",
+        "Temanite",
+        "Shuhite",
+        "Naamathite"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Job 32:2"
+    },
+    {
+      "id": "job-hard-19",
+      "text": "What food does Job say has no taste in his suffering?",
+      "options": [
+        "Bread",
+        "Meat",
+        "The white of an egg",
+        "Honey"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Job 6:6-7"
+    },
+    {
+      "id": "job-hard-20",
+      "text": "According to the book of Job, how many times did Eliphaz speak to Job?",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "Four times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Job 4-5, 15, 22"
+    }
+  ]
+}

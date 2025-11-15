@@ -1,0 +1,266 @@
+{
+  "bookId": "1chronicles",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1chronicles-easy-1",
+      "text": "Which king of Israel moved the Ark of the Covenant to Jerusalem?",
+      "options": [
+        "Saul",
+        "David",
+        "Solomon",
+        "Rehoboam"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 15:1-3"
+    },
+    {
+      "id": "1chronicles-easy-2",
+      "text": "Who was the first king of Israel according to 1 Chronicles?",
+      "options": [
+        "David",
+        "Saul",
+        "Solomon",
+        "Samuel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 10:1-2"
+    },
+    {
+      "id": "1chronicles-easy-3",
+      "text": "Which city did David make the capital of Israel?",
+      "options": [
+        "Bethlehem",
+        "Hebron",
+        "Jerusalem",
+        "Samaria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 11:4-9"
+    },
+    {
+      "id": "1chronicles-easy-4",
+      "text": "What was the name of the threshing floor David purchased to build an altar to God?",
+      "options": [
+        "Araunah's threshing floor",
+        "Ornan's threshing floor",
+        "Obed's threshing floor",
+        "Machpelah's threshing floor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 21:18-19"
+    },
+    {
+      "id": "1chronicles-easy-5",
+      "text": "Who did God choose to build the temple instead of David?",
+      "options": [
+        "Nathan",
+        "Solomon",
+        "Absalom",
+        "Joab"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 17:11-12"
+    },
+    {
+      "id": "1chronicles-easy-6",
+      "text": "How did King Saul die according to 1 Chronicles?",
+      "options": [
+        "In battle against the Philistines",
+        "By natural causes",
+        "By David's hand",
+        "By a disease"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 10:1-6"
+    },
+    {
+      "id": "1chronicles-easy-7",
+      "text": "Who was David's mighty warrior who killed a lion in a pit on a snowy day?",
+      "options": [
+        "Joab",
+        "Abishai",
+        "Benaiah",
+        "Asahel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 11:22"
+    },
+    {
+      "id": "1chronicles-easy-8",
+      "text": "What did David collect in preparation for building the temple?",
+      "options": [
+        "Weapons",
+        "Food",
+        "Building materials",
+        "Livestock"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 22:2-5"
+    },
+    {
+      "id": "1chronicles-easy-9",
+      "text": "Why was David not allowed to build the temple?",
+      "options": [
+        "He was too old",
+        "He had shed too much blood",
+        "He lacked the skills",
+        "He was not a priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 22:8"
+    },
+    {
+      "id": "1chronicles-easy-10",
+      "text": "How many years did David reign as king?",
+      "options": [
+        "20 years",
+        "30 years",
+        "40 years",
+        "50 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 29:27"
+    },
+    {
+      "id": "1chronicles-easy-11",
+      "text": "Which tribe was responsible for carrying the Ark of the Covenant?",
+      "options": [
+        "Judah",
+        "Reuben",
+        "Levites",
+        "Benjamin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 15:2"
+    },
+    {
+      "id": "1chronicles-easy-12",
+      "text": "What happened to Uzza when he touched the Ark of the Covenant?",
+      "options": [
+        "He was blessed",
+        "He was healed",
+        "He was struck dead",
+        "He became a prophet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 13:9-10"
+    },
+    {
+      "id": "1chronicles-easy-13",
+      "text": "What did David do when the Ark was brought to Jerusalem?",
+      "options": [
+        "He sacrificed animals",
+        "He danced before the Lord",
+        "He prayed for three days",
+        "He fasted for a week"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 15:29"
+    },
+    {
+      "id": "1chronicles-easy-14",
+      "text": "Which Philistine city did David defeat and take control of?",
+      "options": [
+        "Gath",
+        "Ekron",
+        "Ashdod",
+        "Gaza"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 18:1"
+    },
+    {
+      "id": "1chronicles-easy-15",
+      "text": "What sin did David commit that caused a plague in Israel?",
+      "options": [
+        "He married foreign women",
+        "He worshipped idols",
+        "He counted the fighting men of Israel",
+        "He refused to pay tribute"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 21:1-7"
+    },
+    {
+      "id": "1chronicles-easy-16",
+      "text": "How many people died in the plague that came upon Israel after David's sin?",
+      "options": [
+        "7,000",
+        "70,000",
+        "700,000",
+        "7,000,000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 21:14"
+    },
+    {
+      "id": "1chronicles-easy-17",
+      "text": "What did David see at the threshing floor of Ornan?",
+      "options": [
+        "A burning bush",
+        "The glory of God",
+        "An angel with a drawn sword",
+        "The Ark of the Covenant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 21:16"
+    },
+    {
+      "id": "1chronicles-easy-18",
+      "text": "How many musicians did David appoint to serve at the tabernacle?",
+      "options": [
+        "288",
+        "4,000",
+        "24,000",
+        "38,000"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 25:7"
+    },
+    {
+      "id": "1chronicles-easy-19",
+      "text": "Into how many divisions did David organize the priests?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 24:1-19"
+    },
+    {
+      "id": "1chronicles-easy-20",
+      "text": "What happened to the kingdom after David died?",
+      "options": [
+        "It was divided",
+        "It was conquered",
+        "Solomon became king",
+        "The people chose a new king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 29:22-25"
+    }
+  ]
+}

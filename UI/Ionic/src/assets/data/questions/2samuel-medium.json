@@ -1,0 +1,266 @@
+{
+  "bookId": "2samuel",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2samuel-medium-1",
+      "text": "What did the Amalekite who brought news of Saul's death claim to have done?",
+      "options": [
+        "Killed Saul at his request",
+        "Tried to save Saul",
+        "Buried Saul's body",
+        "Captured Saul's crown"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 1:6-10"
+    },
+    {
+      "id": "2samuel-medium-2",
+      "text": "What happened to the Amalekite who claimed to have killed Saul?",
+      "options": [
+        "David rewarded him",
+        "David had him executed",
+        "David sent him back to his country",
+        "David imprisoned him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 1:14-16"
+    },
+    {
+      "id": "2samuel-medium-3",
+      "text": "Where was David first anointed as king over Judah?",
+      "options": [
+        "Jerusalem",
+        "Bethlehem",
+        "Hebron",
+        "Ziklag"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 2:1-4"
+    },
+    {
+      "id": "2samuel-medium-4",
+      "text": "Who did Abner make king over Israel after Saul's death?",
+      "options": [
+        "Himself",
+        "Ishbosheth (Ish-bosheth)",
+        "Mephibosheth",
+        "Absalom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 2:8-9"
+    },
+    {
+      "id": "2samuel-medium-5",
+      "text": "How long did David reign in Hebron before becoming king over all Israel?",
+      "options": [
+        "3 years",
+        "7 years and 6 months",
+        "10 years",
+        "12 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 2:11, 5:5"
+    },
+    {
+      "id": "2samuel-medium-6",
+      "text": "Who killed Abner?",
+      "options": [
+        "David",
+        "Joab",
+        "Ishbosheth",
+        "Asahel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 3:27"
+    },
+    {
+      "id": "2samuel-medium-7",
+      "text": "Why did Joab kill Abner?",
+      "options": [
+        "For political power",
+        "On David's orders",
+        "To avenge his brother Asahel's death",
+        "Because Abner was planning to kill David"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 3:27, 30"
+    },
+    {
+      "id": "2samuel-medium-8",
+      "text": "Who killed Ishbosheth, Saul's son?",
+      "options": [
+        "David",
+        "Joab",
+        "Abner",
+        "Baanah and Rechab"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Samuel 4:5-8"
+    },
+    {
+      "id": "2samuel-medium-9",
+      "text": "What did David do to Ishbosheth's killers?",
+      "options": [
+        "Rewarded them",
+        "Executed them",
+        "Exiled them",
+        "Made them his bodyguards"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 4:9-12"
+    },
+    {
+      "id": "2samuel-medium-10",
+      "text": "Which group of people inhabited Jerusalem before David captured it?",
+      "options": [
+        "Amalekites",
+        "Philistines",
+        "Jebusites",
+        "Hittites"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 5:6"
+    },
+    {
+      "id": "2samuel-medium-11",
+      "text": "How did David's men enter Jerusalem to capture it?",
+      "options": [
+        "Through the main gate",
+        "By scaling the walls",
+        "Through the water shaft",
+        "By bribing the guards"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 5:8"
+    },
+    {
+      "id": "2samuel-medium-12",
+      "text": "Who was Jonathan's disabled son that David showed kindness to?",
+      "options": [
+        "Armoni",
+        "Mephibosheth",
+        "Ishbosheth",
+        "Merib-baal"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 9:1-13"
+    },
+    {
+      "id": "2samuel-medium-13",
+      "text": "What was Mephibosheth's disability?",
+      "options": [
+        "He was blind",
+        "He was deaf",
+        "He was lame in both feet",
+        "He had leprosy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 4:4, 9:13"
+    },
+    {
+      "id": "2samuel-medium-14",
+      "text": "Who was the servant of Saul's household that David assigned to serve Mephibosheth?",
+      "options": [
+        "Ziba",
+        "Shimeah",
+        "Barzillai",
+        "Machir"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 9:9-10"
+    },
+    {
+      "id": "2samuel-medium-15",
+      "text": "Who was the father of Bathsheba's husband?",
+      "options": [
+        "Nathan",
+        "Ahithophel",
+        "Eliam",
+        "Joab"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 11:3, 23:34"
+    },
+    {
+      "id": "2samuel-medium-16",
+      "text": "What did Nathan prophesy would happen to David's household because of his sin with Bathsheba?",
+      "options": [
+        "Disease would plague them",
+        "The sword would never depart from his house",
+        "They would be exiled to Babylon",
+        "They would lose the kingdom immediately"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 12:10"
+    },
+    {
+      "id": "2samuel-medium-17",
+      "text": "What happened to David and Bathsheba's first child?",
+      "options": [
+        "He became king after David",
+        "He was exiled",
+        "He died",
+        "He became a priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 12:18"
+    },
+    {
+      "id": "2samuel-medium-18",
+      "text": "What was the name of David and Bathsheba's second son?",
+      "options": [
+        "Absalom",
+        "Solomon",
+        "Nathan",
+        "Adonijah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 12:24"
+    },
+    {
+      "id": "2samuel-medium-19",
+      "text": "What terrible act did Amnon commit against his half-sister Tamar?",
+      "options": [
+        "He stole her inheritance",
+        "He had her banished",
+        "He sexually assaulted her",
+        "He tried to kill her"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Samuel 13:1-14"
+    },
+    {
+      "id": "2samuel-medium-20",
+      "text": "Who killed Amnon to avenge his sister Tamar?",
+      "options": [
+        "David",
+        "Absalom",
+        "Jonadab",
+        "Solomon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 13:28-29"
+    }
+  ]
+}

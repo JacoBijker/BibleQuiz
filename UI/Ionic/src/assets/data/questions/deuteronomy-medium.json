@@ -1,0 +1,266 @@
+{
+  "bookId": "deuteronomy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "deut-medium-1",
+      "text": "How many days' journey was it from Horeb to Kadesh Barnea?",
+      "options": [
+        "Seven days",
+        "Eleven days",
+        "Forty days",
+        "Thirty days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 1:2"
+    },
+    {
+      "id": "deut-medium-2",
+      "text": "Who were the three giant peoples mentioned as living in Canaan?",
+      "options": [
+        "Hittites, Jebusites, and Hivites",
+        "Philistines, Moabites, and Edomites",
+        "Anakites, Emites, and Zamzummites",
+        "Amorites, Perizzites, and Girgashites"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 2:10-11, 20"
+    },
+    {
+      "id": "deut-medium-3",
+      "text": "Which king had a bed made of iron that was nine cubits long?",
+      "options": [
+        "Sihon",
+        "Og",
+        "Balak",
+        "Eglon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 3:11"
+    },
+    {
+      "id": "deut-medium-4",
+      "text": "What did Moses say was the reason God would drive out the nations before Israel?",
+      "options": [
+        "Israel's righteousness",
+        "The wickedness of those nations",
+        "Israel's military might",
+        "God's promise to Abraham"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 9:4-5"
+    },
+    {
+      "id": "deut-medium-5",
+      "text": "What did Moses say about finding a prophet's words to be true?",
+      "options": [
+        "Ask the high priest",
+        "Look for a sign",
+        "If it doesn't come to pass, it wasn't from God",
+        "Accept it if he performs miracles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 18:21-22"
+    },
+    {
+      "id": "deut-medium-6",
+      "text": "What was required to establish guilt in a legal matter?",
+      "options": [
+        "The testimony of one witness",
+        "The testimony of two or three witnesses",
+        "The testimony of a priest",
+        "The testimony of a judge"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 19:15"
+    },
+    {
+      "id": "deut-medium-7",
+      "text": "What happened to a false witness in Israel?",
+      "options": [
+        "They were pardoned",
+        "They received the punishment they intended for the accused",
+        "They paid a fine",
+        "They were exiled"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 19:16-19"
+    },
+    {
+      "id": "deut-medium-8",
+      "text": "What were Israelite soldiers with a new house, vineyard, or betrothed allowed to do?",
+      "options": [
+        "Fight in the front lines",
+        "Train other soldiers",
+        "Return home without fighting",
+        "Serve as spies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 20:5-7"
+    },
+    {
+      "id": "deut-medium-9",
+      "text": "What were the Israelites supposed to do if they found a dead body in a field?",
+      "options": [
+        "Bury it immediately",
+        "Report it to the priests",
+        "Perform a ceremony with a heifer",
+        "Leave it for the birds"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 21:1-9"
+    },
+    {
+      "id": "deut-medium-10",
+      "text": "What was the punishment for a rebellious son?",
+      "options": [
+        "Imprisonment",
+        "Slavery",
+        "Exile",
+        "Death by stoning"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 21:18-21"
+    },
+    {
+      "id": "deut-medium-11",
+      "text": "What was an Israelite commanded to do if they found their enemy's ox or donkey straying?",
+      "options": [
+        "Take it for themselves",
+        "Return it to its owner",
+        "Leave it alone",
+        "Report it to the judges"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 22:1-4"
+    },
+    {
+      "id": "deut-medium-12",
+      "text": "What were Israelites commanded to build on the roof of a new house?",
+      "options": [
+        "An altar",
+        "A parapet (railing)",
+        "A tent",
+        "A fire pit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 22:8"
+    },
+    {
+      "id": "deut-medium-13",
+      "text": "Which nations were permanently excluded from the assembly of the Lord?",
+      "options": [
+        "Egyptians and Edomites",
+        "Philistines and Canaanites",
+        "Ammonites and Moabites",
+        "Hittites and Jebusites"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 23:3"
+    },
+    {
+      "id": "deut-medium-14",
+      "text": "What was a newly married man exempt from for one year?",
+      "options": [
+        "Paying taxes",
+        "Military service",
+        "Working his field",
+        "Attending festivals"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 24:5"
+    },
+    {
+      "id": "deut-medium-15",
+      "text": "What was the punishment for using dishonest weights and measures?",
+      "options": [
+        "A fine",
+        "A curse from God",
+        "Public flogging",
+        "Death"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 25:13-16"
+    },
+    {
+      "id": "deut-medium-16",
+      "text": "Which people were the Israelites commanded to blot out the memory of?",
+      "options": [
+        "Egyptians",
+        "Canaanites",
+        "Amalekites",
+        "Philistines"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 25:17-19"
+    },
+    {
+      "id": "deut-medium-17",
+      "text": "What was the ceremony of the firstfruits?",
+      "options": [
+        "Burning the first harvest",
+        "Offering the first produce to God",
+        "Planting the first seeds",
+        "Eating the first meal"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 26:1-11"
+    },
+    {
+      "id": "deut-medium-18",
+      "text": "Where were the blessings and curses to be pronounced?",
+      "options": [
+        "Mount Sinai and Mount Horeb",
+        "Mount Ebal and Mount Gerizim",
+        "Mount Hermon and Mount Carmel",
+        "Mount Nebo and Mount Pisgah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 27:11-13"
+    },
+    {
+      "id": "deut-medium-19",
+      "text": "What did Moses tell the people was 'not too hard for you or beyond your reach'?",
+      "options": [
+        "Conquering Canaan",
+        "Following God's commands",
+        "Building the temple",
+        "Understanding the law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 30:11"
+    },
+    {
+      "id": "deut-medium-20",
+      "text": "What final choice did Moses set before the people?",
+      "options": [
+        "Worship or sacrifice",
+        "War or peace",
+        "Life and prosperity or death and destruction",
+        "Famine or plenty"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 30:15-20"
+    }
+  ]
+}

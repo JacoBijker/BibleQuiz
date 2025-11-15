@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-moral-hard",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-moral-hard-001",
+      "text": "How does the tension between Ancient Near Eastern honor-shame moral frameworks and biblical guilt-grace systems create interpretive challenges when reconciling Exodus 21:24 ('eye for eye') with Matthew 5:39 ('turn the other cheek')?",
+      "options": [
+        "The codes reflect different cultural moral paradigms that cannot be harmonized without understanding their anthropological contexts",
+        "Jesus was simply updating outdated laws for a new dispensation",
+        "Both passages teach identical principles using different cultural expressions",
+        "The contradiction disappears when both are read purely symbolically"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 21:24; Matthew 5:39; Ancient Near Eastern legal codes",
+      "explanation": "This apparent contradiction reflects fundamentally different moral frameworks: Ancient Near Eastern honor-shame cultures emphasized proportional justice to maintain social equilibrium, while Jesus' teaching introduced a guilt-grace paradigm that transcends retributive justice. The tension requires understanding both the anthropological context of Mosaic law and the revolutionary nature of Jesus' ethical innovation."
+    },
+    {
+      "id": "cont-moral-hard-002",
+      "text": "What interpretive challenges arise from comparing Mesopotamian legal traditions regarding slavery (Code of Hammurabi §§ 15-20) with biblical regulations (Leviticus 25:44-46, Ephesians 6:5-9) when addressing modern accusations of moral inconsistency?",
+      "options": [
+        "Biblical slavery regulations represented progressive reform within Ancient Near Eastern contexts while pointing toward ultimate abolition",
+        "The Bible uniformly condemns all forms of slavery throughout both testaments",
+        "Ancient slavery was fundamentally different from modern slavery, making comparisons invalid",
+        "The contradiction proves biblical moral teaching evolved over time without divine authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 25:44-46; Ephesians 6:5-9; Code of Hammurabi; Ancient Near Eastern slavery",
+      "explanation": "Comparative legal analysis reveals biblical slavery regulations as progressive within Ancient Near Eastern contexts, establishing protections unknown in Mesopotamian codes while containing theological seeds of ultimate liberation. The apparent contradiction dissolves when understanding the Bible's gradual moral pedagogy working within historical limitations toward eschatological fulfillment."
+    },
+    {
+      "id": "cont-moral-hard-003",
+      "text": "How do manuscript variants in 1 Corinthians 14:34-35 regarding women's silence affect the interpretation of apparent contradictions with passages like Galatians 3:28 and 1 Corinthians 11:5?",
+      "options": [
+        "Western manuscript tradition suggests these verses may be later interpolations, resolving the apparent contradiction",
+        "The passages address different contexts (worship vs. general equality) without contradiction",
+        "Paul was inconsistent in his views on women's roles in the early church",
+        "The contradiction reflects different authors writing under Paul's name"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Corinthians 14:34-35; Galatians 3:28; Western manuscript tradition; Textual criticism",
+      "explanation": "Textual critical analysis reveals significant manuscript variation in 1 Corinthians 14:34-35, with some Western texts placing these verses after verse 40 and others omitting them entirely. This textual instability, combined with their apparent contradiction to Paul's acknowledgment of women prophesying (1 Cor 11:5), suggests possible later scribal interpolation reflecting second-century church concerns."
+    },
+    {
+      "id": "cont-moral-hard-004",
+      "text": "What hermeneutical challenges emerge when comparing Stoic ethical philosophy's emphasis on emotional detachment with biblical passages that both commend (Ecclesiastes 3:4) and condemn (James 4:9) emotional expression?",
+      "options": [
+        "The apparent contradiction reflects different theological anthropologies regarding the role of emotions in spiritual formation",
+        "The Bible consistently teaches emotional suppression like Stoic philosophy",
+        "Different biblical authors had conflicting views on emotional expression",
+        "The passages address identical situations using different metaphors"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 3:4; James 4:9; Stoic philosophy; Biblical anthropology",
+      "explanation": "Unlike Stoic apatheia (emotional detachment), biblical anthropology affirms emotions as God-given aspects of human nature requiring proper ordering rather than suppression. The apparent contradiction between Ecclesiastes' celebration of appropriate emotion and James' call for mourning over sin reflects different contexts and purposes rather than contradictory anthropologies."
+    },
+    {
+      "id": "cont-moral-hard-005",
+      "text": "How does the tension between Aristotelian virtue ethics' concept of the 'golden mean' and biblical teachings on radical discipleship (Luke 14:26, Matthew 19:21) challenge attempts at philosophical-theological synthesis?",
+      "options": [
+        "Biblical ethics transcends Greek moderation through divine transformation that appears 'excessive' by human standards",
+        "Jesus' radical teachings were hyperbolic and meant to be moderated by reason",
+        "The Bible endorses Aristotelian moderation in all ethical matters",
+        "The contradiction proves early Christianity was corrupted by Greek philosophy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 14:26; Matthew 19:21; Aristotelian virtue ethics; Radical discipleship",
+      "explanation": "Biblical ethics, particularly Jesus' radical discipleship teachings, transcends Aristotelian moderation by calling for transformation that appears 'excessive' by human standards. The apparent contradiction reveals the inadequacy of purely philosophical ethical systems to comprehend divine calling that operates beyond natural virtue toward supernatural regeneration."
+    },
+    {
+      "id": "cont-moral-hard-006",
+      "text": "What interpretive complexities arise from the Septuagint's translation of Hebrew moral terminology when comparing passages like Proverbs 31:6 (giving strong drink to the perishing) with later biblical warnings against alcohol?",
+      "options": [
+        "Translation choices reflect different cultural contexts and medical understanding, requiring careful historical analysis",
+        "The Bible contains clear contradictions about alcohol consumption that cannot be resolved",
+        "All biblical passages consistently prohibit alcohol consumption",
+        "The contradiction is resolved by distinguishing ceremonial from moral law"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 31:6; Septuagint translation; Biblical attitudes toward alcohol; Cultural context",
+      "explanation": "Septuagint translation choices and cultural context reveal Proverbs 31:6 addressing medical use of alcohol as analgesic for dying persons, not recreational consumption. The apparent contradiction with warnings against drunkenness dissolves when understanding ancient medical practices and the distinction between medicinal use and moral excess in different cultural contexts."
+    },
+    {
+      "id": "cont-moral-hard-007",
+      "text": "How do Qumran sectarian interpretations of biblical purity laws illuminate the apparent contradiction between Jesus' association with 'sinners' (Mark 2:16) and calls for moral separation (2 Corinthians 6:17)?",
+      "options": [
+        "The Dead Sea Scrolls reveal competing Jewish interpretations of holiness that Jesus and Paul navigate differently",
+        "Jesus and Paul had contradictory approaches to moral purity and separation",
+        "Both passages teach identical separation principles using different terminology",
+        "The Qumran community proves biblical purity laws were later inventions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Mark 2:16; 2 Corinthians 6:17; Qumran community; Purity laws",
+      "explanation": "Qumran literature reveals sectarian interpretation of purity requiring physical separation from sinners, contrasting with Jesus' radical redefinition of holiness as transformative presence among sinners. Paul's call for separation addresses spiritual compromise, not social isolation, showing sophisticated navigation of competing holiness paradigms."
+    },
+    {
+      "id": "cont-moral-hard-008",
+      "text": "What challenges emerge when analyzing the apparent contradiction between Ecclesiastes' counsel to 'eat, drink, and be merry' (Ecclesiastes 8:15) and prophetic denunciations of such attitudes (Isaiah 22:13) through the lens of Ancient Near Eastern wisdom literature?",
+      "options": [
+        "Comparative wisdom literature reveals different genres addressing distinct life situations rather than contradictory philosophies",
+        "The biblical authors had fundamentally opposing views on enjoyment and pleasure",
+        "Both passages teach identical principles about enjoying God's gifts",
+        "The contradiction proves Ecclesiastes was written by a non-believer"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 8:15; Isaiah 22:13; Ancient Near Eastern wisdom literature; Literary genres",
+      "explanation": "Comparative analysis of Ancient Near Eastern wisdom literature reveals Ecclesiastes addressing life's limitations within creation's boundaries, while Isaiah condemns hedonistic escapism in the face of divine judgment. The apparent contradiction dissolves when understanding different literary genres and distinct situational contexts."
+    },
+    {
+      "id": "cont-moral-hard-009",
+      "text": "How does the tension between Platonic idealistic ethics emphasizing transcendence of material concerns and biblical affirmation of creation's goodness (Genesis 1:31, 1 Timothy 4:4) affect interpretation of passages about worldly renunciation?",
+      "options": [
+        "Biblical ethics affirms material creation while opposing idolatrous attachment, unlike Platonic dualistic rejection of matter",
+        "The Bible endorses Platonic rejection of all material concerns as inherently evil",
+        "There is no tension because both systems teach identical material transcendence",
+        "The contradiction proves early Christianity was corrupted by Greek philosophy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:31; 1 Timothy 4:4; Platonic philosophy; Biblical creation theology",
+      "explanation": "Unlike Platonic dualism that views matter as inherently inferior to spirit, biblical theology affirms creation's fundamental goodness while opposing idolatrous attachment to created things. This distinction explains apparent tensions between material renunciation and creation affirmation in biblical ethics."
+    },
+    {
+      "id": "cont-moral-hard-010",
+      "text": "What interpretive implications arise from comparing Roman legal ethics regarding paternal authority (patria potestas) with biblical teachings on parent-child relationships when analyzing apparent contradictions between honoring parents and following Jesus?",
+      "options": [
+        "Biblical ethics transforms Roman paternal absolutism through divine authority that transcends human family structures",
+        "Jesus opposed all forms of parental authority and family relationships",
+        "The Bible endorses Roman paternal authority without qualification",
+        "The contradiction shows early Christianity was anti-family"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:12; Luke 14:26; Roman patria potestas; Biblical family ethics",
+      "explanation": "Roman patria potestas granted fathers absolute authority over children throughout life, while biblical ethics honors parents within divine authority structure. The apparent contradiction between honoring parents and radical discipleship reflects transformation of family relationships through higher allegiance rather than abolition of filial responsibility."
+    }
+  ]
+}

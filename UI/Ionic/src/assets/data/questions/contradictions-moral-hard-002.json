@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "hard", 
+  "questions": [
+    {
+      "id": "cont-moral-hard-011",
+      "text": "How does the Roman imperial ethical framework of virtus (courage, honor, duty) create tension with biblical moral teachings about humility and servant leadership?",
+      "options": [
+        "Roman virtus emphasized personal glory and conquest, while biblical ethics prioritize humility and service to others, creating fundamental philosophical conflicts",
+        "Both systems actually align well since courage and duty are biblical virtues that complement Christian leadership principles",
+        "The tension is resolved through Paul's military metaphors that baptize Roman virtuous ideals into Christian moral framework",
+        "Roman virtus and biblical humility represent different cultural contexts but identical moral substance expressed culturally"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 12:3; Philippians 2:3-8; Mark 10:42-44"
+    },
+    {
+      "id": "cont-moral-hard-012", 
+      "text": "What contradiction emerges between ancient Greek tragic ethical concepts of fate (moira) and moral responsibility versus biblical teachings on human agency and divine justice?",
+      "options": [
+        "Greek tragedy portrayed humans as victims of inexorable fate, while biblical ethics hold individuals morally accountable for choices, creating irreconcilable worldviews",
+        "Both systems recognize divine sovereignty while maintaining human responsibility, showing essential compatibility between Greek and biblical thought",
+        "The contradiction dissolves when understanding that biblical predestination functions identically to Greek concepts of fate and destiny",
+        "Greek tragic ethics and biblical moral theology both emphasize divine justice working through human suffering in compatible ways"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 30:19; Romans 9:14-23; Ezekiel 18:20"
+    },
+    {
+      "id": "cont-moral-hard-013",
+      "text": "How do Cynical philosophical ethics of radical self-sufficiency (autarkeia) contradict biblical moral teachings about community interdependence and mutual aid?",
+      "options": [
+        "Cynical autarkeia promoted individual independence from social bonds, while biblical ethics emphasize communal responsibility and bearing one another's burdens",
+        "Both Cynical and biblical ethics value spiritual independence, making them fundamentally compatible in their rejection of materialism",
+        "The contradiction is superficial since biblical self-denial and Cynical self-sufficiency both reject worldly attachments",
+        "Cynical autarkeia and biblical stewardship both critique social excess, revealing underlying moral harmony between the systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 6:2; 1 Corinthians 12:25-26; Acts 2:44-47"
+    },
+    {
+      "id": "cont-moral-hard-014",
+      "text": "What ethical tension exists between Epicurean hedonistic moral philosophy of pleasure maximization and biblical moral teachings about suffering and self-denial?",
+      "options": [
+        "Epicurean ethics sought to maximize pleasure and minimize pain, while biblical morality often calls for voluntary suffering and self-sacrifice for others",
+        "Both systems actually seek human flourishing and happiness, just through different means of spiritual versus physical pleasure",
+        "The tension is resolved through Christian theology of eternal pleasure that incorporates Epicurean insights about human desire",
+        "Epicurean pleasure-seeking and biblical joy represent culturally different expressions of identical moral pursuits"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard", 
+      "reference": "Luke 9:23; 2 Corinthians 4:17; 1 Peter 4:12-13"
+    },
+    {
+      "id": "cont-moral-hard-015",
+      "text": "How does the ancient Near Eastern honor-shame cultural moral framework conflict with biblical guilt-grace theological ethics in moral decision-making?",
+      "options": [
+        "Honor-shame cultures prioritize group reputation and social standing, while biblical guilt-grace ethics focus on individual moral conscience before God",
+        "Both systems emphasize community accountability and divine approval, making them essentially compatible moral frameworks",
+        "The conflict is artificial since biblical ethics incorporate honor-shame dynamics through concepts of God's glory and human shame",
+        "Honor-shame morality and guilt-grace theology represent identical moral intuitions expressed through different cultural vocabularies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 1:16; 1 Corinthians 4:3-5; 2 Corinthians 5:10"
+    },
+    {
+      "id": "cont-moral-hard-016",
+      "text": "What contradiction emerges between Mesopotamian cosmic order ethics (maintaining ma'at/cosmic balance) and biblical covenantal morality focused on relational faithfulness?",
+      "options": [
+        "Mesopotamian ethics emphasized maintaining cosmic equilibrium through ritual and social order, while biblical ethics prioritize personal covenant relationship with God",
+        "Both systems value universal justice and divine order, showing fundamental compatibility between cosmic and covenantal approaches",
+        "The contradiction dissolves when recognizing that biblical covenant maintains cosmic order through proper divine-human relationship",
+        "Mesopotamian cosmic ethics and biblical covenantal morality both seek harmony between divine will and human behavior identically"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jeremiah 31:31-34; Hosea 2:19-20; Micah 6:8"
+    },
+    {
+      "id": "cont-moral-hard-017",
+      "text": "How do Egyptian wisdom tradition moral teachings about ma'at (truth, justice, balance) create tension with biblical righteousness concepts emphasizing grace over merit?",
+      "options": [
+        "Egyptian ma'at required perfect moral balance and merit-based divine approval, while biblical righteousness comes through divine grace rather than moral achievement",
+        "Both ma'at and biblical righteousness emphasize divine justice and moral order, showing essential compatibility between the traditions",
+        "The tension is resolved through understanding biblical righteousness as fulfilling ma'at principles through divine assistance",
+        "Egyptian ma'at and biblical righteousness represent culturally different expressions of identical moral standards and divine expectations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 3:21-24; Ephesians 2:8-9; Titus 3:4-7"
+    },
+    {
+      "id": "cont-moral-hard-018",
+      "text": "What ethical contradiction exists between ancient tribal moral codes prioritizing clan loyalty and vengeance versus biblical universal ethics emphasizing forgiveness and enemy love?",
+      "options": [
+        "Tribal morality demanded blood vengeance and absolute clan loyalty, while biblical ethics call for forgiveness of enemies and universal human dignity",
+        "Both systems value loyalty and justice, with biblical teachings simply expanding tribal values to include broader community definitions",
+        "The contradiction is artificial since biblical ethics preserve tribal loyalty within the people of God while extending it universally",
+        "Tribal vengeance morality and biblical forgiveness ethics both seek justice and restoration, making them fundamentally compatible"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:43-48; Romans 12:17-21; 1 Peter 3:9"
+    },
+    {
+      "id": "cont-moral-hard-019",
+      "text": "How does nomadic survival ethics emphasizing resource competition and self-preservation conflict with biblical agricultural settlement morality promoting sharing and hospitality?",
+      "options": [
+        "Nomadic survival required resource hoarding and competitive advantage, while biblical settlement ethics emphasize generosity, hospitality, and resource sharing",
+        "Both systems value survival and community welfare, with biblical teachings simply expanding nomadic values to settled agricultural contexts",
+        "The conflict is resolved through biblical wilderness narratives that validate both nomadic survival and agricultural sharing as appropriate contextually",
+        "Nomadic survival ethics and biblical sharing morality both prioritize community welfare through different but compatible economic strategies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 15:7-11; Hebrews 13:2; Luke 14:12-14"
+    },
+    {
+      "id": "cont-moral-hard-020",
+      "text": "What tension emerges between ancient warfare moral codes emphasizing total victory and enemy destruction versus biblical peace theology advocating reconciliation and non-retaliation?",
+      "options": [
+        "Ancient warfare morality demanded complete enemy annihilation and total victory, while biblical peace theology calls for reconciliation, mercy, and non-violent resistance",
+        "Both systems seek justice and protection of community, with warfare and peace representing different but compatible approaches to security",
+        "The tension is resolved through just war theory that incorporates both ancient military wisdom and biblical peace principles harmoniously",
+        "Ancient warfare ethics and biblical peace theology both aim to establish divine justice through force or reconciliation as circumstances require"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 2:4; Matthew 5:38-42; Romans 12:18-21"
+    }
+  ]
+}

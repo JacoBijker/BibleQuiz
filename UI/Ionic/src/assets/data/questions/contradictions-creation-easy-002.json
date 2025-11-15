@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-creation",
+  "difficulty": "easy", 
+  "questions": [
+    {
+      "id": "cont-creation-011",
+      "text": "What contradiction exists between Genesis 1 and Genesis 2 regarding the timeline of creation?",
+      "options": [
+        "Genesis 1 describes creation over 6 days, while Genesis 2 suggests everything was created in one day",
+        "Genesis 1 says creation took 7 days, while Genesis 2 says it took 6 days",
+        "Genesis 1 describes creation in months, while Genesis 2 describes it in weeks",
+        "Both chapters describe the same timeline with no contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:1-31; Genesis 2:4-7"
+    },
+    {
+      "id": "cont-creation-012", 
+      "text": "What contradiction exists regarding the purpose of humans in Genesis 1 versus Genesis 2?",
+      "options": [
+        "Genesis 1 says humans should rule over creation, while Genesis 2 says they should tend the garden",
+        "Genesis 1 says humans should worship God, while Genesis 2 says they should work",
+        "Genesis 1 says humans should multiply, while Genesis 2 says they should remain single",
+        "Both chapters give identical purposes for humanity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:26-28; Genesis 2:15"
+    },
+    {
+      "id": "cont-creation-013",
+      "text": "What contradiction exists regarding the location where creation takes place?",
+      "options": [
+        "Genesis 1 describes global creation, while Genesis 2 focuses on a specific garden location",
+        "Genesis 1 describes creation in heaven, while Genesis 2 describes it on earth",
+        "Genesis 1 describes creation in the desert, while Genesis 2 describes it by the sea",
+        "Both chapters describe creation in exactly the same location"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:1-31; Genesis 2:8-14"
+    },
+    {
+      "id": "cont-creation-014",
+      "text": "What contradiction exists regarding God's involvement in the creation process?",
+      "options": [
+        "Genesis 1 shows God speaking creation into existence, while Genesis 2 shows God forming things with his hands",
+        "Genesis 1 shows God resting, while Genesis 2 shows God continuing to work",
+        "Genesis 1 shows God creating alone, while Genesis 2 shows angels helping",
+        "Both chapters describe identical divine involvement"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:3,6,9; Genesis 2:7,19,22"
+    },
+    {
+      "id": "cont-creation-015",
+      "text": "What contradiction exists regarding the relationship between male and female in creation?",
+      "options": [
+        "Genesis 1 shows them created simultaneously as equals, while Genesis 2 shows woman created from man as a helper",
+        "Genesis 1 shows woman created first, while Genesis 2 shows man created first", 
+        "Genesis 1 shows them as enemies, while Genesis 2 shows them as friends",
+        "Both chapters describe identical gender relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:27; Genesis 2:18-23"
+    },
+    {
+      "id": "cont-creation-016",
+      "text": "What contradiction exists regarding environmental conditions before humans?",
+      "options": [
+        "Genesis 1 describes a fully functioning ecosystem, while Genesis 2 describes barren land needing cultivation",
+        "Genesis 1 describes drought, while Genesis 2 describes floods",
+        "Genesis 1 describes winter, while Genesis 2 describes summer",
+        "Both chapters describe identical environmental conditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:11-13; Genesis 2:5-6"
+    },
+    {
+      "id": "cont-creation-017",
+      "text": "What contradiction exists regarding the divine assessment of creation?",
+      "options": [
+        "Genesis 1 repeatedly says creation was 'good' and 'very good', while Genesis 2 focuses on what was 'not good'",
+        "Genesis 1 says creation was bad, while Genesis 2 says it was good",
+        "Genesis 1 gives no assessment, while Genesis 2 calls everything perfect",
+        "Both chapters give identical divine assessments"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "Genesis 1:4,10,12,18,21,25,31; Genesis 2:18"
+    },
+    {
+      "id": "cont-creation-018",
+      "text": "What contradiction exists regarding the completion of creation?",
+      "options": [
+        "Genesis 1 shows creation completed on day 6 with rest on day 7, while Genesis 2 shows ongoing creative activity",
+        "Genesis 1 shows creation never finished, while Genesis 2 shows it completed in one day",
+        "Genesis 1 shows creation completed in 10 days, while Genesis 2 shows 3 days",
+        "Both chapters describe identical completion timelines"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:31-2:3; Genesis 2:7-22"
+    },
+    {
+      "id": "cont-creation-019",
+      "text": "What contradiction exists regarding the divine response to creation?",
+      "options": [
+        "Genesis 1 shows God resting after creation, while Genesis 2 shows God continuing to work in the garden",
+        "Genesis 1 shows God being tired, while Genesis 2 shows God being energetic",
+        "Genesis 1 shows God being disappointed, while Genesis 2 shows God being satisfied",
+        "Both chapters show identical divine responses"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 2:2-3; Genesis 2:8,15,21-22"
+    },
+    {
+      "id": "cont-creation-020",
+      "text": "What contradiction exists regarding the scope of the creation account?",
+      "options": [
+        "Genesis 1 describes universal cosmic creation, while Genesis 2 focuses on local terrestrial details",
+        "Genesis 1 describes only earth, while Genesis 2 describes the entire universe",
+        "Genesis 1 describes spiritual creation, while Genesis 2 describes physical creation",
+        "Both chapters describe exactly the same scope of creation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 1:1-2:4a; Genesis 2:4b-25"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "1kings",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1kings-easy-1",
+      "text": "Who became king after David?",
+      "options": [
+        "Solomon",
+        "Rehoboam",
+        "Absalom",
+        "Jeroboam"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 1:39, 2:12"
+    },
+    {
+      "id": "1kings-easy-2",
+      "text": "What did Solomon ask for when God offered him anything he wanted?",
+      "options": [
+        "Wealth",
+        "Long life",
+        "Wisdom",
+        "Victory over enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Kings 3:5-9"
+    },
+    {
+      "id": "1kings-easy-3",
+      "text": "What building project is Solomon most famous for?",
+      "options": [
+        "His palace",
+        "The temple",
+        "The city walls",
+        "A fortress"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 6:1-38"
+    },
+    {
+      "id": "1kings-easy-4",
+      "text": "How did Solomon demonstrate his wisdom when two women claimed the same baby?",
+      "options": [
+        "He had them take a test",
+        "He ordered the baby to be cut in half",
+        "He interviewed witnesses",
+        "He prayed for divine guidance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 3:16-28"
+    },
+    {
+      "id": "1kings-easy-5",
+      "text": "What famous queen came to visit Solomon?",
+      "options": [
+        "Queen of Egypt",
+        "Queen of Persia",
+        "Queen of Sheba",
+        "Queen of Babylon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Kings 10:1-13"
+    },
+    {
+      "id": "1kings-easy-6",
+      "text": "What sin did Solomon commit later in his life?",
+      "options": [
+        "He stole from the temple",
+        "He worshipped idols",
+        "He killed his enemies",
+        "He refused to worship at the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 11:4-8"
+    },
+    {
+      "id": "1kings-easy-7",
+      "text": "Who became king of Israel (northern kingdom) after the kingdom divided?",
+      "options": [
+        "Rehoboam",
+        "Jeroboam",
+        "Ahab",
+        "Omri"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 12:20"
+    },
+    {
+      "id": "1kings-easy-8",
+      "text": "Who became king of Judah (southern kingdom) after the kingdom divided?",
+      "options": [
+        "Rehoboam",
+        "Jeroboam",
+        "Abijah",
+        "Asa"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 12:17"
+    },
+    {
+      "id": "1kings-easy-9",
+      "text": "What did Jeroboam make for the people to worship instead of going to Jerusalem?",
+      "options": [
+        "Golden calves",
+        "Stone idols",
+        "Bronze serpents",
+        "Wooden statues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 12:28-30"
+    },
+    {
+      "id": "1kings-easy-10",
+      "text": "Which prophet confronted King Ahab and the prophets of Baal on Mount Carmel?",
+      "options": [
+        "Isaiah",
+        "Elisha",
+        "Elijah",
+        "Jeremiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Kings 18:20-40"
+    },
+    {
+      "id": "1kings-easy-11",
+      "text": "What happened to the prophets of Baal after Elijah's contest on Mount Carmel?",
+      "options": [
+        "They were exiled",
+        "They were imprisoned",
+        "They were executed",
+        "They converted to worship God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Kings 18:40"
+    },
+    {
+      "id": "1kings-easy-12",
+      "text": "Who was Ahab's evil wife?",
+      "options": [
+        "Jezebel",
+        "Athaliah",
+        "Michal",
+        "Bathsheba"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 16:31, 18:4"
+    },
+    {
+      "id": "1kings-easy-13",
+      "text": "Where did Elijah go to hide from Jezebel?",
+      "options": [
+        "In a cave",
+        "In the wilderness",
+        "In the temple",
+        "In another country"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 19:3-4"
+    },
+    {
+      "id": "1kings-easy-14",
+      "text": "How did God appear to Elijah at Mount Horeb (Sinai)?",
+      "options": [
+        "In a burning bush",
+        "In a pillar of fire",
+        "In an earthquake",
+        "In a gentle whisper"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 Kings 19:11-13"
+    },
+    {
+      "id": "1kings-easy-15",
+      "text": "What sin did King Ahab commit regarding Naboth's vineyard?",
+      "options": [
+        "He stole it directly",
+        "He had Naboth killed to take his vineyard",
+        "He destroyed the vineyard",
+        "He refused to pay for it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 21:1-16"
+    },
+    {
+      "id": "1kings-easy-16",
+      "text": "Who predicted Ahab's death?",
+      "options": [
+        "Elisha",
+        "Nathan",
+        "Elijah",
+        "Micaiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Kings 21:19, 22:38"
+    },
+    {
+      "id": "1kings-easy-17",
+      "text": "How did Ahab disguise himself in his final battle?",
+      "options": [
+        "As a common soldier",
+        "As a chariot driver",
+        "He didn't disguise himself",
+        "As the king of another country"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 22:30"
+    },
+    {
+      "id": "1kings-easy-18",
+      "text": "How was Ahab killed in battle?",
+      "options": [
+        "By a sword",
+        "By a random arrow",
+        "By a spear",
+        "He fell from his chariot"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Kings 22:34-35"
+    },
+    {
+      "id": "1kings-easy-19",
+      "text": "What did Elijah tell his servant to look for when praying for rain after the drought?",
+      "options": [
+        "A cloud",
+        "Lightning",
+        "A rainbow",
+        "Wind"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 18:41-45"
+    },
+    {
+      "id": "1kings-easy-20",
+      "text": "How many years of peace did Israel have during Solomon's reign?",
+      "options": [
+        "10 years",
+        "20 years",
+        "30 years",
+        "40 years"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 Kings 11:42"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "mark",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "mark-medium-1",
+      "text": "What did John the Baptist eat in the wilderness?",
+      "options": [
+        "Bread and fish",
+        "Locusts and wild honey",
+        "Manna and quail",
+        "Figs and dates"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 1:6"
+    },
+    {
+      "id": "mark-medium-2",
+      "text": "What voice spoke from heaven at Jesus' baptism?",
+      "options": [
+        "John the Baptist",
+        "An angel",
+        "God the Father",
+        "Elijah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 1:11"
+    },
+    {
+      "id": "mark-medium-3",
+      "text": "What was Simon and Andrew's occupation before following Jesus?",
+      "options": [
+        "Carpenters",
+        "Shepherds",
+        "Fishermen",
+        "Tax collectors"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 1:16"
+    },
+    {
+      "id": "mark-medium-4",
+      "text": "Where did Jesus go early in the morning to pray?",
+      "options": [
+        "The temple",
+        "A solitary place",
+        "The mountain",
+        "The garden"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 1:35"
+    },
+    {
+      "id": "mark-medium-5",
+      "text": "When the paralyzed man was lowered through the roof, what did Jesus say to him first?",
+      "options": [
+        "\"Take up your bed and walk\"",
+        "\"Your faith has made you well\"",
+        "\"Son, your sins are forgiven\"",
+        "\"Do you want to be healed?\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 2:5"
+    },
+    {
+      "id": "mark-medium-6",
+      "text": "What day of the week were Jesus and his disciples criticized for picking grain?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Friday",
+        "Sabbath"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Mark 2:23-24"
+    },
+    {
+      "id": "mark-medium-7",
+      "text": "What new name did Jesus give to James and John?",
+      "options": [
+        "Sons of Thunder",
+        "Sons of Light",
+        "Rock",
+        "Seekers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 3:17"
+    },
+    {
+      "id": "mark-medium-8",
+      "text": "What did Jesus say is the unforgivable sin?",
+      "options": [
+        "Murder",
+        "Adultery",
+        "Blasphemy against the Holy Spirit",
+        "Idolatry"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 3:28-29"
+    },
+    {
+      "id": "mark-medium-9",
+      "text": "In the parable of the sower, what do the thorns represent?",
+      "options": [
+        "Persecution",
+        "The devil",
+        "Worries, wealth and desires",
+        "False teachers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 4:18-19"
+    },
+    {
+      "id": "mark-medium-10",
+      "text": "What was the name of the region where Jesus met the demon-possessed man?",
+      "options": [
+        "Judea",
+        "Galilee",
+        "Gerasenes",
+        "Samaria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 5:1"
+    },
+    {
+      "id": "mark-medium-11",
+      "text": "What was the name of the legion of demons that Jesus cast out?",
+      "options": [
+        "Beelzebub",
+        "Satan",
+        "Legion",
+        "Demons"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 5:9"
+    },
+    {
+      "id": "mark-medium-12",
+      "text": "How long had the woman with the issue of blood been suffering?",
+      "options": [
+        "5 years",
+        "12 years",
+        "20 years",
+        "38 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 5:25"
+    },
+    {
+      "id": "mark-medium-13",
+      "text": "What did Jesus say to Jairus's daughter when he raised her from the dead?",
+      "options": [
+        "\"Little girl, I say to you, arise\"",
+        "\"Come forth\"",
+        "\"Be healed\"",
+        "\"Awake, O sleeper\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 5:41"
+    },
+    {
+      "id": "mark-medium-14",
+      "text": "How many baskets of leftovers were gathered after feeding the five thousand?",
+      "options": [
+        "7",
+        "12",
+        "5",
+        "3"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 6:43"
+    },
+    {
+      "id": "mark-medium-15",
+      "text": "What happened when Jesus got into the boat after walking on water?",
+      "options": [
+        "It began to sink",
+        "The wind died down",
+        "The disciples worshipped him",
+        "Peter tried to walk on water too"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 6:51"
+    },
+    {
+      "id": "mark-medium-16",
+      "text": "What was wrong with the Syrophoenician woman's daughter?",
+      "options": [
+        "She was blind",
+        "She was possessed by an impure spirit",
+        "She was paralyzed",
+        "She had leprosy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 7:25-26"
+    },
+    {
+      "id": "mark-medium-17",
+      "text": "How many baskets of leftovers were collected after feeding the four thousand?",
+      "options": [
+        "7",
+        "12",
+        "4",
+        "9"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 8:8"
+    },
+    {
+      "id": "mark-medium-18",
+      "text": "What did Jesus call Peter when Peter objected to Jesus' prediction of his suffering?",
+      "options": [
+        "Blessed one",
+        "Satan",
+        "Friend",
+        "Rock"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 8:33"
+    },
+    {
+      "id": "mark-medium-19",
+      "text": "Who did the disciples see on the mountain with Jesus and Moses during the Transfiguration?",
+      "options": [
+        "Abraham",
+        "Elijah",
+        "Isaiah",
+        "John the Baptist"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 9:4"
+    },
+    {
+      "id": "mark-medium-20",
+      "text": "What were the disciples arguing about on the road to Capernaum?",
+      "options": [
+        "Who would betray Jesus",
+        "Who was the greatest",
+        "Whether Jesus was the Messiah",
+        "How to interpret the law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Mark 9:33-34"
+    }
+  ]
+}

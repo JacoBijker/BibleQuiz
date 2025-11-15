@@ -1,0 +1,266 @@
+{
+  "bookId": "joel",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "joel-hard-1",
+      "text": "In what specific order does Joel list the types of locusts in Joel 1:4?",
+      "options": [
+        "Cutting, swarming, hopping, destroying",
+        "Swarming, cutting, destroying, hopping",
+        "Hopping, cutting, swarming, destroying",
+        "Destroying, hopping, cutting, swarming"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 1:4"
+    },
+    {
+      "id": "joel-hard-2",
+      "text": "What beverage specifically does Joel say has been cut off from the mouths of drunkards?",
+      "options": [
+        "Wine",
+        "Beer",
+        "Sweet wine",
+        "Strong drink"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 1:5"
+    },
+    {
+      "id": "joel-hard-3",
+      "text": "What specific trees does Joel mention being damaged by the locusts?",
+      "options": [
+        "Oak and cedar",
+        "Vine and fig",
+        "Palm and olive",
+        "Fig and pomegranate"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 1:7, 1:12"
+    },
+    {
+      "id": "joel-hard-4",
+      "text": "What specific groups does Joel call to lament in Joel 1:8-13?",
+      "options": [
+        "Kings, princes, and warriors",
+        "Young men, old men, and children",
+        "Virgin, farmers, and priests",
+        "Merchants, scribes, and rulers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 1:8-13"
+    },
+    {
+      "id": "joel-hard-5",
+      "text": "What does Joel say has happened to the seeds under the soil?",
+      "options": [
+        "They have rotted",
+        "They have been eaten by birds",
+        "They have been stolen",
+        "They have been washed away"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 1:17"
+    },
+    {
+      "id": "joel-hard-6",
+      "text": "What does Joel say about the animals' response to the drought?",
+      "options": [
+        "They have fled to other regions",
+        "They have died in great numbers",
+        "They groan and pant",
+        "They have become aggressive"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 1:18-20"
+    },
+    {
+      "id": "joel-hard-7",
+      "text": "What specific mountain does Joel mention as the location to sound the alarm?",
+      "options": [
+        "Mount Carmel",
+        "Mount Sinai",
+        "Mount Zion",
+        "Mount Gerizim"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 2:1"
+    },
+    {
+      "id": "joel-hard-8",
+      "text": "What celestial bodies does Joel say will be darkened by the locust plague?",
+      "options": [
+        "The sun and moon only",
+        "The sun, moon, and stars",
+        "The sun only",
+        "The moon and stars only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 2:10"
+    },
+    {
+      "id": "joel-hard-9",
+      "text": "What specific attribute of God does Joel emphasize as the reason for the people to return to Him?",
+      "options": [
+        "His power",
+        "His holiness",
+        "His grace and compassion",
+        "His sovereignty"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 2:13"
+    },
+    {
+      "id": "joel-hard-10",
+      "text": "What specific phrase does Joel use to describe God turning from judgment?",
+      "options": [
+        "He will relent",
+        "He will forgive",
+        "He will forget",
+        "He will cleanse"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 2:14"
+    },
+    {
+      "id": "joel-hard-11",
+      "text": "What specific location does Joel mention for the priests to weep?",
+      "options": [
+        "At the altar",
+        "Between the portico and the altar",
+        "In the Holy of Holies",
+        "At the city gate"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 2:17"
+    },
+    {
+      "id": "joel-hard-12",
+      "text": "What specific blessing does Joel say the threshing floors will be full of?",
+      "options": [
+        "Wheat",
+        "Barley",
+        "Grain",
+        "Corn"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 2:24"
+    },
+    {
+      "id": "joel-hard-13",
+      "text": "What specific blessing does Joel say the vats will overflow with?",
+      "options": [
+        "New wine and oil",
+        "Water and milk",
+        "Honey and wine",
+        "Oil and water"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joel 2:24"
+    },
+    {
+      "id": "joel-hard-14",
+      "text": "What specific groups does Joel mention will receive the outpouring of God's Spirit?",
+      "options": [
+        "Priests and kings",
+        "Sons, daughters, old men, young men, servants (male and female)",
+        "Rich and poor",
+        "Jews and Gentiles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 2:28-29"
+    },
+    {
+      "id": "joel-hard-15",
+      "text": "What specific signs does Joel say will appear in the sky before the day of the Lord?",
+      "options": [
+        "Rainbows and lightning",
+        "Angels and trumpets",
+        "Blood, fire, and billows of smoke",
+        "Stars falling and moon turning red"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Joel 2:30"
+    },
+    {
+      "id": "joel-hard-16",
+      "text": "What does Joel say will happen to the sun before the day of the Lord?",
+      "options": [
+        "It will be brightened sevenfold",
+        "It will be turned to darkness",
+        "It will fall from the sky",
+        "It will stand still"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 2:31"
+    },
+    {
+      "id": "joel-hard-17",
+      "text": "What does Joel say will happen to the moon before the day of the Lord?",
+      "options": [
+        "It will not give its light",
+        "It will turn to blood",
+        "It will fall from the sky",
+        "It will be brightened"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 2:31"
+    },
+    {
+      "id": "joel-hard-18",
+      "text": "What specific accusation does Joel make against Tyre and Sidon in chapter 3?",
+      "options": [
+        "They attacked Israel",
+        "They sold Israelites as slaves to the Greeks",
+        "They stole the temple treasures",
+        "They killed the prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 3:4-6"
+    },
+    {
+      "id": "joel-hard-19",
+      "text": "What valley is mentioned in Joel 3:14?",
+      "options": [
+        "Valley of Jehoshaphat",
+        "Valley of Decision",
+        "Valley of Judgment",
+        "Valley of Dry Bones"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 3:14"
+    },
+    {
+      "id": "joel-hard-20",
+      "text": "What specific geographical feature does Joel say will flow with water from the temple?",
+      "options": [
+        "The Valley of Jehoshaphat",
+        "The Valley of Acacias (Shittim)",
+        "The Jordan River",
+        "The Dead Sea"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Joel 3:18"
+    }
+  ]
+}

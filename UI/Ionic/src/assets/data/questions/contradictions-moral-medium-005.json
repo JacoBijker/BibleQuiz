@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-moral-041",
+      "text": "What tension exists between prophetic boldness and pastoral sensitivity in biblical leadership?",
+      "options": [
+        "Prophets spoke harsh truths while pastors emphasized gentle restoration",
+        "Both roles always maintained identical approaches to correction",
+        "Pastoral care was considered more important than prophetic truth",
+        "Biblical leaders were required to choose one approach exclusively"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 1:10; Galatians 6:1; 2 Timothy 4:2"
+    },
+    {
+      "id": "cont-moral-042",
+      "text": "How do biblical approaches to truth proclamation and cultural sensitivity create ethical tensions?",
+      "options": [
+        "Scripture demands both bold truth-telling and respectful cultural engagement",
+        "Cultural sensitivity always takes precedence over doctrinal accuracy",
+        "Truth proclamation requires abandoning all cultural considerations",
+        "The Bible provides clear hierarchy between these competing values"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 9:19-23; Ephesians 4:15; Acts 17:22-31"
+    },
+    {
+      "id": "cont-moral-043",
+      "text": "What contradiction appears between moral courage and practical wisdom in biblical decision-making?",
+      "options": [
+        "Heroes like Daniel show courage while others like Abraham show pragmatic compromise",
+        "The Bible consistently favors moral courage over practical considerations",
+        "Practical wisdom is always condemned as moral cowardice",
+        "Biblical characters never faced situations requiring both virtues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 3:16-18; Genesis 20:2; Matthew 10:16"
+    },
+    {
+      "id": "cont-moral-044",
+      "text": "How do biblical teachings create tension between institutional reform and revolutionary change?",
+      "options": [
+        "Some passages support gradual reform while others endorse radical transformation",
+        "The Bible consistently advocates only peaceful, incremental change",
+        "Revolutionary change is universally condemned throughout Scripture",
+        "Institutional reform is always preferred over systemic transformation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Nehemiah 5:1-13; Mark 11:15-17; Acts 17:6"
+    },
+    {
+      "id": "cont-moral-045",
+      "text": "What tension exists between personal sanctification and social justice priorities in biblical ethics?",
+      "options": [
+        "Some texts emphasize individual holiness while others stress communal justice",
+        "Personal sanctification automatically produces perfect social justice",
+        "Social justice concerns are secondary to individual spiritual growth",
+        "The Bible teaches these concerns are mutually exclusive"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:15-16; Isaiah 58:6-7; James 1:27"
+    },
+    {
+      "id": "cont-moral-046",
+      "text": "How do biblical approaches to theological precision and missional effectiveness create ethical dilemmas?",
+      "options": [
+        "Paul adapted his message for effectiveness while maintaining doctrinal boundaries",
+        "Theological precision always takes absolute priority over mission success",
+        "Missional effectiveness justifies compromising essential doctrines",
+        "The early church never faced tensions between accuracy and accessibility"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 9:20-22; Galatians 2:11-14; 2 Timothy 2:15"
+    },
+    {
+      "id": "cont-moral-047",
+      "text": "What contradiction appears between scriptural interpretation and contemporary application in biblical ethics?",
+      "options": [
+        "The Bible contains both timeless principles and culturally specific applications",
+        "All biblical commands apply identically across all cultures and times",
+        "Contemporary application should ignore original historical context",
+        "Scriptural interpretation requires no consideration of modern circumstances"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 11:14-15; Galatians 3:28; 1 Timothy 2:12"
+    },
+    {
+      "id": "cont-moral-048",
+      "text": "How do biblical teachings create tension between community standards and individual conscience?",
+      "options": [
+        "Scripture validates both community discernment and personal conviction",
+        "Individual conscience always overrides community standards",
+        "Community standards eliminate the need for personal conscience",
+        "Biblical ethics never address conflicts between these authorities"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 14:5; 1 Corinthians 10:29; Acts 5:29"
+    },
+    {
+      "id": "cont-moral-049",
+      "text": "What tension exists between religious tradition and spiritual innovation in biblical practice?",
+      "options": [
+        "Jesus both honored religious tradition and introduced radical innovations",
+        "Religious tradition is always opposed to genuine spiritual innovation",
+        "Spiritual innovation necessarily requires rejecting all previous tradition",
+        "The Bible presents no examples of tension between tradition and innovation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 5:17; Mark 2:21-22; Acts 15:1-29"
+    },
+    {
+      "id": "cont-moral-050",
+      "text": "How do biblical approaches to moral clarity and ethical complexity create interpretive challenges?",
+      "options": [
+        "Scripture provides clear moral principles for complex situational applications",
+        "Biblical morality eliminates all ethical complexity and ambiguity",
+        "Ethical complexity proves the inadequacy of biblical moral guidance",
+        "Moral clarity and ethical complexity are mutually contradictory concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 30:11-14; Romans 7:15-20; 1 Corinthians 13:9-12"
+    }
+  ]
+}

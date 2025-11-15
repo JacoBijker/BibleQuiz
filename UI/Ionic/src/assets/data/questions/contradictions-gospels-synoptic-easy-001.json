@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-001",
+      "text": "What contradiction exists between the Gospel accounts of Jesus' last words on the cross?",
+      "options": [
+        "Matthew and Mark record 'My God, my God, why have you forsaken me?' while Luke records 'Father, into your hands I commit my spirit' and John records 'It is finished'",
+        "All Gospels record identical last words",
+        "Only John's Gospel records any last words",
+        "The last words were spoken in different languages"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 27:46; Mark 15:34; Luke 23:46; John 19:30"
+    },
+    {
+      "id": "cont-gospels-synoptic-002",
+      "text": "What contradiction appears in the Gospel accounts of who went to Jesus' tomb on resurrection morning?",
+      "options": [
+        "Matthew says Mary Magdalene and 'the other Mary', Mark adds Salome, Luke mentions Mary Magdalene, Joanna, Mary mother of James and 'the others', while John mentions only Mary Magdalene",
+        "All Gospels agree it was only Mary Magdalene",
+        "All Gospels agree it was exactly three women",
+        "The Gospels don't specify who went to the tomb"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 28:1; Mark 16:1; Luke 24:10; John 20:1"
+    },
+    {
+      "id": "cont-gospels-synoptic-003",
+      "text": "How do the Beatitudes differ between Matthew's and Luke's accounts?",
+      "options": [
+        "Matthew records nine beatitudes starting with 'Blessed are the poor in spirit' while Luke records four beatitudes and four woes, starting with 'Blessed are you who are poor'",
+        "Both accounts are identical in number and wording",
+        "Luke has more beatitudes than Matthew",
+        "Matthew focuses on spiritual poverty while Luke focuses on physical poverty"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:3-12; Luke 6:20-26"
+    },
+    {
+      "id": "cont-gospels-synoptic-004",
+      "text": "What difference exists between Matthew's and Luke's versions of the Lord's Prayer?",
+      "options": [
+        "Matthew's version is longer with 'Our Father in heaven' and includes 'deliver us from evil', while Luke's is shorter with 'Father' and ends with 'lead us not into temptation'",
+        "Both versions are word-for-word identical",
+        "Luke's version is significantly longer than Matthew's",
+        "Only Matthew records the Lord's Prayer"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 6:9-13; Luke 11:2-4"
+    },
+    {
+      "id": "cont-gospels-synoptic-005",
+      "text": "How do Matthew and Luke differ in the order of Jesus' temptations?",
+      "options": [
+        "Matthew records: bread, temple pinnacle, high mountain; Luke records: bread, high mountain, temple pinnacle",
+        "Both record identical order of temptations",
+        "Matthew has four temptations while Luke has three",
+        "Luke doesn't record the temptation account"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 4:1-11; Luke 4:1-13"
+    },
+    {
+      "id": "cont-gospels-synoptic-006",
+      "text": "What contradiction exists in the Gospel genealogies of Jesus?",
+      "options": [
+        "Matthew traces through Solomon to David while Luke traces through Nathan to David, with different names throughout",
+        "Both genealogies are identical",
+        "Only Matthew provides a genealogy",
+        "The genealogies only differ in the number of generations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 1:1-17; Luke 3:23-38"
+    },
+    {
+      "id": "cont-gospels-synoptic-007",
+      "text": "How do the Gospel accounts of Jesus' birth narratives differ?",
+      "options": [
+        "Matthew focuses on Joseph, the Magi, and flight to Egypt; Luke focuses on Mary, shepherds, and presentation at the temple",
+        "All Gospels record identical birth stories",
+        "Only Luke records a birth narrative",
+        "The differences are only in minor details"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 1:18-2:23; Luke 1:26-2:52"
+    },
+    {
+      "id": "cont-gospels-synoptic-008",
+      "text": "What contradiction appears in the accounts of the centurion's servant healing?",
+      "options": [
+        "Matthew says the centurion came personally to Jesus, while Luke says he sent Jewish elders and then friends",
+        "Both accounts describe identical circumstances",
+        "Only Matthew records this healing",
+        "The contradiction is only about the servant's illness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:5-13; Luke 7:1-10"
+    },
+    {
+      "id": "cont-gospels-synoptic-009",
+      "text": "How do the Gospels differ in their account of the calling of Levi/Matthew?",
+      "options": [
+        "Matthew says Jesus called 'Matthew the tax collector' from the tax booth, while Mark and Luke call him 'Levi' and describe the same event",
+        "All three Gospels use the name Matthew consistently",
+        "Only Matthew records this calling",
+        "The differences are only in the location of the calling"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 9:9; Mark 2:14; Luke 5:27"
+    },
+    {
+      "id": "cont-gospels-synoptic-010",
+      "text": "What contradiction exists in the Gospel accounts of the demon-possessed man/men in the region of the Gerasenes?",
+      "options": [
+        "Matthew mentions two demon-possessed men, while Mark and Luke mention only one demon-possessed man",
+        "All Gospels agree there was exactly one man",
+        "All Gospels agree there were exactly two men",
+        "The number of demons is the only contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:28-34; Mark 5:1-20; Luke 8:26-39"
+    }
+  ]
+}

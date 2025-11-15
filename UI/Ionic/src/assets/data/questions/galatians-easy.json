@@ -1,0 +1,266 @@
+{
+  "bookId": "galatians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "gal-easy-1",
+      "text": "Who wrote the book of Galatians?",
+      "options": [
+        "Peter",
+        "John",
+        "Paul",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 1:1"
+    },
+    {
+      "id": "gal-easy-2",
+      "text": "According to Galatians 1, who called Paul to be an apostle?",
+      "options": [
+        "The other apostles",
+        "The church in Jerusalem",
+        "Jesus Christ and God the Father",
+        "The Christians in Galatia"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 1:1"
+    },
+    {
+      "id": "gal-easy-3",
+      "text": "In Galatians 1, what does Paul say he's amazed about regarding the Galatians?",
+      "options": [
+        "Their spiritual growth",
+        "Their generous giving",
+        "Their desertion to a different gospel",
+        "Their persecution"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 1:6"
+    },
+    {
+      "id": "gal-easy-4",
+      "text": "What was Paul's occupation before his conversion according to Galatians 1?",
+      "options": [
+        "Tax collector",
+        "Fisherman",
+        "Zealous persecutor of the church",
+        "Temple guard"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 1:13-14"
+    },
+    {
+      "id": "gal-easy-5",
+      "text": "In Galatians 2, which apostle did Paul oppose to his face in Antioch?",
+      "options": [
+        "James",
+        "John",
+        "Peter (Cephas)",
+        "Andrew"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 2:11"
+    },
+    {
+      "id": "gal-easy-6",
+      "text": "According to Galatians 2, how is a person justified?",
+      "options": [
+        "By works of the law",
+        "By faith in Jesus Christ",
+        "By circumcision",
+        "By good deeds"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Galatians 2:16"
+    },
+    {
+      "id": "gal-easy-7",
+      "text": "In Galatians 3, who is called the father of faith?",
+      "options": [
+        "Moses",
+        "David",
+        "Abraham",
+        "Jacob"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 3:6-9"
+    },
+    {
+      "id": "gal-easy-8",
+      "text": "According to Galatians 3, what purpose did the law serve?",
+      "options": [
+        "To give eternal life",
+        "To be our guardian until Christ came",
+        "To replace faith",
+        "To save us from sin"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Galatians 3:24"
+    },
+    {
+      "id": "gal-easy-9",
+      "text": "In Galatians 3, Paul says that in Christ there is neither Jew nor Greek, slave nor free, male nor female. Why?",
+      "options": [
+        "Because all are equally sinful",
+        "Because all are one in Christ Jesus",
+        "Because God doesn't see differences",
+        "Because the law was abolished"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Galatians 3:28"
+    },
+    {
+      "id": "gal-easy-10",
+      "text": "In Galatians 4, what analogy does Paul use to describe our relationship with God?",
+      "options": [
+        "Sheep and shepherd",
+        "Slave and master",
+        "Child and father",
+        "Vine and branches"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 4:6-7"
+    },
+    {
+      "id": "gal-easy-11",
+      "text": "In Galatians 4, which two women does Paul use as an allegory for the two covenants?",
+      "options": [
+        "Sarah and Rebekah",
+        "Hagar and Sarah",
+        "Rachel and Leah",
+        "Eve and Mary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Galatians 4:21-31"
+    },
+    {
+      "id": "gal-easy-12",
+      "text": "According to Galatians 5, what has set us free?",
+      "options": [
+        "The law",
+        "Good works",
+        "Christ",
+        "Circumcision"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 5:1"
+    },
+    {
+      "id": "gal-easy-13",
+      "text": "In Galatians 5, Paul says that if you try to be justified by the law, you have been cut off from what?",
+      "options": [
+        "The church",
+        "The covenant",
+        "Christ",
+        "The Holy Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 5:4"
+    },
+    {
+      "id": "gal-easy-14",
+      "text": "According to Galatians 5, what fulfills the entire law?",
+      "options": [
+        "Obedience",
+        "Faith",
+        "Love for your neighbor",
+        "Worship"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 5:14"
+    },
+    {
+      "id": "gal-easy-15",
+      "text": "In Galatians 5, what does Paul say we should walk by?",
+      "options": [
+        "Faith",
+        "Love",
+        "The Spirit",
+        "The law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 5:16"
+    },
+    {
+      "id": "gal-easy-16",
+      "text": "What is the first fruit of the Spirit listed in Galatians 5?",
+      "options": [
+        "Joy",
+        "Peace",
+        "Love",
+        "Patience"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 5:22"
+    },
+    {
+      "id": "gal-easy-17",
+      "text": "According to Galatians 6, what should we do if someone is caught in a sin?",
+      "options": [
+        "Avoid them",
+        "Restore them gently",
+        "Report them to church leaders",
+        "Rebuke them publicly"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Galatians 6:1"
+    },
+    {
+      "id": "gal-easy-18",
+      "text": "In Galatians 6, Paul says, \"A man reaps what he...\"",
+      "options": [
+        "Deserves",
+        "Believes",
+        "Sows",
+        "Earns"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 6:7"
+    },
+    {
+      "id": "gal-easy-19",
+      "text": "According to Galatians 6, what should we not become weary in doing?",
+      "options": [
+        "Preaching",
+        "Good",
+        "Praying",
+        "Serving"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Galatians 6:9"
+    },
+    {
+      "id": "gal-easy-20",
+      "text": "In Galatians 6, what does Paul say he boasts in?",
+      "options": [
+        "His suffering",
+        "His ministry",
+        "The cross of Jesus Christ",
+        "The churches he planted"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Galatians 6:14"
+    }
+  ]
+}

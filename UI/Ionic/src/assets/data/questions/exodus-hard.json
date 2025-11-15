@@ -1,0 +1,266 @@
+{
+  "bookId": "exodus",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "exod-hard-1",
+      "text": "What were the names of the Hebrew midwives who disobeyed Pharaoh?",
+      "options": [
+        "Zipporah and Miriam",
+        "Puah and Shiphrah",
+        "Rachel and Leah",
+        "Bilhah and Zilpah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 1:15"
+    },
+    {
+      "id": "exod-hard-2",
+      "text": "What was Moses' original objection to God's call?",
+      "options": [
+        "He was afraid",
+        "He was too old",
+        "He was not eloquent in speech",
+        "He didn't know God's name"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Exodus 4:10"
+    },
+    {
+      "id": "exod-hard-3",
+      "text": "What strange incident happened at a lodging place on Moses' way to Egypt?",
+      "options": [
+        "An angel wrestled with him",
+        "The Lord sought to kill him",
+        "His staff turned into a serpent",
+        "A burning bush appeared"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 4:24"
+    },
+    {
+      "id": "exod-hard-4",
+      "text": "What was the third plague on Egypt?",
+      "options": [
+        "Flies",
+        "Lice/Gnats",
+        "Boils",
+        "Hail"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 8:16-17"
+    },
+    {
+      "id": "exod-hard-5",
+      "text": "From which plague did God begin to make a distinction between the Egyptians and the Israelites?",
+      "options": [
+        "The fourth plague (flies)",
+        "The fifth plague (livestock)",
+        "The seventh plague (hail)",
+        "The ninth plague (darkness)"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 8:22-23"
+    },
+    {
+      "id": "exod-hard-6",
+      "text": "How many days did the ninth plague (darkness) last?",
+      "options": [
+        "1 day",
+        "3 days",
+        "7 days",
+        "10 days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 10:22"
+    },
+    {
+      "id": "exod-hard-7",
+      "text": "What did the Israelites ask from the Egyptians before leaving?",
+      "options": [
+        "Food and water",
+        "Silver and gold articles and clothing",
+        "Livestock",
+        "Weapons"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 12:35-36"
+    },
+    {
+      "id": "exod-hard-8",
+      "text": "How many Israelites left Egypt in the Exodus?",
+      "options": [
+        "About 600,000 men plus women and children",
+        "About 400,000 men plus women and children",
+        "About 200,000 men plus women and children",
+        "About 1 million total"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 12:37"
+    },
+    {
+      "id": "exod-hard-9",
+      "text": "What did Moses take with him when he left Egypt?",
+      "options": [
+        "Gold and silver",
+        "The bones of Joseph",
+        "The staff of Jacob",
+        "The blessing of Pharaoh"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 13:19"
+    },
+    {
+      "id": "exod-hard-10",
+      "text": "Where did the Israelites first camp after crossing the Red Sea?",
+      "options": [
+        "Marah",
+        "Elim",
+        "Rephidim",
+        "Shur"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Exodus 15:22"
+    },
+    {
+      "id": "exod-hard-11",
+      "text": "How many springs of water were at Elim?",
+      "options": [
+        "7",
+        "12",
+        "40",
+        "70"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 15:27"
+    },
+    {
+      "id": "exod-hard-12",
+      "text": "What bird did God provide for meat in the wilderness?",
+      "options": [
+        "Eagles",
+        "Sparrows",
+        "Quail",
+        "Doves"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Exodus 16:13"
+    },
+    {
+      "id": "exod-hard-13",
+      "text": "What did Moses name the place where water came from the rock?",
+      "options": [
+        "Meribah and Massah",
+        "Elim",
+        "Shur",
+        "Rephidim"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 17:7"
+    },
+    {
+      "id": "exod-hard-14",
+      "text": "Who was the leader of the Amalekites who attacked Israel?",
+      "options": [
+        "Balak",
+        "Sihon",
+        "The name is not given",
+        "Og"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Exodus 17:8-16"
+    },
+    {
+      "id": "exod-hard-15",
+      "text": "What did Moses build after defeating the Amalekites?",
+      "options": [
+        "A wall",
+        "An altar",
+        "A memorial stone",
+        "A tent of meeting"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 17:15"
+    },
+    {
+      "id": "exod-hard-16",
+      "text": "What did Moses call the altar he built after defeating the Amalekites?",
+      "options": [
+        "Jehovah-Jireh",
+        "Jehovah-Nissi",
+        "Jehovah-Shalom",
+        "Jehovah-Rapha"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 17:15"
+    },
+    {
+      "id": "exod-hard-17",
+      "text": "What tribe was Moses from?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Levi",
+        "Reuben"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Exodus 2:1-10"
+    },
+    {
+      "id": "exod-hard-18",
+      "text": "What was on top of the Ark of the Covenant?",
+      "options": [
+        "A golden menorah",
+        "The mercy seat with two cherubim",
+        "Moses' staff",
+        "A bowl of manna"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 25:17-22"
+    },
+    {
+      "id": "exod-hard-19",
+      "text": "How many branches did the golden lampstand have?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "12"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Exodus 25:31-32"
+    },
+    {
+      "id": "exod-hard-20",
+      "text": "What did Moses do with the ground golden calf?",
+      "options": [
+        "He buried it",
+        "He scattered it on the water and made the Israelites drink it",
+        "He sent it back to Egypt",
+        "He melted it into a new object"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Exodus 32:20"
+    }
+  ]
+}

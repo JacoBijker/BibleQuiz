@@ -1,0 +1,266 @@
+{
+  "bookId": "revelation",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "rev-medium-1",
+      "text": "What specific phrase does Jesus use to describe himself to the church in Thyatira?",
+      "options": [
+        "The Alpha and the Omega",
+        "The Son of God, who has eyes like a flame of fire",
+        "The First and the Last, who died and came to life",
+        "He who has the sharp two-edged sword"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 2:18"
+    },
+    {
+      "id": "rev-medium-2",
+      "text": "What was the name of the false prophetess in the church at Thyatira?",
+      "options": [
+        "Jezebel",
+        "Athaliah",
+        "Delilah",
+        "Herodias"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Revelation 2:20"
+    },
+    {
+      "id": "rev-medium-3",
+      "text": "What did Jesus promise to give to the one who conquers in the church at Pergamum?",
+      "options": [
+        "A crown of life",
+        "Some of the hidden manna and a white stone with a new name",
+        "Authority over the nations",
+        "The morning star"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 2:17"
+    },
+    {
+      "id": "rev-medium-4",
+      "text": "What does Jesus say the church in Sardis has a reputation for?",
+      "options": [
+        "Being alive, but actually dead",
+        "Perseverance in persecution",
+        "Love and faith",
+        "Toleration of false teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Revelation 3:1"
+    },
+    {
+      "id": "rev-medium-5",
+      "text": "What does Jesus promise to do for the church in Philadelphia?",
+      "options": [
+        "Give them rest from their enemies",
+        "Make them rich",
+        "Set before them an open door that no one can shut",
+        "Give them a new temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 3:8"
+    },
+    {
+      "id": "rev-medium-6",
+      "text": "What does Jesus counsel the Laodicean church to buy from him?",
+      "options": [
+        "New garments",
+        "Gold refined by fire, white garments, and eye salve",
+        "Living water",
+        "Oil for their lamps"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 3:18"
+    },
+    {
+      "id": "rev-medium-7",
+      "text": "How many elders surround the throne in Revelation 4?",
+      "options": [
+        "Twelve",
+        "Twenty-four",
+        "Seven",
+        "Four"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 4:4"
+    },
+    {
+      "id": "rev-medium-8",
+      "text": "What were the four living creatures saying day and night without ceasing?",
+      "options": [
+        "\"Worthy is the Lamb who was slain!\"",
+        "\"Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!\"",
+        "\"Salvation belongs to our God who sits on the throne, and to the Lamb!\"",
+        "\"Blessing and honor and glory and might be to him who sits on the throne!\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 4:8"
+    },
+    {
+      "id": "rev-medium-9",
+      "text": "How is the Lamb described when John first sees him in Revelation 5?",
+      "options": [
+        "Having seven horns and seven eyes",
+        "Clothed in a robe dipped in blood",
+        "With a sharp two-edged sword coming from his mouth",
+        "Crowned with many diadems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Revelation 5:6"
+    },
+    {
+      "id": "rev-medium-10",
+      "text": "What did the rider on the black horse hold in his hand?",
+      "options": [
+        "A sword",
+        "A bow",
+        "A pair of scales",
+        "A crown"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 6:5"
+    },
+    {
+      "id": "rev-medium-11",
+      "text": "What was the name of the rider on the pale horse?",
+      "options": [
+        "War",
+        "Famine",
+        "Death",
+        "Pestilence"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 6:8"
+    },
+    {
+      "id": "rev-medium-12",
+      "text": "What did the martyrs under the altar ask for when the fifth seal was opened?",
+      "options": [
+        "Salvation",
+        "Justice and vengeance",
+        "Peace",
+        "Resurrection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 6:9-10"
+    },
+    {
+      "id": "rev-medium-13",
+      "text": "What was given to each of the martyrs under the altar?",
+      "options": [
+        "A crown",
+        "A white robe",
+        "A palm branch",
+        "A new name"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 6:11"
+    },
+    {
+      "id": "rev-medium-14",
+      "text": "From what tribes were the 144,000 sealed in Revelation 7?",
+      "options": [
+        "All the tribes of Israel",
+        "Only the tribe of Judah",
+        "Twelve tribes of Israel (with some substitutions)",
+        "Seven tribes of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 7:4-8"
+    },
+    {
+      "id": "rev-medium-15",
+      "text": "What happened when the seventh seal was opened?",
+      "options": [
+        "A great earthquake",
+        "Silence in heaven for about half an hour",
+        "Seven angels appeared with seven trumpets",
+        "The sky vanished like a scroll"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 8:1"
+    },
+    {
+      "id": "rev-medium-16",
+      "text": "What was mixed with the prayers of the saints in the golden censer?",
+      "options": [
+        "Oil",
+        "Water",
+        "Incense",
+        "Blood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 8:3-4"
+    },
+    {
+      "id": "rev-medium-17",
+      "text": "What fraction of the earth was burned up when the first angel sounded his trumpet?",
+      "options": [
+        "One-fourth",
+        "One-third",
+        "One-half",
+        "All of it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Revelation 8:7"
+    },
+    {
+      "id": "rev-medium-18",
+      "text": "How long were the locusts from the Abyss allowed to torment people?",
+      "options": [
+        "Three days",
+        "Forty days",
+        "Five months",
+        "One year"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 9:5"
+    },
+    {
+      "id": "rev-medium-19",
+      "text": "What was the name of the angel of the Abyss who was king over the locusts?",
+      "options": [
+        "Abaddon (in Hebrew) or Apollyon (in Greek)",
+        "Michael",
+        "Gabriel",
+        "Lucifer"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Revelation 9:11"
+    },
+    {
+      "id": "rev-medium-20",
+      "text": "What did John do with the little scroll he was given in Revelation 10?",
+      "options": [
+        "He sealed it",
+        "He read it to the churches",
+        "He ate it",
+        "He threw it into the sea"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Revelation 10:10"
+    }
+  ]
+}

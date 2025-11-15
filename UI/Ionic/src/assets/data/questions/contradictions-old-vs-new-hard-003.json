@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-hard-021",
+      "text": "How does the ancient Temple theology of sacred space conflict with New Testament universalization of worship, particularly regarding manuscript evidence from Qumran and early Christian sources?",
+      "options": [
+        "Temple Scroll and 11Q19 demonstrate centralized sacred space theology while early Christian papyri show decentralized worship practices",
+        "Both traditions maintained identical concepts of sacred space throughout their development",
+        "New Testament sources actually reinforced Temple centralization more than Hebrew texts",
+        "Archaeological evidence shows no distinction between Jewish and Christian worship spaces"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 8:27-30; John 4:21-24; Temple Scroll 11Q19",
+      "explanation": "The Temple Scroll from Qumran emphasizes centralized sacred space with detailed architectural requirements, while early Christian papyri (P46, P66) preserve traditions of worship 'in spirit and truth' transcending physical locations. This represents a fundamental shift in understanding divine presence and accessibility."
+    },
+    {
+      "id": "cont-old-vs-new-hard-022",
+      "text": "What contradiction exists between ancient covenant lawsuit (rîb) patterns in Hebrew prophetic literature and New Testament reconciliation theology, as evidenced in textual criticism?",
+      "options": [
+        "Septuagint translations of rîb passages maintain legal confrontation language while New Testament manuscripts emphasize reconciliation vocabulary",
+        "Both traditions use identical legal terminology without theological distinction",
+        "New Testament sources contain more legal confrontation language than Hebrew prophetic texts",
+        "Textual variants show no meaningful differences in covenant relationship concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 4:1; Isaiah 1:18; 2 Corinthians 5:18-20; LXX variants",
+      "explanation": "Hebrew rîb patterns follow Ancient Near Eastern lawsuit forms with divine accusation and judgment, while New Testament katallagē (reconciliation) terminology represents a theological shift toward restoration rather than legal condemnation, as seen in manuscript transmission patterns."
+    },
+    {
+      "id": "cont-old-vs-new-hard-023",
+      "text": "How do ancient Near Eastern purification boundary systems in Levitical texts conflict with New Testament inclusion boundaries, based on comparative literary analysis?",
+      "options": [
+        "Mesopotamian purity taxonomies parallel Levitical separation while Hellenistic inclusion concepts align with New Testament boundary dissolution",
+        "All ancient cultures maintained identical purity boundary systems",
+        "New Testament sources actually strengthened purity boundaries beyond Levitical requirements",
+        "Archaeological evidence shows no cultural influence on biblical purity concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11-15; Acts 10:9-16; Mesopotamian purity texts",
+      "explanation": "Comparative analysis reveals Levitical purity systems reflect Ancient Near Eastern taxonomic thinking about sacred/profane boundaries, while New Testament inclusion theology, influenced by Hellenistic concepts of universal participation, fundamentally redefines community membership criteria."
+    },
+    {
+      "id": "cont-old-vs-new-hard-024",
+      "text": "What textual contradiction appears between Deuteronomistic retribution theology and New Testament suffering theology in early manuscript traditions?",
+      "options": [
+        "Hebrew manuscripts preserve mechanical deed-consequence formulas while Greek New Testament manuscripts develop theodicy explanations for innocent suffering",
+        "Both manuscript traditions maintain identical approaches to suffering and reward",
+        "New Testament manuscripts show stronger retribution theology than Hebrew sources",
+        "Textual variants demonstrate no theological development regarding suffering"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 28; Job 42:7-10; 2 Corinthians 12:7-10; P46 manuscript",
+      "explanation": "Deuteronomistic texts preserve Ancient Near Eastern deed-consequence theology assuming direct correlation between righteousness and prosperity, while early New Testament manuscripts (especially P46 in 2 Corinthians) preserve theology embracing redemptive suffering that challenges simple retribution formulas."
+    },
+    {
+      "id": "cont-old-vs-new-hard-025",
+      "text": "How does ancient land theology in Hebrew texts contradict New Testament kingdom theology, as evidenced through redactional criticism?",
+      "options": [
+        "Deuteronomistic redaction emphasizes territorial possession while Markan redaction spiritualizes kingdom as transcendent reality",
+        "Both redactional layers maintain identical territorial concepts throughout",
+        "New Testament redaction actually emphasized physical land more than Hebrew sources",
+        "Redactional analysis shows no development in kingdom/land concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 8:7-10; Mark 1:15; redactional layers analysis",
+      "explanation": "Redactional criticism reveals Deuteronomistic theology centers on physical land possession as divine blessing, while Markan kingdom theology (and synoptic redaction generally) redefines kingdom as a present spiritual reality transcending territorial boundaries."
+    },
+    {
+      "id": "cont-old-vs-new-hard-026",
+      "text": "What manuscript evidence reveals contradictions between ancient genealogical theology and New Testament spiritual kinship concepts?",
+      "options": [
+        "Hebrew genealogical texts emphasize biological descent while Greek manuscript variants prioritize spiritual adoption terminology",
+        "All manuscript traditions maintain identical kinship concepts without development",
+        "New Testament manuscripts show stronger biological emphasis than Hebrew genealogical texts",
+        "Textual criticism reveals no meaningful distinctions in kinship concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Chronicles 1-9; Romans 8:14-17; Galatians 3:26-29; manuscript variants",
+      "explanation": "Hebrew manuscripts preserve genealogical theology emphasizing biological tribal identity and inheritance rights, while New Testament manuscript traditions (especially in Romans and Galatians) develop adoption (huiothesia) theology that redefines kinship through spiritual rather than biological categories."
+    },
+    {
+      "id": "cont-old-vs-new-hard-027",
+      "text": "How do Levitical holiness codes contradict New Testament ethical transformation, as demonstrated through form-critical analysis?",
+      "options": [
+        "Levitical legal forms follow casuistic patterns emphasizing external compliance while New Testament ethical forms emphasize internal motivation transformation",
+        "Both legal traditions use identical forms and motivational structures",
+        "New Testament ethical forms are more externally focused than Levitical codes",
+        "Form criticism shows no distinction between legal and ethical literary structures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 19:1-18; Romans 12:1-2; form-critical analysis",
+      "explanation": "Form-critical analysis reveals Levitical holiness uses Ancient Near Eastern casuistic legal forms focusing on external behavioral compliance, while New Testament ethical paraenesis employs Hellenistic philosophical forms emphasizing internal transformation and motivation."
+    },
+    {
+      "id": "cont-old-vs-new-hard-028",
+      "text": "What contradictions exist between ancient Temple spatial theology and New Testament spiritual geography, based on architectural and textual evidence?",
+      "options": [
+        "Archaeological Temple evidence shows graduated sacred space while New Testament manuscripts describe immediate divine access without spatial mediation",
+        "Both traditions maintained identical concepts of sacred space and divine access",
+        "New Testament sources actually reinforced Temple spatial restrictions more than Hebrew texts",
+        "Archaeological and textual evidence shows no development in access theology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 26:31-35; Hebrews 10:19-22; Temple archaeological evidence",
+      "explanation": "Archaeological evidence confirms Temple design created graduated sacred space with restricted access to the Holy of Holies, while New Testament texts (especially Hebrews manuscript traditions) describe the veil being torn, symbolizing immediate access to divine presence without spatial or priestly mediation."
+    },
+    {
+      "id": "cont-old-vs-new-hard-029",
+      "text": "How does ancient calendar theology in Hebrew texts conflict with New Testament temporal transcendence, as evidenced in liturgical manuscripts?",
+      "options": [
+        "Hebrew calendar texts emphasize cyclical sacred time while New Testament liturgical manuscripts describe linear eschatological time transcending cycles",
+        "Both manuscript traditions maintain identical temporal theological concepts",
+        "New Testament manuscripts show stronger cyclical emphasis than Hebrew calendar texts",
+        "Liturgical manuscript analysis reveals no temporal theological development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 23:1-44; Colossians 2:16-17; early liturgical manuscripts",
+      "explanation": "Hebrew calendar theology emphasizes perpetual cyclical observance of festivals as 'eternal statute,' while New Testament manuscripts preserve theology describing festivals as 'shadows' transcended by eschatological reality, representing a fundamental shift from cyclical to linear temporal understanding."
+    },
+    {
+      "id": "cont-old-vs-new-hard-030",
+      "text": "What textual evidence demonstrates contradictions between Levitical dietary theology and New Testament freedom theology regarding cultural adaptation?",
+      "options": [
+        "Levitical dietary laws reflect Ancient Near Eastern purity taxonomies while New Testament freedom passages show Hellenistic philosophical influence on dietary ethics",
+        "Both dietary traditions maintained identical theological foundations without cultural influence",
+        "New Testament dietary restrictions were actually more stringent than Levitical requirements",
+        "Textual analysis shows no cultural adaptation in dietary theological development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11:1-47; 1 Timothy 4:3-5; cultural literary analysis",
+      "explanation": "Comparative literary analysis reveals Levitical dietary laws follow Ancient Near Eastern purity taxonomies distinguishing clean/unclean categories, while New Testament dietary freedom reflects Hellenistic philosophical concepts about matter's moral neutrality and conscience-based ethics rather than categorical restrictions."
+    }
+  ]
+}

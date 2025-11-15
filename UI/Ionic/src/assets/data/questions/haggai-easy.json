@@ -1,0 +1,266 @@
+{
+  "bookId": "haggai",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "haggai-easy-1",
+      "text": "What was Haggai's occupation?",
+      "options": [
+        "Priest",
+        "Prophet",
+        "King",
+        "Farmer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-easy-2",
+      "text": "During whose reign did Haggai prophesy?",
+      "options": [
+        "King David",
+        "King Solomon",
+        "King Darius",
+        "King Nebuchadnezzar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-easy-3",
+      "text": "What building project did Haggai encourage the people to complete?",
+      "options": [
+        "The city walls",
+        "The palace",
+        "The temple",
+        "The marketplace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 1:2-4"
+    },
+    {
+      "id": "haggai-easy-4",
+      "text": "Who was the governor of Judah that Haggai addressed?",
+      "options": [
+        "Ezra",
+        "Nehemiah",
+        "Zerubbabel",
+        "Joshua"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-easy-5",
+      "text": "Who was the high priest during Haggai's ministry?",
+      "options": [
+        "Ezra",
+        "Joshua",
+        "Zechariah",
+        "Malachi"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-easy-6",
+      "text": "What did God say the people were doing instead of rebuilding the temple?",
+      "options": [
+        "Worshiping idols",
+        "Living in paneled houses",
+        "Fighting with neighboring nations",
+        "Trading with Egypt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Haggai 1:4"
+    },
+    {
+      "id": "haggai-easy-7",
+      "text": "What problem did the people experience according to Haggai 1:6?",
+      "options": [
+        "Sickness and disease",
+        "War and invasion",
+        "Insufficient harvests",
+        "Lack of spiritual leadership"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 1:6"
+    },
+    {
+      "id": "haggai-easy-8",
+      "text": "What did God tell the people to do in the mountains?",
+      "options": [
+        "Build altars",
+        "Pray and fast",
+        "Bring wood to build the temple",
+        "Hide from their enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 1:8"
+    },
+    {
+      "id": "haggai-easy-9",
+      "text": "Why did God say He had caused drought according to Haggai?",
+      "options": [
+        "As punishment for idolatry",
+        "Because the temple lay in ruins",
+        "To test the people's faith",
+        "Because of their alliances with other nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Haggai 1:9-11"
+    },
+    {
+      "id": "haggai-easy-10",
+      "text": "How did the people respond to Haggai's message?",
+      "options": [
+        "They ignored him",
+        "They persecuted him",
+        "They obeyed and feared the LORD",
+        "They asked for more signs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 1:12"
+    },
+    {
+      "id": "haggai-easy-11",
+      "text": "What encouraging message did God give through Haggai?",
+      "options": [
+        "\"I am with you\"",
+        "\"You will defeat your enemies\"",
+        "\"I will send rain\"",
+        "\"Your crops will be abundant\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Haggai 1:13"
+    },
+    {
+      "id": "haggai-easy-12",
+      "text": "When did the people begin working on rebuilding the temple?",
+      "options": [
+        "Immediately",
+        "After one month",
+        "After one year",
+        "They never started"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Haggai 1:14-15"
+    },
+    {
+      "id": "haggai-easy-13",
+      "text": "How did some people feel about the new temple compared to Solomon's temple?",
+      "options": [
+        "They thought it was more beautiful",
+        "They were indifferent",
+        "They saw it as nothing in comparison",
+        "They preferred the new design"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 2:3"
+    },
+    {
+      "id": "haggai-easy-14",
+      "text": "What did God promise about the future glory of the temple?",
+      "options": [
+        "It would be rebuilt with gold",
+        "It would be greater than the former glory",
+        "It would never be destroyed again",
+        "It would be smaller but more pure"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Haggai 2:9"
+    },
+    {
+      "id": "haggai-easy-15",
+      "text": "What did God promise to give in \"this place\"?",
+      "options": [
+        "Victory over enemies",
+        "Abundant harvests",
+        "Peace",
+        "A new king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 2:9"
+    },
+    {
+      "id": "haggai-easy-16",
+      "text": "What illustration did Haggai use involving the priests about holy things?",
+      "options": [
+        "Holy water purifying unclean items",
+        "Holy garments making people holy",
+        "Holy meat touching other food",
+        "Holy oil anointing common objects"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 2:12"
+    },
+    {
+      "id": "haggai-easy-17",
+      "text": "What did God promise would happen from the day the temple foundation was laid?",
+      "options": [
+        "No more enemies would attack",
+        "The king would return to power",
+        "God would bless them",
+        "All nations would bring gifts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 2:18-19"
+    },
+    {
+      "id": "haggai-easy-18",
+      "text": "Who did God call \"my servant\" in Haggai's prophecy?",
+      "options": [
+        "Haggai",
+        "Joshua",
+        "Zerubbabel",
+        "Darius"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 2:23"
+    },
+    {
+      "id": "haggai-easy-19",
+      "text": "What did God promise to do to the kingdoms of the nations?",
+      "options": [
+        "Make them allies of Israel",
+        "Convert them to worship the true God",
+        "Overthrow their thrones and power",
+        "Send prophets to warn them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Haggai 2:22"
+    },
+    {
+      "id": "haggai-easy-20",
+      "text": "What symbol did God use to describe Zerubbabel's chosen status?",
+      "options": [
+        "A crown",
+        "A signet ring",
+        "A scepter",
+        "A shepherd's staff"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Haggai 2:23"
+    }
+  ]
+}

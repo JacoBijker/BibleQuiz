@@ -1,0 +1,266 @@
+{
+  "bookId": "zephaniah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "zephaniah-medium-1",
+      "text": "Who was Zephaniah's great-grandfather?",
+      "options": [
+        "David",
+        "Solomon",
+        "Hezekiah",
+        "Josiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:1"
+    },
+    {
+      "id": "zephaniah-medium-2",
+      "text": "What specific idolatrous practices does Zephaniah condemn?",
+      "options": [
+        "Building altars to Baal",
+        "Worshiping the host of heaven on rooftops",
+        "Sacrificing children to Molech",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:4-5"
+    },
+    {
+      "id": "zephaniah-medium-3",
+      "text": "What specific group does Zephaniah say God will punish along with the king's children?",
+      "options": [
+        "The priests",
+        "The merchants",
+        "Those who wear foreign apparel",
+        "The military leaders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:8"
+    },
+    {
+      "id": "zephaniah-medium-4",
+      "text": "What specific area of Jerusalem does Zephaniah mention as a place of coming judgment?",
+      "options": [
+        "The Temple Mount",
+        "The Fish Gate",
+        "The Maktesh (Mortar)",
+        "The King's Palace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:11"
+    },
+    {
+      "id": "zephaniah-medium-5",
+      "text": "What specific saying of the people does Zephaniah condemn?",
+      "options": [
+        "\"The Lord will not do good, nor will He do evil\"",
+        "\"We are secure in our wealth\"",
+        "\"God has abandoned us\"",
+        "\"Peace and safety are coming\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:12"
+    },
+    {
+      "id": "zephaniah-medium-6",
+      "text": "How does Zephaniah describe the speed of the approaching day of the LORD?",
+      "options": [
+        "It comes slowly like a thief",
+        "It is near and hastening fast",
+        "It will come after many generations",
+        "It moves like a shadow"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:14"
+    },
+    {
+      "id": "zephaniah-medium-7",
+      "text": "What emotion is NOT mentioned in Zephaniah's description of the day of the LORD?",
+      "options": [
+        "Distress",
+        "Wrath",
+        "Joy",
+        "Anguish"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:15-16"
+    },
+    {
+      "id": "zephaniah-medium-8",
+      "text": "What will happen to people on the day of the LORD according to Zephaniah?",
+      "options": [
+        "They will flee to the mountains",
+        "They will walk like blind men",
+        "They will fight each other",
+        "They will hide in caves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 1:17"
+    },
+    {
+      "id": "zephaniah-medium-9",
+      "text": "What specific time frame does Zephaniah give for seeking the LORD?",
+      "options": [
+        "Immediately",
+        "Within forty days",
+        "Before the decree takes effect",
+        "Before the end of the year"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 2:2"
+    },
+    {
+      "id": "zephaniah-medium-10",
+      "text": "What does Zephaniah say will happen to the Philistine cities?",
+      "options": [
+        "They will be destroyed by fire",
+        "They will become pastures for shepherds",
+        "They will be flooded by the sea",
+        "They will be conquered by Assyria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 2:6-7"
+    },
+    {
+      "id": "zephaniah-medium-11",
+      "text": "What sin of Moab and Ammon does Zephaniah specifically mention?",
+      "options": [
+        "Idolatry",
+        "Pride and taunting against God's people",
+        "Alliance with Babylon",
+        "Human sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 2:8, 10"
+    },
+    {
+      "id": "zephaniah-medium-12",
+      "text": "What will God do to the gods of other nations according to Zephaniah?",
+      "options": [
+        "Transform them into His servants",
+        "Demonstrate their powerlessness",
+        "Famish or starve them",
+        "Banish them to the underworld"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 2:11"
+    },
+    {
+      "id": "zephaniah-medium-13",
+      "text": "What specific animals does Zephaniah say will inhabit the ruins of Nineveh?",
+      "options": [
+        "Lions and bears",
+        "Snakes and scorpions",
+        "Flocks and herds",
+        "Pelicans and hedgehogs"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Zephaniah 2:14"
+    },
+    {
+      "id": "zephaniah-medium-14",
+      "text": "What does Zephaniah call Jerusalem when condemning its sins?",
+      "options": [
+        "Filthy city",
+        "Rebellious and polluted city",
+        "City of blood",
+        "Den of thieves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:1"
+    },
+    {
+      "id": "zephaniah-medium-15",
+      "text": "How does Zephaniah describe the officials of Jerusalem?",
+      "options": [
+        "Righteous and faithful",
+        "Corrupt and ineffective",
+        "Roaring lions",
+        "Evening wolves"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:3"
+    },
+    {
+      "id": "zephaniah-medium-16",
+      "text": "What does Zephaniah say about God's justice?",
+      "options": [
+        "It is delayed but certain",
+        "It is too harsh for people to bear",
+        "He brings His justice to light every morning",
+        "It will be mixed with mercy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:5"
+    },
+    {
+      "id": "zephaniah-medium-17",
+      "text": "What will all peoples call upon according to Zephaniah's prophecy of restoration?",
+      "options": [
+        "Their own gods",
+        "The name of the LORD",
+        "Their ancestors",
+        "The king of Judah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:9"
+    },
+    {
+      "id": "zephaniah-medium-18",
+      "text": "From where will people bring offerings to God according to Zephaniah?",
+      "options": [
+        "Jerusalem only",
+        "The four corners of the earth",
+        "Beyond the rivers of Ethiopia",
+        "The mountains of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:10"
+    },
+    {
+      "id": "zephaniah-medium-19",
+      "text": "What does God promise to do with Israel's proud ones?",
+      "options": [
+        "Elevate them to leadership",
+        "Teach them humility",
+        "Remove them from among them",
+        "Send them into exile"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:11"
+    },
+    {
+      "id": "zephaniah-medium-20",
+      "text": "What does Zephaniah say God will do with His love for His people?",
+      "options": [
+        "Test it through trials",
+        "Quiet them with His love",
+        "Demonstrate it through blessings",
+        "Proclaim it to all nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:17"
+    }
+  ]
+}

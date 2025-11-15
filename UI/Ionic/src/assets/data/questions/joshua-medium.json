@@ -1,0 +1,266 @@
+{
+  "bookId": "joshua",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "josh-medium-1",
+      "text": "How many men did Joshua send to spy out Jericho?",
+      "options": [
+        "1",
+        "2",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 2:1"
+    },
+    {
+      "id": "josh-medium-2",
+      "text": "What item did Rahab hang from her window as a sign for the Israelites?",
+      "options": [
+        "A white flag",
+        "A scarlet cord",
+        "A lamp",
+        "A silver bell"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 2:18, 21"
+    },
+    {
+      "id": "josh-medium-3",
+      "text": "What did the Israelites do before crossing the Jordan River?",
+      "options": [
+        "Fasted for three days",
+        "Built rafts",
+        "Consecrated themselves",
+        "Offered sacrifices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 3:5"
+    },
+    {
+      "id": "josh-medium-4",
+      "text": "What were the priests carrying when they stepped into the Jordan River?",
+      "options": [
+        "The Ten Commandments",
+        "The Ark of the Covenant",
+        "Moses' staff",
+        "Censers of incense"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 3:13-17"
+    },
+    {
+      "id": "josh-medium-5",
+      "text": "What ritual did Joshua perform on the men of Israel at Gilgal?",
+      "options": [
+        "Anointing with oil",
+        "Circumcision",
+        "Washing with water",
+        "Placing hands on their heads"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 5:2-8"
+    },
+    {
+      "id": "josh-medium-6",
+      "text": "What did the commander of the Lord's army tell Joshua to do?",
+      "options": [
+        "Build an altar",
+        "Fast for seven days",
+        "Take off his sandals",
+        "Gather twelve stones"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 5:15"
+    },
+    {
+      "id": "josh-medium-7",
+      "text": "How many times did Israel march around Jericho on the seventh day?",
+      "options": [
+        "1 time",
+        "3 times",
+        "7 times",
+        "12 times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 6:15"
+    },
+    {
+      "id": "josh-medium-8",
+      "text": "After the victory at Jericho, which city did Israel attack next?",
+      "options": [
+        "Ai",
+        "Gibeon",
+        "Hebron",
+        "Bethel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 7:2-3"
+    },
+    {
+      "id": "josh-medium-9",
+      "text": "How many men did Joshua initially send to attack Ai?",
+      "options": [
+        "300",
+        "1,000",
+        "3,000",
+        "10,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 7:4"
+    },
+    {
+      "id": "josh-medium-10",
+      "text": "What was the strategy Joshua used to defeat Ai the second time?",
+      "options": [
+        "A night attack",
+        "An ambush",
+        "Siege warfare",
+        "Negotiating peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 8:3-8"
+    },
+    {
+      "id": "josh-medium-11",
+      "text": "How did the Gibeonites deceive the Israelites?",
+      "options": [
+        "They pretended to be mighty warriors",
+        "They offered a large bribe",
+        "They acted like travelers from a distant land",
+        "They claimed to have divine visions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 9:3-15"
+    },
+    {
+      "id": "josh-medium-12",
+      "text": "What punishment did the Gibeonites receive for their deception?",
+      "options": [
+        "Death",
+        "Exile",
+        "Slavery to other tribes",
+        "Becoming woodcutters and water carriers"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Joshua 9:23, 27"
+    },
+    {
+      "id": "josh-medium-13",
+      "text": "What did Joshua do with the five Amorite kings who attacked Gibeon?",
+      "options": [
+        "Made them vassals",
+        "Put his foot on their necks and executed them",
+        "Sent them back as a warning",
+        "Imprisoned them for life"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 10:24-26"
+    },
+    {
+      "id": "josh-medium-14",
+      "text": "What tribe was first to receive its inheritance west of the Jordan?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Simeon",
+        "Ephraim"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 15:1"
+    },
+    {
+      "id": "josh-medium-15",
+      "text": "Who was Caleb's daughter who asked for springs of water?",
+      "options": [
+        "Michal",
+        "Acsah",
+        "Zipporah",
+        "Merab"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 15:16-19"
+    },
+    {
+      "id": "josh-medium-16",
+      "text": "Which tribe failed to drive out the Jebusites from Jerusalem?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Ephraim",
+        "Dan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 15:63"
+    },
+    {
+      "id": "josh-medium-17",
+      "text": "What object did Joshua set up as a witness to Israel's covenant renewal?",
+      "options": [
+        "A pillar of fire",
+        "A large stone",
+        "A bronze altar",
+        "A wooden pole"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joshua 24:26-27"
+    },
+    {
+      "id": "josh-medium-18",
+      "text": "What happened to the manna when the Israelites entered Canaan?",
+      "options": [
+        "It turned into bread",
+        "It became sweeter",
+        "It stopped appearing",
+        "It was stored in the Ark"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 5:12"
+    },
+    {
+      "id": "josh-medium-19",
+      "text": "Which tribe built an altar by the Jordan that caused controversy?",
+      "options": [
+        "Gad, Reuben, and half-tribe of Manasseh",
+        "Dan and Naphtali",
+        "Judah and Simeon",
+        "Ephraim and Benjamin"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 22:10-34"
+    },
+    {
+      "id": "josh-medium-20",
+      "text": "Where was Joshua buried?",
+      "options": [
+        "Mount Nebo",
+        "Shiloh",
+        "Timnath Serah",
+        "Hebron"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 24:30"
+    }
+  ]
+}

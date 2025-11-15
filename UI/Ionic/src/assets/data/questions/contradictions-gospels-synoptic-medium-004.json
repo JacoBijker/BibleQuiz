@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-031",
+      "text": "What contradiction exists between the Gospel accounts regarding Simon of Cyrene's role in carrying Jesus' cross?",
+      "options": [
+        "Matthew and Mark say he was compelled by soldiers, while Luke suggests he volunteered willingly",
+        "Mark says he was a passerby, while Matthew identifies him as a follower of Jesus",
+        "Luke mentions his sons Alexander and Rufus, while the other Gospels do not",
+        "All accounts agree that Simon carried the cross the entire way to Golgotha"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 27:32; Mark 15:21; Luke 23:26"
+    },
+    {
+      "id": "cont-gospels-synoptic-032",
+      "text": "How do the Synoptic Gospels differ in their accounts of what Jesus said during the crucifixion?",
+      "options": [
+        "Matthew and Mark record 'My God, why have you forsaken me?' while Luke records 'Father, into your hands I commit my spirit'",
+        "All three Gospels record identical words spoken by Jesus on the cross",
+        "Only Matthew records Jesus speaking during the crucifixion",
+        "Luke records the most words, while Matthew and Mark record none"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 27:46; Mark 15:34; Luke 23:46"
+    },
+    {
+      "id": "cont-gospels-synoptic-033",
+      "text": "What timing contradiction exists regarding Jesus' death among the Synoptic Gospels?",
+      "options": [
+        "Matthew and Mark say the sixth hour, while Luke mentions the ninth hour for the darkness",
+        "All Gospels agree Jesus died at the ninth hour (3 PM)",
+        "Matthew says morning, Mark says afternoon, Luke says evening",
+        "Only Mark provides a specific time of death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 27:45-50; Mark 15:33-37; Luke 23:44-46"
+    },
+    {
+      "id": "cont-gospels-synoptic-034",
+      "text": "How do the burial accounts differ regarding who brought spices for Jesus' body?",
+      "options": [
+        "Mark mentions women buying spices after the Sabbath, while Luke says they prepared them before the Sabbath",
+        "All Gospels agree Joseph of Arimathea brought the spices",
+        "Only Matthew mentions spices being used in the burial",
+        "The women brought spices in all accounts at the same time"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 16:1; Luke 23:56"
+    },
+    {
+      "id": "cont-gospels-synoptic-035",
+      "text": "What contradiction exists in the accounts of who went to Jesus' tomb on resurrection morning?",
+      "options": [
+        "Matthew mentions two women, Mark mentions three women by name, and Luke refers to multiple women without specifying all names",
+        "All three Gospels list exactly the same women going to the tomb",
+        "Only Mary Magdalene goes to the tomb in all three accounts",
+        "Each Gospel mentions completely different women"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 28:1; Mark 16:1; Luke 24:1,10"
+    },
+    {
+      "id": "cont-gospels-synoptic-036",
+      "text": "How do the resurrection appearance accounts differ among the Synoptic Gospels?",
+      "options": [
+        "Matthew has Jesus appear in Galilee, Mark's original ending has no appearances, and Luke has appearances in Jerusalem area",
+        "All three Gospels describe identical resurrection appearances",
+        "Only Luke records any resurrection appearances",
+        "All appearances happen in the same location in each Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 28:16-20; Mark 16:8; Luke 24:13-53"
+    },
+    {
+      "id": "cont-gospels-synoptic-037",
+      "text": "What contradiction exists regarding the disciples' reaction to the resurrection news?",
+      "options": [
+        "Luke emphasizes initial disbelief and doubt, while Matthew focuses more on worship and obedience",
+        "All disciples immediately believed without question in every Gospel",
+        "Only Matthew records any disciple reactions",
+        "The reactions are identical in all three Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 28:17; Luke 24:11,25,38"
+    },
+    {
+      "id": "cont-gospels-synoptic-038",
+      "text": "How do the accounts of Thomas's absence differ in their implications for Gospel chronology?",
+      "options": [
+        "This question reveals that Thomas's story appears only in John, highlighting how the Synoptics omit this significant doubt narrative",
+        "All Synoptic Gospels include Thomas's doubting story",
+        "Thomas is absent from all Gospel resurrection accounts",
+        "Each Synoptic Gospel tells the Thomas story differently"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 20:24-29 (noting Synoptic omission)"
+    },
+    {
+      "id": "cont-gospels-synoptic-039",
+      "text": "What contradiction exists between the Synoptics regarding the post-resurrection fishing miracle?",
+      "options": [
+        "This event appears only in John's Gospel, raising questions about why the Synoptics omit such a significant post-resurrection appearance",
+        "All three Synoptic Gospels describe the fishing miracle identically",
+        "Each Synoptic Gospel places the fishing miracle at a different time",
+        "The fishing miracle appears in different locations in each Synoptic Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 21:1-14 (noting Synoptic absence)"
+    },
+    {
+      "id": "cont-gospels-synoptic-040",
+      "text": "How do the Great Commission accounts differ in their scope and emphasis among the Synoptics?",
+      "options": [
+        "Matthew emphasizes universal mission ('all nations'), Mark focuses on signs and wonders, while Luke emphasizes Jerusalem as starting point",
+        "All three Gospels record identical Great Commission instructions",
+        "Only Matthew records any form of Great Commission",
+        "The commission is given to different groups of people in each Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 28:19-20; Mark 16:15-18; Luke 24:47"
+    }
+  ]
+}

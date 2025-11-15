@@ -1,0 +1,266 @@
+{
+  "bookId": "ruth",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "ruth-hard-1",
+      "text": "What Hebrew term did Boaz use when he first addressed Ruth?",
+      "options": [
+        "My daughter",
+        "Woman of valor",
+        "Servant",
+        "Foreigner"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ruth 2:8"
+    },
+    {
+      "id": "ruth-hard-2",
+      "text": "What reason did Boaz give for showing kindness to Ruth?",
+      "options": [
+        "She was beautiful",
+        "She was related to Naomi",
+        "She had left her homeland to care for Naomi",
+        "She had impressed his servants with her work ethic"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 2:11-12"
+    },
+    {
+      "id": "ruth-hard-3",
+      "text": "What did Boaz say he wished for Ruth as a reward for her kindness to Naomi?",
+      "options": [
+        "That she would find a husband",
+        "That she would return to her people with honor",
+        "Full wages from the Lord under whose wings she had come for refuge",
+        "That she would have many children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 2:12"
+    },
+    {
+      "id": "ruth-hard-4",
+      "text": "What was the symbolic gesture used to finalize a transaction in Ruth's time?",
+      "options": [
+        "Shaking hands",
+        "Taking off a sandal and giving it to the other party",
+        "Signing a document",
+        "Offering a sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 4:7-8"
+    },
+    {
+      "id": "ruth-hard-5",
+      "text": "According to the genealogy in Ruth, how many generations are listed from Perez to David?",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 4:18-22"
+    },
+    {
+      "id": "ruth-hard-6",
+      "text": "What responsibility came with redeeming Naomi's land?",
+      "options": [
+        "Caring for Naomi for the rest of her life",
+        "Marrying Ruth to maintain the name of the dead",
+        "Paying a large sum to the town elders",
+        "Moving to Moab"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 4:5"
+    },
+    {
+      "id": "ruth-hard-7",
+      "text": "What did the women of Bethlehem say about Ruth compared to sons?",
+      "options": [
+        "She was better than many daughters",
+        "She was worth more than seven sons",
+        "She was equal to a firstborn son",
+        "She was as valuable as any son"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 4:15"
+    },
+    {
+      "id": "ruth-hard-8",
+      "text": "In Ruth 1:13, what reason did Naomi give for Ruth and Orpah not to accompany her?",
+      "options": [
+        "They would face prejudice in Bethlehem",
+        "They were too young to be widows without hope of remarrying",
+        "The journey was too dangerous",
+        "God's hand had gone out against her"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ruth 1:13"
+    },
+    {
+      "id": "ruth-hard-9",
+      "text": "According to Ruth 2, where did Boaz come from when he greeted his harvesters?",
+      "options": [
+        "Jerusalem",
+        "His home",
+        "Bethlehem",
+        "The text doesn't specify"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 2:4"
+    },
+    {
+      "id": "ruth-hard-10",
+      "text": "What time of day did Ruth leave the threshing floor?",
+      "options": [
+        "Midnight",
+        "Dawn",
+        "Before anyone could recognize her",
+        "After breakfast"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 3:14"
+    },
+    {
+      "id": "ruth-hard-11",
+      "text": "What did Naomi tell Ruth would happen if she went to the threshing floor?",
+      "options": [
+        "Boaz would reject her",
+        "She would be in danger",
+        "Boaz would tell her what to do",
+        "The elders would punish her"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 3:4"
+    },
+    {
+      "id": "ruth-hard-12",
+      "text": "What did Boaz say about Ruth's character at the threshing floor?",
+      "options": [
+        "That she was virtuous",
+        "That she was wise",
+        "That she was a good daughter-in-law",
+        "That she was noble"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ruth 3:11"
+    },
+    {
+      "id": "ruth-hard-13",
+      "text": "What did Naomi tell Ruth after she returned from the threshing floor?",
+      "options": [
+        "To go find another man",
+        "To wait because Boaz would not rest until the matter was settled",
+        "To prepare for marriage immediately",
+        "To leave Bethlehem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 3:18"
+    },
+    {
+      "id": "ruth-hard-14",
+      "text": "What did Boaz call the closer relative when speaking to him?",
+      "options": [
+        "Brother",
+        "Friend",
+        "Such a one",
+        "Kinsman"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 4:1"
+    },
+    {
+      "id": "ruth-hard-15",
+      "text": "What was Ruth doing when Boaz first noticed her?",
+      "options": [
+        "Praying",
+        "Gleaning in his field",
+        "Helping Naomi",
+        "The text doesn't say when he first noticed her"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 2:5"
+    },
+    {
+      "id": "ruth-hard-16",
+      "text": "Which of these statements is not part of Ruth's famous pledge to Naomi?",
+      "options": [
+        "Where you die, I will die",
+        "Your people will be my people",
+        "I will serve you all the days of your life",
+        "Your God will be my God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 1:16-17"
+    },
+    {
+      "id": "ruth-hard-17",
+      "text": "Who nursed Obed after he was born?",
+      "options": [
+        "Ruth",
+        "Naomi",
+        "A hired nurse",
+        "The text doesn't specify"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 4:16"
+    },
+    {
+      "id": "ruth-hard-18",
+      "text": "Which period in Israel's history does the book of Ruth take place?",
+      "options": [
+        "During the reign of David",
+        "During the time of the judges",
+        "During the Babylonian exile",
+        "During the wilderness wandering"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 1:1"
+    },
+    {
+      "id": "ruth-hard-19",
+      "text": "What specific act did Ruth ask Boaz to perform as a symbol of his protection?",
+      "options": [
+        "To give her food",
+        "To spread his garment over her",
+        "To bless her publicly",
+        "To walk her home"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ruth 3:9"
+    },
+    {
+      "id": "ruth-hard-20",
+      "text": "What comparison did the women of Bethlehem make between Ruth and Naomi's relationship?",
+      "options": [
+        "Like mother and daughter",
+        "Like sisters",
+        "Better than seven sons",
+        "Like queen and servant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ruth 4:15"
+    }
+  ]
+}

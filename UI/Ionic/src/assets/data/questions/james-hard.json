@@ -1,0 +1,266 @@
+{
+  "bookId": "james",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "james-hard-1",
+      "text": "What specific metaphor does James use to describe human life in terms of its brevity?",
+      "options": [
+        "A shadow that quickly passes",
+        "A mist that appears for a little time and then vanishes",
+        "A flower that withers in the sun",
+        "A dream that is forgotten upon waking"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 4:14"
+    },
+    {
+      "id": "james-hard-2",
+      "text": "What term does James use to describe the rich person's withering?",
+      "options": [
+        "Like a fading flower",
+        "Like a wilting leaf",
+        "In the midst of his pursuits",
+        "Like a setting sun"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 1:11"
+    },
+    {
+      "id": "james-hard-3",
+      "text": "According to James, what two things must be controlled to be considered 'perfect'?",
+      "options": [
+        "Thoughts and actions",
+        "Emotions and desires",
+        "Words and deeds",
+        "The whole body and the tongue"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "James 3:2"
+    },
+    {
+      "id": "james-hard-4",
+      "text": "What specific animal metaphors does James use to illustrate that humans can tame wild creatures but not the tongue?",
+      "options": [
+        "Lions, bears, and wolves",
+        "Birds, serpents, and sea creatures",
+        "Eagles, scorpions, and fish",
+        "Horses, oxen, and sheep"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 3:7-8"
+    },
+    {
+      "id": "james-hard-5",
+      "text": "What two things does James say should not come from the same mouth?",
+      "options": [
+        "Truth and lies",
+        "Blessing and cursing",
+        "Praise and criticism",
+        "Prayer and gossip"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 3:10"
+    },
+    {
+      "id": "james-hard-6",
+      "text": "What natural illustrations does James use to show the inconsistency of blessing and cursing coming from the same mouth?",
+      "options": [
+        "A river that flows both fresh and salt water",
+        "A tree bearing two kinds of fruit",
+        "A fountain that produces both fresh and salt water, and a fig tree bearing olives",
+        "A cloud that produces both rain and lightning"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 3:11-12"
+    },
+    {
+      "id": "james-hard-7",
+      "text": "What are the specific characteristics of earthly wisdom according to James?",
+      "options": [
+        "Intellectual, analytical, and structured",
+        "Earthly, unspiritual, and demonic",
+        "Traditional, conservative, and principled",
+        "Progressive, innovative, and flexible"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 3:15"
+    },
+    {
+      "id": "james-hard-8",
+      "text": "What specific fruit does James say is sown in peace by those who make peace?",
+      "options": [
+        "The fruit of salvation",
+        "The fruit of righteousness",
+        "The fruit of the Spirit",
+        "The fruit of good works"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 3:18"
+    },
+    {
+      "id": "james-hard-9",
+      "text": "What Scripture does James quote to explain why God opposes the proud?",
+      "options": [
+        "The Lord knows the proud from afar",
+        "Pride goes before destruction",
+        "God opposes the proud but gives grace to the humble",
+        "The proud in heart are an abomination to the Lord"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 4:6"
+    },
+    {
+      "id": "james-hard-10",
+      "text": "What specific act does James say believers should do before they draw near to God?",
+      "options": [
+        "Fast for three days",
+        "Give to the poor",
+        "Cleanse their hands and purify their hearts",
+        "Confess to a priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 4:8"
+    },
+    {
+      "id": "james-hard-11",
+      "text": "What emotional responses does James call for when telling believers to repent?",
+      "options": [
+        "Be happy and rejoice",
+        "Be patient and calm",
+        "Be miserable, mourn, and weep",
+        "Be thoughtful and meditative"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 4:9"
+    },
+    {
+      "id": "james-hard-12",
+      "text": "What does James say about knowing the right thing to do but not doing it?",
+      "options": [
+        "It is sin",
+        "It is forgivable",
+        "It shows human weakness",
+        "It requires repentance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "James 4:17"
+    },
+    {
+      "id": "james-hard-13",
+      "text": "What does James say will happen to the rich person's gold and silver?",
+      "options": [
+        "It will be given to the poor",
+        "It will rust and be evidence against them",
+        "It will multiply if used properly",
+        "It will be protected in heaven"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 5:3"
+    },
+    {
+      "id": "james-hard-14",
+      "text": "What does James say the rich have done to the righteous person?",
+      "options": [
+        "Honored him",
+        "Imprisoned him",
+        "Condemned and murdered him",
+        "Ignored him"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 5:6"
+    },
+    {
+      "id": "james-hard-15",
+      "text": "What agricultural metaphor does James use to illustrate patience for the Lord's coming?",
+      "options": [
+        "A sower waiting for seed to grow",
+        "A farmer waiting for the precious fruit of the earth",
+        "A gardener pruning vines",
+        "A harvester gathering crops"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 5:7"
+    },
+    {
+      "id": "james-hard-16",
+      "text": "What does James say we should not do lest we be judged?",
+      "options": [
+        "Speak against others",
+        "Grow rich",
+        "Grumble against one another",
+        "Enjoy pleasures"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 5:9"
+    },
+    {
+      "id": "james-hard-17",
+      "text": "Which Old Testament figures does James specifically mention as examples of suffering and patience?",
+      "options": [
+        "Moses and Aaron",
+        "Abraham and Isaac",
+        "The prophets and Job",
+        "David and Solomon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 5:10-11"
+    },
+    {
+      "id": "james-hard-18",
+      "text": "What specific instruction does James give about oaths?",
+      "options": [
+        "Always swear by heaven",
+        "Let your 'yes' be yes and your 'no' be no",
+        "Swear only by sacred things",
+        "Avoid making any promises"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 5:12"
+    },
+    {
+      "id": "james-hard-19",
+      "text": "How long did Elijah pray for it not to rain, according to James?",
+      "options": [
+        "Forty days and forty nights",
+        "One year",
+        "Three years and six months",
+        "Seven days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "James 5:17"
+    },
+    {
+      "id": "james-hard-20",
+      "text": "What does James say will happen to someone who brings back a sinner from wandering?",
+      "options": [
+        "They will be rewarded in heaven",
+        "They will save the sinner's soul from death and cover a multitude of sins",
+        "They will become spiritual leaders",
+        "They will be blessed with prosperity"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "James 5:19-20"
+    }
+  ]
+}

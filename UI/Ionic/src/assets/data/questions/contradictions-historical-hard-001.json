@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-hist-hard-001",
+      "text": "How do Ancient Near Eastern chronological systems challenge the reliability of biblical historical synchronisms, particularly regarding the dating of the Exodus?",
+      "options": [
+        "Egyptian chronological records show no evidence of a mass Hebrew exodus during any period that aligns with biblical dating",
+        "Mesopotamian king lists perfectly confirm biblical chronological claims about the Exodus period",
+        "Archaeological evidence definitively proves the biblical Exodus dating is accurate",
+        "Ancient chronological systems are too incomplete to make any meaningful comparisons"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 6:1; Exodus 12:40-41; Egyptian chronological records"
+    },
+    {
+      "id": "cont-hist-hard-002",
+      "text": "What contradiction exists between Assyrian royal annals and biblical accounts regarding the siege of Jerusalem under Hezekiah?",
+      "options": [
+        "Assyrian records claim total victory and deportation of Hezekiah, while 2 Kings 19 describes Jerusalem's miraculous deliverance",
+        "Both sources agree completely on all details of the siege",
+        "Assyrian annals make no mention of Jerusalem or Hezekiah",
+        "The biblical account omits any mention of Assyrian involvement"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Kings 19:35-37; Isaiah 37:36-38; Sennacherib's Annals"
+    },
+    {
+      "id": "cont-hist-hard-003",
+      "text": "How do the Babylonian Chronicles contradict biblical exile historical accounts regarding the number and timing of deportations?",
+      "options": [
+        "Babylonian records document three major deportations (597, 586, 582 BCE) with specific prisoner counts that don't match biblical numbers",
+        "Babylonian Chronicles perfectly align with all biblical deportation accounts",
+        "The Babylonian Chronicles make no mention of Jewish deportations",
+        "Biblical accounts provide more detailed numerical data than Babylonian records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Kings 24:14-16; Jeremiah 52:28-30; Babylonian Chronicle Series"
+    },
+    {
+      "id": "cont-hist-hard-004",
+      "text": "What discrepancy exists between Persian administrative records and biblical restoration historical claims regarding the return under Cyrus?",
+      "options": [
+        "Persian records show gradual, limited returns over decades rather than the organized mass return described in Ezra-Nehemiah",
+        "Persian administrative documents exactly match biblical restoration narratives",
+        "Persian records indicate no Jewish presence in the empire during this period",
+        "Biblical accounts describe a slower, more gradual return than Persian records suggest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 1:1-4; Nehemiah 2:1-9; Cyrus Cylinder; Persian administrative texts"
+    },
+    {
+      "id": "cont-hist-hard-005",
+      "text": "How do Egyptian historical records contradict biblical claims about Israelite interaction with Egypt during the New Kingdom period?",
+      "options": [
+        "Egyptian records show extensive documentation of foreign populations but no evidence of Israelites as a distinct group during the proposed biblical timeframe",
+        "Egyptian records provide detailed confirmation of all biblical Egyptian interactions",
+        "Egyptian historical documentation is too fragmentary to make any comparisons",
+        "Biblical accounts avoid making specific claims about Egyptian interactions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 37-50; Exodus 1-15; Egyptian New Kingdom administrative records"
+    },
+    {
+      "id": "cont-hist-hard-006",
+      "text": "What contradiction exists between archaeological stratigraphy and biblical historical stratification claims regarding the conquest of Canaan?",
+      "options": [
+        "Archaeological layers show gradual cultural transition rather than sudden destruction and replacement described in Joshua",
+        "Archaeological stratigraphy perfectly confirms the biblical conquest timeline",
+        "Archaeological evidence shows more violent destruction than biblical accounts describe",
+        "Stratigraphy provides no information relevant to biblical historical claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 6-12; Archaeological excavations at Jericho, Ai, and Hazor"
+    },
+    {
+      "id": "cont-hist-hard-007",
+      "text": "How do ancient historiographical methods differ from biblical historical reliability expectations regarding the recording of events?",
+      "options": [
+        "Ancient historiography prioritized moral and theological lessons over chronological precision, while modern expectations assume factual accuracy",
+        "Ancient historiographical methods were more scientifically rigorous than modern historical standards",
+        "Biblical historical writing follows the same standards as contemporary ancient historiography",
+        "Ancient historians had access to better sources than biblical writers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1-2 Chronicles parallel accounts; Thucydides' methodology; Herodotus' approach"
+    },
+    {
+      "id": "cont-hist-hard-008",
+      "text": "What discrepancy exists between comparative ancient literature and biblical historical uniqueness claims regarding miraculous interventions?",
+      "options": [
+        "Ancient Near Eastern literature commonly features divine interventions in historical events, making biblical miraculous accounts culturally typical rather than unique",
+        "Biblical miraculous accounts are completely absent from any other ancient literature",
+        "Ancient literature shows more restrained use of miraculous explanations than biblical texts",
+        "Comparative literature proves biblical miraculous accounts are historically accurate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 14:21-31; 2 Kings 19:35; Epic of Gilgamesh; Assyrian royal inscriptions"
+    },
+    {
+      "id": "cont-hist-hard-009",
+      "text": "How does ancient inscriptional evidence contradict biblical historical corroboration regarding the United Monarchy period?",
+      "options": [
+        "Inscriptional evidence from the 10th century BCE shows limited state development in Palestine, inconsistent with the biblical description of Solomon's extensive empire",
+        "Ancient inscriptions provide detailed confirmation of David and Solomon's reigns",
+        "Inscriptional evidence indicates a more powerful Israelite kingdom than biblical accounts suggest",
+        "Ancient inscriptions are too late in date to provide relevant information"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 4:21-25; 2 Chronicles 9:26; Tel Dan inscription; archaeological surveys"
+    },
+    {
+      "id": "cont-hist-hard-010",
+      "text": "What contradiction exists between archaeological material culture evidence and biblical lifestyle historical descriptions regarding the Iron Age I period?",
+      "options": [
+        "Archaeological material culture shows continuity with Late Bronze Age Canaanite traditions rather than the distinct Israelite culture described in biblical accounts",
+        "Archaeological evidence perfectly matches biblical descriptions of distinct Israelite material culture",
+        "Material culture shows more advanced civilization than biblical accounts describe",
+        "Archaeological evidence is insufficient to make meaningful comparisons with biblical descriptions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 1-21; 1 Samuel 1-31; Iron Age I archaeological assemblages"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "1peter",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "1peter-medium-1",
+      "text": "According to 1 Peter, what three persons of the Trinity are involved in the believer's salvation?",
+      "options": [
+        "Jesus, the Holy Spirit, and angels",
+        "God the Father, Jesus Christ, and the Holy Spirit",
+        "God, Jesus, and the apostles",
+        "The Father, the Son, and the prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:2"
+    },
+    {
+      "id": "1peter-medium-2",
+      "text": "What does Peter say believers are being guarded by?",
+      "options": [
+        "Angels",
+        "The church",
+        "God's power through faith",
+        "Their own good works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:5"
+    },
+    {
+      "id": "1peter-medium-3",
+      "text": "What did the prophets search and inquire carefully about, according to Peter?",
+      "options": [
+        "The date of Christ's return",
+        "The person or time the Spirit of Christ in them was indicating",
+        "The identity of the Messiah",
+        "The future of Israel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:10-11"
+    },
+    {
+      "id": "1peter-medium-4",
+      "text": "What does Peter say believers should prepare for action?",
+      "options": [
+        "Their weapons",
+        "Their minds",
+        "Their bodies",
+        "Their homes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:13"
+    },
+    {
+      "id": "1peter-medium-5",
+      "text": "What specific form of love does Peter emphasize in 1 Peter 1:22?",
+      "options": [
+        "Love for enemies",
+        "Love for God",
+        "Earnest brotherly love",
+        "Love for one's spouse"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:22"
+    },
+    {
+      "id": "1peter-medium-6",
+      "text": "According to Peter, through what are believers born again?",
+      "options": [
+        "The blood of Christ",
+        "Their own decision",
+        "The living and abiding word of God",
+        "Baptism"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 1:23"
+    },
+    {
+      "id": "1peter-medium-7",
+      "text": "What does Peter compare believers to in relation to the spiritual house?",
+      "options": [
+        "Windows",
+        "Living stones",
+        "Doors",
+        "Architects"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 2:5"
+    },
+    {
+      "id": "1peter-medium-8",
+      "text": "What Old Testament passage does Peter quote to describe Christ as the cornerstone?",
+      "options": [
+        "Psalm 23",
+        "Isaiah 53",
+        "Isaiah 28:16",
+        "Exodus 20"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 2:6"
+    },
+    {
+      "id": "1peter-medium-9",
+      "text": "What were believers called out of, according to 1 Peter 2:9?",
+      "options": [
+        "Egypt",
+        "Darkness into God's marvelous light",
+        "Judaism",
+        "The Roman Empire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 2:9"
+    },
+    {
+      "id": "1peter-medium-10",
+      "text": "What reason does Peter give for believers to keep their conduct honorable among Gentiles?",
+      "options": [
+        "So they might see your good deeds and glorify God",
+        "To avoid persecution",
+        "To gain political favor",
+        "To increase church membership"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Peter 2:12"
+    },
+    {
+      "id": "1peter-medium-11",
+      "text": "How does Peter describe Christians in relation to this world?",
+      "options": [
+        "Citizens with full rights",
+        "Rulers and authorities",
+        "Sojourners and exiles",
+        "Permanent residents"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 2:11"
+    },
+    {
+      "id": "1peter-medium-12",
+      "text": "What does Peter say about Christ's response when he was reviled?",
+      "options": [
+        "He called down fire from heaven",
+        "He did not revile in return",
+        "He rebuked them harshly",
+        "He walked away"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 2:23"
+    },
+    {
+      "id": "1peter-medium-13",
+      "text": "What does Peter call Sarah in relation to believing women?",
+      "options": [
+        "Their spiritual mother",
+        "Their teacher",
+        "Their leader",
+        "Their example"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:6"
+    },
+    {
+      "id": "1peter-medium-14",
+      "text": "Why does Peter say husbands should honor their wives?",
+      "options": [
+        "Because they are weaker vessels and heirs with you of the grace of life",
+        "Because they are superior in spiritual matters",
+        "To avoid arguments and conflict",
+        "Because society expects it"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:7"
+    },
+    {
+      "id": "1peter-medium-15",
+      "text": "What does Peter say can be hindered if husbands don't honor their wives?",
+      "options": [
+        "Financial prosperity",
+        "Church attendance",
+        "Their prayers",
+        "Their work"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:7"
+    },
+    {
+      "id": "1peter-medium-16",
+      "text": "What does Peter say believers should do instead of returning evil for evil or reviling for reviling?",
+      "options": [
+        "Take legal action",
+        "Bless others",
+        "Remain silent",
+        "Avoid those people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:9"
+    },
+    {
+      "id": "1peter-medium-17",
+      "text": "What does Peter quote from Psalm 34 regarding the eyes and ears of the Lord?",
+      "options": [
+        "The eyes of the Lord are blind to evil",
+        "The eyes of the Lord are on the righteous, and his ears are open to their prayer",
+        "The eyes of the Lord see all things equally",
+        "The eyes of the Lord favor the wealthy and powerful"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:12"
+    },
+    {
+      "id": "1peter-medium-18",
+      "text": "According to Peter, what should accompany a believer's defense of their hope?",
+      "options": [
+        "Loud proclamations",
+        "Gentleness and respect",
+        "Elaborate theological arguments",
+        "Public demonstrations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:15-16"
+    },
+    {
+      "id": "1peter-medium-19",
+      "text": "How does Peter describe baptism in relation to salvation?",
+      "options": [
+        "As the means of salvation itself",
+        "As an appeal to God for a good conscience",
+        "As unnecessary for true believers",
+        "As a purely symbolic act with no spiritual significance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Peter 3:21"
+    },
+    {
+      "id": "1peter-medium-20",
+      "text": "According to 1 Peter, how should believers respond when they suffer as Christians?",
+      "options": [
+        "They should be ashamed",
+        "They should retaliate",
+        "They should not be ashamed but glorify God",
+        "They should hide their faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Peter 4:16"
+    }
+  ]
+}

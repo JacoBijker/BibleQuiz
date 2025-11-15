@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gospels-chron-med-011",
+      "text": "What chronological contradiction exists regarding when Jesus' family interactions occurred during his ministry?",
+      "options": [
+        "His mother and brothers seek him early in Mark but late in Luke's narrative sequence",
+        "His family consistently appears at the same ministry points across all Gospels",
+        "Family interactions only occur after his ministry begins in all accounts",
+        "The Gospels unanimously place family encounters at ministry's end"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 3:31-35; Luke 8:19-21; Matthew 12:46-50"
+    },
+    {
+      "id": "cont-gospels-chron-med-012",
+      "text": "How do the Gospels contradict each other regarding the timing of Jesus' encounters with different religious leaders?",
+      "options": [
+        "Matthew shows early Pharisee conflicts while Luke delays them until later ministry",
+        "All Gospels place Pharisee encounters at identical ministry moments",
+        "Religious leader conflicts only appear in the final week across all Gospels",
+        "The Sadducees consistently appear before Pharisees in all accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 9:11-13; Luke 5:30-32; Mark 2:16-17"
+    },
+    {
+      "id": "cont-gospels-chron-med-013",
+      "text": "What timing contradiction exists regarding Jesus' periods of withdrawal during his ministry?",
+      "options": [
+        "Mark shows frequent early withdrawals while Matthew concentrates them later",
+        "All Gospels show identical withdrawal timing throughout the ministry",
+        "Jesus never withdraws from crowds in any Gospel account",
+        "Withdrawal periods only occur after the transfiguration in all Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 1:35-38; Matthew 14:13; Luke 5:16"
+    },
+    {
+      "id": "cont-gospels-chron-med-014",
+      "text": "How do the Gospels contradict regarding when Jesus first crossed into Gentile territories?",
+      "options": [
+        "Mark places early border crossings while Matthew delays them until mid-ministry",
+        "All Gospels show Jesus crossing borders at the same ministry point",
+        "Jesus never enters Gentile territory in any Gospel account",
+        "Border crossings only occur during the final journey to Jerusalem"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 5:1-20; Matthew 8:28-34; Luke 8:26-39"
+    },
+    {
+      "id": "cont-gospels-chron-med-015",
+      "text": "What contradiction exists regarding the timing of Jesus' festival attendance during his ministry?",
+      "options": [
+        "John shows multiple Passover celebrations while the Synoptics focus on one final Passover",
+        "All Gospels record exactly three Passover celebrations during ministry",
+        "No Gospel mentions festival attendance during the ministry period",
+        "The Synoptics show more festival visits than John's Gospel does"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 2:13, 6:4, 11:55; Matthew 26:17-19"
+    },
+    {
+      "id": "cont-gospels-chron-med-016",
+      "text": "How do the Gospels contradict regarding when the disciples' understanding developed?",
+      "options": [
+        "John shows earlier recognition of Jesus' identity while the Synoptics show gradual revelation",
+        "All Gospels show identical timing for disciples' understanding development",
+        "The disciples never gain understanding during ministry in any Gospel",
+        "The Synoptics show immediate understanding while John shows confusion"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 1:41, 49; Mark 8:27-30; Matthew 16:13-20"
+    },
+    {
+      "id": "cont-gospels-chron-med-017",
+      "text": "What timing contradiction exists regarding Jesus' demonstrations of authority during his ministry?",
+      "options": [
+        "Mark shows immediate authority displays while Luke builds to them gradually",
+        "All Gospels show authority demonstrated at identical ministry moments",
+        "Authority demonstrations only occur in the final week across all Gospels",
+        "Matthew delays all authority displays until after the resurrection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 1:21-28; Luke 4:31-37; Matthew 8:14-17"
+    },
+    {
+      "id": "cont-gospels-chron-med-018",
+      "text": "How do the Gospels contradict regarding when opposition to Jesus first became organized?",
+      "options": [
+        "Mark shows early organized resistance while John places it later in ministry",
+        "All Gospels show opposition forming at the same ministry point",
+        "No organized opposition appears in any Gospel until the final week",
+        "Opposition only becomes organized after the resurrection in all accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 3:6; John 5:18; Matthew 12:14"
+    },
+    {
+      "id": "cont-gospels-chron-med-019",
+      "text": "What contradiction exists regarding the timing of Jesus' popularity peaks during his ministry?",
+      "options": [
+        "The Synoptics show early crowd enthusiasm while John shows later popularity growth",
+        "All Gospels show identical timing for popularity peaks and declines",
+        "Jesus never experiences popularity in any Gospel account",
+        "Popularity only appears after the resurrection in all Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 1:33-37; John 6:14-15; Luke 4:42-44"
+    },
+    {
+      "id": "cont-gospels-chron-med-020",
+      "text": "How do the Gospels contradict regarding when Jesus' teaching developed from simple to complex?",
+      "options": [
+        "Matthew shows early complex teaching while Mark shows gradual development",
+        "All Gospels show identical progression from simple to complex teaching",
+        "Jesus only gives complex teaching after the resurrection in all accounts",
+        "No development in teaching complexity appears in any Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 5:1-7:29; Mark 4:1-34; Luke 6:17-49"
+    }
+  ]
+}

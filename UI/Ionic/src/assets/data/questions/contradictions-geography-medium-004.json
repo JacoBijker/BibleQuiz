@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-geography-031",
+      "text": "What geographical inconsistency exists regarding tribal territories and actual settlement patterns?",
+      "options": [
+        "Tribal inheritance boundaries described in Joshua don't match archaeological evidence of actual settlement patterns",
+        "All tribes settled exactly within their assigned boundaries as described",
+        "Archaeological evidence perfectly confirms biblical territorial descriptions",
+        "Tribal boundaries were never clearly defined in biblical texts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 13-21; Archaeological surveys of Iron Age settlements"
+    },
+    {
+      "id": "cont-geography-032",
+      "text": "How do international boundaries described in biblical texts conflict with treaty records?",
+      "options": [
+        "Biblical boundary descriptions often reflect idealized claims rather than actual treaty agreements found in archaeological records",
+        "All biblical boundaries exactly match ancient Near Eastern treaty documents",
+        "No ancient treaty records exist to compare with biblical accounts",
+        "International boundaries never changed throughout biblical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:21; 2 Chronicles 9:26; Assyrian and Babylonian boundary records"
+    },
+    {
+      "id": "cont-geography-033",
+      "text": "What contradiction exists between biblical coastal features and geographical reality?",
+      "options": [
+        "Biblical descriptions of harbors and ports don't always align with geological evidence of ancient coastlines",
+        "All biblical coastal descriptions match current archaeological findings",
+        "Ancient coastlines were identical to modern ones",
+        "The Bible never mentions specific coastal features"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 9:26; Ezekiel 27:3; Archaeological studies of ancient Mediterranean coast"
+    },
+    {
+      "id": "cont-geography-034",
+      "text": "How do biblical references to inland seas conflict with hydrological evidence?",
+      "options": [
+        "Some biblical references to large bodies of water don't correspond to known ancient or modern inland seas in the region",
+        "All biblical water body descriptions are confirmed by hydrological studies",
+        "Ancient Palestine had the same water bodies as today",
+        "Hydrological evidence is unreliable for ancient periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 34:11; Joshua 12:3; Geological studies of ancient water systems"
+    },
+    {
+      "id": "cont-geography-035",
+      "text": "What inconsistency appears between biblical accounts of volcanic activity and geological records?",
+      "options": [
+        "Biblical descriptions of divine fire and brimstone events don't correspond to geological evidence of volcanic activity in the region",
+        "Geological records confirm all biblical descriptions of fire from heaven",
+        "The Near East had extensive volcanic activity in biblical times",
+        "Biblical texts never describe events resembling volcanic activity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 19:24; Leviticus 10:2; Geological surveys of the Jordan Valley"
+    },
+    {
+      "id": "cont-geography-036",
+      "text": "How do biblical seismic references conflict with earthquake geological evidence?",
+      "options": [
+        "Some biblical earthquake accounts describe seismic events that don't align with geological evidence of fault lines and seismic activity",
+        "All biblical earthquake references match seismological data perfectly",
+        "The ancient Near East had no seismic activity",
+        "Geological evidence cannot determine ancient earthquake patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 19:11; Amos 1:1; Zechariah 14:5; Seismological studies of the Jordan Rift Valley"
+    },
+    {
+      "id": "cont-geography-037",
+      "text": "What contradiction exists between biblical astronomical observations and scientific data?",
+      "options": [
+        "Biblical descriptions of celestial events and their geographical visibility don't always match astronomical calculations for the region",
+        "All biblical astronomical references are scientifically verified",
+        "Ancient peoples had perfect astronomical knowledge",
+        "Biblical texts contain no specific astronomical observations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 10:13; Isaiah 38:8; 2 Kings 20:11; Astronomical calculations for ancient Palestine"
+    },
+    {
+      "id": "cont-geography-038",
+      "text": "How does ancient cartographic accuracy compare with modern mapping of biblical locations?",
+      "options": [
+        "Biblical geographical descriptions often reflect ancient Near Eastern worldview rather than precise cartographic accuracy",
+        "Ancient biblical geography is completely accurate by modern mapping standards",
+        "Ancient peoples had access to modern surveying techniques",
+        "Biblical texts never provide specific geographical details"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 5:5; Isaiah 19:1; Ancient Near Eastern maps vs. modern GPS surveys"
+    },
+    {
+      "id": "cont-geography-039",
+      "text": "What geographical inconsistency exists regarding the extent of Solomon's kingdom?",
+      "options": [
+        "Biblical descriptions of Solomon's territorial control extend far beyond what archaeological evidence suggests was administratively feasible",
+        "Archaeological evidence confirms Solomon controlled from Egypt to Mesopotamia",
+        "Solomon's kingdom boundaries are consistently described across all biblical sources",
+        "No archaeological evidence exists for Solomon's reign"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:21; 2 Chronicles 9:26; Archaeological evidence of Iron Age IIA administrative capacity"
+    },
+    {
+      "id": "cont-geography-040",
+      "text": "How do biblical descriptions of wilderness wandering routes conflict with geographical realities?",
+      "options": [
+        "The described 40-year wilderness journey routes involve geographical challenges that make the traditional interpretation difficult to reconcile with Sinai Peninsula topography",
+        "All wilderness wandering routes are clearly marked and geographically verified",
+        "The Sinai Peninsula could easily support 2+ million people for 40 years",
+        "Biblical texts provide no specific information about wilderness routes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 33:1-49; Deuteronomy 8:2; Geographical studies of Sinai Peninsula carrying capacity"
+    }
+  ]
+}

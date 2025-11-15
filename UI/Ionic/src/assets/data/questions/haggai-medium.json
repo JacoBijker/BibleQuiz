@@ -1,0 +1,266 @@
+{
+  "bookId": "haggai",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "haggai-medium-1",
+      "text": "In what month and year did Haggai receive his first prophecy?",
+      "options": [
+        "First month of the second year of Darius",
+        "Sixth month of the second year of Darius",
+        "Second month of the first year of Darius",
+        "Ninth month of the second year of Darius"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-medium-2",
+      "text": "What exact day of the month did Haggai receive his first prophecy?",
+      "options": [
+        "The first day",
+        "The tenth day",
+        "The twenty-first day",
+        "The twenty-fourth day"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-medium-3",
+      "text": "What did the people say about rebuilding the temple?",
+      "options": [
+        "We don't have enough money",
+        "We don't have enough skilled workers",
+        "The time has not come to rebuild",
+        "The foundation is too damaged"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Haggai 1:2"
+    },
+    {
+      "id": "haggai-medium-4",
+      "text": "What specific agricultural problems did God cause because of the unbuilt temple?",
+      "options": [
+        "Locusts and blight",
+        "Drought on the land, grain, wine, and oil",
+        "Disease in the livestock",
+        "Weeds overwhelming the crops"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 1:11"
+    },
+    {
+      "id": "haggai-medium-5",
+      "text": "On what day did the people begin working on the temple?",
+      "options": [
+        "The first day of the sixth month",
+        "The twenty-first day of the seventh month",
+        "The twenty-fourth day of the sixth month",
+        "The first day of the seventh month"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Haggai 1:15"
+    },
+    {
+      "id": "haggai-medium-6",
+      "text": "When did Haggai receive his second prophecy?",
+      "options": [
+        "The twenty-first day of the seventh month",
+        "The twenty-fourth day of the ninth month",
+        "The first day of the eighth month",
+        "The eighteenth day of the sixth month"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Haggai 2:1"
+    },
+    {
+      "id": "haggai-medium-7",
+      "text": "What specific question did Haggai ask the priests about holy meat?",
+      "options": [
+        "Can it be eaten by non-priests?",
+        "If it touches other food, does it make that food holy?",
+        "How long can it be stored before eating?",
+        "Can it be taken outside the temple area?"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:12"
+    },
+    {
+      "id": "haggai-medium-8",
+      "text": "What was the priests' answer to Haggai's question about holy meat?",
+      "options": [
+        "Yes, it becomes holy",
+        "No, it does not become holy",
+        "It depends on the type of food",
+        "Only if the priest intends it to be holy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:12"
+    },
+    {
+      "id": "haggai-medium-9",
+      "text": "What second question did Haggai ask the priests?",
+      "options": [
+        "If an unclean person touches food, does it become unclean?",
+        "If a clean person touches a dead body, do they become unclean?",
+        "If holy water touches an unclean item, does it become clean?",
+        "If a priest is unclean, are his offerings rejected?"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Haggai 2:13"
+    },
+    {
+      "id": "haggai-medium-10",
+      "text": "What was the priests' answer to Haggai's second question?",
+      "options": [
+        "No, it remains clean",
+        "Yes, it becomes unclean",
+        "It depends on the food type",
+        "Only if touched intentionally"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:13"
+    },
+    {
+      "id": "haggai-medium-11",
+      "text": "What point was Haggai making with his questions about cleanness and uncleanness?",
+      "options": [
+        "The people were following ritual purity laws incorrectly",
+        "The priests needed better training in the law",
+        "Uncleanness spreads more easily than holiness",
+        "The temple needed to be cleansed before worship"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Haggai 2:14"
+    },
+    {
+      "id": "haggai-medium-12",
+      "text": "What specific day did Haggai tell the people to mark for future blessing?",
+      "options": [
+        "The day the temple was completed",
+        "The day they began working on the temple",
+        "The day the foundation of the temple was laid",
+        "The day of his prophecy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Haggai 2:18"
+    },
+    {
+      "id": "haggai-medium-13",
+      "text": "What specific fruits did Haggai mention when asking if they were in the barn yet?",
+      "options": [
+        "Dates, figs, and pomegranates",
+        "Grapes, olives, and dates",
+        "Apples, figs, and olives",
+        "Vine, fig tree, pomegranate, and olive tree"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Haggai 2:19"
+    },
+    {
+      "id": "haggai-medium-14",
+      "text": "When did Haggai receive his final prophecy?",
+      "options": [
+        "The twenty-first day of the seventh month",
+        "The twenty-fourth day of the ninth month",
+        "The first day of the tenth month",
+        "The twenty-fourth day of the sixth month"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:20"
+    },
+    {
+      "id": "haggai-medium-15",
+      "text": "What would God shake according to Haggai 2:21?",
+      "options": [
+        "The mountains and valleys",
+        "The heavens and the earth",
+        "The temple and the palace",
+        "The seas and the dry land"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:21"
+    },
+    {
+      "id": "haggai-medium-16",
+      "text": "How would the strength of the kingdoms be destroyed according to Haggai?",
+      "options": [
+        "By plague and disease",
+        "By overthrowing chariots and riders",
+        "By famine and drought",
+        "By internal rebellion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:22"
+    },
+    {
+      "id": "haggai-medium-17",
+      "text": "What specific detail does Haggai mention about what will happen to horses and their riders?",
+      "options": [
+        "They will flee in fear",
+        "They will be captured alive",
+        "They will come down, each by the sword of his brother",
+        "They will drown in the sea"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Haggai 2:22"
+    },
+    {
+      "id": "haggai-medium-18",
+      "text": "What is the significance of a signet ring in ancient times?",
+      "options": [
+        "It was a decorative piece of jewelry",
+        "It represented one's authority to make decisions",
+        "It was only worn by kings",
+        "It was given as a marriage token"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Haggai 2:23"
+    },
+    {
+      "id": "haggai-medium-19",
+      "text": "How many total prophecies or messages did Haggai receive in the book?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Haggai 1:1, 2:1, 2:10, 2:20"
+    },
+    {
+      "id": "haggai-medium-20",
+      "text": "What title does God use when speaking of Himself in the book of Haggai?",
+      "options": [
+        "The Lord God Almighty",
+        "The God of Abraham, Isaac, and Jacob",
+        "The LORD of hosts",
+        "The King of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Throughout Haggai"
+    }
+  ]
+}

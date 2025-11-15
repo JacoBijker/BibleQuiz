@@ -1,0 +1,266 @@
+{
+  "bookId": "philemon",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "philemon-medium-1",
+      "text": "In addition to Philemon, to whom else is this letter addressed?",
+      "options": [
+        "The church of Rome",
+        "Apphia, Archippus, and the church in Philemon's house",
+        "Timothy and Titus",
+        "The elders of Ephesus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 1-2"
+    },
+    {
+      "id": "philemon-medium-2",
+      "text": "How does Paul describe Apphia in his greeting?",
+      "options": [
+        "Our sister",
+        "Our mother",
+        "Our leader",
+        "Our servant"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Philemon 2"
+    },
+    {
+      "id": "philemon-medium-3",
+      "text": "How does Paul describe Archippus in his greeting?",
+      "options": [
+        "Our brother",
+        "Our fellow soldier",
+        "Our father",
+        "Our teacher"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 2"
+    },
+    {
+      "id": "philemon-medium-4",
+      "text": "What does Paul say he does for Philemon in his prayers?",
+      "options": [
+        "Asks for his health",
+        "Thanks God for him",
+        "Requests wisdom for him",
+        "Seeks protection for him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 4"
+    },
+    {
+      "id": "philemon-medium-5",
+      "text": "What has Paul heard about Philemon that causes him to thank God?",
+      "options": [
+        "His generosity to the poor",
+        "His love and faith toward Jesus and all the saints",
+        "His preaching ability",
+        "His successful business"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 5"
+    },
+    {
+      "id": "philemon-medium-6",
+      "text": "What does Paul pray that Philemon's partnership of faith may do?",
+      "options": [
+        "Convert many unbelievers",
+        "Become effective in understanding every good thing we have in Christ",
+        "Spread throughout Asia",
+        "Bring financial blessing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 6"
+    },
+    {
+      "id": "philemon-medium-7",
+      "text": "What has given Paul great joy and encouragement?",
+      "options": [
+        "Philemon's financial gifts",
+        "Philemon's preaching",
+        "The hearts of the saints have been refreshed through Philemon",
+        "Philemon's visits to Paul"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 7"
+    },
+    {
+      "id": "philemon-medium-8",
+      "text": "On what basis does Paul appeal to Philemon regarding Onesimus?",
+      "options": [
+        "Apostolic authority",
+        "Legal requirements",
+        "Love",
+        "Church rules"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 9"
+    },
+    {
+      "id": "philemon-medium-9",
+      "text": "How did Onesimus become Paul's child?",
+      "options": [
+        "By birth",
+        "By adoption",
+        "While Paul was in chains",
+        "When he was young"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 10"
+    },
+    {
+      "id": "philemon-medium-10",
+      "text": "What play on words does Paul use regarding Onesimus' name?",
+      "options": [
+        "It means 'beloved' in Greek",
+        "It means 'useful' in Greek",
+        "It means 'runner' in Greek",
+        "It means 'servant' in Greek"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 11"
+    },
+    {
+      "id": "philemon-medium-11",
+      "text": "What does Paul say he is doing by sending Onesimus back?",
+      "options": [
+        "Fulfilling Roman law",
+        "Punishing Onesimus",
+        "Sending his very heart",
+        "Testing Philemon's faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 12"
+    },
+    {
+      "id": "philemon-medium-12",
+      "text": "What would Paul have preferred to do with Onesimus?",
+      "options": [
+        "Send him to another church",
+        "Keep him with him to serve on Paul's behalf",
+        "Train him for ministry",
+        "Release him from slavery immediately"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 13"
+    },
+    {
+      "id": "philemon-medium-13",
+      "text": "Why did Paul not keep Onesimus without Philemon's consent?",
+      "options": [
+        "It would be against Roman law",
+        "Onesimus refused to stay",
+        "So Philemon's goodness would not be by compulsion but willingly",
+        "The church advised against it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 14"
+    },
+    {
+      "id": "philemon-medium-14",
+      "text": "What reason does Paul suggest for why Onesimus was separated from Philemon?",
+      "options": [
+        "To test Philemon's patience",
+        "That he might have him back forever",
+        "To punish Philemon",
+        "Because of a disagreement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 15"
+    },
+    {
+      "id": "philemon-medium-15",
+      "text": "How does Paul say Philemon should receive Onesimus back?",
+      "options": [
+        "As a slave only",
+        "No longer as a slave but as a beloved brother",
+        "As a paid servant",
+        "As an equal partner"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 16"
+    },
+    {
+      "id": "philemon-medium-16",
+      "text": "If Onesimus has wronged Philemon or owes anything, what does Paul promise?",
+      "options": [
+        "To pray for forgiveness",
+        "To have the church discipline Onesimus",
+        "To charge it to his account and repay it",
+        "To ask other churches to help pay"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 18-19"
+    },
+    {
+      "id": "philemon-medium-17",
+      "text": "What does Paul want Philemon to do for him?",
+      "options": [
+        "Send money",
+        "Visit him in prison",
+        "Let him benefit from Philemon in the Lord",
+        "Write a letter of recommendation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 20"
+    },
+    {
+      "id": "philemon-medium-18",
+      "text": "What is Paul confident about regarding Philemon?",
+      "options": [
+        "That he will be released from prison soon",
+        "That Philemon will do even more than Paul asks",
+        "That Philemon will visit him",
+        "That Philemon will send financial support"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philemon 21"
+    },
+    {
+      "id": "philemon-medium-19",
+      "text": "What is Epaphras' situation when Paul mentions him in his greetings?",
+      "options": [
+        "Traveling to Jerusalem",
+        "Ministering in Ephesus",
+        "A fellow prisoner in Christ Jesus",
+        "Ill and near death"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 23"
+    },
+    {
+      "id": "philemon-medium-20",
+      "text": "How many people besides Paul send greetings to Philemon at the end of the letter?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philemon 23-24"
+    }
+  ]
+}

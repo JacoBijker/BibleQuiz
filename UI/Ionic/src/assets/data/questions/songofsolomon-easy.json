@@ -1,0 +1,266 @@
+{
+  "bookId": "songofsolomon",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "songofsolomon-easy-1",
+      "text": "Who is traditionally believed to be the author of Song of Solomon?",
+      "options": [
+        "David",
+        "Solomon",
+        "Isaiah",
+        "Jeremiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:1"
+    },
+    {
+      "id": "songofsolomon-easy-2",
+      "text": "What is another name for the Song of Solomon?",
+      "options": [
+        "Proverbs of Love",
+        "Song of Songs",
+        "The Love Letter",
+        "Solomon's Wisdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:1"
+    },
+    {
+      "id": "songofsolomon-easy-3",
+      "text": "What is the main theme of Song of Solomon?",
+      "options": [
+        "War and peace",
+        "Wisdom and folly",
+        "Love and romance",
+        "Sin and redemption"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon (entire book)"
+    },
+    {
+      "id": "songofsolomon-easy-4",
+      "text": "How does the female lover describe herself in the beginning of the book?",
+      "options": [
+        "Beautiful and fair",
+        "Dark but lovely",
+        "Tall and graceful",
+        "Wise and virtuous"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:5"
+    },
+    {
+      "id": "songofsolomon-easy-5",
+      "text": "What does the female lover compare her beloved to in Song of Solomon 2:3?",
+      "options": [
+        "A gazelle",
+        "A lion",
+        "An apple tree",
+        "A cedar tree"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 2:3"
+    },
+    {
+      "id": "songofsolomon-easy-6",
+      "text": "What season is described at the beginning of Song of Solomon chapter 2?",
+      "options": [
+        "Summer",
+        "Autumn",
+        "Winter",
+        "Spring"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 2:11-13"
+    },
+    {
+      "id": "songofsolomon-easy-7",
+      "text": "According to Song of Solomon 8:7, what cannot quench love?",
+      "options": [
+        "Time",
+        "Distance",
+        "Many waters",
+        "Jealousy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 8:7"
+    },
+    {
+      "id": "songofsolomon-easy-8",
+      "text": "In Song of Solomon, how many times does the phrase \"Do not stir up or awaken love until it pleases\" appear?",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "Four times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 2:7, 3:5, 8:4"
+    },
+    {
+      "id": "songofsolomon-easy-9",
+      "text": "In Song of Solomon 5:10-16, who is being described in detail?",
+      "options": [
+        "The woman",
+        "The man",
+        "King Solomon",
+        "The wedding guests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 5:10-16"
+    },
+    {
+      "id": "songofsolomon-easy-10",
+      "text": "What does the female lover request at the beginning of Song of Solomon?",
+      "options": [
+        "Gifts of jewelry",
+        "Kisses",
+        "Marriage",
+        "Protection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:2"
+    },
+    {
+      "id": "songofsolomon-easy-11",
+      "text": "What animal is the female lover compared to in Song of Solomon 1:9?",
+      "options": [
+        "A dove",
+        "A mare",
+        "A gazelle",
+        "A lioness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:9"
+    },
+    {
+      "id": "songofsolomon-easy-12",
+      "text": "What is the woman's occupation mentioned in Song of Solomon 1:6?",
+      "options": [
+        "Weaver",
+        "Vineyard keeper",
+        "Palace servant",
+        "Shepherdess"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:6"
+    },
+    {
+      "id": "songofsolomon-easy-13",
+      "text": "What does the male lover repeatedly call the female in Song of Solomon?",
+      "options": [
+        "My queen",
+        "My wife",
+        "My beloved",
+        "My princess"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 1:15, 2:2, 4:1"
+    },
+    {
+      "id": "songofsolomon-easy-14",
+      "text": "Which of these places is NOT mentioned in Song of Solomon?",
+      "options": [
+        "Lebanon",
+        "Jerusalem",
+        "Bethlehem",
+        "Sharon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon geographical references"
+    },
+    {
+      "id": "songofsolomon-easy-15",
+      "text": "In Song of Solomon 2:1, what flower does the female lover compare herself to?",
+      "options": [
+        "A lily of the valley",
+        "A rose",
+        "A daisy",
+        "A lotus"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 2:1"
+    },
+    {
+      "id": "songofsolomon-easy-16",
+      "text": "What does the female lover ask the daughters of Jerusalem to tell her beloved if they find him?",
+      "options": [
+        "That she is waiting for him",
+        "That she is sick with love",
+        "That she has gone to the mountains",
+        "That she is angry with him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 5:8"
+    },
+    {
+      "id": "songofsolomon-easy-17",
+      "text": "In Song of Solomon 4:12, what is the female lover compared to?",
+      "options": [
+        "A field of wheat",
+        "A garden locked",
+        "A mountain spring",
+        "A precious jewel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 4:12"
+    },
+    {
+      "id": "songofsolomon-easy-18",
+      "text": "What does the female lover ask her beloved to set as a seal upon her heart?",
+      "options": [
+        "His name",
+        "His love",
+        "His promise",
+        "His ring"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 8:6"
+    },
+    {
+      "id": "songofsolomon-easy-19",
+      "text": "What wakes the female lover in Song of Solomon 5:2?",
+      "options": [
+        "A dream",
+        "Her beloved knocking",
+        "The sunrise",
+        "A loud noise"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 5:2"
+    },
+    {
+      "id": "songofsolomon-easy-20",
+      "text": "What does the male lover compare the female's neck to?",
+      "options": [
+        "An ivory tower",
+        "A graceful swan",
+        "The tower of David",
+        "A marble column"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Song of Solomon 4:4"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-hist-001",
+      "text": "How does Samuel's anointing of David as king differ between the private ceremony and the public recognition?",
+      "options": [
+        "Samuel secretly anointed David at home, but public recognition came much later through military victories",
+        "David was anointed publicly immediately after defeating Goliath",
+        "Samuel anointed David publicly in front of all Israel at Bethlehem",
+        "David anointed himself after Saul's death without Samuel's involvement"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 16:13; 2 Samuel 2:4; 2 Samuel 5:3"
+    },
+    {
+      "id": "cont-hist-002",
+      "text": "What contradiction exists regarding David's rise to prominence in Saul's court?",
+      "options": [
+        "David was both unknown to Saul when he fought Goliath and already his armor-bearer who played music for him",
+        "David refused to serve Saul until after becoming king",
+        "Saul immediately recognized David as his successor",
+        "David served multiple kings before joining Saul's court"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 16:21-22; 1 Samuel 17:55-58"
+    },
+    {
+      "id": "cont-hist-003",
+      "text": "How do the accounts differ regarding Solomon's demonstration of wisdom?",
+      "options": [
+        "His reputation for wisdom was already established before the famous baby judgment case",
+        "The baby judgment was his first and only demonstration of wisdom",
+        "Solomon's wisdom was questioned by his own people despite the famous case",
+        "The baby case occurred after he had already lost his wisdom to idolatry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 3:16-28; 1 Kings 4:29-34; 1 Kings 10:1-13"
+    },
+    {
+      "id": "cont-hist-004",
+      "text": "What discrepancy exists in the accounts of how the kingdom was divided after Solomon's death?",
+      "options": [
+        "The division was both a gradual process over years and an immediate split at the Shechem assembly",
+        "All twelve tribes immediately chose their own kings",
+        "The division was prevented by wise counselors",
+        "Solomon had already divided the kingdom before his death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 11:26-40; 1 Kings 12:1-24; 2 Chronicles 10:1-19"
+    },
+    {
+      "id": "cont-hist-005",
+      "text": "How do biblical accounts differ in their evaluation of the northern kingdom of Israel?",
+      "options": [
+        "Some passages suggest occasional righteousness while others declare uniform wickedness across all kings",
+        "All northern kings are consistently praised for their faithfulness",
+        "The northern kingdom is always portrayed as more righteous than Judah",
+        "No evaluations of northern kings are provided in Scripture"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 15:25-16:34; 2 Kings 10:28-31; 2 Kings 13:1-6"
+    },
+    {
+      "id": "cont-hist-006",
+      "text": "What contradiction appears in accounts of how Assyrian invasions were resolved?",
+      "options": [
+        "Some invasions ended through divine intervention while others were resolved through tribute payments",
+        "All Assyrian invasions were repelled through military victory",
+        "Assyria never successfully invaded Israel or Judah",
+        "All invasions resulted in complete conquest and exile"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 17:3-6; 2 Kings 18:13-16; 2 Kings 19:35-36"
+    },
+    {
+      "id": "cont-hist-007",
+      "text": "How do the accounts differ regarding Babylonian relations with Judah?",
+      "options": [
+        "Judah is portrayed as both seeking Babylonian alliance and consistently resisting Babylonian control",
+        "Judah always maintained peaceful relations with Babylon",
+        "Babylon never had any diplomatic contact with Judah",
+        "All Babylonian interactions were through Egyptian intermediaries"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 20:12-19; 2 Kings 24:1-4; Jeremiah 27:1-11"
+    },
+    {
+      "id": "cont-hist-008",
+      "text": "What discrepancy exists regarding the duration and nature of the Babylonian exile?",
+      "options": [
+        "The exile involved multiple deportations over time rather than a single complete removal of all people",
+        "The entire population was deported in one event",
+        "No one was actually taken into exile",
+        "Only the royal family was deported while others remained free"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 24:10-16; 2 Kings 25:8-21; Jeremiah 52:28-30"
+    },
+    {
+      "id": "cont-hist-009",
+      "text": "How do accounts differ regarding the process of return from Babylonian exile?",
+      "options": [
+        "The return is described as both a single organized event under Zerubbabel and multiple waves over many years",
+        "Everyone returned simultaneously in one large group",
+        "No one ever returned from Babylonian exile",
+        "Only religious leaders were allowed to return"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 1:1-11; Ezra 7:1-10; Nehemiah 2:1-10"
+    },
+    {
+      "id": "cont-hist-010",
+      "text": "What contradiction appears in accounts of temple reconstruction after the exile?",
+      "options": [
+        "The temple faced both significant opposition that halted work and enthusiastic support that enabled completion",
+        "Temple reconstruction proceeded smoothly without any obstacles",
+        "The temple was never actually rebuilt after the exile",
+        "Multiple temples were built simultaneously in different locations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 3:10-13; Ezra 4:1-24; Haggai 1:1-15"
+    }
+  ]
+}

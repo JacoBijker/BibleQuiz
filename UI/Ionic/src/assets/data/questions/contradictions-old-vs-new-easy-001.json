@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-001",
+      "text": "What contradiction exists between Old Testament and New Testament teachings on retaliation?",
+      "options": [
+        "OT commands 'eye for eye' while NT teaches 'turn other cheek'",
+        "Both OT and NT teach the same principle of proportional justice",
+        "NT actually supports stricter retaliation than OT",
+        "There is no contradiction, just different contexts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 21:24; Leviticus 24:20; Matthew 5:38-39"
+    },
+    {
+      "id": "cont-old-vs-new-002",
+      "text": "How do Old Testament and New Testament teachings on dietary laws contradict each other?",
+      "options": [
+        "OT forbids many foods while NT declares all foods clean",
+        "Both OT and NT have identical dietary restrictions",
+        "NT actually adds more dietary restrictions than OT",
+        "The contradiction only applies to ceremonial meals"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11:1-47; Acts 10:9-16; Romans 14:14"
+    },
+    {
+      "id": "cont-old-vs-new-003",
+      "text": "What contradiction exists regarding Sabbath observance between the Old and New Testaments?",
+      "options": [
+        "OT commands strict Sabbath observance while NT teaches freedom from Sabbath requirements",
+        "Both testaments require identical Sabbath observance",
+        "NT requires stricter Sabbath observance than OT",
+        "Only the timing of Sabbath observance differs"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 20:8-11; Colossians 2:16; Romans 14:5-6"
+    },
+    {
+      "id": "cont-old-vs-new-004",
+      "text": "How do Old Testament and New Testament teachings on circumcision contradict?",
+      "options": [
+        "OT requires physical circumcision while NT teaches it's unnecessary for salvation",
+        "Both testaments require physical circumcision equally",
+        "NT requires circumcision more strictly than OT",
+        "The contradiction only affects non-Jewish converts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 17:10-14; Galatians 5:2-6; 1 Corinthians 7:19"
+    },
+    {
+      "id": "cont-old-vs-new-005",
+      "text": "What contradiction exists between Old Testament animal sacrifices and New Testament teachings?",
+      "options": [
+        "OT requires ongoing animal sacrifices while NT teaches Christ's sacrifice ended the need",
+        "Both testaments require continued animal sacrifices",
+        "NT adds new animal sacrifice requirements",
+        "The contradiction only applies to certain types of sacrifices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 1:1-17; Hebrews 10:1-18; Hebrews 9:26"
+    },
+    {
+      "id": "cont-old-vs-new-006",
+      "text": "How do Old Testament and New Testament portrayals of God's character contradict regarding wrath versus love?",
+      "options": [
+        "OT emphasizes God's wrath and judgment while NT emphasizes God's love and mercy",
+        "Both testaments present identical balance of wrath and love",
+        "NT presents God as more wrathful than OT",
+        "The contradiction only exists in specific cultural contexts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 25:3-4; 1 John 4:8; 2 Corinthians 13:11"
+    },
+    {
+      "id": "cont-old-vs-new-007",
+      "text": "What contradiction exists between Old Testament law observance and New Testament grace?",
+      "options": [
+        "OT requires strict law observance for righteousness while NT teaches salvation by grace alone",
+        "Both testaments teach identical requirements for law observance",
+        "NT requires stricter law observance than OT",
+        "The contradiction only affects ceremonial laws"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:25; Ephesians 2:8-9; Romans 3:28"
+    },
+    {
+      "id": "cont-old-vs-new-008",
+      "text": "How do Old Testament and New Testament teachings contradict regarding nationalism versus universalism?",
+      "options": [
+        "OT focuses on Israel as God's chosen nation while NT teaches salvation for all nations",
+        "Both testaments teach identical exclusive nationalism",
+        "NT is more nationalistic than OT",
+        "The contradiction only applies to political structures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 7:6; Galatians 3:28; Acts 10:34-35"
+    },
+    {
+      "id": "cont-old-vs-new-009",
+      "text": "What contradiction exists between Old Testament ritual purity and New Testament spiritual purity?",
+      "options": [
+        "OT requires external ritual cleanliness while NT emphasizes internal heart condition",
+        "Both testaments require identical ritual purification",
+        "NT adds more ritual requirements than OT",
+        "The contradiction only affects priestly functions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 15:1-33; Matthew 15:10-20; 1 Timothy 4:4-5"
+    },
+    {
+      "id": "cont-old-vs-new-010",
+      "text": "How do Old Testament and New Testament teachings contradict regarding priestly mediation versus direct access to God?",
+      "options": [
+        "OT requires priestly mediation for approaching God while NT teaches direct access through Christ",
+        "Both testaments require identical priestly mediation",
+        "NT requires more priestly mediation than OT",
+        "The contradiction only applies to temple worship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 16:1-34; Hebrews 4:16; 1 Timothy 2:5"
+    }
+  ]
+}

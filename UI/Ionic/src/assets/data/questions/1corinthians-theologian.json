@@ -1,0 +1,286 @@
+{
+  "bookId": "1corinthians",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "1cor-theologian-1",
+      "text": "In 1 Corinthians 1:18-25, how does Paul contrast human wisdom with divine wisdom?",
+      "options": [
+        "Human wisdom is partial while divine wisdom is complete",
+        "Human wisdom is focused on this world while divine wisdom is focused on the next",
+        "Human wisdom sees the cross as foolishness while divine wisdom sees it as power",
+        "Human wisdom is based on experience while divine wisdom is based on revelation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 1:18-25",
+      "explanation": "In 1 Corinthians 1:18-25, Paul presents a profound theological contrast between human wisdom (σοφία ἀνθρώπων/sophia anthrōpōn) and divine wisdom, centering on divergent perceptions of the cross. The core distinction appears in verse 18: 'For the message of the cross is foolishness (μωρία/mōria) to those who are perishing, but to us who are being saved it is the power (δύναμις/dynamis) of God.' This paradoxical contrast has several dimensions: First, human wisdom operates according to cultural expectations of power and success (Greeks seeking philosophical wisdom, Jews seeking miraculous signs), while divine wisdom operates through apparent weakness and failure. Second, human wisdom evaluates based on outward appearance and immediate utility, while divine wisdom perceives deeper spiritual realities and eternal significance. Third, human wisdom is anthropocentric (centered on human achievements and reasoning), while divine wisdom is theocentric (centered on God's purposes and revelation). Paul's argument reaches its climax with the declaration that 'the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human strength' (v.25). This theological contrast serves Paul's broader rhetorical purpose of undermining the Corinthians' fascination with human eloquence and wisdom, which had contributed to their divisiveness. The cross thus becomes not merely the content of the gospel but also the pattern for Christian existence and the criterion for evaluating all claims to wisdom."
+    },
+    {
+      "id": "1cor-theologian-2",
+      "text": "In 1 Corinthians 2:6-16, Paul contrasts the \"natural person\" and the \"spiritual person.\" What is the key distinction he makes?",
+      "options": [
+        "The natural person follows instincts while the spiritual person follows reason",
+        "The natural person cannot understand spiritual things because they lack the Spirit",
+        "The natural person is sinful while the spiritual person is righteous",
+        "The natural person follows the law while the spiritual person follows grace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 2:14-15",
+      "explanation": "In 1 Corinthians 2:6-16, Paul articulates a crucial epistemological distinction between the ψυχικὸς ἄνθρωπος (psychikos anthrōpos, 'natural/soulish person') and the πνευματικός (pneumatikos, 'spiritual person'). The fundamental difference is not moral or behavioral but cognitive and perceptual: 'The natural person does not accept the things of the Spirit of God, for they are folly to him, and he is not able to understand them because they are spiritually discerned' (2:14). This creates a theological anthropology with several important dimensions: First, the natural person isn't merely choosing not to understand spiritual realities but is ontologically incapable of doing so without the Spirit's illumination. The verb δύναται (dynatai, 'is able') indicates inability, not unwillingness. Second, this distinction isn't between intelligence levels or educational attainment but between spiritual perceptual capacities—the Spirit provides the necessary 'interpretive framework' for understanding God's revelation. Third, Paul grounds this distinction in trinitarian theology, noting that 'no one comprehends the thoughts of God except the Spirit of God' (2:11), thus the Spirit uniquely enables believers to 'understand the things freely given us by God' (2:12). This pneumatological epistemology challenges both ancient Greco-Roman wisdom traditions and contemporary rationalism by asserting that the deepest spiritual realities aren't accessible through natural human capacities alone. Instead, they require divine enablement through the indwelling Spirit, who facilitates what Calvin later called the 'testimonium internum Spiritus Sancti' (internal testimony of the Holy Spirit)."
+    },
+    {
+      "id": "1cor-theologian-3",
+      "text": "What theological principle is Paul establishing in 1 Corinthians 3:10-15 regarding Christian service?",
+      "options": [
+        "The doctrine of reward and loss at the judgment seat of Christ",
+        "The permanence of salvation despite works being burned up",
+        "The distinction between foundational apostolic work and subsequent ministry",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 3:10-15",
+      "explanation": "In 1 Corinthians 3:10-15, Paul develops a multi-faceted theological framework regarding Christian ministry and eschatological judgment, encompassing all three principles mentioned. First, he establishes the doctrine of reward and loss at the judgment seat of Christ through the metaphor of a building inspection tested by fire: 'Each one's work will become manifest...the fire will test what sort of work each one has done' (3:13). This introduces a nuanced understanding of divine judgment that distinguishes between the quality of a believer's work and their personal salvation. Second, Paul affirms the permanence of salvation despite potential loss of rewards: 'If anyone's work is burned up, he will suffer loss, though he himself will be saved, but only as through fire' (3:15). This establishes a crucial theological distinction between justification (which secures eternal salvation) and sanctification/service (which determines rewards). Third, Paul articulates the distinction between foundational apostolic work and subsequent ministry: 'I laid a foundation...and someone else is building upon it' (3:10), establishing a theological understanding of ministry continuity while acknowledging different roles. This passage has profound implications for ecclesiology (understanding different ministry contributions), soteriology (distinguishing salvation from rewards), and eschatology (describing a future evaluation of believers' works). Paul's building metaphor effectively communicates both the privilege and responsibility of Christian ministry—it is built on Christ (3:11), yet ministers remain accountable for the quality and durability of their contributions to God's temple (3:16-17)."
+    },
+    {
+      "id": "1cor-theologian-4",
+      "text": "In 1 Corinthians 4:1-5, what theological concept does Paul develop regarding judgment?",
+      "options": [
+        "Christians should not judge each other's motives, leaving final judgment to the Lord",
+        "Church leaders have authority to judge all matters in the congregation",
+        "Self-examination is the only valid form of judgment",
+        "The apostles have special authority to judge spiritual matters"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 4:1-5",
+      "explanation": "In 1 Corinthians 4:1-5, Paul develops a nuanced theological understanding of judgment that addresses both human limitations and divine prerogative. The key statement appears in verse 5: 'Therefore do not pronounce judgment before the time, before the Lord comes, who will bring to light the things now hidden in darkness and will disclose the purposes of the heart.' This establishes several crucial theological principles: First, Paul acknowledges the limitations of human judgment, particularly regarding motives and internal dispositions that remain hidden from external observation. The phrase 'purposes of the heart' (τὰς βουλὰς τῶν καρδιῶν/tas boulas tōn kardiōn) emphasizes that true evaluation must account for intentions, not merely actions. Second, Paul establishes eschatological divine judgment as authoritative and comprehensive, contrasting with partial human evaluations. Third, Paul distinguishes between different types of judgment—while human assessments of others' motives should be suspended, this doesn't preclude church discipline for overt sinful behavior (as seen in chapter 5) or evaluation of doctrinal error (as seen throughout the letter). This creates a balanced ecclesiology where discernment remains possible without presuming to make final judgments about others' spiritual standing. Paul applies this principle personally, noting that even his own self-assessment isn't definitive: 'I am not aware of anything against myself, but I am not thereby acquitted' (4:4). This theological framework addresses the Corinthians' factional judgments about different leaders while establishing both proper ministerial humility and accountability to God as 'servants of Christ and stewards of the mysteries of God' (4:1)."
+    },
+    {
+      "id": "1cor-theologian-5",
+      "text": "In 1 Corinthians 5:5, what does Paul mean by \"deliver this man to Satan for the destruction of the flesh\"?",
+      "options": [
+        "Physical death as divine punishment",
+        "Church discipline resulting in removal from fellowship",
+        "Excommunication with the goal of eventual restoration",
+        "Turning the person over to demonic possession"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 5:5",
+      "explanation": "Paul's enigmatic instruction to 'deliver this man to Satan for the destruction of the flesh, so that his spirit may be saved in the day of the Lord' (1 Corinthians 5:5) has generated significant theological debate. The phrase likely refers to formal excommunication (removing the offender from church fellowship) with the ultimate redemptive goal of restoration. Several exegetical considerations support this understanding: First, the parallel passage in 1 Timothy 1:20 uses similar language ('handed over to Satan') regarding Hymenaeus and Alexander 'that they may learn not to blaspheme,' suggesting a disciplinary rather than lethal purpose. Second, the context of 1 Corinthians 5 emphasizes the removal of the offender from the community ('purge the evil person from among you,' 5:13), not his physical destruction. Third, the stated purpose is soteriological—'so that his spirit may be saved'—indicating a redemptive rather than merely punitive aim. The phrase 'destruction of the flesh' (ὄλεθρον τῆς σαρκός/olethron tēs sarkos) likely refers not to physical death but to the mortification of sinful desires (σάρξ/sarx often refers to the sinful nature in Paul's writings). Theologically, this passage establishes several principles: the church's responsibility to exercise discipline; the spiritual danger of remaining in fellowship with unrepentant sin; the redemptive purpose of excommunication; and the distinction between the community's boundary maintenance and God's ultimate judgment. In 2 Corinthians 2:5-11, Paul appears to call for the restoration of a repentant offender, possibly the same individual, confirming the disciplinary action's restorative intent."
+    },
+    {
+      "id": "1cor-theologian-6",
+      "text": "What theological principle is at stake in Paul's discussion of lawsuits in 1 Corinthians 6:1-8?",
+      "options": [
+        "Christians should never engage in legal disputes",
+        "The church should handle its own internal disputes rather than going before unbelievers",
+        "Christians should never seek compensation for wrongs",
+        "Legal systems are inherently corrupt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 6:1-8",
+      "explanation": "In 1 Corinthians 6:1-8, Paul articulates a theological principle of ecclesial jurisdiction and identity—the church should handle its internal disputes rather than taking them before unbelieving judges. This teaching is grounded in several theological premises: First, eschatological authority—Paul reminds believers that they will 'judge the world' and 'judge angels' (6:2-3), making it incongruous for them to be judged by those who have no standing in the church. Second, ecclesiological distinctiveness—believers constitute a separate community with its own standards of justice and processes for dispute resolution, reflecting their status as 'saints' (ἅγιοι/hagioi) set apart from the world. Third, missiological witness—Paul's concern that lawsuits between believers before pagan courts constitute a public scandal ('to your shame,' 6:5) suggests that such behavior undermines the church's testimony. Importantly, Paul isn't establishing a universal prohibition against any legal engagement (which would contradict his own appeals to Roman legal protection in Acts), but rather addressing specifically internal disputes between believers that should be adjudicated within the community. The theological principle reflects a 'now but not yet' eschatology—Christians already possess the spiritual wisdom and authority to judge matters pertaining to this life, anticipating their future eschatological role. Paul concludes that it would be better to 'suffer wrong' or 'be defrauded' (6:7) than to compromise these principles, suggesting that the church's witness and internal integrity take precedence over individual legal rights."
+    },
+    {
+      "id": "1cor-theologian-7",
+      "text": "In 1 Corinthians 7:14, Paul states that \"the unbelieving husband is made holy because of his wife.\" What doctrine is he addressing?",
+      "options": [
+        "Salvation by association",
+        "Sanctification within mixed-faith marriages",
+        "The legitimacy of children born in mixed-faith marriages",
+        "The possibility of evangelizing an unbelieving spouse"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 7:14",
+      "explanation": "In 1 Corinthians 7:14, Paul addresses the theological concept of sanctification within mixed-faith marriages, stating: 'For the unbelieving husband is made holy (ἡγίασται/hēgiastai) because of his wife, and the unbelieving wife is made holy because of her husband. Otherwise your children would be unclean, but as it is, they are holy.' This challenging passage requires careful theological analysis: First, Paul is not teaching 'salvation by association' (option A), as this would contradict his consistent teaching on personal faith (Romans 10:9-10). The verb ἡγίασται (perfect passive of ἁγιάζω/hagiazō, 'to sanctify') here refers not to salvific transformation but to a status of relative sanctification or consecration within the covenant community. Second, Paul's concern includes but extends beyond the legitimacy of children (option C), addressing the holiness of the entire family unit. Third, while evangelism may be a desired outcome (1 Corinthians 7:16), it's not the primary focus of this statement. The theological principle being established is that the believer's sanctified status extends a certain consecrated standing to their household, analogous to Old Testament concepts where objects and persons associated with the holy were themselves regarded as set apart. This affirms the validity of mixed-faith marriages (which some Corinthians apparently questioned) while maintaining the importance of remaining in such marriages if the unbelieving spouse consents (7:12-13). The concept parallels household sanctification in Acts (16:31-34) and addresses practical concerns about ritual purity and community boundaries, especially in a Greco-Roman context where religious identity significantly impacted family life and social standing."
+    },
+    {
+      "id": "1cor-theologian-8",
+      "text": "What theological principle does Paul establish in 1 Corinthians 8:1-13 regarding Christian liberty?",
+      "options": [
+        "Knowledge alone is sufficient for making ethical decisions",
+        "The stronger believer's freedom should always prevail",
+        "Love limits liberty when it might harm another believer's faith",
+        "Cultural practices should always be rejected by Christians"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 8:1-13",
+      "explanation": "In 1 Corinthians 8:1-13, Paul establishes a crucial theological principle regarding Christian liberty: love limits liberty when exercising freedom might harm another believer's faith. This principle emerges from the specific issue of food sacrificed to idols but establishes a broader ethical framework with several important theological dimensions: First, Paul acknowledges the validity of the 'stronger' believers' knowledge that 'an idol has no real existence' and 'there is no God but one' (8:4), affirming their theological understanding. Second, he immediately subordinates knowledge to love: 'Knowledge puffs up, but love builds up' (8:1), establishing that correct theology alone is insufficient for ethical decision-making. Third, Paul introduces the concept of 'conscience' (συνείδησις/syneidēsis) as morally significant, noting that some believers with 'weak conscience' could be spiritually damaged by witnessing others exercise their freedom (8:7-12). The theological climax appears in verse 13: 'Therefore, if food makes my brother stumble, I will never eat meat, lest I make my brother stumble.' This establishes a self-limiting love ethic where concern for others' spiritual welfare takes precedence over personal freedom. This principle neither rejects knowledge (option A) nor advocates universal cultural rejection (option D), but rather integrates theological understanding with pastoral wisdom and sacrificial love. The passage has profound implications for Christian community ethics, establishing that genuine spiritual maturity manifests not in exercising all possible freedoms but in willingly limiting one's rights for others' spiritual good—a principle Paul personally models in chapter 9 regarding his apostolic rights."
+    },
+    {
+      "id": "1cor-theologian-9",
+      "text": "In 1 Corinthians 9:19-23, Paul says he becomes \"all things to all people.\" What missiological principle is he establishing?",
+      "options": [
+        "Cultural relativism where absolute truth is abandoned",
+        "Contextual adaptation of methods while maintaining the message",
+        "Syncretism of Christianity with other belief systems",
+        "Complete accommodation to audience expectations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 9:19-23",
+      "explanation": "In 1 Corinthians 9:19-23, Paul articulates a sophisticated missiological principle of contextual adaptation: adapting methodological and cultural approaches while maintaining the integrity of the gospel message. This 'incarnational' approach to mission is encapsulated in his statement: 'I have become all things to all people, that by all means I might save some' (9:22). Several key theological aspects emerge: First, Paul distinguishes between negotiable cultural practices and non-negotiable gospel content. He adapts to Jewish customs when with Jews and Gentile customs when with Gentiles, yet consistently maintains that he is 'not free from God's law but under Christ's law' (9:21), establishing theological boundaries to his adaptability. Second, Paul's adaptations are motivated by evangelistic effectiveness ('that I might win...'), not merely cultural sensitivity. Third, Paul models this principle as a personal sacrifice, limiting his freedom for others' salvation—a theme connected to the preceding discussion of Christian liberty. This missiological approach rejects both rigid cultural imperialism (insisting that all converts adopt the missionary's cultural forms) and uncritical syncretism (option C, blending Christian beliefs with other religious systems). It establishes what modern missiologists call 'critical contextualization'—thoughtful adaptation of presentation and practice while maintaining theological integrity. Paul's principle neither embraces cultural relativism (option A) nor suggests complete accommodation (option D), as evidenced by his willingness to confront Corinthian practices that contradicted the gospel. This missiological framework remains foundational for cross-cultural mission, balancing contextual relevance with theological fidelity."
+    },
+    {
+      "id": "1cor-theologian-10",
+      "text": "In 1 Corinthians 10:1-5, Paul draws parallels between Israel's wilderness experience and Christian sacraments. What theological concept is he developing?",
+      "options": [
+        "Replacement theology (the church replacing Israel)",
+        "Typology (Old Testament events prefiguring New Testament realities)",
+        "The continuity of the covenant of grace",
+        "The necessity of water baptism for salvation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 10:1-5",
+      "explanation": "In 1 Corinthians 10:1-5, Paul employs typological interpretation—understanding Old Testament events as divinely designed prefigurations of New Testament realities. This hermeneutical approach is explicitly signaled in verse 6: 'Now these things took place as examples (τύποι/typoi) for us...' and verse 11: 'These things happened to them as an example (τυπικῶς/typikōs), and they were written down for our instruction.' Paul draws several specific typological parallels: Israel's passage through the sea prefigures Christian baptism; the manna and water from the rock prefigure the Lord's Supper; and most strikingly, the rock that followed them is identified as Christ himself (10:4). This typological interpretation differs significantly from replacement theology (option A), which suggests the church supersedes Israel in God's purposes. Instead, Paul sees continuity between God's people in both testaments while recognizing the escalation and fulfillment that comes in Christ. While the passage does highlight covenant continuity (option C), its primary focus is on the typological relationship between Israel's experience and Christian sacramental reality. Paul's purpose is not sacramental theology per se (option D) but warning against presumption based on sacramental participation: 'with most of them God was not pleased' (10:5) despite their experience of these spiritual privileges. This typological reading establishes a hermeneutical pattern followed throughout Christian tradition, where Scripture's unity is maintained by seeing Christ and the church prefigured in Israel's history while preserving the historical particularity and theological significance of both dispensations."
+    },
+    {
+      "id": "1cor-theologian-11",
+      "text": "In 1 Corinthians 11:3, Paul discusses the concept of \"head\" (kephalē). What theological concept is he developing?",
+      "options": [
+        "Absolute male authority in all contexts",
+        "A hierarchical chain of authority from God to Christ to man to woman",
+        "The spiritual equality of men and women",
+        "The metaphorical relationship between source and derivative"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 11:3",
+      "explanation": "In 1 Corinthians 11:3, Paul articulates a nuanced theological framework using the term κεφαλή (kephalē, 'head'): 'But I want you to understand that the head of every man is Christ, the head of a wife is her husband, and the head of Christ is God.' This establishes what theologians describe as a hierarchical chain of authority relationships: God → Christ → man → woman. Several exegetical and theological aspects of this concept are significant: First, the Greek term kephalē can denote either 'authority over' or 'source of,' leading to ongoing scholarly debate. While some scholars emphasize the 'source' meaning (option D), the context strongly suggests authority relationships as the primary connotation. Second, this hierarchy is not simplistically linear, as the ordering in verse 3 is Christ→man→woman→Christ→God, creating a relational rather than strictly vertical pattern. Third, this hierarchy is grounded in the economic Trinity (functional relations within the Godhead) rather than male superiority, as Christ's submission to the Father serves as the paradigm for all other relational dynamics. This prevents any notion of absolute male authority (option A) while still affirming differentiated roles. Fourth, the passage assumes rather than negates spiritual equality (option C), as Paul explicitly affirms in Galatians 3:28, though equality doesn't eliminate distinctive roles. This theological concept provides the foundation for Paul's subsequent instruction about head coverings and worship practices, anchoring cultural applications in theological realities. The relationship between Christ and the Father becomes the model for understanding proper order within creation and the church."
+    },
+    {
+      "id": "1cor-theologian-12",
+      "text": "In 1 Corinthians 11:23-26, what theological aspect of the Lord's Supper does Paul emphasize?",
+      "options": [
+        "Transubstantiation (bread and wine becoming Christ's body and blood)",
+        "Consubstantiation (Christ's presence with the elements)",
+        "Memorial view (remembrance of Christ's death)",
+        "Spiritual presence of Christ in the communion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 11:23-26",
+      "explanation": "In 1 Corinthians 11:23-26, Paul's account of the Lord's Supper particularly emphasizes its memorial aspect—the remembrance of Christ's sacrificial death. This emphasis appears twice in the passage: 'do this in remembrance (ἀνάμνησιν/anamnēsin) of me' (v.24 regarding the bread, and v.25 regarding the cup). Paul further reinforces this memorial dimension by stating that through this meal believers 'proclaim the Lord's death until he comes' (v.26). While later theological traditions developed more elaborate understandings of Christ's presence in the elements—transubstantiation (Catholic), consubstantiation (Lutheran), or spiritual presence (Reformed)—Paul's emphasis here is primarily commemorative and declarative. The Greek term anamnēsis suggests more than mere mental recollection; it implies a dynamic remembering that makes past events present reality for participants. This commemorative aspect serves multiple theological functions: First, it establishes the eucharistic meal as a continuing link to the historical Last Supper and Christ's atoning sacrifice. Second, it creates communal identity through shared remembrance of the foundational salvation event. Third, it provides the eschatological framework ('until he comes') that places the rite between Christ's first and second comings. Fourth, it grounds proper practice (addressed in the surrounding context) in theological meaning. While Paul doesn't explicitly deny Christ's presence in the elements, his emphasis on memorial proclamation and the ongoing significance of Christ's death forms the primary theological thrust of this particular passage."
+    },
+    {
+      "id": "1cor-theologian-13",
+      "text": "In 1 Corinthians 12:4-6, what Trinitarian concept does Paul develop regarding spiritual gifts?",
+      "options": [
+        "The Spirit gives gifts, the Son directs ministries, and the Father works results",
+        "Each person of the Trinity gives different types of gifts",
+        "The Trinity works independently in different believers",
+        "The gifts represent different aspects of the Trinity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 12:4-6",
+      "explanation": "In 1 Corinthians 12:4-6, Paul develops a sophisticated Trinitarian framework for understanding spiritual gifts: 'Now there are varieties of gifts, but the same Spirit; and there are varieties of service, but the same Lord; and there are varieties of activities, but it is the same God who empowers them all in everyone.' This passage establishes an integrated Trinitarian operation where each divine person has a distinct yet harmonious role in the economy of spiritual gifts: the Holy Spirit (πνεῦμα/pneuma) distributes various gifts (χαρισμάτων/charismatōn); the Lord Jesus (κύριος/kyrios) directs various ministries or services (διακονιῶν/diakoniōn); and God the Father (θεός/theos) works various activities or effects (ἐνεργημάτων/energēmatōn). This represents one of the clearest proto-Trinitarian formulations in Paul's writings, associating distinctive yet complementary operations with each person of the Godhead while maintaining the unity of divine action ('the same'). Theologically, this passage establishes several important principles: First, it grounds ecclesial diversity in Trinitarian unity, creating a theological framework for understanding the church's multiformity. Second, it prevents isolating any spiritual manifestation from the whole Trinitarian economy, ensuring that genuine spiritual gifts connect to both Christological service and the Father's sovereign purposes. Third, it establishes that diverse spiritual manifestations reflect the diversity-in-unity of God's own being. This Trinitarian framework establishes that different gifts, ministries, and activities aren't competing options but complementary expressions of the one divine reality working through believers for the common good (12:7)."
+    },
+    {
+      "id": "1cor-theologian-14",
+      "text": "In 1 Corinthians 13:8-13, what theological understanding does Paul provide about the cessation of certain gifts?",
+      "options": [
+        "All spiritual gifts will cease when the church reaches maturity",
+        "Prophecy, tongues, and knowledge will cease when \"the perfect comes\"",
+        "Gifts will be unnecessary in heaven",
+        "The gifts will transform rather than cease"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 13:8-13",
+      "explanation": "In 1 Corinthians 13:8-13, Paul develops a sophisticated theological framework regarding the temporal nature of certain spiritual gifts, particularly prophecy, tongues, and knowledge. He states that these gifts 'will pass away' (καταργηθήσονται/katargēthēsontai) or 'will cease' (παύσονται/pausontai) when 'the perfect comes' (ἔλθῃ τὸ τέλειον/elthē to teleion). This passage has generated significant theological debate centering on two key interpretive questions: First, what is meant by 'the perfect'? Second, when does this cessation occur? Several interpretations have emerged: Some identify 'the perfect' as the completion of the biblical canon, others as the maturity of the church (option A), and still others as the eschatological state or Christ's return (partially reflected in option C). The context strongly supports an eschatological interpretation, as Paul uses the metaphors of childhood versus adulthood and seeing in a mirror versus 'face to face' to describe the contrast between present and future states, and explicitly references 'when I became a man' and 'then I shall know fully.' The theological principle being established is the partial and provisional nature of all spiritual gifts in the present age compared to the complete knowledge and experience of God in the eschatological state. Paul's emphasis is not on providing a detailed timeline for when specific gifts might cease functioning in church history, but rather on relativizing all charismatic experiences in light of the enduring supremacy of love and the coming perfect revelation of God. This theological framework provides perspective on spiritual gifts while maintaining their value for the present age."
+    },
+    {
+      "id": "1cor-theologian-15",
+      "text": "In 1 Corinthians 14:33-35, what theological tension exists regarding women speaking in church?",
+      "options": [
+        "Paul contradicts his earlier statement in 1 Corinthians 11 about women praying and prophesying",
+        "Paul is quoting and then refuting a Corinthian position",
+        "Paul is addressing a specific cultural issue in Corinth",
+        "Paul is establishing a universal principle for all churches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 14:33-35",
+      "explanation": "1 Corinthians 14:33-35 presents a notable theological tension when Paul writes, 'women should keep silent in the churches. For they are not permitted to speak...' This appears to contradict his earlier acknowledgment in 1 Corinthians 11:5 that women pray and prophesy in church gatherings. This tension has generated several interpretive approaches: First, some scholars suggest Paul is quoting a Corinthian position in 14:34-35 which he then refutes with the indignant questions in verse 36, 'Did the word of God originate with you?' (option B). Second, others argue Paul is addressing a specific cultural disruption in Corinth, such as women interrupting with questions (option C). Third, some maintain Paul is establishing different types of speaking—prohibiting authoritative teaching while permitting prayer and prophecy (option D). Fourth, others suggest these verses are a later interpolation not in Paul's original letter. The strongest exegetical position recognizes the genuine tension between chapters 11 and 14, acknowledging that Paul affirms women's speaking in certain contexts (praying and prophesying) while restricting it in others. This apparent contradiction reflects the complexity of applying theological principles in specific cultural settings. The passage's complexity is further increased by Paul's appeal to both creation order ('as the Law also says') and church universal practice ('as in all the churches of the saints'). This theological tension exemplifies the hermeneutical challenges of distinguishing between culturally-conditioned applications and enduring theological principles, as well as understanding how seemingly contradictory passages within a single letter should be reconciled—challenges that have led to divergent practices regarding women's ministry roles throughout church history."
+    },
+    {
+      "id": "1cor-theologian-16",
+      "text": "In 1 Corinthians 15:20-28, what theological concept does Paul develop regarding Christ and Adam?",
+      "options": [
+        "Federal headship (Christ as the head of a new humanity)",
+        "The pre-existence of Christ before Adam",
+        "The divinity of Christ compared to Adam's humanity",
+        "The sinlessness of Christ compared to Adam's fall"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 15:20-28",
+      "explanation": "In 1 Corinthians 15:20-28, Paul develops the theological concept of federal headship, presenting Christ as the representative head of a new humanity in contrast to Adam who functioned as representative head of the first humanity. This is explicitly stated in verse 22: 'For as in Adam all die, so also in Christ shall all be made alive.' This Adam-Christ typology establishes several key theological principles: First, it presents human history in terms of two representative figures whose actions have corporate consequences—Adam bringing death to those 'in him' and Christ bringing life to those 'in him.' Second, it establishes the theological framework of incorporation, where believers' destinies are determined by their corporate identification with either Adam or Christ. Third, it emphasizes the cosmic significance of Christ's resurrection, which initiates a new humanity and a new creation order. The passage continues beyond the Adam-Christ parallel to describe Christ's ultimate victory over all enemies and his final submission to the Father 'that God may be all in all' (15:28). While the passage implies Christ's pre-existence (option B) and assumes his sinlessness (option D), its primary theological focus is on federal or representative headship—the principle that the one (Christ) acts on behalf of the many and the many participate in the consequences of the one's actions. This concept becomes foundational for Paul's soteriology and ecclesiology throughout his writings, particularly in Romans 5:12-21 where he develops the Adam-Christ typology more extensively. The concept affirms both the universality of human fallenness through Adam and the effectiveness of Christ's saving work for those incorporated into him."
+    },
+    {
+      "id": "1cor-theologian-17",
+      "text": "In 1 Corinthians 15:35-49, what does Paul mean by the terms \"natural body\" and \"spiritual body\"?",
+      "options": [
+        "Physical body versus non-physical (ghost-like) body",
+        "Mortal body versus immortal body",
+        "Earthly body versus heavenly body",
+        "Body animated by natural life versus body animated by the Spirit"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 15:35-49",
+      "explanation": "In 1 Corinthians 15:35-49, Paul develops a sophisticated theological anthropology contrasting the 'natural body' (σῶμα ψυχικόν/sōma psychikon) with the 'spiritual body' (σῶμα πνευματικόν/sōma pneumatikon). This distinction is frequently misunderstood as contrasting physical versus non-physical existence (option A), but Paul's argument maintains bodily existence in both cases—the adjectives psychikon and pneumatikon describe not the substance of the body but its animating principle. The natural body is animated by the soul or natural life-force (psychē), while the spiritual body is animated by the divine Spirit (pneuma). This interpretation is supported by several textual features: First, Paul's insistence that there are different types of bodies (15:39-41), not bodies versus non-bodies. Second, his seed analogy (15:36-38) illustrates transformation and continuity, not disembodiment. Third, his explicit statement that 'it is sown a natural body; it is raised a spiritual body' (15:44) uses parallel constructions to describe two types of bodily existence. Fourth, his contrast between the first Adam who 'became a living being' (ψυχὴν ζῶσαν/psychēn zōsan) and the last Adam who became 'a life-giving spirit' (πνεῦμα ζῳοποιοῦν/pneuma zōopoioun) in 15:45 connects directly to the psychikon/pneumatikon distinction. While this contrast includes aspects of options B (mortal/immortal) and C (earthly/heavenly), Paul's primary theological point concerns the animating power—natural life versus Spirit-empowered life. This understanding of resurrection maintains bodily continuity while allowing for radical transformation, avoiding both Greek notions of disembodied immortality and materialistic conceptions of mere resuscitation."
+    },
+    {
+      "id": "1cor-theologian-18",
+      "text": "In 1 Corinthians 15:50-58, what eschatological event does Paul describe?",
+      "options": [
+        "The second coming of Christ",
+        "The millennial kingdom",
+        "The transformation of believers at the last trumpet",
+        "The final judgment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 15:50-58",
+      "explanation": "In 1 Corinthians 15:50-58, Paul describes the eschatological event of believers' bodily transformation at the last trumpet—the instantaneous change from mortal to immortal existence that occurs at Christ's return. This passage provides one of the most detailed descriptions of the resurrection transformation in Scripture, with several distinctive theological features: First, Paul establishes the necessity of transformation with the principle that 'flesh and blood cannot inherit the kingdom of God' (15:50), indicating that even living believers must undergo a fundamental change to participate in the eschatological kingdom. Second, he reveals what he calls a 'mystery' (μυστήριον/mystērion)—that not all believers will experience death, but all will be transformed (15:51). Third, he describes the suddenness of this transformation ('in a moment, in the twinkling of an eye,' 15:52) and its timing ('at the last trumpet,' connecting it to apocalyptic imagery from Jewish tradition). Fourth, he emphasizes the universal and simultaneous nature of this event for all believers, whether dead ('the dead will be raised imperishable') or alive ('we shall be changed'). While this event coincides with Christ's return (option A), Paul's focus here is specifically on believers' transformation rather than on Christ's parousia itself. The passage contains no explicit reference to a millennial kingdom (option B) or final judgment (option D). This eschatological teaching provides the theological basis for Paul's practical exhortation to steadfastness in verse 58, showing how future hope motivates present faithfulness—a characteristic Pauline connection between eschatology and ethics."
+    },
+    {
+      "id": "1cor-theologian-19",
+      "text": "What theological significance does Paul's instruction in 1 Corinthians 16:1-4 have regarding church finances?",
+      "options": [
+        "Churches should collect offerings only for missions",
+        "Individual giving should be proportional to income",
+        "Systematic, regular giving is preferred over sporadic donations",
+        "Church leaders should not handle financial matters"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 16:1-4",
+      "explanation": "In 1 Corinthians 16:1-4, Paul's seemingly pragmatic instructions about the collection for Jerusalem saints establish significant theological principles regarding church finances. His directive, 'On the first day of every week, each of you is to put something aside and store it up, as he may prosper' (16:2), emphasizes systematic, regular giving rather than sporadic or impulsive donations. This approach reflects several theological convictions: First, it connects financial stewardship with weekly worship ('first day of every week,' coinciding with Christian gatherings), integrating economic practices with spiritual disciplines. Second, it establishes giving as a communal rather than merely individual practice, reflecting the church's identity as a unified body with collective responsibilities. Third, it acknowledges financial giving as a planned, intentional aspect of discipleship rather than merely an emotional response to immediate needs. While Paul does mention proportional giving ('as he may prosper'), this is a secondary element rather than the primary emphasis of the passage (option B). The collection described is specifically for Jerusalem believers experiencing hardship, not missions per se (option A). Regarding option D, Paul actually establishes careful accountability structures with multiple representatives overseeing the funds (16:3-4), contradicting the notion that leaders shouldn't handle finances. These principles establish a theological framework for church finances that balances individual freedom ('each of you') with communal responsibility, spiritual motivations with practical systems, and generous giving with appropriate accountability—a balanced approach that continues to inform healthy church financial practices."
+    },
+    {
+      "id": "1cor-theologian-20",
+      "text": "In 1 Corinthians 15:29, Paul mentions people being \"baptized for the dead.\" Which interpretation best aligns with Paul's theology elsewhere?",
+      "options": [
+        "Proxy baptism for deceased unbaptized believers",
+        "Paul is referring to a pagan practice without endorsing it",
+        "A reference to being baptized in the context of death and martyrdom",
+        "Baptism in anticipation of the resurrection of the dead"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "1 Corinthians 15:29",
+      "explanation": "1 Corinthians 15:29 contains one of the most enigmatic statements in Paul's writings: 'Otherwise, what do people mean by being baptized on behalf of (ὑπὲρ/hyper) the dead? If the dead are not raised at all, why are people baptized on their behalf?' This cryptic reference has generated numerous interpretations, but the one most consistent with Paul's theology elsewhere is understanding baptism as performed in anticipation of the resurrection of the dead. Several considerations support this view: First, the immediate context argues for the reality of resurrection—the practice Paul references makes sense only if resurrection is real. Second, throughout his writings, Paul consistently connects baptism with death and resurrection (Romans 6:3-5; Colossians 2:12), making this conceptual link natural. Third, this interpretation avoids attributing to Paul approval of proxy baptism for the dead (option A), a practice without attestation elsewhere in the New Testament and inconsistent with Paul's emphasis on personal faith. Option B (referring to a pagan practice) fails to explain why Paul would use such a practice as positive evidence in his argument. Option C (baptism in the context of martyrdom) lacks clear textual support and doesn't fit the flow of Paul's resurrection argument. The most plausible explanation is that some Corinthians were being baptized with specific hope in the resurrection of deceased loved ones or the broader Christian community, and Paul uses this practice (without necessarily endorsing every aspect of their understanding) to highlight the inconsistency of those who practice baptism while denying resurrection. This interpretation maintains theological consistency with Paul's teaching on baptism, salvation by faith, and bodily resurrection."
+    }
+  ]
+}

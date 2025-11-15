@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-theological-hard",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-theological-hard-031",
+      "text": "How does Anglican theological comprehensiveness create tensions with sectarian theological precision regarding biblical authority and interpretive methods?",
+      "options": [
+        "Anglican via media attempts to balance Catholic tradition with Protestant reform, creating interpretive flexibility that sectarian traditions view as theological compromise",
+        "Anglican comprehensiveness provides superior hermeneutical framework that sectarian precision cannot match due to narrow interpretive constraints",
+        "Sectarian theological precision offers clearer biblical interpretation that Anglican comprehensiveness deliberately obscures through institutional compromise",
+        "Both approaches represent equally valid interpretive methodologies without fundamental theological contradiction or tension"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16-17; 1 Corinthians 4:6",
+      "explanation": "Anglican comprehensiveness seeks to maintain unity through broad theological inclusion, while sectarian precision emphasizes doctrinal purity, creating inherent tension in biblical interpretation and ecclesiastical authority."
+    },
+    {
+      "id": "cont-theological-hard-032",
+      "text": "What theological contradiction emerges between Methodist perfectionism and realistic theological anthropology regarding sanctification and human nature?",
+      "options": [
+        "Methodist perfectionism claims achievable sinlessness in this life while realistic anthropology acknowledges persistent human fallenness, creating fundamental tension about sanctification's scope",
+        "Methodist perfectionism and realistic anthropology represent complementary rather than contradictory approaches to human spiritual development",
+        "Realistic theological anthropology provides insufficient hope for spiritual transformation that Methodist perfectionism appropriately corrects",
+        "Both positions accurately reflect different aspects of biblical teaching without genuine theological contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 John 1:8-10; Philippians 3:12-14",
+      "explanation": "Methodist perfectionism's claim of achievable sinlessness conflicts with biblical and experiential evidence of persistent human sinfulness, creating tension between optimistic and realistic views of sanctification."
+    },
+    {
+      "id": "cont-theological-hard-033",
+      "text": "How does Baptist theological individualism conflict with communal theological emphasis regarding church authority and spiritual formation?",
+      "options": [
+        "Baptist individualism emphasizes personal Bible interpretation and direct relationship with God while communal theology stresses collective interpretation and mediated spiritual formation",
+        "Baptist individualism and communal theology represent different cultural expressions of identical biblical principles without theological tension",
+        "Communal theological emphasis undermines personal faith responsibility that Baptist individualism appropriately protects and promotes",
+        "Both approaches equally reflect New Testament teaching about individual faith and corporate church life"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 18:15-20; 1 Corinthians 12:12-27",
+      "explanation": "Baptist emphasis on individual soul liberty and personal Bible interpretation tensions with biblical teaching about communal discernment, collective wisdom, and interdependent spiritual formation within the body of Christ."
+    },
+    {
+      "id": "cont-theological-hard-034",
+      "text": "What contradiction exists between Presbyterian systematic theology and experiential theological immediacy regarding divine revelation and spiritual knowledge?",
+      "options": [
+        "Presbyterian systematization emphasizes logical theological coherence while experiential immediacy prioritizes direct spiritual encounter, creating tension between rational and mystical approaches",
+        "Presbyterian systematic theology provides necessary framework for understanding experiential spiritual encounters without fundamental contradiction",
+        "Experiential theological immediacy offers authentic spiritual knowledge that systematic theology's rational approach cannot adequately capture or validate",
+        "Both systematic and experiential approaches represent equally valid pathways to theological truth and spiritual understanding"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Corinthians 2:6-16; Romans 12:1-2",
+      "explanation": "Presbyterian emphasis on systematic theological formulation tensions with traditions emphasizing direct spiritual experience, creating conflict between rational systematization and immediate spiritual encounter as sources of divine knowledge."
+    },
+    {
+      "id": "cont-theological-hard-035",
+      "text": "How does Congregational theological democracy contradict hierarchical theological authority regarding church governance and doctrinal determination?",
+      "options": [
+        "Congregational democracy assumes equal spiritual competence for doctrinal decisions while hierarchical authority claims special spiritual authority and interpretive expertise",
+        "Congregational democracy and hierarchical authority represent different organizational structures without fundamental theological contradiction about spiritual authority",
+        "Hierarchical theological authority provides necessary spiritual oversight that congregational democracy's egalitarian approach cannot adequately maintain",
+        "Both governance models reflect different aspects of New Testament teaching about church leadership and community participation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 15:1-35; 1 Timothy 3:1-13",
+      "explanation": "Congregational assumption of democratic spiritual equality conflicts with hierarchical claims of special spiritual authority and interpretive expertise, creating fundamental tension about who possesses legitimate doctrinal authority."
+    },
+    {
+      "id": "cont-theological-hard-036",
+      "text": "What theological contradiction emerges between Quaker theological inwardness and sacramental theological objectivity regarding divine grace and spiritual means?",
+      "options": [
+        "Quaker inwardness emphasizes direct inner light and spiritual immediacy while sacramental objectivity stresses external means of grace and mediated divine presence",
+        "Quaker inwardness and sacramental objectivity represent complementary rather than contradictory approaches to experiencing divine grace and presence",
+        "Sacramental theological objectivity provides necessary external confirmation for spiritual experiences that purely inward approaches cannot adequately verify",
+        "Both inward and sacramental approaches equally reflect biblical teaching about divine grace and spiritual encounter"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 4:23-24; 1 Corinthians 11:23-26",
+      "explanation": "Quaker emphasis on immediate inner spiritual light tensions with sacramental traditions emphasizing external means of grace, creating contradiction about whether divine presence is primarily inward/direct or external/mediated."
+    },
+    {
+      "id": "cont-theological-hard-037",
+      "text": "How does Adventist theological urgency conflict with patient theological expectation regarding eschatology and Christian living?",
+      "options": [
+        "Adventist urgency emphasizes imminent prophetic fulfillment requiring immediate preparation while patient expectation accepts delayed eschatology allowing normal temporal planning",
+        "Adventist urgency and patient expectation represent different emphases within common eschatological framework without fundamental theological contradiction",
+        "Patient theological expectation provides necessary balance against adventist fanaticism while maintaining appropriate eschatological hope and preparation",
+        "Both urgent and patient approaches equally reflect New Testament teaching about Christ's return and appropriate Christian temporal orientation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 24:36-44; 2 Peter 3:3-13",
+      "explanation": "Adventist emphasis on imminent eschatological fulfillment requiring urgent preparation conflicts with traditions emphasizing patience and normal temporal engagement, creating tension about appropriate Christian temporal orientation."
+    },
+    {
+      "id": "cont-theological-hard-038",
+      "text": "What contradiction exists between Restorationist theological primitivism and developmental theological progress regarding church history and doctrinal development?",
+      "options": [
+        "Restorationist primitivism seeks return to original New Testament church while developmental progress accepts legitimate historical theological development and institutional evolution",
+        "Restorationist primitivism and developmental progress represent different strategies for maintaining theological fidelity without fundamental contradiction",
+        "Developmental theological progress provides necessary adaptation to changing contexts that restorationist primitivism's backward orientation cannot adequately address",
+        "Both primitivist and developmental approaches equally reflect biblical principles of faithfulness and contextual adaptation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jude 1:3; John 16:12-15",
+      "explanation": "Restorationist assumption that original New Testament form represents permanent norm conflicts with developmental recognition of legitimate historical growth and contextual adaptation in church life and doctrine."
+    },
+    {
+      "id": "cont-theological-hard-039",
+      "text": "How does Holiness theological sanctification contradict justification theological priority regarding salvation order and spiritual development?",
+      "options": [
+        "Holiness emphasis on sanctification as second definitive work conflicts with Reformed priority on justification as ongoing foundation for all spiritual development",
+        "Holiness sanctification and justification priority represent different aspects of unified salvation process without fundamental theological contradiction",
+        "Justification theological priority provides necessary foundation for spiritual development that holiness sanctification's separate work approach undermines or minimizes",
+        "Both sanctification emphasis and justification priority equally reflect biblical teaching about salvation and spiritual growth"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 3:21-26; 1 Thessalonians 4:3-7",
+      "explanation": "Holiness movement's emphasis on sanctification as distinct second work of grace tensions with Reformed emphasis on justification as ongoing foundation, creating conflict about salvation's structure and spiritual development's process."
+    },
+    {
+      "id": "cont-theological-hard-040",
+      "text": "What theological contradiction emerges between Fundamentalist literal biblical interpretation and Modernist adaptive biblical interpretation regarding scriptural authority and hermeneutics?",
+      "options": [
+        "Fundamentalist literalism maintains unchanging biblical meaning while modernist adaptation allows contextual reinterpretation, creating fundamental conflict about interpretive authority and method",
+        "Fundamentalist literalism and modernist adaptation represent different hermeneutical approaches without fundamental contradiction about biblical authority",
+        "Modernist adaptive interpretation provides necessary contextual sensitivity that fundamentalist literalism's rigid approach cannot adequately accommodate",
+        "Both literal and adaptive approaches equally reflect appropriate biblical interpretation methods for different textual types"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:15; 2 Peter 1:20-21",
+      "explanation": "Fundamentalist insistence on fixed literal meaning conflicts with modernist allowance for contextual reinterpretation, creating fundamental disagreement about whether biblical meaning is stable or culturally adaptable."
+    }
+  ]
+}

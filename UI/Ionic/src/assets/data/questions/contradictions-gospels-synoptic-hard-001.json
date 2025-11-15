@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "hard", 
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-hard-001",
+      "text": "What manuscript evidence complicates the Q source hypothesis when analyzing synoptic relationships in the healing of the centurion's servant/son accounts?",
+      "options": [
+        "Western manuscripts show Matthean-Lukan agreements against Mark, suggesting non-Markan common source material",
+        "Alexandrian manuscripts demonstrate complete Markan priority with no Q source needed for this pericope", 
+        "Byzantine manuscripts reveal scribal harmonization that obscures original synoptic relationships",
+        "Papyrus fragments definitively prove Matthew and Luke used independent oral traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 8:5-13; Luke 7:1-10"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-002", 
+      "text": "How does textual criticism of Mark 16:9-20 affect theories about Markan priority and the synoptic problem?",
+      "options": [
+        "The shorter ending suggests Mark was incomplete, undermining arguments for Markan priority in resurrection accounts",
+        "Multiple endings prove scribal dissatisfaction with Mark's abrupt conclusion, supporting Markan compositional independence",
+        "The longer ending's late attestation indicates Matthew and Luke couldn't have used Mark for resurrection material",
+        "Early manuscript variations demonstrate Mark was never intended as a source for other gospels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 16:8-20; Matthew 28:1-20; Luke 24:1-53"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-003",
+      "text": "What implications does the Griesbach hypothesis have for explaining the Minor Agreements between Matthew and Luke against Mark?",
+      "options": [
+        "Minor agreements disappear when Matthew is viewed as Mark's primary source rather than Mark being prior",
+        "Luke's use of Matthew explains agreements without requiring Q source or complex redactional theories",
+        "Statistical analysis proves minor agreements occur within expected parameters for independent copying",
+        "Griesbach theory creates more textual problems than it solves regarding synoptic relationships"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard", 
+      "reference": "Matthew 3:7-10; Luke 3:7-9 (absent in Mark)"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-004",
+      "text": "How do form-critical analyses of miracle stories affect assessments of synoptic literary relationships?",
+      "options": [
+        "Form criticism proves all miracle accounts derive from common oral tradition patterns, negating literary dependence",
+        "Structural analysis reveals distinct redactional shaping that supports literary dependence theories over oral tradition",
+        "Form patterns are so varied they cannot determine whether similarities result from sources or oral tradition",
+        "Miracle form criticism demonstrates synoptic authors created literary unity from disparate oral fragments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 5:21-43; Matthew 9:18-26; Luke 8:40-56"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-005",
+      "text": "What does redaction-critical analysis of the Sermon on the Mount/Plain reveal about Matthew and Luke's use of sources?",
+      "options": [
+        "Identical theological emphases prove both used the same written Q source without significant editing",
+        "Divergent settings and emphases indicate independent oral tradition sources rather than literary dependence", 
+        "Matthew's systematic arrangement vs Luke's social emphasis reveals distinct redactional theological priorities",
+        "Comparative analysis shows both randomly selected from floating Jesus sayings without coherent source theory"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Matthew 5:1-7:29; Luke 6:17-49"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-006",
+      "text": "How do ancient biographical conventions complicate modern expectations of historical accuracy in synoptic accounts?",
+      "options": [
+        "Greco-Roman biographical standards required exact chronological accuracy, making synoptic variations problematic",
+        "Ancient biographers prioritized character portrayal over precise historical sequence, explaining synoptic flexibility",
+        "Jewish biographical traditions demanded complete factual accuracy, unlike flexible Hellenistic biographical methods",
+        "Ancient biographical genres are too diverse to provide meaningful context for synoptic historical expectations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Comparison of synoptic biographical approaches"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-007",
+      "text": "What role does the criteria of multiple attestation play in resolving contradictions between synoptic miracle accounts?",
+      "options": [
+        "Multiple attestation guarantees historical accuracy regardless of specific detail variations between accounts",
+        "Contradictory details in multiply attested events strengthen rather than weaken historical core reliability",
+        "Multiple attestation only applies when details are identical; variations negate the criterion's applicability",
+        "The criterion cannot resolve contradictions since it addresses occurrence, not specific detail accuracy"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Mark 8:22-26; Matthew 20:29-34; Luke 18:35-43"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-008",
+      "text": "How does the Proto-Luke hypothesis address the problem of Luke's extensive non-Markan material?",
+      "options": [
+        "Proto-Luke theory eliminates synoptic problem by making Luke independent of both Matthew and Mark",
+        "The hypothesis suggests Luke combined an early gospel draft with Mark, explaining structural complexity",
+        "Proto-Luke represents Luke's first edition, later revised to incorporate Markan material secondarily",
+        "The theory proves Luke used multiple written sources beyond Q and Mark for gospel composition"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke's distinctive structural features and non-Markan material"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-009",
+      "text": "What implications do Aramaic substratum studies have for understanding synoptic relationships and contradictions?",
+      "options": [
+        "Aramaisms prove all synoptic material derives from common Aramaic sources, eliminating literary dependence",
+        "Translation variations from Aramaic originals could explain some synoptic differences without contradicting accuracy",
+        "Greek composition throughout eliminates Aramaic influence on synoptic variation patterns",
+        "Aramaic reconstruction is too speculative to contribute meaningful evidence for synoptic problem resolution"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Aramaic linguistic features in synoptic texts"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-010",
+      "text": "How do oral tradition studies impact literary theories of synoptic relationships?",
+      "options": [
+        "Oral tradition research proves literary dependence theories are unnecessary for explaining synoptic similarities",
+        "Memory studies demonstrate oral tradition too unreliable to explain synoptic verbatim agreements",
+        "Controlled oral tradition patterns can coexist with literary dependence in complex transmission processes",
+        "Oral and written traditions operated in complete isolation during early Christian period"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Oral tradition and literary source interaction in synoptic formation"
+    }
+  ]
+}

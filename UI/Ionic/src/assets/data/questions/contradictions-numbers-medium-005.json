@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-num-041",
+      "text": "What numerical contradiction exists between the administrative districts Solomon established and the actual governance needs of his kingdom?",
+      "options": [
+        "12 districts vs 10 tribes created administrative inefficiency",
+        "Administrative districts perfectly matched tribal boundaries", 
+        "Solomon had no organized administrative system",
+        "The districts were purely ceremonial with no governance function"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:7-19; 1 Kings 11:31"
+    },
+    {
+      "id": "cont-num-042",
+      "text": "What numerical problem exists with the court personnel positions Solomon established versus actual governance needs?",
+      "options": [
+        "The extensive court bureaucracy exceeded practical administrative requirements",
+        "Solomon had too few officials to govern effectively",
+        "All court positions were necessary and efficiently organized",
+        "The biblical account doesn't mention any court officials"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:1-6; 2 Chronicles 8:9-10"
+    },
+    {
+      "id": "cont-num-043",
+      "text": "What contradiction exists between the volumes of international trade attributed to Solomon and transportation capacity of the ancient world?",
+      "options": [
+        "The reported trade volumes exceed realistic ancient transportation capabilities",
+        "Ancient transportation could easily handle all reported trade",
+        "Solomon engaged in no international trade",
+        "All trade was conducted locally within Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:14-15; 1 Kings 10:22"
+    },
+    {
+      "id": "cont-num-044",
+      "text": "What numerical issue exists with the agricultural tithes described in Mosaic law versus practical collection from the community?",
+      "options": [
+        "The theoretical tithe requirements exceed what could be practically collected and distributed",
+        "The tithe system was perfectly balanced and sustainable",
+        "No tithing system existed in ancient Israel",
+        "Tithes were only paid once per lifetime"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 27:30-33; Numbers 18:21-28; Deuteronomy 14:22-29"
+    },
+    {
+      "id": "cont-num-045",
+      "text": "What contradiction exists between the costs described for temple maintenance and ongoing revenue sources?",
+      "options": [
+        "The temple maintenance costs appear to exceed sustainable revenue streams",
+        "Temple revenues always perfectly matched maintenance needs",
+        "The temple required no maintenance or funding",
+        "All temple costs were covered by foreign donations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 12:4-16; 2 Chronicles 24:4-14"
+    },
+    {
+      "id": "cont-num-046",
+      "text": "What numerical problem exists with royal succession inheritance laws versus political reality in ancient Israel?",
+      "options": [
+        "Inheritance laws conflicted with actual power transfers and succession practices",
+        "Royal succession always followed inheritance laws perfectly",
+        "No inheritance laws existed for kingship",
+        "Political reality had no impact on succession"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 17:20; 1 Kings 1:5-53; 2 Kings 11:1-3"
+    },
+    {
+      "id": "cont-num-047",
+      "text": "What contradiction exists between the scope of military fortifications described and available resources for construction?",
+      "options": [
+        "The extensive fortification projects exceed realistic resource allocation for their era",
+        "All fortifications were built within available resources",
+        "No military fortifications were ever constructed",
+        "Resources were unlimited for military construction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 9:15-19; 2 Chronicles 8:3-6"
+    },
+    {
+      "id": "cont-num-048",
+      "text": "What numerical issue exists with the educational systems described for scribes versus literacy requirements in ancient Israel?",
+      "options": [
+        "The scribal training system appears insufficient for widespread literacy needs",
+        "Educational systems perfectly met all literacy requirements",
+        "No formal education existed in ancient Israel",
+        "Everyone in ancient Israel was naturally literate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 6:6-9; Isaiah 29:11-12; Jeremiah 8:8"
+    },
+    {
+      "id": "cont-num-049",
+      "text": "What contradiction exists between the legal proceedings described and judicial capacity in ancient Israel?",
+      "options": [
+        "The number of legal cases described exceeds realistic judicial processing capacity",
+        "The judicial system could handle all legal matters efficiently",
+        "No legal system existed in ancient Israel",
+        "All legal matters were resolved instantly"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 16:18-20; 1 Kings 3:16-28; 2 Chronicles 19:5-11"
+    },
+    {
+      "id": "cont-num-050",
+      "text": "What numerical problem exists with religious festival participation versus travel limitations in ancient Israel?",
+      "options": [
+        "Required festival attendance exceeded practical travel capabilities for distant populations",
+        "Travel to festivals was always convenient for everyone",
+        "No religious festivals required travel",
+        "Ancient Israel had unlimited transportation resources"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 16:16; 2 Chronicles 30:1-27; Ezra 3:1-7"
+    }
+  ]
+}

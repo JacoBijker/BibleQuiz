@@ -1,0 +1,266 @@
+{
+  "bookId": "matthew",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "matt-medium-1",
+      "text": "Which Old Testament prophet did Jesus quote when he cleansed the temple?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel",
+        "Daniel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 21:13"
+    },
+    {
+      "id": "matt-medium-2",
+      "text": "In the parable of the talents, how many talents did the master give to his first servant?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 25:15"
+    },
+    {
+      "id": "matt-medium-3",
+      "text": "Who did Jesus say would be 'first' in the kingdom of heaven?",
+      "options": [
+        "The humble",
+        "Children",
+        "The poor",
+        "The last"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Matthew 20:16"
+    },
+    {
+      "id": "matt-medium-4",
+      "text": "What animal did Jesus ride into Jerusalem?",
+      "options": [
+        "Horse",
+        "Camel",
+        "Donkey",
+        "Mule"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 21:5-7"
+    },
+    {
+      "id": "matt-medium-5",
+      "text": "What was the name of the high priest during Jesus' trial?",
+      "options": [
+        "Annas",
+        "Caiaphas",
+        "Gamaliel",
+        "Nicodemus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 26:57"
+    },
+    {
+      "id": "matt-medium-6",
+      "text": "In the parable of the ten virgins, what did the foolish virgins forget?",
+      "options": [
+        "Their lamps",
+        "Extra oil",
+        "Their invitations",
+        "Their gowns"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 25:3"
+    },
+    {
+      "id": "matt-medium-7",
+      "text": "What did Jesus say about the 'salt of the earth'?",
+      "options": [
+        "It should be plentiful",
+        "It preserves food",
+        "It should not lose its saltiness",
+        "It should be sprinkled"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 5:13"
+    },
+    {
+      "id": "matt-medium-8",
+      "text": "What was the response of Jesus when asked about paying taxes?",
+      "options": [
+        "Do not pay taxes",
+        "Give to Caesar what is Caesar's, and to God what is God's",
+        "Pay double to show honor",
+        "Taxes are a burden imposed by sinners"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 22:21"
+    },
+    {
+      "id": "matt-medium-9",
+      "text": "Which disciple did Jesus call 'the rock'?",
+      "options": [
+        "John",
+        "Peter",
+        "Andrew",
+        "James"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 16:18"
+    },
+    {
+      "id": "matt-medium-10",
+      "text": "According to Jesus, what defiles a person?",
+      "options": [
+        "What goes into the mouth",
+        "What comes out of the mouth",
+        "Unwashed hands",
+        "Eating with sinners"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 15:11"
+    },
+    {
+      "id": "matt-medium-11",
+      "text": "What happened to the fig tree that Jesus cursed?",
+      "options": [
+        "It bore fruit immediately",
+        "It was cut down",
+        "It withered",
+        "It fell over"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 21:19-20"
+    },
+    {
+      "id": "matt-medium-12",
+      "text": "In the parable of the wedding banquet, what happened to the guest without wedding clothes?",
+      "options": [
+        "He was given proper clothes",
+        "He was fined",
+        "He was thrown out into darkness",
+        "He was forced to serve the other guests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 22:11-13"
+    },
+    {
+      "id": "matt-medium-13",
+      "text": "What sign did Jesus say would be given to the generation seeking a sign?",
+      "options": [
+        "The sign of Moses",
+        "The sign of Elijah",
+        "The sign of Jonah",
+        "The sign of David"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 12:39"
+    },
+    {
+      "id": "matt-medium-14",
+      "text": "What was the profession of the men Jesus called first to be his disciples?",
+      "options": [
+        "Carpenters",
+        "Fishermen",
+        "Tax collectors",
+        "Shepherds"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 4:18-20"
+    },
+    {
+      "id": "matt-medium-15",
+      "text": "How did Jesus say we should pray?",
+      "options": [
+        "In public to set an example",
+        "With many repetitions",
+        "In secret",
+        "Only in the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 6:6"
+    },
+    {
+      "id": "matt-medium-16",
+      "text": "Who did the angel of the Lord appear to in a dream, telling him to take Mary as his wife?",
+      "options": [
+        "Zechariah",
+        "Joseph",
+        "John",
+        "Herod"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 1:20"
+    },
+    {
+      "id": "matt-medium-17",
+      "text": "What was the sign that would tell the wise men where to find the newborn king?",
+      "options": [
+        "A dove",
+        "A star",
+        "An angel",
+        "A rainbow"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 2:2"
+    },
+    {
+      "id": "matt-medium-18",
+      "text": "What happened when Jesus died on the cross?",
+      "options": [
+        "The sun darkened",
+        "The temple curtain was torn",
+        "There was an earthquake",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Matthew 27:51-53"
+    },
+    {
+      "id": "matt-medium-19",
+      "text": "What mountain is associated with Jesus' temptation by Satan?",
+      "options": [
+        "Mount Sinai",
+        "Mount Carmel",
+        "A high mountain",
+        "Mount of Olives"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 4:8"
+    },
+    {
+      "id": "matt-medium-20",
+      "text": "What miracle did Jesus perform at the wedding in Cana?",
+      "options": [
+        "Turned water into wine",
+        "Healed the bridegroom",
+        "Multiplied the food",
+        "This miracle is not in Matthew"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "This miracle is in John 2, not Matthew"
+    }
+  ]
+}

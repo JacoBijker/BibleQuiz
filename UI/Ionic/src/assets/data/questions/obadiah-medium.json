@@ -1,0 +1,266 @@
+{
+  "bookId": "obadiah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "obadiah-medium-1",
+      "text": "How does Obadiah describe the vision he received?",
+      "options": [
+        "A dream at night",
+        "A voice from heaven",
+        "A vision concerning Edom",
+        "A message written on a scroll"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:1"
+    },
+    {
+      "id": "obadiah-medium-2",
+      "text": "What phrase does God use to describe what He has done to Edom?",
+      "options": [
+        "\"I have made you small among the nations\"",
+        "\"I have cut off your wisdom\"",
+        "\"I have removed your treasure\"",
+        "\"I have broken your pride\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:2"
+    },
+    {
+      "id": "obadiah-medium-3",
+      "text": "What does Obadiah say has deceived Edom?",
+      "options": [
+        "Their wealth",
+        "Their allies",
+        "The pride of their heart",
+        "Their military strength"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:3"
+    },
+    {
+      "id": "obadiah-medium-4",
+      "text": "What specific phrase does Obadiah say Edom thinks to itself?",
+      "options": [
+        "\"We are invincible\"",
+        "\"Who can bring me down to the ground?\"",
+        "\"We are greater than all nations\"",
+        "\"No one can defeat our armies\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:3"
+    },
+    {
+      "id": "obadiah-medium-5",
+      "text": "What comparison does God use to describe how high Edom has set itself?",
+      "options": [
+        "Like a lion",
+        "Like an eagle",
+        "Like a mountain",
+        "Like a cedar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:4"
+    },
+    {
+      "id": "obadiah-medium-6",
+      "text": "What question does Obadiah ask about thieves and grape gatherers?",
+      "options": [
+        "Would they not steal only enough for themselves?",
+        "Would they not leave some gleanings?",
+        "Would they not take everything?",
+        "Would they not come at night?"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:5"
+    },
+    {
+      "id": "obadiah-medium-7",
+      "text": "What does Obadiah say will happen to Esau's hidden treasures?",
+      "options": [
+        "They will be multiplied",
+        "They will be protected",
+        "They will be searched out",
+        "They will be destroyed by fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:6"
+    },
+    {
+      "id": "obadiah-medium-8",
+      "text": "What does Obadiah say will happen to those who eat bread with Edom?",
+      "options": [
+        "They will be blessed",
+        "They will set a trap under them",
+        "They will turn against them",
+        "They will make a treaty with them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:7"
+    },
+    {
+      "id": "obadiah-medium-9",
+      "text": "From what mountain does Obadiah say everyone will be cut off by slaughter?",
+      "options": [
+        "Mount Zion",
+        "Mount Sinai",
+        "Mount Seir",
+        "Mount Esau"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:9"
+    },
+    {
+      "id": "obadiah-medium-10",
+      "text": "What reason does Obadiah give for Edom's judgment?",
+      "options": [
+        "Their idolatry",
+        "Their violence against their brother Jacob",
+        "Their refusal to help the poor",
+        "Their alliances with pagan nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:10"
+    },
+    {
+      "id": "obadiah-medium-11",
+      "text": "What does Obadiah warn Edom not to do in the day of their brother's calamity?",
+      "options": [
+        "Enter the gate of God's people",
+        "Look on their disaster",
+        "Rejoice over the people of Judah",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:12-14"
+    },
+    {
+      "id": "obadiah-medium-12",
+      "text": "What does Obadiah warn Edom not to do to Judah's fugitives?",
+      "options": [
+        "Give them shelter",
+        "Hand them over",
+        "Direct them to Jerusalem",
+        "Tell them to surrender"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:14"
+    },
+    {
+      "id": "obadiah-medium-13",
+      "text": "What does Obadiah say about drinking on God's holy mountain?",
+      "options": [
+        "All nations will drink wine there",
+        "It will be forbidden forever",
+        "All nations will drink and drink and be as if they had never been",
+        "The priests alone will drink there"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:16"
+    },
+    {
+      "id": "obadiah-medium-14",
+      "text": "What does Obadiah say will happen to the house of Jacob and the house of Joseph?",
+      "options": [
+        "They will possess their possessions",
+        "They will be scattered",
+        "They will rebuild Jerusalem",
+        "They will make peace with Edom"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:17-18"
+    },
+    {
+      "id": "obadiah-medium-15",
+      "text": "What specific area does Obadiah say the exiles in Halah will possess?",
+      "options": [
+        "The cities of the Negev",
+        "The land of the Philistines",
+        "The land of Canaan as far as Zarephath",
+        "The mountains of Samaria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:20"
+    },
+    {
+      "id": "obadiah-medium-16",
+      "text": "What does Obadiah say will be left of the house of Esau?",
+      "options": [
+        "A small remnant",
+        "Nothing",
+        "Only women and children",
+        "Only the royal family"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:18"
+    },
+    {
+      "id": "obadiah-medium-17",
+      "text": "Where does Obadiah say the deliverers will come to?",
+      "options": [
+        "Jerusalem",
+        "Mount Zion",
+        "The wilderness",
+        "The land of Egypt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:21"
+    },
+    {
+      "id": "obadiah-medium-18",
+      "text": "What action does Obadiah say the deliverers will take?",
+      "options": [
+        "Rebuild the temple",
+        "Govern the mountains of Esau",
+        "Destroy the Philistines",
+        "Make peace with surrounding nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:21"
+    },
+    {
+      "id": "obadiah-medium-19",
+      "text": "What does Obadiah say about the survivors on Mount Zion?",
+      "options": [
+        "They will multiply greatly",
+        "They will be holy",
+        "They will rebuild the temple",
+        "They will choose a new king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:17"
+    },
+    {
+      "id": "obadiah-medium-20",
+      "text": "According to Obadiah, what would happen to Edom if thieves came to them?",
+      "options": [
+        "They would steal only what they wanted",
+        "They would be driven away",
+        "They would destroy everything",
+        "They would make peace"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:5"
+    }
+  ]
+}

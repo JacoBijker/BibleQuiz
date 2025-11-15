@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-hard-011",
+      "text": "How does the Q source hypothetical reconstruction create problems for explaining the Sermon on the Mount/Plain differences between Matthew 5-7 and Luke 6:20-49?",
+      "options": [
+        "Q material shows identical wording that suggests later editorial expansion in Matthew, contradicting claims of original unity",
+        "Q reconstruction perfectly explains all differences through oral tradition variants",
+        "The differences prove Q never existed and support Markan priority exclusively",
+        "Q material demonstrates that Luke preserved the original context while Matthew relocated it"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:1-7:29; Luke 6:20-49",
+      "explanation": "Q source reconstruction reveals that the shared material between Matthew and Luke shows signs of editorial expansion, particularly in Matthew's version, which creates contradictions with theories of original textual unity and raises questions about the relationship between oral tradition and written sources."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-012",
+      "text": "What contradiction emerges when comparing Markan priority with Matthean priority theories regarding the genealogy placement in Matthew 1 versus Luke 3?",
+      "options": [
+        "Markan priority cannot explain genealogy placement since Mark has no genealogy, creating a source critical impossibility",
+        "Matthean priority clearly explains Luke's genealogy as a correction of Matthew's errors",
+        "Both theories equally account for genealogical placement without contradiction",
+        "The genealogy placement supports the Griesbach hypothesis over all other theories"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 1:1-17; Luke 3:23-38; Mark (absence of genealogy)",
+      "explanation": "Markan priority theory faces a fundamental contradiction when trying to explain genealogical material, since Mark contains no genealogy. This forces complicated hypotheses about Q or other sources that contradict the simplicity claims of Markan priority."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-013",
+      "text": "How does the Proto-Luke hypothesis create contradictions with canonical Luke's compositional integrity when examining the Passion narrative differences?",
+      "options": [
+        "Proto-Luke's independent Passion tradition contradicts Luke's supposed dependence on Mark, requiring multiple incompatible source theories",
+        "Proto-Luke perfectly explains all Passion narrative variations without contradiction",
+        "The hypothesis supports Luke's complete independence from all other gospels",
+        "Proto-Luke demonstrates that Luke used only Q and L sources consistently"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 22-24; Mark 14-16; proposed Proto-Luke reconstruction",
+      "explanation": "The Proto-Luke hypothesis creates contradictions by proposing that Luke had an independent Passion narrative while simultaneously claiming dependence on Mark, leading to incompatible theories about source relationships and compositional methods."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-014",
+      "text": "What manuscript evidence contradicts the Griesbach hypothesis regarding the order of gospel composition in early papyrus fragments?",
+      "options": [
+        "P45 and P75 show textual relationships that contradict Matthean priority by displaying Markan-type readings that predate proposed Matthean influence",
+        "All early papyri support Matthean priority exclusively without exception",
+        "Papyrus evidence is too fragmentary to contradict any synoptic theory",
+        "Early manuscripts prove Luke was written before Matthew and Mark"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "P45, P75 manuscript evidence; Griesbach hypothesis; synoptic relationships",
+      "explanation": "Early papyrus fragments like P45 and P75 contain textual variants that align with Markan readings in ways that contradict the Griesbach hypothesis, since these readings appear to predate the proposed influence of Matthew on Mark."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-015",
+      "text": "How do Aramaic substratum studies contradict theories of Greek compositional originality in the synoptic gospels?",
+      "options": [
+        "Aramaic linguistic patterns in Greek text suggest translation processes that contradict theories of original Greek composition and complicate source relationships",
+        "Aramaic studies prove all gospels were originally written in Aramaic without contradiction",
+        "Greek compositional theories are fully supported by Aramaic linguistic analysis",
+        "Aramaic substratum evidence is irrelevant to synoptic source criticism"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Synoptic Aramaic linguistic patterns; Greek composition theories",
+      "explanation": "Aramaic substratum studies reveal linguistic patterns suggesting translation from Aramaic originals, which contradicts theories assuming original Greek composition and creates complex problems for understanding synoptic source relationships."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-016",
+      "text": "What contradiction exists between oral tradition variant theories and written source documentary relationships in explaining synoptic agreements and disagreements?",
+      "options": [
+        "Oral tradition variants cannot account for exact verbal agreements while written source theory cannot explain significant disagreements, creating incompatible explanations",
+        "Oral tradition perfectly explains all synoptic relationships without need for written sources",
+        "Written source theory accounts for all variations through scribal modifications",
+        "Oral and written theories complement each other without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Synoptic verbal agreements and disagreements; oral tradition theory; documentary hypothesis",
+      "explanation": "The contradiction arises because oral tradition theories struggle to explain exact verbal agreements between gospels, while written source theories cannot adequately account for significant disagreements, creating incompatible explanatory frameworks."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-017",
+      "text": "How does form criticism analysis contradict synoptic narrative historical reliability claims when examining miracle story patterns?",
+      "options": [
+        "Form critical analysis reveals conventional literary patterns in miracle stories that contradict claims of eyewitness historical reporting and suggest theological construction",
+        "Form criticism proves all miracle stories are historically accurate without contradiction",
+        "Literary patterns support rather than contradict historical reliability claims",
+        "Form criticism is irrelevant to questions of historical reliability"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Synoptic miracle narratives; form critical methodology; historical reliability claims",
+      "explanation": "Form criticism reveals that miracle stories follow conventional literary patterns and theological themes that contradict claims of straightforward historical reporting, suggesting creative theological construction rather than eyewitness accounts."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-018",
+      "text": "What contradiction emerges from redaction criticism regarding evangelist authorial intentionality versus traditional apostolic authorship claims?",
+      "options": [
+        "Redactional analysis reveals editorial theological agendas that contradict traditional claims of apostolic eyewitness reporting and suggest later theological development",
+        "Redaction criticism confirms traditional apostolic authorship without contradiction",
+        "Editorial activity supports rather than contradicts eyewitness claims",
+        "Redactional studies are compatible with all traditional authorship theories"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Synoptic redactional patterns; traditional authorship claims; editorial theological agendas",
+      "explanation": "Redaction criticism demonstrates that the gospels contain clear editorial theological agendas and creative arrangement of material, which contradicts traditional claims of straightforward apostolic eyewitness reporting."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-019",
+      "text": "How do textual variants in the Western manuscript tradition contradict claims about Alexandrian textual superiority in synoptic gospel criticism?",
+      "options": [
+        "Western variants preserve potentially earlier readings that contradict Alexandrian priority assumptions and complicate theories of textual development",
+        "Western manuscripts are universally inferior to Alexandrian texts without exception",
+        "All textual traditions are equally reliable and show no contradictions",
+        "Western variants consistently support Alexandrian readings in all cases"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Western vs Alexandrian manuscript traditions; synoptic textual criticism",
+      "explanation": "Western manuscript variants sometimes preserve readings that appear more primitive than Alexandrian texts, contradicting assumptions about Alexandrian superiority and complicating theories of textual development and transmission."
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-020",
+      "text": "What contradiction exists between harmonization attempts and independent source preservation theories in addressing synoptic discrepancies?",
+      "options": [
+        "Harmonization requires assuming editorial unity that contradicts source critical evidence of independent traditions and multiple theological perspectives",
+        "Harmonization perfectly preserves source independence without contradiction",
+        "Independent source theories eliminate all need for harmonization attempts",
+        "Both approaches are fully compatible and mutually supporting"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Synoptic harmonization attempts; source critical independence theories",
+      "explanation": "Attempts to harmonize synoptic differences require assuming underlying editorial unity and consistent theological perspective, which contradicts source critical evidence for independent traditions with different theological emphases and historical perspectives."
+    }
+  ]
+}

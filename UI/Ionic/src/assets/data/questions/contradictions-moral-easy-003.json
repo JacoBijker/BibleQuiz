@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-moral-021",
+      "text": "What contradiction exists between biblical teachings on equality and hierarchy in human relationships?",
+      "options": [
+        "The Bible teaches both 'there is neither Jew nor Greek' (Galatians 3:28) and established social hierarchies (Ephesians 6:5)",
+        "The Bible consistently promotes equality in all relationships",
+        "The Bible only teaches hierarchy with no equality principles",
+        "These passages refer to different time periods only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Galatians 3:28; Ephesians 6:5; 1 Peter 2:13-17"
+    },
+    {
+      "id": "cont-moral-022",
+      "text": "How do biblical teachings on freedom conflict with commands for obedience?",
+      "options": [
+        "Christ's freedom ('where the Spirit is, there is liberty') contradicts commands to 'obey those in authority'",
+        "The Bible teaches absolute freedom without any obedience requirements",
+        "The Bible only teaches obedience without any freedom",
+        "Freedom and obedience are never mentioned together"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Corinthians 3:17; Romans 13:1; Hebrews 13:17"
+    },
+    {
+      "id": "cont-moral-023",
+      "text": "What moral contradiction appears between tolerance and intolerance in biblical teachings?",
+      "options": [
+        "Jesus teaches 'judge not' (Matthew 7:1) while also commanding to 'judge righteous judgment' (John 7:24)",
+        "The Bible consistently promotes tolerance in all situations",
+        "The Bible only teaches intolerance without any tolerance",
+        "These refer to judging different types of behavior"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 7:1; John 7:24; 1 Corinthians 5:12-13"
+    },
+    {
+      "id": "cont-moral-024",
+      "text": "How do biblical teachings create tension between cooperation and competition?",
+      "options": [
+        "The Bible teaches 'bear one another's burdens' while also promoting competition for rewards and positions",
+        "The Bible only teaches cooperation without any competition",
+        "The Bible only teaches competition without cooperation",
+        "Cooperation and competition are never addressed"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Galatians 6:2; 1 Corinthians 9:24; Matthew 20:20-28"
+    },
+    {
+      "id": "cont-moral-025",
+      "text": "What contradiction exists between biblical teachings on reconciliation and separation?",
+      "options": [
+        "The Bible commands 'be reconciled' (2 Corinthians 5:20) while also teaching 'come out and be separate' (2 Corinthians 6:17)",
+        "The Bible only teaches reconciliation without separation",
+        "The Bible only teaches separation without reconciliation",
+        "These commands apply to completely different situations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Corinthians 5:20; 2 Corinthians 6:17; 1 Corinthians 5:9-11"
+    },
+    {
+      "id": "cont-moral-026",
+      "text": "How do biblical teachings on restraint conflict with acceptance of violence?",
+      "options": [
+        "'Turn the other cheek' (Matthew 5:39) contradicts God commanding violent conquest and destruction",
+        "The Bible consistently teaches restraint in all situations",
+        "The Bible only teaches violence without any restraint",
+        "Violence and restraint refer to different types of conflicts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:39; Deuteronomy 7:1-2; Joshua 6:21"
+    },
+    {
+      "id": "cont-moral-027",
+      "text": "What moral contradiction appears between respect and condemnation in biblical teachings?",
+      "options": [
+        "Commands to 'honor all people' (1 Peter 2:17) conflict with harsh condemnations of various groups",
+        "The Bible only teaches respect without any condemnation",
+        "The Bible only teaches condemnation without respect",
+        "Respect and condemnation are never mentioned together"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:17; Matthew 23:13-15; Romans 1:26-32"
+    },
+    {
+      "id": "cont-moral-028",
+      "text": "How do biblical teachings create tension between understanding and judgment?",
+      "options": [
+        "'Seek to understand' conflicts with commands to make decisive moral judgments about behavior",
+        "The Bible only teaches understanding without judgment",
+        "The Bible only teaches judgment without understanding",
+        "Understanding and judgment are always presented together"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Proverbs 18:13; 1 Corinthians 6:2-3; Matthew 18:15-17"
+    },
+    {
+      "id": "cont-moral-029",
+      "text": "What contradiction exists between acceptance and rejection in biblical moral teachings?",
+      "options": [
+        "'Accept one another' (Romans 15:7) conflicts with commands to reject and avoid certain people",
+        "The Bible only teaches acceptance of all people",
+        "The Bible only teaches rejection of sinful people",
+        "Acceptance and rejection apply to different aspects of relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Romans 15:7; 2 Thessalonians 3:6; Titus 3:10"
+    },
+    {
+      "id": "cont-moral-030",
+      "text": "How do biblical teachings conflict between love and fear as motivations?",
+      "options": [
+        "'Perfect love casts out fear' (1 John 4:18) contradicts 'fear of the Lord' as wisdom and motivation",
+        "The Bible only teaches love as motivation",
+        "The Bible only teaches fear as motivation",
+        "Love and fear refer to completely different relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 John 4:18; Proverbs 9:10; Psalm 111:10"
+    }
+  ]
+}

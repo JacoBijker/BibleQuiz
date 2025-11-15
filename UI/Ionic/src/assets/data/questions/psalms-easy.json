@@ -1,0 +1,266 @@
+{
+  "bookId": "psalms",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "psalms-easy-1",
+      "text": "Who is traditionally considered the primary author of many Psalms?",
+      "options": [
+        "Moses",
+        "Solomon",
+        "David",
+        "Isaiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm titles"
+    },
+    {
+      "id": "psalms-easy-2",
+      "text": "Which Psalm begins with \"The Lord is my shepherd\"?",
+      "options": [
+        "Psalm 1",
+        "Psalm 19",
+        "Psalm 23",
+        "Psalm 100"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 23:1"
+    },
+    {
+      "id": "psalms-easy-3",
+      "text": "Which Psalm says \"Create in me a clean heart, O God\"?",
+      "options": [
+        "Psalm 23",
+        "Psalm 51",
+        "Psalm 91",
+        "Psalm 119"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 51:10"
+    },
+    {
+      "id": "psalms-easy-4",
+      "text": "How many books is the Book of Psalms divided into?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm structure"
+    },
+    {
+      "id": "psalms-easy-5",
+      "text": "Which Psalm declares \"The heavens declare the glory of God\"?",
+      "options": [
+        "Psalm 8",
+        "Psalm 19",
+        "Psalm 33",
+        "Psalm 104"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 19:1"
+    },
+    {
+      "id": "psalms-easy-6",
+      "text": "Which is the longest Psalm?",
+      "options": [
+        "Psalm 23",
+        "Psalm 78",
+        "Psalm 119",
+        "Psalm 150"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 119"
+    },
+    {
+      "id": "psalms-easy-7",
+      "text": "Which is the shortest Psalm?",
+      "options": [
+        "Psalm 1",
+        "Psalm 23",
+        "Psalm 117",
+        "Psalm 150"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 117"
+    },
+    {
+      "id": "psalms-easy-8",
+      "text": "What does Psalm 1 say the righteous person is like?",
+      "options": [
+        "A mountain",
+        "A tree planted by streams of water",
+        "A shepherd",
+        "A shield"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 1:3"
+    },
+    {
+      "id": "psalms-easy-9",
+      "text": "Which Psalm begins with \"O Lord, our Lord, how majestic is your name in all the earth\"?",
+      "options": [
+        "Psalm 1",
+        "Psalm 8",
+        "Psalm 23",
+        "Psalm 100"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 8:1"
+    },
+    {
+      "id": "psalms-easy-10",
+      "text": "Which Psalm says \"Be still, and know that I am God\"?",
+      "options": [
+        "Psalm 23",
+        "Psalm 46",
+        "Psalm 91",
+        "Psalm 121"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 46:10"
+    },
+    {
+      "id": "psalms-easy-11",
+      "text": "Which Psalm begins with \"Make a joyful noise unto the Lord, all ye lands\"?",
+      "options": [
+        "Psalm 23",
+        "Psalm 51",
+        "Psalm 100",
+        "Psalm 150"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 100:1"
+    },
+    {
+      "id": "psalms-easy-12",
+      "text": "Which Psalm says \"I will lift up mine eyes unto the hills\"?",
+      "options": [
+        "Psalm 23",
+        "Psalm 91",
+        "Psalm 121",
+        "Psalm 150"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 121:1"
+    },
+    {
+      "id": "psalms-easy-13",
+      "text": "In Psalm 23, what does the Lord prepare before the psalmist?",
+      "options": [
+        "A feast",
+        "A table",
+        "A shelter",
+        "A path"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 23:5"
+    },
+    {
+      "id": "psalms-easy-14",
+      "text": "Which Psalm declares \"Praise the Lord, my soul; all my inmost being, praise his holy name\"?",
+      "options": [
+        "Psalm 51",
+        "Psalm 91",
+        "Psalm 103",
+        "Psalm 150"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 103:1"
+    },
+    {
+      "id": "psalms-easy-15",
+      "text": "According to Psalm 119, what did the psalmist hide in his heart?",
+      "options": [
+        "God's law",
+        "God's word",
+        "God's promises",
+        "God's commandments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 119:11"
+    },
+    {
+      "id": "psalms-easy-16",
+      "text": "Which Psalm begins \"Out of the depths I cry to you, Lord\"?",
+      "options": [
+        "Psalm 23",
+        "Psalm 51",
+        "Psalm 130",
+        "Psalm 140"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Psalm 130:1"
+    },
+    {
+      "id": "psalms-easy-17",
+      "text": "Which Psalm contains the verse \"Let everything that has breath praise the Lord\"?",
+      "options": [
+        "Psalm 100",
+        "Psalm 119",
+        "Psalm 145",
+        "Psalm 150"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Psalm 150:6"
+    },
+    {
+      "id": "psalms-easy-18",
+      "text": "According to Psalm 24, who may ascend the mountain of the Lord?",
+      "options": [
+        "The wealthy",
+        "The one who has clean hands and a pure heart",
+        "The priests only",
+        "The king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Psalm 24:3-4"
+    },
+    {
+      "id": "psalms-easy-19",
+      "text": "In Psalm 91, under what will you find refuge?",
+      "options": [
+        "God's wings",
+        "A strong tower",
+        "A mighty fortress",
+        "The temple"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Psalm 91:4"
+    },
+    {
+      "id": "psalms-easy-20",
+      "text": "Which Psalm declares \"Your word is a lamp for my feet, a light on my path\"?",
+      "options": [
+        "Psalm 19",
+        "Psalm 23",
+        "Psalm 91",
+        "Psalm 119"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Psalm 119:105"
+    }
+  ]
+}

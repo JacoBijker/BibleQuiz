@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-021",
+      "text": "How do the Old Testament worship forms contrast with New Testament spiritual emphasis in terms of religious practice?",
+      "options": [
+        "OT emphasized ceremonial rituals while NT emphasizes heart worship, creating tension between form and spirit",
+        "Both testaments equally emphasized spiritual worship with no significant differences",
+        "NT completely abandoned worship forms making OT practices obsolete",
+        "OT spiritual worship was superior to NT ceremonial complexity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 4:21-24; Hebrews 9:9-10; 1 Samuel 15:22"
+    },
+    {
+      "id": "cont-old-vs-new-022",
+      "text": "What contradiction exists between Old Testament ethnic community identity and New Testament faith-based membership?",
+      "options": [
+        "OT covenant was ethnic (Abraham's descendants) while NT covenant is faith-based (believers), challenging continuity",
+        "Both testaments required the same faith requirements for membership",
+        "NT maintained strict ethnic requirements following OT patterns",
+        "OT never emphasized ethnic identity in covenant relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 17:7; Galatians 3:26-29; Romans 9:6-8"
+    },
+    {
+      "id": "cont-old-vs-new-023",
+      "text": "How do Old Testament monarchy expectations conflict with New Testament servant leadership models?",
+      "options": [
+        "OT established hierarchical kingship while NT emphasizes servant leadership, creating governance contradictions",
+        "Both testaments taught identical leadership principles with no differences",
+        "NT supported monarchical systems more strongly than the OT",
+        "OT rejected all forms of human leadership unlike the NT"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 8:4-22; Matthew 20:25-28; Philippians 2:5-8"
+    },
+    {
+      "id": "cont-old-vs-new-024",
+      "text": "What tension exists between Old Testament retributive justice and New Testament restorative justice approaches?",
+      "options": [
+        "OT emphasized punishment and retaliation while NT emphasizes forgiveness and restoration",
+        "Both testaments equally emphasized restorative justice principles",
+        "NT was more punitive than OT in handling wrongdoing",
+        "OT completely lacked justice concepts unlike the NT"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 21:23-25; Matthew 5:38-42; 2 Corinthians 5:18-20"
+    },
+    {
+      "id": "cont-old-vs-new-025",
+      "text": "How does the Old Testament definition of holiness as ritual purity contrast with New Testament moral purity emphasis?",
+      "options": [
+        "OT focused on ceremonial cleanliness and separation while NT emphasizes moral character and love",
+        "Both testaments defined holiness identically without distinction",
+        "NT emphasized ritual purity more than moral character",
+        "OT completely ignored moral aspects of holiness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:44-45; 1 Peter 1:15-16; Mark 7:14-23"
+    },
+    {
+      "id": "cont-old-vs-new-026",
+      "text": "What contradiction appears between Old Testament temporal blessing concepts and New Testament eternal reward focus?",
+      "options": [
+        "OT promised material prosperity and long life while NT emphasizes spiritual and eternal rewards",
+        "Both testaments equally emphasized eternal rewards over temporal ones",
+        "NT promised more material blessings than the OT",
+        "OT never mentioned temporal blessings for obedience"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 28:1-14; Matthew 5:3-12; 2 Corinthians 4:17-18"
+    },
+    {
+      "id": "cont-old-vs-new-027",
+      "text": "How do Old Testament collective punishment principles conflict with New Testament individual responsibility teachings?",
+      "options": [
+        "OT applied punishment to families/nations for individual sins while NT emphasizes personal accountability",
+        "Both testaments taught identical principles of collective responsibility",
+        "NT emphasized collective punishment more than individual accountability",
+        "OT always focused on individual responsibility without collective implications"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 7:24-25; Ezekiel 18:20; Galatians 6:5"
+    },
+    {
+      "id": "cont-old-vs-new-028",
+      "text": "What tension exists between Old Testament works-based covenant conditions and New Testament faith requirements?",
+      "options": [
+        "OT covenants required law observance while NT covenant requires faith alone, creating theological tension",
+        "Both testaments required identical faith and works combinations",
+        "NT required more works than OT for covenant relationship",
+        "OT covenants never included behavioral requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 30:11-16; Romans 3:28; Ephesians 2:8-9"
+    },
+    {
+      "id": "cont-old-vs-new-029",
+      "text": "How does Old Testament human mediator role contrast with New Testament divine intermediary emphasis?",
+      "options": [
+        "OT used human priests as mediators while NT presents Christ as the sole divine mediator",
+        "Both testaments equally emphasized divine mediation without human involvement",
+        "NT required more human mediators than the OT system",
+        "OT never used any form of mediation between God and people"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 16:32-34; 1 Timothy 2:5; Hebrews 8:6"
+    },
+    {
+      "id": "cont-old-vs-new-030",
+      "text": "What contradiction appears between Old Testament written Word authority and New Testament living Word tension?",
+      "options": [
+        "OT emphasized written law as ultimate authority while NT presents Christ as living Word, creating authority questions",
+        "Both testaments equally balanced written and living word concepts",
+        "NT emphasized written scripture more than living revelation",
+        "OT never considered written revelation as authoritative"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 8:3; John 1:1,14; 2 Timothy 3:16"
+    }
+  ]
+}

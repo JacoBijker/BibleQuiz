@@ -1,0 +1,266 @@
+{
+  "bookId": "1corinthians",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "1cor-medium-1",
+      "text": "According to Paul in 1 Corinthians 1, how many people did he baptize in Corinth?",
+      "options": [
+        "Many people",
+        "Only a few people",
+        "The whole church",
+        "He doesn't specify a number"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 1:14-16"
+    },
+    {
+      "id": "1cor-medium-2",
+      "text": "What did God choose to shame the wise, according to Paul in 1 Corinthians 1?",
+      "options": [
+        "The powerful",
+        "The noble",
+        "The foolish things of the world",
+        "The weak"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 1:27"
+    },
+    {
+      "id": "1cor-medium-3",
+      "text": "In 1 Corinthians 2, Paul says the natural person does not accept what?",
+      "options": [
+        "The wisdom of this age",
+        "The things of the Spirit of God",
+        "The gospel message",
+        "The resurrection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 2:14"
+    },
+    {
+      "id": "1cor-medium-4",
+      "text": "In 1 Corinthians 3, what does Paul say he and Apollos are?",
+      "options": [
+        "Apostles",
+        "Fellow workers",
+        "Servants",
+        "Teachers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 3:9"
+    },
+    {
+      "id": "1cor-medium-5",
+      "text": "According to 1 Corinthians 3, what will test each person's work?",
+      "options": [
+        "The church",
+        "The elders",
+        "Fire",
+        "The Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 3:13"
+    },
+    {
+      "id": "1cor-medium-6",
+      "text": "In 1 Corinthians 4, what does Paul call himself and the apostles?",
+      "options": [
+        "Servants of Christ and stewards of God's mysteries",
+        "Pillars of the church",
+        "Masters of divinity",
+        "Leaders of the flock"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 4:1"
+    },
+    {
+      "id": "1cor-medium-7",
+      "text": "In 1 Corinthians 5, what sin was being tolerated in the Corinthian church?",
+      "options": [
+        "Idol worship",
+        "Sexual immorality (a man with his father's wife)",
+        "Drunkenness",
+        "False teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 5:1"
+    },
+    {
+      "id": "1cor-medium-8",
+      "text": "What metaphor does Paul use in 1 Corinthians 5 to describe the influence of sin in the church?",
+      "options": [
+        "Rotten fruit",
+        "Leaven (yeast)",
+        "Poisoned water",
+        "Weeds"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 5:6-7"
+    },
+    {
+      "id": "1cor-medium-9",
+      "text": "In 1 Corinthians 6, Paul says, \"Do you not know that we will judge...?\"",
+      "options": [
+        "The world",
+        "The church",
+        "The false prophets",
+        "The Gentiles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 6:2"
+    },
+    {
+      "id": "1cor-medium-10",
+      "text": "According to 1 Corinthians 7, what does Paul say is better than getting married?",
+      "options": [
+        "Serving as a missionary",
+        "Being a church leader",
+        "Remaining single (as he was)",
+        "There is no better option"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 7:8"
+    },
+    {
+      "id": "1cor-medium-11",
+      "text": "In 1 Corinthians 8, what principle does Paul establish regarding eating food offered to idols?",
+      "options": [
+        "It is always wrong",
+        "It is permissible but not always beneficial",
+        "It is always permissible",
+        "It depends on the idol"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 8:9-13"
+    },
+    {
+      "id": "1cor-medium-12",
+      "text": "In 1 Corinthians 9, how does Paul describe his approach to preaching the gospel?",
+      "options": [
+        "As a paid professional",
+        "Free of charge",
+        "Only to the wealthy",
+        "Only in synagogues"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 9:18"
+    },
+    {
+      "id": "1cor-medium-13",
+      "text": "In 1 Corinthians 10, what Old Testament event does Paul use as a warning against idolatry?",
+      "options": [
+        "The golden calf incident",
+        "Worship of Baal at Peor",
+        "Nebuchadnezzar's golden image",
+        "The high places of Solomon"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 10:7"
+    },
+    {
+      "id": "1cor-medium-14",
+      "text": "According to 1 Corinthians 11, why should women have a head covering when praying or prophesying?",
+      "options": [
+        "Because of the angels",
+        "To show submission to their husbands",
+        "Cultural tradition",
+        "To avoid distractions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 11:10"
+    },
+    {
+      "id": "1cor-medium-15",
+      "text": "In 1 Corinthians 11, what problem occurred during the Lord's Supper in Corinth?",
+      "options": [
+        "They used the wrong bread",
+        "They didn't invite everyone",
+        "Some got drunk while others went hungry",
+        "They celebrated it too frequently"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 11:20-22"
+    },
+    {
+      "id": "1cor-medium-16",
+      "text": "According to 1 Corinthians 12, who determines which spiritual gifts each believer receives?",
+      "options": [
+        "The apostles",
+        "The Holy Spirit",
+        "The church leaders",
+        "The individual believer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 12:11"
+    },
+    {
+      "id": "1cor-medium-17",
+      "text": "In 1 Corinthians 12, what metaphor does Paul use to illustrate the unity and diversity in the church?",
+      "options": [
+        "A vine and branches",
+        "A building with many rooms",
+        "A body with many members",
+        "A family with many children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 12:12-27"
+    },
+    {
+      "id": "1cor-medium-18",
+      "text": "In 1 Corinthians 14, what does Paul say is the purpose of the gift of prophecy?",
+      "options": [
+        "To predict the future",
+        "To edify, encourage, and console the church",
+        "To speak in foreign languages",
+        "To interpret dreams"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 14:3"
+    },
+    {
+      "id": "1cor-medium-19",
+      "text": "According to 1 Corinthians 15, what will happen to believers who are alive at Christ's return?",
+      "options": [
+        "They will be caught up in the clouds",
+        "They will be changed in a moment",
+        "They will go to judgment",
+        "They will remain to evangelize"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 15:51-52"
+    },
+    {
+      "id": "1cor-medium-20",
+      "text": "In 1 Corinthians 16, which two men does Paul specifically mention as worthy of recognition?",
+      "options": [
+        "Timothy and Apollos",
+        "Stephanas and Fortunatus",
+        "Aquila and Priscilla",
+        "Chloe and Crispus"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 16:10-12"
+    }
+  ]
+}

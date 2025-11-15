@@ -1,0 +1,266 @@
+{
+  "bookId": "numbers",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "num-hard-1",
+      "text": "How many Israelites died in the plague after complaining about the quail?",
+      "options": [
+        "10",
+        "100",
+        "1,000",
+        "Many"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Numbers 11:33"
+    },
+    {
+      "id": "num-hard-2",
+      "text": "What was the name of the place where the Israelites complained about the manna?",
+      "options": [
+        "Meribah",
+        "Kibroth Hattaavah",
+        "Taberah",
+        "Massah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 11:34"
+    },
+    {
+      "id": "num-hard-3",
+      "text": "How many elders did God put His Spirit on to help Moses?",
+      "options": [
+        "12",
+        "70",
+        "120",
+        "24"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 11:16-17, 24-25"
+    },
+    {
+      "id": "num-hard-4",
+      "text": "How long was Miriam isolated outside the camp because of her leprosy?",
+      "options": [
+        "3 days",
+        "7 days",
+        "14 days",
+        "30 days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 12:14-15"
+    },
+    {
+      "id": "num-hard-5",
+      "text": "What was the name of the valley where the spies cut the cluster of grapes?",
+      "options": [
+        "Valley of Eshcol",
+        "Valley of Elah",
+        "Valley of Achor",
+        "Valley of Kidron"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 13:23-24"
+    },
+    {
+      "id": "num-hard-6",
+      "text": "How many days did the spies explore Canaan?",
+      "options": [
+        "10 days",
+        "30 days",
+        "40 days",
+        "50 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Numbers 13:25"
+    },
+    {
+      "id": "num-hard-7",
+      "text": "How many men died in Korah's rebellion by fire from the Lord?",
+      "options": [
+        "50",
+        "150",
+        "250",
+        "350"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Numbers 16:35"
+    },
+    {
+      "id": "num-hard-8",
+      "text": "How many people died in the plague after Korah's rebellion?",
+      "options": [
+        "1,470",
+        "14,700",
+        "147,000",
+        "174,000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 16:49"
+    },
+    {
+      "id": "num-hard-9",
+      "text": "What was inscribed on the plates made from the censers of those who rebelled?",
+      "options": [
+        "A warning against rebellion",
+        "The Ten Commandments",
+        "The name of Moses",
+        "The name of God"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 16:38-40"
+    },
+    {
+      "id": "num-hard-10",
+      "text": "In which month and year did Aaron die?",
+      "options": [
+        "First month of the 40th year",
+        "Fifth month of the 40th year",
+        "Tenth month of the 39th year",
+        "Twelfth month of the 40th year"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 33:38"
+    },
+    {
+      "id": "num-hard-11",
+      "text": "How old was Aaron when he died?",
+      "options": [
+        "110 years",
+        "123 years",
+        "127 years",
+        "133 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Numbers 33:39"
+    },
+    {
+      "id": "num-hard-12",
+      "text": "What was the name of the place where the bronze snake was made?",
+      "options": [
+        "Oboth",
+        "Punon",
+        "Zalmonah",
+        "Mount Hor"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 21:8-10"
+    },
+    {
+      "id": "num-hard-13",
+      "text": "What was the name of Balaam's father?",
+      "options": [
+        "Zippor",
+        "Beor",
+        "Peor",
+        "Zur"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 22:5"
+    },
+    {
+      "id": "num-hard-14",
+      "text": "How many times did Balaam bless Israel instead of cursing them?",
+      "options": [
+        "2 times",
+        "3 times",
+        "4 times",
+        "7 times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Numbers 23-24"
+    },
+    {
+      "id": "num-hard-15",
+      "text": "How many people died in the plague at Baal Peor?",
+      "options": [
+        "10,000",
+        "20,000",
+        "24,000",
+        "30,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Numbers 25:9"
+    },
+    {
+      "id": "num-hard-16",
+      "text": "What was the name of the Midianite woman killed by Phinehas?",
+      "options": [
+        "Cozbi",
+        "Hoglah",
+        "Tirzah",
+        "Milcah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 25:15"
+    },
+    {
+      "id": "num-hard-17",
+      "text": "What was the total number of Israelite men in the second census?",
+      "options": [
+        "601,730",
+        "603,550",
+        "605,550",
+        "607,730"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 26:51"
+    },
+    {
+      "id": "num-hard-18",
+      "text": "How many soldiers from each tribe went to war against Midian?",
+      "options": [
+        "100",
+        "1,000",
+        "10,000",
+        "All men of fighting age"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 31:4-5"
+    },
+    {
+      "id": "num-hard-19",
+      "text": "What portion of the plunder from the Midianite war was given to the Levites?",
+      "options": [
+        "1/10",
+        "1/50",
+        "1/100",
+        "1/1000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 31:30"
+    },
+    {
+      "id": "num-hard-20",
+      "text": "What was the name of Zelophehad's father?",
+      "options": [
+        "Hepher",
+        "Gilead",
+        "Machir",
+        "Manasseh"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 27:1"
+    }
+  ]
+}

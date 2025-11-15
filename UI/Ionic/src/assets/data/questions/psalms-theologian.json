@@ -1,0 +1,286 @@
+{
+  "bookId": "psalms",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "psalms-theologian-1",
+      "text": "How does the Psalter (Book of Psalms) function as a theological bridge between the Law and the Prophets?",
+      "options": [
+        "It merely repeats the teachings of the Law",
+        "It personalizes and internalizes the covenant relationship established in the Law",
+        "It contradicts the Law in favor of prophetic visions",
+        "It has no theological connection to the Law or Prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalm structure and themes",
+      "explanation": "The Psalter functions as a profound theological bridge by personalizing and internalizing the covenant relationship established in the Law (Torah). While the Law presents God's covenant requirements more objectively, the Psalms express the subjective, lived experience of that covenant relationship through prayer, praise, and lament. This addresses the apparent contradiction between the Law's formal demands and the human struggle to live faithfully within the covenant. The Psalms don't merely repeat the Torah's teachings (option A) but apply them to personal and communal experience. They certainly don't contradict the Law (option C) but rather build upon it, showing how covenant principles operate in real human lives. And they maintain strong theological connections to both Law and Prophets (contradicting option D) by celebrating Torah (Psalm 19, 119) while anticipating prophetic themes of justice, repentance, and future hope. This bridging function helps resolve tensions between divine requirements and human frailty by showing how the covenant relationship accommodates the full range of human experience—doubt, suffering, joy, and worship. The Psalms thus prepare for New Testament theology by demonstrating how objective divine revelation becomes subjectively appropriated in the believer's heart—anticipating Christ's internalization of the Law and the Spirit's work in believers."
+    },
+    {
+      "id": "psalms-theologian-2",
+      "text": "What theological concept is most evident in the imprecatory psalms (those calling for judgment on enemies)?",
+      "options": [
+        "God's vengeance is purely personal and arbitrary",
+        "Divine justice operates through human retaliation",
+        "God's righteousness requires the vindication of the oppressed and judgment of evil",
+        "The psalmists were morally inferior to New Testament ethics"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalms 35, 58, 69, 109, etc.",
+      "explanation": "The imprecatory psalms powerfully express the theological concept that God's righteousness requires both the vindication of the oppressed and judgment of evil. These controversial prayers reflect a profound belief that a just God cannot ultimately allow evil to triumph—divine justice demands that oppression be addressed and evildoers held accountable. This theological understanding helps resolve the apparent contradiction between biblical calls for loving enemies and these prayers for judgment. The imprecations aren't expressions of personal vengeance (contradicting option A), as they consistently appeal to God to act rather than taking revenge personally. They don't advocate human retaliation (option B), instead entrusting judgment to God. And they don't represent moral inferiority to New Testament ethics (option D)—Jesus himself quotes imprecatory psalms (John 2:17; 15:25), and Revelation contains similar appeals for divine justice (6:10). These psalms demonstrate that righteous indignation against evil has a legitimate place in biblical spirituality while maintaining that vengeance belongs to God alone (Deut. 32:35; Rom. 12:19). They express the theological tension between God's love and justice, showing that genuine love for the oppressed necessitates opposition to their oppressors. These prayers ultimately point toward Christ, who both embodies God's judgment against evil and bears that judgment on behalf of sinners."
+    },
+    {
+      "id": "psalms-theologian-3",
+      "text": "What is the theological significance of the five-book structure of Psalms?",
+      "options": [
+        "It has no theological significance",
+        "It parallels the five books of the Torah/Pentateuch",
+        "It represents the five sacrifices in the Temple",
+        "It symbolizes the five senses humans use to worship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalm structure",
+      "explanation": "The five-book structure of Psalms carries profound theological significance through its deliberate parallel to the five books of the Torah/Pentateuch. This structural parallel, recognized by both Jewish and Christian traditions, suggests that the Psalter was intentionally arranged as Israel's response to God's revelation in the Torah—where the Pentateuch presents God's word to humanity, the Psalter presents humanity's inspired word back to God. Each book concludes with a doxology (41:13; 72:18-19; 89:52; 106:48; 150), and the progression through the books reflects Israel's historical and spiritual journey, similar to the Torah's narrative arc. This understanding rejects the claim that the structure lacks theological significance (option A), which would ignore clear editorial intention. The structure doesn't correlate with Temple sacrifices (option C) or human senses (option D), which lack textual support. This parallel helps resolve the apparent contradiction between divine revelation and human response in Scripture by showing their complementary relationship—God speaks in Torah, and the faithful respond in Psalms, yet both are divinely inspired Scripture. This dual nature of Scripture anticipates the incarnational principle where divine and human elements perfectly coexist. The five-book structure also demonstrates that the seemingly random collection of 150 psalms actually forms a carefully crafted theological witness pointing Israel toward the same covenant faithfulness taught in Torah."
+    },
+    {
+      "id": "psalms-theologian-4",
+      "text": "How do the Psalms contribute to biblical Christology?",
+      "options": [
+        "They don't - Christology begins in the New Testament",
+        "They provide messianic prophecies and typology that Jesus and the apostles applied to Christ",
+        "They only indirectly relate to Christ through general themes of salvation",
+        "They explicitly name Jesus as the Messiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalms 2, 22, 110, etc.",
+      "explanation": "The Psalms make a profound contribution to biblical Christology by providing messianic prophecies and typology that Jesus and the apostles explicitly applied to Christ. Psalms like 2 (royal sonship), 22 (suffering), 110 (royal priesthood), and 118 (rejected cornerstone) are directly quoted in the New Testament as finding fulfillment in Christ. This contradicts the notion that Christology begins only in the New Testament (option A), as these psalms established messianic expectations centuries earlier. They do more than provide general salvation themes (option C), offering specific images and prophecies that the New Testament explicitly connects to Christ's person and work. They obviously don't name Jesus explicitly (option D), which would be anachronistic. This rich messianic content helps resolve the apparent discontinuity between Old and New Testaments by showing that Christ's coming was prepared for throughout Israel's worship. The messianic psalms demonstrate how divine inspiration worked across centuries—the original psalmists may not have fully understood the ultimate fulfillment of their words, yet the divine Author intended deeper messianic significance (1 Peter 1:10-12). This illuminates how Christ is the hermeneutical key to Scripture—these texts had immediate meaning in their original context while simultaneously pointing forward to their perfect fulfillment in Christ, who himself claimed, 'the Scriptures... testify about me' (John 5:39)."
+    },
+    {
+      "id": "psalms-theologian-5",
+      "text": "What theological understanding of lament emerges from the Psalms?",
+      "options": [
+        "Lament indicates lack of faith and should be avoided",
+        "Lament is a form of punishment for sin",
+        "Lament is a faithful expression that moves from pain to praise within covenant relationship",
+        "Lament is only appropriate for national disasters, not personal suffering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Various lament psalms",
+      "explanation": "The Psalms present the profound theological understanding that lament is a faithful expression that moves from pain to praise within the covenant relationship. As the most common psalm type, laments demonstrate that honest expression of pain, doubt, and even complaint to God represents genuine faith rather than its absence. This theological perspective directly contradicts the notion that lament indicates lack of faith (option A), as the psalmists' willingness to bring their pain to God actually demonstrates deep trust in the covenant relationship. It rejects the idea that suffering is always punishment (option B), as many laments protest undeserved suffering. And it affirms that both personal and communal suffering merit lament (contradicting option D). This understanding helps resolve the apparent contradiction between faith and doubt by showing they can coexist within authentic relationship with God. Most lament psalms move from complaint to confidence and praise, revealing that faith can persist through suffering rather than denying it. This theological perspective anticipates Christ's own lament (Psalm 22 on the cross) and provides biblical foundation for honest spiritual struggle. By canonizing lament, Scripture validates the full range of human emotional response to suffering while providing language that ultimately directs pain toward God rather than away from Him. This shows that covenant faith accommodates honest struggle, making the Psalms a crucial resource for authentic spirituality."
+    },
+    {
+      "id": "psalms-theologian-6",
+      "text": "How does Psalm 51 contribute to the theological understanding of repentance?",
+      "options": [
+        "It focuses primarily on ritual sacrifices for atonement",
+        "It emphasizes external actions over internal change",
+        "It presents repentance as including confession, contrition, and desire for restoration",
+        "It teaches that repentance is unnecessary for forgiveness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalm 51",
+      "explanation": "Psalm 51 profoundly enriches theological understanding of repentance by presenting it as a comprehensive spiritual process including confession ('I know my transgressions'), contrition ('a broken and contrite heart'), and desire for restoration ('restore to me the joy of your salvation'). This psalm, David's response to his sin with Bathsheba, represents the Bible's most thorough exploration of genuine repentance. It directly contradicts the notion that repentance focuses primarily on ritual sacrifice (option A), as David explicitly states, 'You do not delight in sacrifice... The sacrifices of God are a broken spirit' (v.16-17). It rejects emphasis on external actions (option B), focusing instead on internal transformation ('Create in me a pure heart'). And it certainly doesn't suggest repentance is unnecessary (option D), but rather essential for restoration. This theological perspective helps resolve apparent contradictions between passages emphasizing ritual requirements for forgiveness and those emphasizing heart attitudes. Psalm 51 shows that external rituals have value only when they express genuine internal repentance. This anticipates New Testament teaching that true repentance involves inner transformation, not merely external compliance (Matt. 23:25-28). The psalm's theological depth influenced Christian understandings of contrition, confession, and spiritual renewal, making it a foundational text for understanding how divine forgiveness operates within covenant relationship and how genuine repentance leads to spiritual transformation."
+    },
+    {
+      "id": "psalms-theologian-7",
+      "text": "What theological concept regarding creation is emphasized in psalms like Psalm 8 and 104?",
+      "options": [
+        "Creation emerged through natural processes without divine involvement",
+        "Creation exists for human exploitation",
+        "Creation reveals God's glory, power, and ongoing care",
+        "Creation is an illusion or temporary manifestation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalms 8, 104",
+      "explanation": "Psalms 8 and 104 powerfully emphasize the theological concept that creation reveals God's glory, power, and ongoing care. These creation psalms present a robust theology of nature as divine revelation and continuing divine activity rather than a one-time event. Psalm 104 particularly portrays God's continuous involvement in sustaining creation: 'He makes springs pour water... He makes grass grow... The trees of the LORD are well watered' (v.10-16). This theological perspective directly contradicts naturalistic views that creation emerged without divine involvement (option A), as these psalms consistently attribute natural phenomena to God's direct action. It rejects the utilitarian view that creation exists merely for human exploitation (option B), presenting nature as primarily revealing God's glory. And it certainly doesn't view creation as illusory (option D), but as tangibly real. This creation theology helps resolve apparent tensions between scientific descriptions of natural processes and theological affirmations of divine activity by suggesting that natural laws themselves reflect God's consistent sustaining work rather than operating independently from Him. These psalms anticipate New Testament teachings that creation reveals divine attributes (Romans 1:20) and that Christ actively sustains all things (Colossians 1:17; Hebrews 1:3). By celebrating both creation's intrinsic value and human responsibility within it, these psalms provide theological foundation for environmental stewardship based on creation's status as divine revelation and ongoing divine care."
+    },
+    {
+      "id": "psalms-theologian-8",
+      "text": "How does the theology of the Psalms understand the relationship between God's sovereignty and human responsibility?",
+      "options": [
+        "God's sovereignty negates human choice",
+        "Human choices determine God's actions",
+        "God's sovereignty and human responsibility exist in theological tension",
+        "The Psalms don't address this theological question"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Various psalms",
+      "explanation": "The Psalms present a sophisticated theological understanding where divine sovereignty and human responsibility exist in dynamic tension without contradiction. Throughout the Psalter, God is portrayed as absolutely sovereign—directing history, ruling over nations, and determining outcomes—while simultaneously calling humans to make genuine moral choices with real consequences. This tension appears in psalms that affirm both divine determination ('My times are in your hands' - 31:15) and human accountability ('The LORD examines the righteous' - 11:5). This theological perspective rejects determinism (option A), which would render human choice illusory, contradicting the psalms' constant calls to choose righteousness. It equally rejects the notion that human choices control God (option B), contradicting the psalms' emphasis on divine sovereignty over all events. And it certainly doesn't ignore this theological question (option D), as the interplay between divine sovereignty and human choice forms a central theme throughout. This theological tension helps resolve apparent contradictions between biblical passages emphasizing either divine sovereignty or human responsibility by showing that Scripture consistently maintains both. Rather than attempting philosophical resolution, the psalms simply affirm both realities in worship. This anticipates New Testament passages holding these truths in tension, like Philippians 2:12-13: 'Work out your salvation... for it is God who works in you.' The Psalms thus provide a worship-based approach to this theological mystery, prioritizing lived relationship over abstract resolution."
+    },
+    {
+      "id": "psalms-theologian-9",
+      "text": "What theological understanding of worship is presented in the Psalms?",
+      "options": [
+        "Worship is primarily about ritual correctness",
+        "Worship is exclusively an individual, private matter",
+        "Worship involves the whole person in both communal and individual expressions",
+        "Worship should focus exclusively on sacrifice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Various psalms",
+      "explanation": "The Psalms present a holistic theological understanding of worship that involves the whole person—intellect, emotions, and will—expressed in both communal and individual forms. This comprehensive worship theology encompasses diverse expressions: communal celebration (Psalm 100), individual devotion (Psalm 63), intellectual reflection (Psalm 1), emotional expression (Psalm 42), and physical engagement (Psalm 150's call to dance and use instruments). This theological perspective directly contradicts the reduction of worship to ritual correctness (option A), as many psalms emphasize heart attitudes over mere external conformity (51:16-17). It rejects the modern individualistic notion that worship is exclusively private (option B), as numerous psalms are explicitly communal and liturgical. And it certainly doesn't limit worship to sacrifice (option D), embracing diverse expressions beyond Temple ritual. This holistic understanding helps resolve apparent contradictions between biblical passages emphasizing different aspects of worship by showing that authentic worship integrates these varied dimensions rather than prioritizing one exclusively. The Psalms demonstrate that worship encompasses lament and praise, confession and thanksgiving, individual devotion and corporate liturgy—all as legitimate expressions of relationship with God. This anticipates New Testament worship that similarly integrates spirit and truth (John 4:23-24), individual and communal dimensions (1 Corinthians 14:26), and diverse expressions of devotion to God. The Psalms thus provide a comprehensive theology of worship that transcends reductionistic approaches."
+    },
+    {
+      "id": "psalms-theologian-10",
+      "text": "How do the Royal Psalms contribute to messianic theology?",
+      "options": [
+        "They are purely historical with no messianic significance",
+        "They idealize the Davidic kingship in ways that point beyond human fulfillment",
+        "They reject the concept of kingship entirely",
+        "They refer exclusively to Solomon's reign"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalms 2, 45, 72, 110",
+      "explanation": "The Royal Psalms make a profound contribution to messianic theology by idealizing the Davidic kingship in ways that point beyond possible human fulfillment, creating a theological trajectory that finds ultimate resolution only in the Messiah. Psalms like 2, 45, 72, and 110 attribute to the Davidic king qualities that transcend realistic human possibilities—perfect justice, eternal reign, universal dominion, and even divine qualities. This idealization created an expectation gap between the theological vision of kingship and its historical reality, generating messianic hope. This understanding rejects the purely historical view (option A), as these psalms contain elements that no historical king fully embodied. They certainly don't reject kingship (option C), but rather elevate it to its ideal theological significance. And they aren't limited to Solomon (option D), but address the Davidic dynasty broadly. This theological development helps resolve the apparent contradiction between Israel's historical experience of flawed kingship and biblical promises of an ideal king. These psalms maintained messianic hope precisely through the tension between promise and historical reality. This trajectory culminates in New Testament identification of Jesus as the ultimate fulfillment of these royal ideals—the perfect king who establishes justice, rules eternally, and embodies divine qualities. The Royal Psalms thus provide essential theological vocabulary for understanding Christ's kingship, demonstrating how divine inspiration worked across centuries to prepare for messianic fulfillment through the gradual development of royal theology."
+    },
+    {
+      "id": "psalms-theologian-11",
+      "text": "What theological principle regarding divine revelation is evident in Psalm 19?",
+      "options": [
+        "Revelation comes only through special revelation (Scripture)",
+        "Revelation comes only through natural theology (creation)",
+        "God reveals himself through both creation (general revelation) and his law (special revelation)",
+        "Divine revelation is entirely subjective and personal"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalm 19",
+      "explanation": "Psalm 19 presents the profound theological principle that God reveals Himself through both creation (general revelation) and His law (special revelation). The psalm's structure perfectly illustrates this dual revelation: verses 1-6 celebrate how the heavens 'declare the glory of God' through general revelation accessible to all humanity, while verses 7-14 extol the perfection of 'the law of the LORD' as special revelation given specifically to Israel. This complementary understanding rejects exclusive reliance on special revelation (option A), acknowledging creation's genuine revelatory capacity. It equally rejects exclusive natural theology (option B), recognizing special revelation's necessity for specific knowledge of God's will. And it certainly doesn't reduce revelation to subjective experience (option D), presenting both forms as objective divine communication. This theological perspective helps resolve apparent tensions between passages emphasizing different modes of revelation by showing that Scripture affirms both while recognizing their distinct functions—general revelation provides universal awareness of God's existence and some attributes, while special revelation communicates specific covenant knowledge necessary for salvation. This understanding anticipates Romans 1-2, which similarly acknowledges both general revelation through creation and special revelation through Scripture. Psalm 19 thus presents a comprehensive theology of revelation that affirms God's communication through both created order and inspired word, with both ultimately pointing to the same divine reality—'The heavens declare the glory of God' and 'The law of the LORD is perfect,' revealing different aspects of the same God."
+    },
+    {
+      "id": "psalms-theologian-12",
+      "text": "What theological perspective on suffering is presented in Psalm 73?",
+      "options": [
+        "Suffering is always the result of personal sin",
+        "The prosperity of the wicked and suffering of the righteous is resolved through a eternal perspective",
+        "God is indifferent to human suffering",
+        "Suffering has no theological meaning or purpose"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalm 73",
+      "explanation": "Psalm 73 presents a profound theological perspective on suffering by showing that the apparent contradiction between the prosperity of the wicked and suffering of the righteous finds resolution through an eternal perspective. The psalmist Asaph honestly confesses his near spiritual collapse when observing the prosperity of the wicked while the righteous suffer: 'I envied the arrogant when I saw the prosperity of the wicked' (v.3). This crisis of faith resolves only when he enters God's sanctuary and perceives their ultimate end (v.17), gaining eternal perspective. This theological understanding directly contradicts the retribution theology that suffering always indicates sin (option A), which the entire psalm challenges. It rejects the notion that God is indifferent to suffering (option C), affirming instead that God will ultimately address injustice. And it certainly doesn't suggest suffering lacks meaning (option D), but rather places it within a larger theological framework. This perspective helps resolve the apparent contradiction between divine justice and present reality by extending the timeline for justice beyond immediate circumstances to ultimate destiny. The psalm acknowledges the genuine theological problem of evil without dismissing it, while providing resources for maintaining faith amid seeming injustice. This anticipates New Testament teachings about present suffering and future glory (Romans 8:18) and judgment according to deeds (2 Corinthians 5:10). Psalm 73 thus offers a sophisticated theological response to suffering that acknowledges both the emotional struggle it creates and the perspective transformation that comes through worship and eternal perspective."
+    },
+    {
+      "id": "psalms-theologian-13",
+      "text": "What theological view of history is presented in historical psalms like Psalm 78?",
+      "options": [
+        "History is cyclical without ultimate purpose",
+        "History is random and chaotic",
+        "History reveals God's covenant faithfulness despite human unfaithfulness",
+        "History is determined by human achievements"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalm 78, 105, 106",
+      "explanation": "Historical psalms like Psalm 78 present the profound theological perspective that history reveals God's unwavering covenant faithfulness despite persistent human unfaithfulness. These psalms rehearse Israel's history not as mere chronicles but as theological interpretation, demonstrating a pattern of divine faithfulness contrasted with human rebellion. Psalm 78 explicitly states this purpose: 'We will tell the next generation the praiseworthy deeds of the LORD... so the next generation would know... and would not be like their ancestors—a stubborn and rebellious generation' (v.4-8). This theological understanding directly contradicts cyclical views of history (option A), presenting instead a linear progression toward divine purposes. It rejects the notion that history is random (option B), revealing instead consistent divine action. And it certainly doesn't attribute historical development primarily to human achievement (option D), focusing instead on God's sovereign work. This perspective helps resolve apparent contradictions between divine faithfulness and human experience by revealing how God consistently fulfills His covenant promises despite human failures. The historical psalms demonstrate that God's purposes advance through, and sometimes despite, human choices. This theological interpretation of history anticipates the New Testament understanding that God's redemptive purposes unfold progressively through history, culminating in Christ as the ultimate demonstration of divine faithfulness despite human rejection. These psalms thus provide a hermeneutical framework for understanding all history as the arena of God's covenant actions and the demonstration of His steadfast love."
+    },
+    {
+      "id": "psalms-theologian-14",
+      "text": "How does Psalm 22 function theologically in relation to Christ's crucifixion?",
+      "options": [
+        "It has no connection to the crucifixion",
+        "It provides a typological prophecy fulfilled in Jesus' suffering",
+        "It was written after the crucifixion to describe it",
+        "It describes a different crucifixion entirely"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalm 22",
+      "explanation": "Psalm 22 functions theologically as a profound typological prophecy fulfilled in Jesus' suffering on the cross. This remarkable psalm, written centuries before crucifixion was invented as an execution method, contains details strikingly fulfilled in Christ's passion: 'My God, my God, why have you forsaken me?' (Christ's words on the cross); 'All who see me mock me' (the ridicule Jesus endured); 'They pierce my hands and my feet' (the crucifixion itself); and 'They divide my clothes among them and cast lots for my garment' (precisely fulfilled by the soldiers). This theological understanding rejects the claim that Psalm 22 has no connection to the crucifixion (option A), ignoring both the explicit verbal connections and Jesus' own quotation from it. It contradicts the anachronistic suggestion that it was written after the crucifixion (option C), as manuscript evidence confirms its pre-Christian origin. And it denies that it describes a different crucifixion (option D), as the specific details match Christ's experience uniquely. This typological relationship helps resolve the apparent contradiction between Old Testament origins and New Testament fulfillment by demonstrating how divine inspiration can invest texts with meaning that transcends the author's conscious understanding. While David (traditionally considered the author) described his own suffering using poetic hyperbole, the divine Author superintended these words to prophetically foreshadow Christ's suffering with literal precision. Psalm 22 thus exemplifies how Christ fulfills Scripture not merely through direct prediction but through typological patterns divinely embedded in Israel's experience."
+    },
+    {
+      "id": "psalms-theologian-15",
+      "text": "What theological concept regarding God's word is emphasized in Psalm 119?",
+      "options": [
+        "God's word is primarily historical without present application",
+        "God's word is a comprehensive guide for life and source of spiritual vitality",
+        "God's word is valuable but secondary to personal experience",
+        "God's word is only accessible to trained priests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalm 119",
+      "explanation": "Psalm 119 presents the profound theological concept that God's word serves as a comprehensive guide for life and the primary source of spiritual vitality. This longest biblical chapter uses eight different Hebrew terms for God's word (law, statutes, precepts, commands, decrees, word, promise, ways) to emphasize its all-encompassing nature, while repeatedly describing it as the source of life, wisdom, freedom, and joy. The psalmist declares, 'Your word is a lamp to my feet and a light for my path' (v.105), affirming its practical guidance for all of life. This theological perspective directly contradicts the notion that Scripture is merely historical (option A), as the psalm consistently emphasizes its present application. It rejects the relegation of God's word to secondary importance (option C), presenting it instead as essential for spiritual life: 'My soul is consumed with longing for your laws at all times' (v.20). And it certainly doesn't restrict Scripture to priestly access (option D), as the psalm portrays individual meditation on God's word: 'I meditate on your precepts' (v.15). This emphasis helps resolve apparent tensions between divine sovereignty and human responsibility by showing how God guides human choices through His revealed word. The psalm presents God's word as simultaneously the expression of divine authority and the path to human freedom—'I run in the path of your commands, for you have set my heart free' (v.32). This anticipates Jesus's teachings about living by God's word (Matthew 4:4) and abiding in His word for freedom (John 8:31-32)."
+    },
+    {
+      "id": "psalms-theologian-16",
+      "text": "What theological understanding of divine omniscience is presented in Psalm 139?",
+      "options": [
+        "God knows all things but is distant from human experience",
+        "God's knowledge is limited to general patterns rather than specifics",
+        "God possesses intimate, comprehensive knowledge of each person from conception",
+        "God's knowledge is theoretical rather than relational"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalm 139",
+      "explanation": "Psalm 139 presents a profound theological understanding of divine omniscience as God's intimate, comprehensive knowledge of each person from conception. This remarkable psalm describes God's knowledge as both exhaustively detailed ('you know when I sit and when I rise... are familiar with all my ways') and deeply personal ('you created my inmost being; you knit me together in my mother's womb'). God's omniscience extends to each individual's formation, thoughts, words, and future. This theological perspective rejects deism's distant deity (option A), as the psalm portrays God's knowledge as intimately present: 'Where can I go from your Spirit?... If I make my bed in the depths, you are there' (v.7-8). It contradicts the limitation of divine knowledge to generalities (option B), emphasizing instead God's attention to specifics: 'all the days ordained for me were written in your book before one of them came to be' (v.16). And it certainly doesn't present God's knowledge as merely theoretical (option D), but profoundly relational: 'you have laid your hand upon me' (v.5). This comprehensive understanding helps resolve apparent tensions between divine transcendence and immanence by showing how God's knowledge transcends all limits while simultaneously penetrating to the most intimate details of human experience. The psalm presents divine omniscience not as threatening but comforting—'How precious to me are your thoughts, O God!' (v.17)—anticipating Jesus's teaching that God knows even the number of hairs on our heads (Matthew 10:30). This theological perspective affirms both God's absolute sovereignty and His intimate personal care."
+    },
+    {
+      "id": "psalms-theologian-17",
+      "text": "What theological concept of covenant is reflected in the structure and themes of the Psalter?",
+      "options": [
+        "The Psalter rejects covenant theology",
+        "The Psalter presents covenant as conditional upon perfect obedience",
+        "The Psalter portrays covenant as the context for an ongoing relationship with God through all life experiences",
+        "The Psalter presents covenant as purely national without individual dimension"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Various psalms",
+      "explanation": "The Psalter presents the profound theological concept of covenant as the enduring context for an ongoing relationship with God through all life experiences. Throughout the Psalms, covenant forms the assumed theological framework within which the full range of human experience—praise, lament, thanksgiving, confession, wisdom reflection—finds expression. This understanding presents covenant not merely as a legal arrangement but as a dynamic relationship encompassing joy and sorrow, faithfulness and failure, blessing and discipline. This theological perspective directly contradicts the notion that the Psalter rejects covenant theology (option A), as covenant themes permeate the collection, with repeated references to God's covenant faithfulness (ḥesed). It rejects the legalistic reduction of covenant to conditional perfect obedience (option B), as many psalms celebrate God's gracious forgiveness within the covenant relationship. And it certainly doesn't restrict covenant to national dimensions (option D), as countless psalms express deeply personal covenant faith. This understanding helps resolve apparent tensions between covenant obligations and human failure by showing that the covenant relationship accommodates the full range of human experience, including confession and restoration after sin. The Psalter demonstrates that covenant provides the secure theological context within which humans can express honest emotions, ranging from exuberant praise to bitter complaint, while maintaining relationship with God. This anticipates the New Covenant's emphasis on relationship over mere legal requirements (Jeremiah 31:31-34), fulfilled in Christ, who established the new covenant through which believers relate to God in all life circumstances."
+    },
+    {
+      "id": "psalms-theologian-18",
+      "text": "How does Psalm 2 contribute to the theological concept of God's universal kingship?",
+      "options": [
+        "It limits God's kingship to Israel alone",
+        "It presents God as reigning over all nations through his anointed king",
+        "It rejects the concept of kingship entirely",
+        "It portrays God's kingship as weak and ineffective"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Psalm 2",
+      "explanation": "Psalm 2 makes a profound contribution to biblical theology by presenting God as reigning over all nations through His anointed king (Messiah). This royal psalm portrays divine sovereignty extending universally: 'I will make the nations your inheritance, the ends of the earth your possession' (v.8). Significantly, this universal reign operates through God's designated representative, the 'anointed one' (māšîaḥ, messiah), establishing a theological framework for understanding divine kingship mediated through a human regent. This theological perspective directly contradicts the nationalistic limitation of God's kingship to Israel alone (option A), as the psalm explicitly describes God's rule over 'the nations' and 'kings of the earth.' It certainly doesn't reject kingship (option C) but rather establishes its ultimate theological significance. And it doesn't portray divine kingship as weak (option D) but as irresistibly powerful: those who oppose it 'will be dashed to pieces like pottery' (v.9). This concept helps resolve apparent tensions between divine transcendence and immanence by showing how God's universal reign becomes historically manifest through His chosen representative. The psalm establishes a theological trajectory fulfilled in Christ, whom the New Testament repeatedly identifies as the ultimate fulfillment of Psalm 2 (Acts 4:25-26; 13:33; Hebrews 1:5). This understanding of mediated divine kingship anticipates Christ's role as the perfect mediator between God and humanity (1 Timothy 2:5), through whom God's universal reign is established. Psalm 2 thus provides essential theological vocabulary for understanding Christ's kingship and God's sovereignty over all nations."
+    },
+    {
+      "id": "psalms-theologian-19",
+      "text": "What theological understanding of justice emerges from the Psalms?",
+      "options": [
+        "Justice is purely punitive",
+        "Justice is whatever benefits the strongest",
+        "Justice includes both appropriate judgment of evil and restoration of right relationships",
+        "Justice is irrelevant to spiritual life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Various psalms",
+      "explanation": "The Psalms present a profound theological understanding of justice that includes both appropriate judgment of evil and the restoration of right relationships. This comprehensive view transcends simplistic approaches by recognizing both the retributive and restorative dimensions of divine justice. Throughout the Psalter, justice (mishpat) appears as God's consistent attribute that both judges wrongdoing and establishes righteousness, especially for the vulnerable: 'The LORD works righteousness and justice for all the oppressed' (103:6). This theological perspective directly contradicts the reduction of justice to mere punishment (option A), as psalmic justice includes establishing right order and vindicating the oppressed. It rejects might-makes-right approaches (option B), consistently showing God's special concern for the powerless: 'He will defend the afflicted among the people and save the children of the needy; he will crush the oppressor' (72:4). And it certainly doesn't present justice as spiritually irrelevant (option D), but central to God's character and kingdom. This balanced understanding helps resolve apparent tensions between God's judgment and mercy by showing they operate together in perfect harmony—judgment against oppression is precisely how mercy toward the oppressed manifests. The Psalms also illuminate the relationship between divine and human justice, calling believers to reflect God's character: 'Blessed are they who maintain justice, who constantly do what is right' (106:3). This theological perspective anticipates Christ's perfect embodiment of both aspects of justice—bearing judgment against sin while establishing righteous relationships. The Psalms thus provide essential theological vocabulary for understanding God's justice as both holy opposition to evil and the restoration of shalom."
+    },
+    {
+      "id": "psalms-theologian-20",
+      "text": "How do the Psalms contribute to a theological understanding of the relationship between faith and doubt?",
+      "options": [
+        "Faith excludes all doubt and questioning",
+        "Doubt is always sinful and must be suppressed",
+        "Faith can coexist with honest questions and struggle within covenant relationship",
+        "Doubt is more spiritually mature than faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Psalms 13, 22, 42, 73, etc.",
+      "explanation": "The Psalms make a profound contribution to theological understanding by demonstrating that authentic faith can coexist with honest questions and spiritual struggle within the covenant relationship. Throughout the Psalter, we encounter expressions of doubt, questioning, and even complaint alongside unwavering trust—often within the same psalm. This theological perspective recognizes faith not as the absence of doubt but as persisting in relationship with God despite uncertainties and struggles. Psalms like 13 ('How long, O LORD? Will you forget me forever?'), 22 ('My God, my God, why have you forsaken me?'), 42 ('Why have you forgotten me?'), and 73 ('Surely in vain I have kept my heart pure') all express profound questioning while ultimately affirming trust in God. This understanding directly contradicts the notion that faith excludes all questioning (option A), as these psalms demonstrate that honest doubt can be part of faithful relationship with God. It rejects the view that doubt is inherently sinful (option B), as the canon includes and validates these expressions of struggle. And it certainly doesn't elevate doubt above faith (option D), but rather shows how faith perseveres through doubt. This theological perspective helps resolve apparent contradictions between biblical calls for unwavering faith and the reality of human spiritual struggle by demonstrating that covenant relationship accommodates both certainty and questioning. The inclusion of these honest struggles in Scripture provides divine permission for authentic faith that doesn't deny difficulties but brings them before God. This anticipates Christ's own expressions of distress (quoting Psalm 22 on the cross) while maintaining perfect faith. The Psalms thus offer a theological framework for understanding doubt not as faith's opposite but as part of faith's journey within covenant relationship."
+    }
+  ]
+}

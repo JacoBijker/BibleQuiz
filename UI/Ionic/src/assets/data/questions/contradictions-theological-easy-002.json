@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-theo-011",
+      "text": "What theological contradiction exists between descriptions of God's presence in 1 Kings 8:27 and Genesis 3:8?",
+      "options": [
+        "1 Kings says heaven cannot contain God, but Genesis describes God walking in the garden",
+        "Both passages consistently describe God as omnipresent",
+        "1 Kings describes God as limited, while Genesis shows unlimited presence",
+        "No contradiction exists - both refer to spiritual presence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 8:27; Genesis 3:8"
+    },
+    {
+      "id": "cont-theo-012",
+      "text": "What contradiction appears between God's knowledge in Genesis 22:12 and descriptions of divine omniscience in Psalm 139:4?",
+      "options": [
+        "Genesis suggests God learned something new about Abraham, while Psalm 139 claims complete foreknowledge",
+        "Both passages consistently affirm God's complete knowledge",
+        "Genesis shows God's omniscience more clearly than Psalms",
+        "The passages refer to different types of knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 22:12; Psalm 139:4"
+    },
+    {
+      "id": "cont-theo-013",
+      "text": "How do descriptions of God's emotional state in Genesis 6:6 contradict claims about divine immutability in Malachi 3:6?",
+      "options": [
+        "Genesis describes God as grieving and regretting, while Malachi claims God never changes",
+        "Both passages consistently show God as unchanging",
+        "Genesis shows God's consistency, while Malachi shows change",
+        "The passages describe different aspects of God's nature"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 6:6; Malachi 3:6"
+    },
+    {
+      "id": "cont-theo-014",
+      "text": "What theological tension exists between God's simplicity in Deuteronomy 6:4 and the complex divine description in 1 John 4:8?",
+      "options": [
+        "Deuteronomy emphasizes God's unity ('one'), while 1 John describes God through complex relational terms",
+        "Both passages equally emphasize divine simplicity",
+        "1 John shows simpler theology than Deuteronomy",
+        "No theological tension exists between these concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:4; 1 John 4:8"
+    },
+    {
+      "id": "cont-theo-015",
+      "text": "How does God's sovereignty in Ephesians 1:11 appear to conflict with divine responsiveness in Exodus 32:14?",
+      "options": [
+        "Ephesians claims God works all things according to His will, while Exodus shows God changing His mind in response to Moses",
+        "Both passages equally emphasize God's unchanging plan",
+        "Exodus shows greater divine sovereignty than Ephesians",
+        "The passages complement each other without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ephesians 1:11; Exodus 32:14"
+    },
+    {
+      "id": "cont-theo-016",
+      "text": "What contradiction exists between God's transcendence in Isaiah 55:8-9 and divine immanence in Acts 17:28?",
+      "options": [
+        "Isaiah emphasizes God's thoughts being far above ours, while Acts says 'in Him we live and move'",
+        "Both passages equally emphasize God's closeness to humanity",
+        "Acts shows God as more distant than Isaiah does",
+        "The passages describe the same aspect of God's nature"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 55:8-9; Acts 17:28"
+    },
+    {
+      "id": "cont-theo-017",
+      "text": "How do absolute divine attributes in 1 Samuel 15:29 conflict with relational descriptions in Hosea 11:8?",
+      "options": [
+        "1 Samuel states God 'is not a man that He should change His mind,' while Hosea describes God's heart turning within Him",
+        "Both passages show God as equally relational",
+        "Hosea presents more absolute divine attributes than 1 Samuel",
+        "No conflict exists between absolute and relational descriptions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Samuel 15:29; Hosea 11:8"
+    },
+    {
+      "id": "cont-theo-018",
+      "text": "What theological contradiction appears between necessary divine actions in Isaiah 46:10 and contingent responses in Jeremiah 18:8?",
+      "options": [
+        "Isaiah claims God declares the end from the beginning, while Jeremiah shows God's plans changing based on human response",
+        "Both passages equally emphasize divine contingency",
+        "Jeremiah shows more necessity in God's actions than Isaiah",
+        "The passages describe complementary aspects of divine planning"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 46:10; Jeremiah 18:8"
+    },
+    {
+      "id": "cont-theo-019",
+      "text": "How does the concept of essential divine qualities in Numbers 23:19 conflict with accidental divine actions in 1 Kings 21:29?",
+      "options": [
+        "Numbers states God 'is not a man that He should lie' (essential quality), while 1 Kings shows God changing plans based on circumstances",
+        "Both passages equally emphasize essential divine qualities",
+        "1 Kings presents more essential qualities than Numbers",
+        "The passages address different theological categories without conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 23:19; 1 Kings 21:29"
+    },
+    {
+      "id": "cont-theo-020",
+      "text": "What contradiction exists between divine timelessness in 2 Peter 3:8 and temporal divine actions in Genesis 8:1?",
+      "options": [
+        "2 Peter describes God as beyond time ('one day is like a thousand years'), while Genesis shows God remembering at a specific time",
+        "Both passages equally emphasize God's temporal nature",
+        "Genesis shows God as more timeless than 2 Peter",
+        "The passages harmoniously describe divine temporality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:8; Genesis 8:1"
+    }
+  ]
+}

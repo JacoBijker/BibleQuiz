@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-prophecy-001",
+      "text": "How does Isaiah's prophecy of Immanuel create interpretive tension between its historical context and messianic application?",
+      "options": [
+        "It was fulfilled immediately in Isaiah's time with Ahaz's son, making Matthew's application secondary",
+        "It has dual fulfillment - both historical and messianic - creating no contradiction",
+        "Matthew misapplied an Old Testament text that was never intended as messianic prophecy",
+        "The prophecy was only intended for Jesus, making the historical context irrelevant"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 7:14; Matthew 1:23"
+    },
+    {
+      "id": "cont-prophecy-002",
+      "text": "What chronological problem exists with Daniel's prophecy of seventy weeks and its historical fulfillment?",
+      "options": [
+        "The mathematical calculation from Artaxerxes' decree to Christ's crucifixion requires adjusting calendar systems",
+        "The prophecy clearly fits when using the correct Persian dating system",
+        "Daniel wrote after the events, so there's no predictive element to verify",
+        "The weeks represent literal years with no symbolic interpretation needed"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 9:24-27; Nehemiah 2:1-8"
+    },
+    {
+      "id": "cont-prophecy-003",
+      "text": "How does Jeremiah's prophecy of 'seventy years' in Babylon conflict with the actual duration of exile?",
+      "options": [
+        "The actual exile lasted approximately 60 years, not 70, requiring symbolic interpretation",
+        "The prophecy was fulfilled exactly as stated with precise 70-year duration",
+        "Multiple deportations make it impossible to calculate a definitive timeframe",
+        "The prophecy referred to Assyrian, not Babylonian, captivity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 25:11-12; 29:10; 2 Chronicles 36:21"
+    },
+    {
+      "id": "cont-prophecy-004",
+      "text": "What interpretive challenge does Ezekiel's detailed temple vision present for prophecy fulfillment?",
+      "options": [
+        "The temple described was never built as specified, requiring either future or symbolic interpretation",
+        "Zerubbabel's temple fulfilled all the specifications exactly as described",
+        "The vision was purely spiritual with no intended physical fulfillment",
+        "Herod's temple renovation completed the prophetic requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 40-48; Ezra 3:12; Haggai 2:3"
+    },
+    {
+      "id": "cont-prophecy-005",
+      "text": "How does Joel's prophecy of the 'Day of the Lord' create tension between local and universal interpretation?",
+      "options": [
+        "The locust plague was immediate, but cosmic language suggests unfulfilled universal judgment",
+        "The prophecy was completely fulfilled in Joel's historical context",
+        "Peter's Pentecost citation proves the prophecy was only about the church age",
+        "The day of the Lord is purely metaphorical with no historical referent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joel 2:1-11, 28-32; Acts 2:16-21"
+    },
+    {
+      "id": "cont-prophecy-006",
+      "text": "What contradiction exists in Zechariah's portrayal of two different messianic figures?",
+      "options": [
+        "The suffering servant (pierced one) conflicts with the conquering king, requiring two comings or two messiahs",
+        "Both prophecies refer to the same person at the same time without contradiction",
+        "The pierced one refers to a priest, not a messiah, eliminating any conflict",
+        "Zechariah was describing historical figures, not future messianic prophecy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Zechariah 9:9; 12:10; 13:7"
+    },
+    {
+      "id": "cont-prophecy-007",
+      "text": "How does Malachi's prophecy of Elijah's return create interpretive problems with John the Baptist's identity?",
+      "options": [
+        "Jesus said John was Elijah, but John denied it, creating conflicting identifications",
+        "John the Baptist fulfilled the prophecy completely without any contradiction",
+        "Malachi was referring to a different prophet entirely, not Elijah",
+        "The prophecy awaits literal fulfillment since John wasn't actually Elijah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Malachi 4:5-6; Matthew 11:14; 17:10-13; John 1:21"
+    },
+    {
+      "id": "cont-prophecy-008",
+      "text": "What tension exists between Psalm 22's historical context and its messianic interpretation?",
+      "options": [
+        "David described his own suffering experience, making later messianic application potentially anachronistic",
+        "The psalm was written prophetically about Christ with no historical referent to David",
+        "The crucifixion details prove the psalm could only refer to Jesus",
+        "Dual authorship explains the historical and prophetic elements without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Psalm 22:1, 16-18; Matthew 27:35, 46"
+    },
+    {
+      "id": "cont-prophecy-009",
+      "text": "How does Isaiah 53's servant identity create interpretive challenges for messianic prophecy?",
+      "options": [
+        "The suffering servant could refer to Israel collectively, making individual messianic application debatable",
+        "The servant clearly and exclusively refers to Jesus Christ throughout",
+        "Isaiah was describing his own prophetic ministry, not a future figure",
+        "The servant represents the prophetic office generally, not a specific person"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 53:1-12; Acts 8:32-35; Isaiah 49:3"
+    },
+    {
+      "id": "cont-prophecy-010",
+      "text": "What geographical contradiction exists in Micah's prophecy about Bethlehem's significance?",
+      "options": [
+        "Bethlehem was described as 'little' yet promised to produce a great ruler, creating a paradox of significance",
+        "The prophecy clearly indicated Bethlehem's future importance without contradiction",
+        "Micah was referring to a different Bethlehem, not the one where Jesus was born",
+        "The smallness refers to population, not importance, eliminating any contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Micah 5:2; Matthew 2:6"
+    }
+  ]
+}

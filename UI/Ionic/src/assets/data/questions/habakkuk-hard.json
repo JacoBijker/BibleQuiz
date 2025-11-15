@@ -1,0 +1,266 @@
+{
+  "bookId": "habakkuk",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "habakkuk-hard-1",
+      "text": "What specific term does Habakkuk use to describe his prophecy in the opening verse?",
+      "options": [
+        "Word",
+        "Vision",
+        "Burden (or oracle)",
+        "Saying"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:1"
+    },
+    {
+      "id": "habakkuk-hard-2",
+      "text": "What specific phrase does Habakkuk use to describe how long he has been crying out to God?",
+      "options": [
+        "For many years",
+        "Since my youth",
+        "For a generation",
+        "How long?"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:2"
+    },
+    {
+      "id": "habakkuk-hard-3",
+      "text": "What specific problem with the law does Habakkuk mention in his first complaint?",
+      "options": [
+        "It is not being taught",
+        "It is being twisted",
+        "It is paralyzed (or powerless)",
+        "It is being forgotten"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:4"
+    },
+    {
+      "id": "habakkuk-hard-4",
+      "text": "What specific animal are the Chaldean horses compared to in terms of speed?",
+      "options": [
+        "Eagles",
+        "Leopards",
+        "Lions",
+        "Wolves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:8"
+    },
+    {
+      "id": "habakkuk-hard-5",
+      "text": "What does Habakkuk say the Chaldeans gather like sand?",
+      "options": [
+        "Gold",
+        "Captives",
+        "Cattle",
+        "Cities"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:9"
+    },
+    {
+      "id": "habakkuk-hard-6",
+      "text": "What specific divine title does Habakkuk use to affirm God's eternal nature?",
+      "options": [
+        "King of Kings",
+        "Almighty God",
+        "My Holy One",
+        "The Ancient of Days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:12"
+    },
+    {
+      "id": "habakkuk-hard-7",
+      "text": "What specific activity of the Chaldeans does Habakkuk use to illustrate their glory in destruction?",
+      "options": [
+        "Building monuments",
+        "Sacrificing to their nets",
+        "Creating golden idols",
+        "Writing victory songs"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Habakkuk 1:16"
+    },
+    {
+      "id": "habakkuk-hard-8",
+      "text": "What specific writing materials does God tell Habakkuk to use for recording the vision?",
+      "options": [
+        "Parchment and ink",
+        "Clay tablets",
+        "Tablets (or stones)",
+        "Scrolls of leather"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:2"
+    },
+    {
+      "id": "habakkuk-hard-9",
+      "text": "What specific action does God say the vision will do, indicating its certainty?",
+      "options": [
+        "It will be fulfilled",
+        "It will be remembered",
+        "It pants (or hastens) toward the end",
+        "It will be proclaimed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:3"
+    },
+    {
+      "id": "habakkuk-hard-10",
+      "text": "What specific drink is associated with the one who is proud in Habakkuk 2:5?",
+      "options": [
+        "Strong drink",
+        "Wine",
+        "Water",
+        "Milk"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:5"
+    },
+    {
+      "id": "habakkuk-hard-11",
+      "text": "What specific term is used for the taunt-song against the Chaldeans?",
+      "options": [
+        "Parable",
+        "Riddle",
+        "Proverb (or taunt)",
+        "Lament"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:6"
+    },
+    {
+      "id": "habakkuk-hard-12",
+      "text": "How many specific woes does God pronounce against the Chaldeans in chapter 2?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:6-19"
+    },
+    {
+      "id": "habakkuk-hard-13",
+      "text": "What specific substance does God say will be the result of building a town with bloodshed?",
+      "options": [
+        "Ashes",
+        "Dust",
+        "Fire",
+        "Blood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:13"
+    },
+    {
+      "id": "habakkuk-hard-14",
+      "text": "What does God say will happen when the cup in the Lord's right hand comes around to the wicked?",
+      "options": [
+        "They will be forgiven",
+        "Shame will cover their glory",
+        "They will be exiled",
+        "They will repent"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:16"
+    },
+    {
+      "id": "habakkuk-hard-15",
+      "text": "What specific command does God give at the end of the woes?",
+      "options": [
+        "Repent and be saved",
+        "Fear and tremble",
+        "The Lord is in His holy temple; let all the earth keep silence",
+        "Trust in the Lord forever"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 2:20"
+    },
+    {
+      "id": "habakkuk-hard-16",
+      "text": "What specific musical direction appears at the end of Habakkuk's prayer?",
+      "options": [
+        "Selah",
+        "To the choirmaster",
+        "On stringed instruments",
+        "With loud cymbals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 3:19"
+    },
+    {
+      "id": "habakkuk-hard-17",
+      "text": "What specific regions does Habakkuk mention as places from which God comes?",
+      "options": [
+        "Sinai and Horeb",
+        "Teman and Mount Paran",
+        "Edom and Moab",
+        "Judah and Jerusalem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Habakkuk 3:3"
+    },
+    {
+      "id": "habakkuk-hard-18",
+      "text": "What specific brightness is compared to light in Habakkuk's vision?",
+      "options": [
+        "The sun",
+        "Lightning",
+        "Rays from God's hand",
+        "The moon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 3:4"
+    },
+    {
+      "id": "habakkuk-hard-19",
+      "text": "What ancient tribes or peoples does Habakkuk specifically mention as being affected by God's actions?",
+      "options": [
+        "Philistines and Amorites",
+        "Egyptians and Babylonians",
+        "Cushan and Midian",
+        "Moabites and Ammonites"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Habakkuk 3:7"
+    },
+    {
+      "id": "habakkuk-hard-20",
+      "text": "What specific animals does Habakkuk mention as being absent in his vision of desolation?",
+      "options": [
+        "Lions and bears",
+        "Sheep and goats",
+        "Camels and donkeys",
+        "Flock and herd"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Habakkuk 3:17"
+    }
+  ]
+}

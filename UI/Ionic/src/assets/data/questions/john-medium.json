@@ -1,0 +1,266 @@
+{
+  "bookId": "john",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "john-medium-1",
+      "text": "What does John say about the Word in the beginning of his gospel?",
+      "options": [
+        "The Word was with God and was God",
+        "The Word came into existence when Jesus was born",
+        "The Word was created before all things",
+        "The Word was spoken at creation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 1:1-2"
+    },
+    {
+      "id": "john-medium-2",
+      "text": "What did Andrew do after he met Jesus?",
+      "options": [
+        "He went fishing",
+        "He found his brother Simon and brought him to Jesus",
+        "He left his nets immediately",
+        "He asked to sit at Jesus' right hand"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 1:40-42"
+    },
+    {
+      "id": "john-medium-3",
+      "text": "What did Jesus say to Nathanael that surprised him?",
+      "options": [
+        "\"I know your thoughts\"",
+        "\"I saw you under the fig tree\"",
+        "\"You will be called Peter\"",
+        "\"You are from Nazareth\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 1:48"
+    },
+    {
+      "id": "john-medium-4",
+      "text": "How many stone water jars were at the wedding in Cana?",
+      "options": [
+        "Three",
+        "Four",
+        "Six",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 2:6"
+    },
+    {
+      "id": "john-medium-5",
+      "text": "What did Jesus make to drive out the money changers from the temple?",
+      "options": [
+        "A sword",
+        "A whip of cords",
+        "A staff",
+        "Nothing, He just spoke"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 2:15"
+    },
+    {
+      "id": "john-medium-6",
+      "text": "What did Jesus tell Nicodemus he must do to see the kingdom of God?",
+      "options": [
+        "Keep the commandments",
+        "Pray daily",
+        "Be born again",
+        "Give to the poor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 3:3"
+    },
+    {
+      "id": "john-medium-7",
+      "text": "To what Old Testament story did Jesus compare his future crucifixion when speaking to Nicodemus?",
+      "options": [
+        "Abraham offering Isaac",
+        "The Passover lamb",
+        "The bronze serpent in the wilderness",
+        "The scapegoat on the Day of Atonement"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 3:14-15"
+    },
+    {
+      "id": "john-medium-8",
+      "text": "What time of day did Jesus meet the Samaritan woman at the well?",
+      "options": [
+        "Morning",
+        "Noon (the sixth hour)",
+        "Evening",
+        "Night"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 4:6"
+    },
+    {
+      "id": "john-medium-9",
+      "text": "What did Jesus say God is seeking in worshippers?",
+      "options": [
+        "Faith and love",
+        "Spirit and truth",
+        "Holiness and righteousness",
+        "Obedience and sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 4:23-24"
+    },
+    {
+      "id": "john-medium-10",
+      "text": "What was required for healing at the pool of Bethesda?",
+      "options": [
+        "Praying to the angel",
+        "Paying the priests",
+        "Getting into the water when it was stirred",
+        "Having perfect faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 5:4, 7"
+    },
+    {
+      "id": "john-medium-11",
+      "text": "On what day did Jesus heal the man at the pool of Bethesda?",
+      "options": [
+        "Passover",
+        "Sabbath",
+        "New Moon",
+        "Pentecost"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 5:9-10"
+    },
+    {
+      "id": "john-medium-12",
+      "text": "What did Jesus call Himself in John 6:35?",
+      "options": [
+        "The Good Shepherd",
+        "The Bread of Life",
+        "The Light of the World",
+        "The Living Water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 6:35"
+    },
+    {
+      "id": "john-medium-13",
+      "text": "What did Jesus write on when confronted about the woman caught in adultery?",
+      "options": [
+        "A scroll",
+        "The wall",
+        "The ground",
+        "The text doesn't say He wrote anything"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 8:6-8"
+    },
+    {
+      "id": "john-medium-14",
+      "text": "What did Jesus say about Himself in relation to Abraham?",
+      "options": [
+        "He was Abraham's descendant",
+        "He was greater than Abraham",
+        "Before Abraham was, I AM",
+        "He fulfilled Abraham's promise"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 8:58"
+    },
+    {
+      "id": "john-medium-15",
+      "text": "Where did the man born blind wash his eyes after Jesus put mud on them?",
+      "options": [
+        "In the Jordan River",
+        "In the pool of Siloam",
+        "In the pool of Bethesda",
+        "In his home"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 9:7"
+    },
+    {
+      "id": "john-medium-16",
+      "text": "What feast was Jesus attending when He spoke about being the Good Shepherd?",
+      "options": [
+        "Passover",
+        "Feast of Tabernacles",
+        "Feast of Dedication (Hanukkah)",
+        "Pentecost"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 10:22-30"
+    },
+    {
+      "id": "john-medium-17",
+      "text": "What was the name of Lazarus' hometown?",
+      "options": [
+        "Nazareth",
+        "Bethany",
+        "Capernaum",
+        "Jerusalem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 11:1"
+    },
+    {
+      "id": "john-medium-18",
+      "text": "Who anointed Jesus' feet with expensive perfume?",
+      "options": [
+        "Mary Magdalene",
+        "Mary of Bethany",
+        "Martha",
+        "The sinful woman"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 12:3"
+    },
+    {
+      "id": "john-medium-19",
+      "text": "What disciple objected to the use of expensive perfume to anoint Jesus?",
+      "options": [
+        "Peter",
+        "Thomas",
+        "Judas Iscariot",
+        "Philip"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 12:4-5"
+    },
+    {
+      "id": "john-medium-20",
+      "text": "How many times did Peter deny knowing Jesus?",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "Seven times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 18:15-27"
+    }
+  ]
+}

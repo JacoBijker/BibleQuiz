@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-geo-021",
+      "text": "What geographical challenge exists between biblical descriptions of travel distances and actual measured routes in ancient Palestine?",
+      "options": [
+        "Biblical 'day's journey' calculations don't match archaeological evidence of ancient road systems and realistic travel times",
+        "All biblical distance measurements perfectly align with modern GPS calculations",
+        "Ancient people traveled much faster than modern estimates suggest",
+        "Biblical writers used symbolic rather than literal distance measurements exclusively"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 19:4; Luke 2:44; Numbers 11:31"
+    },
+    {
+      "id": "cont-geo-022",
+      "text": "How do biblical climate descriptions conflict with meteorological data for the ancient Near East?",
+      "options": [
+        "Biblical accounts of weather patterns don't align with paleoclimatic evidence for the regions during historical periods",
+        "Ancient climate was identical to modern Middle Eastern weather patterns",
+        "Biblical writers only recorded exceptional weather events, not normal patterns",
+        "Modern meteorology cannot provide data about ancient climate conditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 41:54; 1 Kings 17:1; Joel 1:17-20"
+    },
+    {
+      "id": "cont-geo-023",
+      "text": "What contradiction exists between biblical agricultural descriptions and soil capability studies in Palestine?",
+      "options": [
+        "Biblical descriptions of agricultural abundance exceed the natural soil fertility and rainfall capacity of the regions described",
+        "Ancient farming techniques were more advanced than modern agricultural science recognizes",
+        "All biblical agricultural references are metaphorical rather than literal",
+        "Modern soil studies cannot determine ancient agricultural potential"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 8:7-9; 1 Kings 4:20; Ezekiel 36:29-30"
+    },
+    {
+      "id": "cont-geo-024",
+      "text": "How do biblical mining location references conflict with geological surveys of the ancient Near East?",
+      "options": [
+        "Biblical references to precious metals and mining don't correspond to known geological deposits in the described regions",
+        "Ancient people had access to mines that have since been completely depleted",
+        "All biblical mining references are spiritual metaphors rather than geographic claims",
+        "Modern geology cannot locate ancient mining sites accurately"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 9:28; 2 Chronicles 8:18; Job 28:1-6"
+    },
+    {
+      "id": "cont-geo-025",
+      "text": "What geographical inconsistency exists between biblical water source descriptions and seasonal availability patterns?",
+      "options": [
+        "Biblical accounts assume permanent water sources in regions where springs are seasonal or have since dried up",
+        "Ancient water tables were identical to modern hydrological conditions",
+        "All biblical water references are symbolic of spiritual realities",
+        "Ancient people could create permanent water sources anywhere"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 21:19; Numbers 20:11; 2 Kings 3:16-20"
+    },
+    {
+      "id": "cont-geo-026",
+      "text": "How do biblical fortification descriptions conflict with strategic military geography principles?",
+      "options": [
+        "Described city locations often lack the strategic defensive advantages (high ground, water access, trade routes) that would justify major fortifications",
+        "Ancient military strategy was completely different from modern strategic principles",
+        "All biblical fortification accounts are theological rather than military descriptions",
+        "Archaeological evidence perfectly supports all biblical fortification claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 6:1; 1 Kings 9:15; 2 Chronicles 11:5-10"
+    },
+    {
+      "id": "cont-geo-027",
+      "text": "What contradiction exists between biblical trade center descriptions and commercial archaeology findings?",
+      "options": [
+        "Biblical accounts describe major commercial activity in locations where archaeological evidence shows limited trade infrastructure",
+        "Ancient trade networks were identical to those revealed by archaeological excavations",
+        "Biblical trade references are all spiritual metaphors for theological concepts",
+        "Archaeological methods cannot detect ancient commercial activity accurately"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:15; Ezekiel 27:12-25; Revelation 18:11-13"
+    },
+    {
+      "id": "cont-geo-028",
+      "text": "How do biblical population density claims conflict with sustainable capacity studies of ancient cities?",
+      "options": [
+        "Biblical population figures for cities exceed what the geographical area and available resources could realistically support",
+        "Ancient cities had unlimited capacity for population growth",
+        "All biblical population numbers are symbolic rather than demographic data",
+        "Ancient people required fewer resources per capita than modern calculations suggest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 13:3; 2 Chronicles 14:9; 1 Kings 4:20"
+    },
+    {
+      "id": "cont-geo-029",
+      "text": "What geographical challenge exists between biblical transportation network descriptions and practical ancient route evidence?",
+      "options": [
+        "Biblical accounts assume transportation networks and infrastructure that exceed archaeological evidence for road systems in the periods described",
+        "Ancient transportation was more advanced than modern archaeological evidence suggests",
+        "Biblical transportation references are metaphorical for spiritual journeys",
+        "Archaeological evidence perfectly matches all biblical transportation claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 40:3; 1 Kings 10:26; 2 Chronicles 1:14"
+    },
+    {
+      "id": "cont-geo-030",
+      "text": "How do biblical regional capital descriptions conflict with political versus economic center evidence?",
+      "options": [
+        "Biblical accounts treat cities as major regional capitals when archaeological and historical evidence suggests they were primarily local economic centers",
+        "Political and economic importance always coincided in ancient cities",
+        "Biblical capital city references are theological rather than political designations",
+        "Archaeological evidence cannot distinguish between political and economic importance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:7-19; 2 Chronicles 11:23; Joshua 21:32"
+    }
+  ]
+}

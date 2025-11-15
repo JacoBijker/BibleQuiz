@@ -1,0 +1,266 @@
+{
+  "bookId": "esther",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "esther-easy-1",
+      "text": "Who was the king of Persia in the book of Esther?",
+      "options": [
+        "Nebuchadnezzar",
+        "Xerxes (Ahasuerus)",
+        "Cyrus",
+        "Darius"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 1:1"
+    },
+    {
+      "id": "esther-easy-2",
+      "text": "Who refused to bow down to Haman?",
+      "options": [
+        "Esther",
+        "Mordecai",
+        "Xerxes",
+        "Vashti"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 3:2"
+    },
+    {
+      "id": "esther-easy-3",
+      "text": "Who was the first queen of King Xerxes mentioned in Esther?",
+      "options": [
+        "Esther",
+        "Vashti",
+        "Sarah",
+        "Zeresh"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 1:9"
+    },
+    {
+      "id": "esther-easy-4",
+      "text": "What was Esther's Hebrew name?",
+      "options": [
+        "Hadassah",
+        "Miriam",
+        "Ruth",
+        "Deborah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Esther 2:7"
+    },
+    {
+      "id": "esther-easy-5",
+      "text": "Who was Esther's cousin who raised her?",
+      "options": [
+        "Haman",
+        "Mordecai",
+        "Hegai",
+        "Memucan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 2:7"
+    },
+    {
+      "id": "esther-easy-6",
+      "text": "What did Mordecai discover that saved the king's life?",
+      "options": [
+        "A secret trap",
+        "Poisoned food",
+        "A plot to assassinate the king",
+        "A planned invasion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 2:21-23"
+    },
+    {
+      "id": "esther-easy-7",
+      "text": "What did Haman plan to do to the Jews?",
+      "options": [
+        "Enslave them",
+        "Destroy and kill them all",
+        "Banish them from Persia",
+        "Force them to worship Persian gods"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 3:6"
+    },
+    {
+      "id": "esther-easy-8",
+      "text": "What famous phrase did Mordecai use to encourage Esther to help save her people?",
+      "options": [
+        "\"Be strong and courageous\"",
+        "\"The Lord is my shepherd\"",
+        "\"Who knows but that you have come to your royal position for such a time as this\"",
+        "\"Trust in the Lord with all your heart\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 4:14"
+    },
+    {
+      "id": "esther-easy-9",
+      "text": "What was the risk Esther faced when approaching the king uninvited?",
+      "options": [
+        "Losing her crown",
+        "Being banished",
+        "Being imprisoned",
+        "Death"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Esther 4:11"
+    },
+    {
+      "id": "esther-easy-10",
+      "text": "What did Esther ask the Jews to do before she approached the king?",
+      "options": [
+        "Pray to God",
+        "Fast for three days",
+        "Hide in their homes",
+        "Prepare for battle"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 4:16"
+    },
+    {
+      "id": "esther-easy-11",
+      "text": "What did the king extend to Esther when she approached his throne?",
+      "options": [
+        "His hand",
+        "A golden crown",
+        "His golden scepter",
+        "A ring"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 5:2"
+    },
+    {
+      "id": "esther-easy-12",
+      "text": "What did Esther invite the king and Haman to do?",
+      "options": [
+        "Join her for a feast",
+        "Visit her family",
+        "Pray with her",
+        "Go hunting"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Esther 5:4"
+    },
+    {
+      "id": "esther-easy-13",
+      "text": "What did Haman build in preparation for Mordecai?",
+      "options": [
+        "A throne",
+        "A palace",
+        "Gallows",
+        "A monument"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 5:14"
+    },
+    {
+      "id": "esther-easy-14",
+      "text": "What happened when the king couldn't sleep one night?",
+      "options": [
+        "He summoned musicians",
+        "He had the book of records read to him",
+        "He called for Esther",
+        "He went for a walk"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 6:1"
+    },
+    {
+      "id": "esther-easy-15",
+      "text": "How was Mordecai honored for saving the king's life?",
+      "options": [
+        "Given gold and silver",
+        "Made prime minister",
+        "Paraded through the city streets on the king's horse",
+        "Given a new house"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 6:11"
+    },
+    {
+      "id": "esther-easy-16",
+      "text": "What did Esther reveal to the king at her second banquet?",
+      "options": [
+        "That she was Jewish",
+        "That Haman planned to kill her people",
+        "That she wanted to return home",
+        "That she had a secret child"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 7:3-6"
+    },
+    {
+      "id": "esther-easy-17",
+      "text": "What happened to Haman at the end?",
+      "options": [
+        "He was banished",
+        "He was forgiven",
+        "He was hanged on the gallows he built for Mordecai",
+        "He escaped to another country"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 7:10"
+    },
+    {
+      "id": "esther-easy-18",
+      "text": "What holiday celebrates the Jews' deliverance in the book of Esther?",
+      "options": [
+        "Passover",
+        "Hanukkah",
+        "Purim",
+        "Yom Kippur"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Esther 9:26"
+    },
+    {
+      "id": "esther-easy-19",
+      "text": "What position did Mordecai attain at the end of the book?",
+      "options": [
+        "King",
+        "High Priest",
+        "Captain of the Guard",
+        "Second in rank to King Xerxes"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Esther 10:3"
+    },
+    {
+      "id": "esther-easy-20",
+      "text": "What does the name 'Purim' refer to?",
+      "options": [
+        "The palace gates",
+        "The lots cast to determine when to kill the Jews",
+        "The king's decree",
+        "The queen's crown"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Esther 9:24-26"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-num-hard-041",
+      "text": "Archaeological evidence suggests that ancient water management systems in the Near East could support populations of only 10,000-20,000 in major cities, yet biblical texts describe cities like Jerusalem with populations requiring significantly more sophisticated hydraulic engineering. What does this reveal about numerical accuracy expectations?",
+      "options": [
+        "Archaeological hydraulic capacity studies demonstrate biblical population figures exceed technological possibilities",
+        "Ancient water management was more advanced than archaeological evidence currently suggests",
+        "Biblical population figures represent theological rather than demographic statements",
+        "Modern archaeological methodology underestimates ancient technological capabilities"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 32:3-4; 1 Kings 9:15-19; Archaeological hydrology studies"
+    },
+    {
+      "id": "cont-num-hard-042",
+      "text": "Ancient climate data from ice cores and pollen analysis indicates that the Levant experienced severe drought periods during biblical timeframes, yet numerical accounts of agricultural abundance and population growth continue uninterrupted. How do paleoclimatological studies challenge biblical numerical environmental accounts?",
+      "options": [
+        "Climate reconstructions show environmental conditions incompatible with sustained population growth described",
+        "Ancient agricultural techniques overcame climatic limitations through advanced irrigation",
+        "Biblical abundance accounts refer to spiritual rather than material prosperity",
+        "Paleoclimatological dating methods are imprecise for biblical period correlation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 41:29-31; 1 Kings 10:27; Ice core and pollen analysis studies"
+    },
+    {
+      "id": "cont-num-hard-043",
+      "text": "Comparative studies of ancient metallurgy indicate that Bronze Age and Early Iron Age technologies could not produce the quantities of metal described in biblical construction projects. The Tabernacle's gold content alone would require mining operations beyond documented ancient capabilities. What does this suggest about numerical reliability?",
+      "options": [
+        "Archaeological metallurgy studies demonstrate biblical metal quantities exceed production capabilities",
+        "Ancient mining operations were more extensive than archaeological evidence indicates",
+        "Biblical metal descriptions use conventional rather than precise numerical language",
+        "Metallurgical analysis underestimates ancient smelting and refining efficiency"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 25:11-40; 1 Kings 6:20-22; Ancient metallurgy archaeological studies"
+    },
+    {
+      "id": "cont-num-hard-044",
+      "text": "Archaeological textile evidence from the ancient Near East indicates that garment production required months of labor per item, yet biblical numerical accounts suggest armies of hundreds of thousands received uniform equipment rapidly. What does textile archaeology reveal about military numerical claims?",
+      "options": [
+        "Archaeological textile production studies show biblical equipment numbers impossible given manufacturing timeframes",
+        "Ancient textile production was organized on industrial scales not preserved archaeologically",
+        "Biblical military equipment descriptions emphasize symbolic rather than literal completeness",
+        "Archaeological textile methodology fails to account for mass production techniques"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 39:1-31; 1 Chronicles 27:1-15; Archaeological textile production studies"
+    },
+    {
+      "id": "cont-num-hard-045",
+      "text": "Studies of ancient food production and preservation techniques indicate that feeding populations described in biblical texts would require agricultural surpluses impossible without mechanized farming. Archaeological evidence shows subsistence-level agriculture throughout the biblical period. How does this affect numerical reliability?",
+      "options": [
+        "Archaeological agricultural studies demonstrate biblical population numbers exceed sustainable food production capacity",
+        "Ancient agricultural techniques achieved higher yields through intensive cultivation methods",
+        "Biblical feeding accounts describe miraculous rather than natural sustenance",
+        "Agricultural archaeology underestimates ancient farming productivity and efficiency"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 11:21-22; 1 Kings 4:22-23; Archaeological agricultural studies"
+    },
+    {
+      "id": "cont-num-hard-046",
+      "text": "Archaeological studies of ancient warfare technology show that military equipment described in biblical battles would require industrial production capabilities not documented until the Roman period. The numerical quantities of weapons and armor exceed manufacturing possibilities for earlier periods. What does this indicate?",
+      "options": [
+        "Archaeological warfare technology studies show biblical military numbers exceed manufacturing capabilities",
+        "Ancient weapon production operated on scales not preserved in archaeological record",
+        "Biblical warfare descriptions use hyperbolic rather than precise numerical language",
+        "Archaeological military studies underestimate ancient armament production efficiency"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Chronicles 12:23-37; 2 Chronicles 11:1; Archaeological military technology studies"
+    },
+    {
+      "id": "cont-num-hard-047",
+      "text": "Analyses of ancient communication systems indicate that coordinating the numerical movements and logistics described in biblical accounts would require communication technologies not available until the telegraph era. Information transmission speeds were inadequate for described organizational efficiency. What does this suggest?",
+      "options": [
+        "Archaeological communication studies show biblical organizational numbers exceed coordination capabilities",
+        "Ancient communication operated through networks more sophisticated than archaeological evidence suggests",
+        "Biblical organizational accounts emphasize divine rather than human coordination",
+        "Communication archaeology fails to reconstruct ancient information transmission efficiency"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 5:13-16; 2 Chronicles 2:17-18; Archaeological communication studies"
+    },
+    {
+      "id": "cont-num-hard-048",
+      "text": "Archaeological studies of ancient craft specialization indicate that producing the numerical quantities of skilled work described in biblical construction projects would require craft guild systems not documented until medieval periods. The specialization levels exceed archaeological evidence for the periods. How does this affect interpretation?",
+      "options": [
+        "Archaeological craft studies demonstrate biblical artisan numbers exceed organizational capabilities",
+        "Ancient craft specialization operated on levels not preserved in archaeological record",
+        "Biblical craft descriptions emphasize quality rather than quantity precision",
+        "Archaeological craft studies underestimate ancient specialization and organization"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 7:13-45; 2 Chronicles 2:7-14; Archaeological craft specialization studies"
+    },
+    {
+      "id": "cont-num-hard-049",
+      "text": "Studies of ancient medical knowledge and practices show that maintaining the health of populations described in biblical numerical accounts would require medical infrastructure not documented until modern periods. Disease control for described population densities was technologically impossible. What does this indicate?",
+      "options": [
+        "Archaeological medical studies show biblical population health numbers exceed healthcare capabilities",
+        "Ancient medical knowledge operated at levels more advanced than archaeological evidence suggests",
+        "Biblical health descriptions emphasize divine rather than medical intervention",
+        "Medical archaeology underestimates ancient healthcare knowledge and effectiveness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 1:46; 2 Chronicles 14:8; Archaeological medical studies"
+    },
+    {
+      "id": "cont-num-hard-050",
+      "text": "Archaeological evidence from ancient transportation systems indicates that moving the numerical quantities of people and materials described in biblical accounts would require transportation infrastructure not documented until Roman road systems. Earlier transportation capacity was insufficient for described logistics. How does this affect reliability?",
+      "options": [
+        "Archaeological transportation studies show biblical movement numbers exceed logistical capabilities",
+        "Ancient transportation operated through networks more extensive than archaeological evidence suggests",
+        "Biblical movement descriptions emphasize symbolic rather than logistical precision",
+        "Transportation archaeology fails to reconstruct ancient mobility infrastructure adequately"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 10:17-28; 1 Kings 10:26-29; Archaeological transportation studies"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "zechariah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "zechariah-hard-1",
+      "text": "What was the exact date when Zechariah received his first message from the Lord?",
+      "options": [
+        "In the eighth month of the second year of Darius",
+        "In the sixth month of the second year of Darius",
+        "In the seventh month of the second year of Darius",
+        "In the ninth month of the second year of Darius"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zechariah 1:1"
+    },
+    {
+      "id": "zechariah-hard-2",
+      "text": "What was the exact date of Zechariah's night visions?",
+      "options": [
+        "The twenty-fourth day of the eighth month",
+        "The twenty-fourth day of the eleventh month",
+        "The twenty-fourth day of the ninth month",
+        "The twenty-fourth day of the tenth month"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 1:7"
+    },
+    {
+      "id": "zechariah-hard-3",
+      "text": "What specific colors of horses did the man among the myrtle trees ride?",
+      "options": [
+        "White",
+        "Red",
+        "Black",
+        "Dappled"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 1:8"
+    },
+    {
+      "id": "zechariah-hard-4",
+      "text": "What were the craftsmen in Zechariah's vision coming to do?",
+      "options": [
+        "Build the temple",
+        "Rebuild Jerusalem's walls",
+        "Terrify and throw down the horns",
+        "Create new vessels for worship"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 1:20-21"
+    },
+    {
+      "id": "zechariah-hard-5",
+      "text": "What specific phrase does God use to describe how He feels about touching His people?",
+      "options": [
+        "Like a father to a son",
+        "Like a shepherd to sheep",
+        "Like touching the apple of His eye",
+        "Like a mother to her child"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 2:8"
+    },
+    {
+      "id": "zechariah-hard-6",
+      "text": "What did the angel call Joshua's turban?",
+      "options": [
+        "Holy crown",
+        "Clean turban",
+        "Priestly headdress",
+        "Miter"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 3:5"
+    },
+    {
+      "id": "zechariah-hard-7",
+      "text": "What name did the LORD say would be given to His servant the Branch?",
+      "options": [
+        "King of Israel",
+        "Priest of God",
+        "The Righteous One",
+        "The Stone"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Zechariah 3:8-9"
+    },
+    {
+      "id": "zechariah-hard-8",
+      "text": "How many eyes were said to be on the stone before Joshua?",
+      "options": [
+        "Three",
+        "Four",
+        "Seven",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 3:9"
+    },
+    {
+      "id": "zechariah-hard-9",
+      "text": "What did the lampstand in Zechariah's vision have on top of it?",
+      "options": [
+        "A crown",
+        "A bowl",
+        "A flame",
+        "An olive branch"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 4:2"
+    },
+    {
+      "id": "zechariah-hard-10",
+      "text": "How many lamps were on the lampstand in Zechariah's vision?",
+      "options": [
+        "Five",
+        "Six",
+        "Seven",
+        "Ten"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 4:2"
+    },
+    {
+      "id": "zechariah-hard-11",
+      "text": "What did Zerubbabel have in his hand according to the vision?",
+      "options": [
+        "A measuring line",
+        "A plumb line",
+        "A sword",
+        "A golden scepter"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 4:10"
+    },
+    {
+      "id": "zechariah-hard-12",
+      "text": "What did the woman in the basket represent?",
+      "options": [
+        "Israel's sin",
+        "Jerusalem",
+        "Wickedness",
+        "Foreign idolatry"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 5:8"
+    },
+    {
+      "id": "zechariah-hard-13",
+      "text": "What was the weight of the lead cover on the basket?",
+      "options": [
+        "A talent",
+        "A shekel",
+        "Ten shekels",
+        "A mina"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zechariah 5:7"
+    },
+    {
+      "id": "zechariah-hard-14",
+      "text": "In what direction did the black horses go according to the vision of the chariots?",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 6:6"
+    },
+    {
+      "id": "zechariah-hard-15",
+      "text": "What would the Branch build according to Zechariah?",
+      "options": [
+        "A new city",
+        "The temple of the LORD",
+        "A great army",
+        "A kingdom of priests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 6:12-13"
+    },
+    {
+      "id": "zechariah-hard-16",
+      "text": "Who sent men to entreat the favor of the LORD according to Zechariah 7?",
+      "options": [
+        "Zerubbabel",
+        "Joshua",
+        "Sharezer and Regem-melech",
+        "The elders of Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 7:2"
+    },
+    {
+      "id": "zechariah-hard-17",
+      "text": "What did God say the people made their hearts like?",
+      "options": [
+        "Stone",
+        "Flint",
+        "Adamant stone",
+        "Iron"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zechariah 7:12"
+    },
+    {
+      "id": "zechariah-hard-18",
+      "text": "How many nations will take hold of the garment of a Jew according to Zechariah?",
+      "options": [
+        "Five",
+        "Seven",
+        "Ten",
+        "All nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 8:23"
+    },
+    {
+      "id": "zechariah-hard-19",
+      "text": "What metal was used to describe the cornerstone in Zechariah's prophecy?",
+      "options": [
+        "Gold",
+        "Silver",
+        "Bronze",
+        "Iron"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 9:16 (silver)"
+    },
+    {
+      "id": "zechariah-hard-20",
+      "text": "In Zechariah's prophecy about the thirty pieces of silver, where were they thrown?",
+      "options": [
+        "Into the treasury",
+        "To the potter in the house of the LORD",
+        "Into the fire",
+        "Into the street"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zechariah 11:13"
+    }
+  ]
+}

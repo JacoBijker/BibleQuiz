@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-011",
+      "text": "What contradiction exists between Matthew 28:16-20 and Luke 24:50-53 regarding the location of the Great Commission?",
+      "options": [
+        "Matthew places it on a mountain in Galilee, while Luke places it in Bethany near Jerusalem",
+        "Both accounts agree on the Jerusalem location but differ on timing",
+        "Matthew emphasizes the disciples, while Luke focuses on the apostles",
+        "The accounts complement each other without geographical contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 28:16-20; Luke 24:50-53"
+    },
+    {
+      "id": "cont-gospels-synoptic-012",
+      "text": "How do the Gospel accounts of Jesus' ascension create a geographical and chronological contradiction?",
+      "options": [
+        "Luke 24 suggests ascension on Easter day from Bethany, while Acts 1 places it 40 days later from Mount of Olives",
+        "Matthew records an ascension while Mark and Luke do not mention it",
+        "John places the ascension in Galilee while the Synoptics place it in Judea",
+        "All Gospels agree on the timing but differ on the witness accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Luke 24:50-51; Acts 1:9-12"
+    },
+    {
+      "id": "cont-gospels-synoptic-013",
+      "text": "What contradiction exists in the genealogical purposes between Matthew 1:1-17 and Luke 3:23-38?",
+      "options": [
+        "Matthew traces through Joseph to establish legal succession, while Luke traces through Mary to show biological descent",
+        "Matthew emphasizes David's royal line while Luke emphasizes Abraham's covenant line",
+        "Both trace through Joseph but use different genealogical records",
+        "Matthew includes more generations while Luke provides more names"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:1-17; Luke 3:23-38"
+    },
+    {
+      "id": "cont-gospels-synoptic-014",
+      "text": "How do the birth narratives in Matthew and Luke differ in their primary emphasis and audience focus?",
+      "options": [
+        "Matthew emphasizes magi and royal themes for Jewish readers, while Luke emphasizes shepherds and universal themes for Gentile readers",
+        "Both emphasize the virginal conception but differ on the census details",
+        "Matthew focuses on Joseph's role while Luke focuses on Mary's role",
+        "The accounts are complementary with no significant emphasis differences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 2:1-12; Luke 2:8-20"
+    },
+    {
+      "id": "cont-gospels-synoptic-015",
+      "text": "What contradiction exists in John the Baptist's message content between the Synoptic Gospels?",
+      "options": [
+        "Matthew emphasizes repentance and judgment, Mark emphasizes baptism and forgiveness, Luke emphasizes social ethics and practical actions",
+        "All three Gospels present identical messages with no variations",
+        "Matthew and Mark agree while Luke presents a completely different message",
+        "The differences are only in translation, not in actual content"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 3:1-12; Mark 1:4-8; Luke 3:7-18"
+    },
+    {
+      "id": "cont-gospels-synoptic-016",
+      "text": "How do the temptation narratives in Matthew 4:1-11 and Luke 4:1-13 create a contradiction regarding the sequence of events?",
+      "options": [
+        "Matthew places the pinnacle of the temple second and mountain kingdoms third, while Luke reverses this order",
+        "Matthew includes three temptations while Luke includes only two",
+        "The location of the temptations differs between the two accounts",
+        "The duration of the temptation period is different in each Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:1-11; Luke 4:1-13"
+    },
+    {
+      "id": "cont-gospels-synoptic-017",
+      "text": "What contradiction exists between the Sermon on the Mount (Matthew 5-7) and the Sermon on the Plain (Luke 6:17-49) regarding the audience and location?",
+      "options": [
+        "Matthew has Jesus teaching disciples on a mountain, while Luke has him teaching crowds on a plain level place",
+        "Both accounts place Jesus on a mountain but differ on the crowd size",
+        "Matthew emphasizes the Twelve while Luke emphasizes the multitudes",
+        "The location is the same but the timing differs between the accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 5:1-2; Luke 6:17-20"
+    },
+    {
+      "id": "cont-gospels-synoptic-018",
+      "text": "How do the versions of the Lord's Prayer in Matthew 6:9-13 and Luke 11:2-4 create textual contradictions?",
+      "options": [
+        "Matthew includes 'daily bread' while Luke has 'each day give us,' and Matthew includes the doxology while Luke omits it",
+        "Luke includes more petitions while Matthew provides a shorter version",
+        "The prayers are identical in content but differ in context",
+        "Matthew emphasizes forgiveness while Luke emphasizes provision"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 6:9-13; Luke 11:2-4"
+    },
+    {
+      "id": "cont-gospels-synoptic-019",
+      "text": "What contradiction exists in the Beatitudes between Matthew 5:3-12 and Luke 6:20-26?",
+      "options": [
+        "Matthew addresses disciples with spiritual conditions ('poor in spirit'), while Luke addresses crowds with physical conditions ('you who are poor')",
+        "Matthew includes eight beatitudes while Luke includes only four",
+        "Luke adds corresponding woes while Matthew provides only blessings",
+        "All of the above represent significant contradictions between the accounts"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Matthew 5:3-12; Luke 6:20-26"
+    },
+    {
+      "id": "cont-gospels-synoptic-020",
+      "text": "How do the Gospel accounts of healing methodology create contradictions in Jesus' approach?",
+      "options": [
+        "Some healings use touch, others use words only, some use saliva, and some require faith demonstrations, showing inconsistent divine power",
+        "All healings follow the same pattern of spoken command and immediate response",
+        "The methodology always matches the specific ailment being treated",
+        "Jesus consistently requires faith before performing any healing miracle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 7:33; Matthew 8:3; Luke 17:14; John 9:6"
+    }
+  ]
+}

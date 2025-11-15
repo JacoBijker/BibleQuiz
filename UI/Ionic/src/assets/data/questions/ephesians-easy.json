@@ -1,0 +1,266 @@
+{
+  "bookId": "ephesians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "eph-easy-1",
+      "text": "Who wrote the book of Ephesians?",
+      "options": [
+        "Peter",
+        "John",
+        "Paul",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 1:1"
+    },
+    {
+      "id": "eph-easy-2",
+      "text": "To whom was the letter of Ephesians written?",
+      "options": [
+        "The Romans",
+        "The Corinthians",
+        "The saints who are in Ephesus",
+        "The Galatians"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 1:1"
+    },
+    {
+      "id": "eph-easy-3",
+      "text": "According to Ephesians 1, when did God choose us in Christ?",
+      "options": [
+        "When we believed",
+        "When we were baptized",
+        "Before the foundation of the world",
+        "In the time of Abraham"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 1:4"
+    },
+    {
+      "id": "eph-easy-4",
+      "text": "In Ephesians 1, what is called the \"guarantee of our inheritance\"?",
+      "options": [
+        "Faith",
+        "Baptism",
+        "The Holy Spirit",
+        "The Bible"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 1:13-14"
+    },
+    {
+      "id": "eph-easy-5",
+      "text": "According to Ephesians 2, how are we saved?",
+      "options": [
+        "By our good works",
+        "By grace through faith",
+        "By following the law",
+        "By church membership"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 2:8"
+    },
+    {
+      "id": "eph-easy-6",
+      "text": "In Ephesians 2, Paul says we are God's what, created for good works?",
+      "options": [
+        "Children",
+        "Disciples",
+        "Servants",
+        "Workmanship/Handiwork"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Ephesians 2:10"
+    },
+    {
+      "id": "eph-easy-7",
+      "text": "According to Ephesians 2, what has Christ broken down between Jews and Gentiles?",
+      "options": [
+        "The temple veil",
+        "The dividing wall of hostility",
+        "The old covenant",
+        "The language barrier"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 2:14"
+    },
+    {
+      "id": "eph-easy-8",
+      "text": "In Ephesians 2, upon what foundation is the church built?",
+      "options": [
+        "Peter",
+        "The apostles and prophets",
+        "The Bible",
+        "Tradition"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 2:20"
+    },
+    {
+      "id": "eph-easy-9",
+      "text": "According to Ephesians 3, what special role did Paul have?",
+      "options": [
+        "Leader of the Jerusalem church",
+        "Apostle to the Jews",
+        "Apostle to the Gentiles",
+        "Treasurer of the church"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 3:1-8"
+    },
+    {
+      "id": "eph-easy-10",
+      "text": "In Ephesians 3, what does Paul pray that the Ephesians would be able to comprehend?",
+      "options": [
+        "The mysteries of the kingdom",
+        "The Old Testament prophecies",
+        "The breadth, length, height, and depth of Christ's love",
+        "The gifts of the Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 3:18"
+    },
+    {
+      "id": "eph-easy-11",
+      "text": "According to Ephesians 4, Christians should maintain what?",
+      "options": [
+        "Their Jewish traditions",
+        "The unity of the Spirit",
+        "Regular fasting",
+        "Separation from the world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 4:3"
+    },
+    {
+      "id": "eph-easy-12",
+      "text": "In Ephesians 4, what gifts did Christ give to the church?",
+      "options": [
+        "Gold, frankincense, and myrrh",
+        "Apostles, prophets, evangelists, pastors, and teachers",
+        "Speaking in tongues, prophecy, and healing",
+        "Faith, hope, and love"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 4:11"
+    },
+    {
+      "id": "eph-easy-13",
+      "text": "According to Ephesians 4, Christians should speak the truth in what?",
+      "options": [
+        "Boldness",
+        "Love",
+        "Confidence",
+        "Humility"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 4:15"
+    },
+    {
+      "id": "eph-easy-14",
+      "text": "In Ephesians 4, Paul says not to let the sun go down on what?",
+      "options": [
+        "Your work",
+        "Your anger",
+        "Your sadness",
+        "Your worship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 4:26"
+    },
+    {
+      "id": "eph-easy-15",
+      "text": "According to Ephesians 5, Christians should imitate whom?",
+      "options": [
+        "The apostles",
+        "Their church leaders",
+        "Other Christians",
+        "God"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Ephesians 5:1"
+    },
+    {
+      "id": "eph-easy-16",
+      "text": "In Ephesians 5, what are Christians instructed to be filled with?",
+      "options": [
+        "Knowledge",
+        "Love",
+        "The Spirit",
+        "Good works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 5:18"
+    },
+    {
+      "id": "eph-easy-17",
+      "text": "According to Ephesians 5, what relationship is compared to Christ and the church?",
+      "options": [
+        "Parents and children",
+        "Husbands and wives",
+        "Masters and servants",
+        "Friends"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 5:22-32"
+    },
+    {
+      "id": "eph-easy-18",
+      "text": "In Ephesians 6, what are children commanded to do?",
+      "options": [
+        "Be good students",
+        "Help with chores",
+        "Obey their parents in the Lord",
+        "Respect their elders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ephesians 6:1"
+    },
+    {
+      "id": "eph-easy-19",
+      "text": "According to Ephesians 6, what kind of armor does Paul instruct Christians to put on?",
+      "options": [
+        "Roman armor",
+        "The armor of God",
+        "The armor of faith",
+        "The armor of salvation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ephesians 6:11"
+    },
+    {
+      "id": "eph-easy-20",
+      "text": "In Ephesians 6, what is the only offensive weapon mentioned in the armor of God?",
+      "options": [
+        "Shield of faith",
+        "Breastplate of righteousness",
+        "Belt of truth",
+        "Sword of the Spirit"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Ephesians 6:17"
+    }
+  ]
+}

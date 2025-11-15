@@ -1,0 +1,266 @@
+{
+  "bookId": "leviticus",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "lev-easy-1",
+      "text": "What type of offerings are described in the first chapters of Leviticus?",
+      "options": [
+        "Money offerings",
+        "Burnt offerings",
+        "Clothing offerings",
+        "Building offerings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 1:1-17"
+    },
+    {
+      "id": "lev-easy-2",
+      "text": "Who were the first priests of Israel?",
+      "options": [
+        "Moses and Joshua",
+        "Aaron and his sons",
+        "The tribe of Levi",
+        "The elders of Israel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 8:1-36"
+    },
+    {
+      "id": "lev-easy-3",
+      "text": "What happened to Aaron's sons Nadab and Abihu?",
+      "options": [
+        "They became chief priests",
+        "They were banished",
+        "They died when they offered unauthorized fire",
+        "They were blessed with visions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Leviticus 10:1-2"
+    },
+    {
+      "id": "lev-easy-4",
+      "text": "What animals were considered clean for eating according to Leviticus?",
+      "options": [
+        "Animals with split hooves that chew the cud",
+        "All fish",
+        "All birds",
+        "All insects"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11:3"
+    },
+    {
+      "id": "lev-easy-5",
+      "text": "What is the Day of Atonement called in Hebrew?",
+      "options": [
+        "Passover",
+        "Yom Kippur",
+        "Sukkot",
+        "Shavuot"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 16:29-34"
+    },
+    {
+      "id": "lev-easy-6",
+      "text": "What were the priests instructed not to drink before entering the Tent of Meeting?",
+      "options": [
+        "Water",
+        "Wine or strong drink",
+        "Milk",
+        "Olive oil"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 10:9"
+    },
+    {
+      "id": "lev-easy-7",
+      "text": "What was the penalty for blasphemy according to Leviticus?",
+      "options": [
+        "Exile",
+        "Prison",
+        "Death",
+        "Sacrifice of animals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Leviticus 24:16"
+    },
+    {
+      "id": "lev-easy-8",
+      "text": "What was the Year of Jubilee?",
+      "options": [
+        "A year of fasting",
+        "A year of celebration every 50 years",
+        "A year of war",
+        "A year of extra sacrifices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 25:8-13"
+    },
+    {
+      "id": "lev-easy-9",
+      "text": "What were the Israelites commanded to do with their fields every seventh year?",
+      "options": [
+        "Plant twice as much",
+        "Let them rest",
+        "Give the harvest to the priests",
+        "Burn the stubble"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 25:4"
+    },
+    {
+      "id": "lev-easy-10",
+      "text": "What famous command about loving others is found in Leviticus?",
+      "options": [
+        "Love your enemies",
+        "Love those who love you",
+        "Love your neighbor as yourself",
+        "Love only your family"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Leviticus 19:18"
+    },
+    {
+      "id": "lev-easy-11",
+      "text": "What does Leviticus primarily contain?",
+      "options": [
+        "Stories of the patriarchs",
+        "Laws and regulations",
+        "Poetry and songs",
+        "Prophecies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 1-27"
+    },
+    {
+      "id": "lev-easy-12",
+      "text": "What were the priests supposed to do with the blood of sacrificed animals?",
+      "options": [
+        "Drink it",
+        "Pour it on the ground",
+        "Sprinkle it on the altar",
+        "Mix it with water"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Leviticus 1:5"
+    },
+    {
+      "id": "lev-easy-13",
+      "text": "What does the word 'Leviticus' refer to?",
+      "options": [
+        "The tribe of Levi",
+        "The name of Moses' brother",
+        "A mountain",
+        "A river"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 1:1"
+    },
+    {
+      "id": "lev-easy-14",
+      "text": "What holy day was celebrated on the tenth day of the seventh month?",
+      "options": [
+        "Passover",
+        "Feast of Weeks",
+        "Day of Atonement",
+        "Feast of Tabernacles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Leviticus 16:29"
+    },
+    {
+      "id": "lev-easy-15",
+      "text": "What did God command the Israelites to do with the corners of their fields when harvesting?",
+      "options": [
+        "Burn them",
+        "Leave them for the poor",
+        "Give them to the priests",
+        "Plant different crops there"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 19:9-10"
+    },
+    {
+      "id": "lev-easy-16",
+      "text": "What was required for the cleansing of a leper who was healed?",
+      "options": [
+        "Money payment",
+        "Animal sacrifice",
+        "Seven days of isolation",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Leviticus 14:1-32"
+    },
+    {
+      "id": "lev-easy-17",
+      "text": "What were the Israelites forbidden to do with their bodies as a sign of mourning?",
+      "options": [
+        "Cut their hair",
+        "Make cuts in their flesh",
+        "Fast",
+        "Wear black clothing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Leviticus 19:28"
+    },
+    {
+      "id": "lev-easy-18",
+      "text": "What was the punishment for cursing one's parents?",
+      "options": [
+        "Exile",
+        "Prison",
+        "Death",
+        "Public beating"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Leviticus 20:9"
+    },
+    {
+      "id": "lev-easy-19",
+      "text": "What type of meat were the Israelites specifically forbidden to eat?",
+      "options": [
+        "Fish without scales",
+        "Chicken",
+        "Goat",
+        "Lamb"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11:10"
+    },
+    {
+      "id": "lev-easy-20",
+      "text": "What part of an animal was the Israelites forbidden to eat?",
+      "options": [
+        "The legs",
+        "The fat",
+        "The head",
+        "The blood"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Leviticus 17:10-14"
+    }
+  ]
+}

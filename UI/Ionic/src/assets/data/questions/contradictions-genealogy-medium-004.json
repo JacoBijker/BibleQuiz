@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-genealogy-medium-031",
+      "text": "What contradiction exists between Absalom's children in 2 Samuel and 1 Chronicles regarding his family legacy?",
+      "options": [
+        "2 Samuel 14:27 says Absalom had three sons and one daughter, while 2 Samuel 18:18 suggests he had no sons to preserve his name",
+        "Chronicles claims Absalom had only daughters while Samuel records only sons",
+        "The accounts agree on the number but disagree on their names",
+        "There is no contradiction as both accounts refer to different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 14:27; 2 Samuel 18:18"
+    },
+    {
+      "id": "cont-genealogy-medium-032",
+      "text": "How do the genealogical records of Solomon's marriages create contradictions regarding his royal lineage?",
+      "options": [
+        "1 Kings records 700 wives and 300 concubines, but genealogies only trace legitimate heir through one wife, creating succession complications",
+        "Different books list completely different numbers of wives",
+        "The genealogies show all his wives were from Israel, contradicting foreign marriage accounts",
+        "There are no contradictions as royal marriages don't affect genealogical records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 11:3; 1 Chronicles 3:1-9"
+    },
+    {
+      "id": "cont-genealogy-medium-033",
+      "text": "What genealogical contradiction appears in Rehoboam's lineage between Kings and Chronicles?",
+      "options": [
+        "1 Kings 14:21 names his mother as Naamah the Ammonite, while 2 Chronicles 12:13 provides additional wives that complicate the succession line",
+        "The books disagree on whether Rehoboam was Solomon's son",
+        "Kings says he ruled 17 years while Chronicles says 18 years",
+        "The contradiction is only in spelling variations of names"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 14:21; 2 Chronicles 11:18-21; 2 Chronicles 12:13"
+    },
+    {
+      "id": "cont-genealogy-medium-034",
+      "text": "How do the Northern Kingdom genealogies create preservation problems after the Assyrian exile?",
+      "options": [
+        "Most tribal genealogies were lost during the 722 BC exile, making later claims of Northern tribal descent historically questionable",
+        "All Northern genealogies were perfectly preserved in Assyrian records",
+        "The Southern Kingdom maintained complete Northern tribal records",
+        "There is no evidence that genealogies were lost during the exile"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 17:6-23; 1 Chronicles 5:26"
+    },
+    {
+      "id": "cont-genealogy-medium-035",
+      "text": "What contradiction exists in post-exilic genealogy reconstruction between Ezra and Nehemiah?",
+      "options": [
+        "Ezra 2 and Nehemiah 7 list returnees with identical clan names but different population numbers, suggesting incomplete genealogical records",
+        "Ezra lists only priests while Nehemiah lists only Levites",
+        "The books agree perfectly on all numbers and names",
+        "The contradiction is only in the order of listing, not the content"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 2:1-70; Nehemiah 7:6-73"
+    },
+    {
+      "id": "cont-genealogy-medium-036",
+      "text": "How do Levitical genealogies create restoration complexities after the Babylonian exile?",
+      "options": [
+        "Many Levitical families could not prove their genealogy (Ezra 2:62), yet temple service required verified priestly descent, creating practical contradictions",
+        "All Levitical genealogies were perfectly preserved during exile",
+        "The exile lasted too short a time to affect genealogical records",
+        "Genealogical proof was not required for temple service"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 2:61-63; Nehemiah 7:63-65"
+    },
+    {
+      "id": "cont-genealogy-medium-037",
+      "text": "What genealogical contradiction appears regarding priestly authenticity in post-exilic records?",
+      "options": [
+        "Some families claimed priestly status but couldn't prove genealogy, while others with proven genealogy were excluded due to mixed marriages",
+        "All returning priests had perfect genealogical documentation",
+        "Mixed marriages didn't affect priestly status in the post-exilic period",
+        "Genealogical authentication was not required for priestly service"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 2:62; Ezra 10:18-44; Nehemiah 13:28-29"
+    },
+    {
+      "id": "cont-genealogy-medium-038",
+      "text": "How do mixed marriage genealogical complications create contradictions in Ezra and Nehemiah?",
+      "options": [
+        "Ezra 9-10 demands divorce from foreign wives and exclusion of their children, while some genealogies include foreign women as legitimate ancestors",
+        "Both books fully approve of mixed marriages without restriction",
+        "The books only prohibit marriage between Israelite tribes",
+        "Mixed marriages only affected civil law, not genealogical records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 9:1-10:44; Ruth 4:13-22; Matthew 1:5"
+    },
+    {
+      "id": "cont-genealogy-medium-039",
+      "text": "What contradiction exists between genealogical purity requirements and historical genealogical inclusion?",
+      "options": [
+        "Post-exilic demands for pure Israelite genealogy contradict earlier biblical inclusion of Canaanites, Moabites, and others in Israel's family tree",
+        "Biblical genealogies never include any non-Israelites",
+        "Purity requirements only applied to priests, not to general population",
+        "There were no purity requirements in the post-exilic period"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 9:1-2; Ruth 1:4, 4:13-22; Genesis 38:6; Matthew 1:3-6"
+    },
+    {
+      "id": "cont-genealogy-medium-040",
+      "text": "How does the genealogical tension between historical reality and theological idealization create contradictions?",
+      "options": [
+        "Biblical genealogies often serve theological purposes (showing God's faithfulness) rather than strict historical accuracy, creating gaps and inconsistencies when compared to archaeological evidence",
+        "All biblical genealogies are complete historical records with no theological purpose",
+        "Archaeological evidence perfectly matches all biblical genealogical claims",
+        "Theological purposes never influenced genealogical record-keeping in ancient Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:1-17; Luke 3:23-38; 1 Chronicles 1-9"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "jeremiah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "jeremiah-hard-1",
+      "text": "What were the exact words God used to describe Jeremiah's appointment as a prophet?",
+      "options": [
+        "\"I formed you in the womb\"",
+        "\"Before I formed you in the womb I knew you\"",
+        "\"I have put my words in your mouth\"",
+        "\"You will be my voice to the nations\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 1:5"
+    },
+    {
+      "id": "jeremiah-hard-2",
+      "text": "What was Jeremiah's response when God called him to be a prophet?",
+      "options": [
+        "\"Here am I, send me!\"",
+        "\"Who am I that I should go?\"",
+        "\"Ah, Lord GOD! Behold, I do not know how to speak, for I am only a youth.\"",
+        "\"I will go wherever you send me.\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 1:6"
+    },
+    {
+      "id": "jeremiah-hard-3",
+      "text": "What two evils did God accuse Israel of committing in Jeremiah 2:13?",
+      "options": [
+        "Worshiping idols and oppressing the poor",
+        "Forsaking God and forming alliances with Egypt",
+        "Forsaking God and hewing out broken cisterns",
+        "Killing prophets and breaking the covenant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 2:13"
+    },
+    {
+      "id": "jeremiah-hard-4",
+      "text": "In Jeremiah 3:16, what sacred object does God say will no longer be remembered or missed?",
+      "options": [
+        "The bronze serpent",
+        "The ark of the covenant",
+        "The tablets of stone",
+        "The ephod"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 3:16"
+    },
+    {
+      "id": "jeremiah-hard-5",
+      "text": "What proverb does Jeremiah say would no longer be used in the land?",
+      "options": [
+        "\"Like father, like son\"",
+        "\"The fathers have eaten sour grapes, and the children's teeth are set on edge\"",
+        "\"As the old crow caws, so the young crow learns\"",
+        "\"The apple doesn't fall far from the tree\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 31:29"
+    },
+    {
+      "id": "jeremiah-hard-6",
+      "text": "What specific mountain does Jeremiah mention would be plowed as a field according to his prophecy against Jerusalem?",
+      "options": [
+        "Mount Moriah",
+        "Mount Zion",
+        "Mount of Olives",
+        "Mount Carmel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 26:18"
+    },
+    {
+      "id": "jeremiah-hard-7",
+      "text": "What was the occupation of Jeremiah's father, Hilkiah?",
+      "options": [
+        "Carpenter",
+        "Priest",
+        "Scribe",
+        "Merchant"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 1:1"
+    },
+    {
+      "id": "jeremiah-hard-8",
+      "text": "In which month and year did Nebuchadnezzar begin the siege of Jerusalem according to Jeremiah?",
+      "options": [
+        "Tenth month of the ninth year of Zedekiah",
+        "Fourth month of the eleventh year of Zedekiah",
+        "First month of the tenth year of Zedekiah",
+        "Ninth month of the eighth year of Zedekiah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jeremiah 39:1"
+    },
+    {
+      "id": "jeremiah-hard-9",
+      "text": "What accusation did Jeremiah make against the shepherds (leaders) of Israel?",
+      "options": [
+        "They fought among themselves",
+        "They made alliances with enemies",
+        "They destroyed and scattered the sheep",
+        "They worshiped foreign gods"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 23:1-2"
+    },
+    {
+      "id": "jeremiah-hard-10",
+      "text": "What did Jeremiah do with the scroll containing his prophecies after King Jehoiakim burned the first one?",
+      "options": [
+        "Hid it in the temple",
+        "Sent it to Babylon",
+        "Dictated another with additional words",
+        "Buried it outside Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 36:32"
+    },
+    {
+      "id": "jeremiah-hard-11",
+      "text": "How many years did Jeremiah prophesy the Babylonian captivity would last?",
+      "options": [
+        "40 years",
+        "70 years",
+        "100 years",
+        "120 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 25:11-12"
+    },
+    {
+      "id": "jeremiah-hard-12",
+      "text": "Who were the two officials who helped Jeremiah when Zedekiah placed him in the court of the guard?",
+      "options": [
+        "Gedaliah and Pashhur",
+        "Ebed-melech and Gedaliah",
+        "Baruch and Seraiah",
+        "Ebed-melech and Jehucal"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Jeremiah 38:1"
+    },
+    {
+      "id": "jeremiah-hard-13",
+      "text": "What happened to Zedekiah's sons according to Jeremiah's account?",
+      "options": [
+        "They were taken to Babylon as hostages",
+        "They were made servants in the king's palace",
+        "They were slaughtered before his eyes",
+        "They escaped to Egypt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 39:6"
+    },
+    {
+      "id": "jeremiah-hard-14",
+      "text": "What specific dietary restriction did the Rechabites maintain, according to Jeremiah?",
+      "options": [
+        "They ate no meat",
+        "They drank no wine",
+        "They ate no leavened bread",
+        "They consumed no fruit from trees"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 35:6"
+    },
+    {
+      "id": "jeremiah-hard-15",
+      "text": "What was the name of the scribe to whom Jeremiah dictated his prophecies?",
+      "options": [
+        "Elasah",
+        "Gemariah",
+        "Baruch",
+        "Seraiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 36:4"
+    },
+    {
+      "id": "jeremiah-hard-16",
+      "text": "Which king of Judah did Jeremiah specifically prophesy would be 'buried with the burial of a donkey'?",
+      "options": [
+        "Zedekiah",
+        "Jehoahaz",
+        "Jehoiakim",
+        "Jehoiachin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 22:18-19"
+    },
+    {
+      "id": "jeremiah-hard-17",
+      "text": "What place did God forbid Jeremiah to enter according to Jeremiah 16?",
+      "options": [
+        "The temple",
+        "The king's palace",
+        "A house of mourning",
+        "A house of feasting"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Jeremiah 16:8"
+    },
+    {
+      "id": "jeremiah-hard-18",
+      "text": "What did God instruct Jeremiah to bury by the Euphrates River?",
+      "options": [
+        "A clay jar",
+        "A linen belt",
+        "A wooden yoke",
+        "A scroll of prophecies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 13:4-7"
+    },
+    {
+      "id": "jeremiah-hard-19",
+      "text": "What did Jeremiah say would happen to the bones of the kings, officials, priests, prophets, and people of Jerusalem?",
+      "options": [
+        "They would be ground to dust",
+        "They would be spread before the sun and moon",
+        "They would be carried to Babylon",
+        "They would be buried in Topheth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jeremiah 8:1-2"
+    },
+    {
+      "id": "jeremiah-hard-20",
+      "text": "According to Jeremiah 31, what new thing would God create on the earth?",
+      "options": [
+        "A new temple",
+        "A new king",
+        "A woman encompasses a man",
+        "A new priesthood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jeremiah 31:22"
+    }
+  ]
+}

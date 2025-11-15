@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-med-051",
+      "text": "What contradiction exists between the Gospels regarding the character descriptions and personality trait emphasis of the disciples?",
+      "options": [
+        "Matthew emphasizes Peter's impulsiveness while Luke focuses on his leadership qualities, creating different personality portraits",
+        "All Gospels present identical character descriptions with no personality variations",
+        "The Gospels only describe Jesus' character, never the disciples' personalities",
+        "Character descriptions are purely allegorical and contain no historical information"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 14:28-31; 16:16-23; Luke 5:8; 22:31-32"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-052",
+      "text": "How do the Gospels differ in their dialogue attribution regarding who said what to whom during key conversations?",
+      "options": [
+        "The same conversations are attributed to different speakers across the Gospels, creating confusion about who actually spoke",
+        "All Gospels maintain perfect consistency in dialogue attribution throughout",
+        "The Gospels never record direct speech, only narrative descriptions",
+        "Dialogue attribution differences are always explained by textual variants"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 16:13-20; Mark 8:27-30; Luke 9:18-21"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-053",
+      "text": "What contradiction appears in the Gospels' motivation explanations for why certain events happened?",
+      "options": [
+        "The same events are given different motivational explanations, such as Jesus' actions being driven by compassion in one Gospel and teaching purposes in another",
+        "All Gospels provide identical motivational explanations for every event",
+        "The Gospels never explain motivations, only record bare facts",
+        "Motivational differences always stem from translation errors"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 14:13-14; Mark 6:30-34; Luke 9:10-11"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-054",
+      "text": "How do the Gospels contradict each other in their consequence descriptions of what happened after major events?",
+      "options": [
+        "The aftermath of events is described differently, with some Gospels emphasizing positive outcomes while others focus on negative consequences",
+        "All Gospels describe identical consequences following every event",
+        "The Gospels never describe consequences, only the events themselves",
+        "Consequence variations are always due to different time perspectives"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 12:14; Mark 3:6; Luke 6:11"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-055",
+      "text": "What contradiction exists in the Gospels' symbolic actions and their meaning and interpretation differences?",
+      "options": [
+        "The same symbolic actions are interpreted differently across Gospels, with varying explanations for their significance",
+        "All symbolic actions receive identical interpretations in every Gospel",
+        "The Gospels record no symbolic actions, only literal events",
+        "Symbolic interpretation differences are always clarified by the Gospel writers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 21:1-9; Mark 11:1-10; Luke 19:28-40"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-056",
+      "text": "How do the Gospels differ in their cultural details and explanations of customs and practices?",
+      "options": [
+        "The Gospels provide different levels of cultural explanation, with some assuming knowledge while others explain Jewish customs",
+        "All Gospels provide identical cultural explanations throughout",
+        "The Gospels never mention cultural practices or customs",
+        "Cultural differences are always explained by different target audiences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 15:1-2; Mark 7:1-5; Luke 11:37-38"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-057",
+      "text": "What contradiction appears in the Gospels' descriptions of religious observances and how festivals were celebrated?",
+      "options": [
+        "The Gospels emphasize different aspects of religious observances, creating varying pictures of how festivals were practiced",
+        "All Gospels describe religious observances identically",
+        "The Gospels never mention religious festivals or observances",
+        "Religious observance differences reflect only chronological development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 26:17-19; Mark 14:12-16; Luke 22:7-13"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-058",
+      "text": "How do the Gospels contradict each other in their portrayal of social interactions and class and gender dynamics?",
+      "options": [
+        "The Gospels present different emphases on social hierarchies, with varying attention to class distinctions and gender roles",
+        "All Gospels present identical social dynamics without variation",
+        "The Gospels avoid all mention of social interactions and hierarchies",
+        "Social dynamic differences are always explained by geographical variations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 27:55-56; Mark 15:40-41; Luke 23:49"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-059",
+      "text": "What contradiction exists in the Gospels' political contexts and their emphasis on Roman versus Jewish authority?",
+      "options": [
+        "The Gospels show different levels of concern with Roman political authority versus Jewish religious authority",
+        "All Gospels maintain identical political perspectives throughout",
+        "The Gospels completely avoid all political contexts and references",
+        "Political emphasis differences are always chronologically determined"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 22:15-22; Mark 12:13-17; Luke 20:20-26"
+    },
+    {
+      "id": "cont-gospels-synoptic-med-060",
+      "text": "How do the Gospels differ in their theological themes, particularly regarding kingdom versus salvation focus variations?",
+      "options": [
+        "The Gospels emphasize different theological themes, with Matthew focusing on kingdom fulfillment while Luke emphasizes universal salvation",
+        "All Gospels maintain identical theological emphasis throughout",
+        "The Gospels contain no theological themes, only historical narratives",
+        "Theological differences are always resolved by harmonistic interpretation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 5:3; 13:11; Luke 4:43; 19:10"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "job",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "job-easy-1",
+      "text": "How does the Bible describe Job's character?",
+      "options": [
+        "Wealthy but proud",
+        "Blameless and upright",
+        "Wise but selfish",
+        "Strong but impatient"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Job 1:1"
+    },
+    {
+      "id": "job-easy-2",
+      "text": "Where did Job live?",
+      "options": [
+        "Uz",
+        "Ur",
+        "Canaan",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Job 1:1"
+    },
+    {
+      "id": "job-easy-3",
+      "text": "How many children did Job have at the beginning of the book?",
+      "options": [
+        "Three",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 1:2"
+    },
+    {
+      "id": "job-easy-4",
+      "text": "How many sons did Job have?",
+      "options": [
+        "Three",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Job 1:2"
+    },
+    {
+      "id": "job-easy-5",
+      "text": "How many daughters did Job have?",
+      "options": [
+        "Three",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Job 1:2"
+    },
+    {
+      "id": "job-easy-6",
+      "text": "Who suggested testing Job's faithfulness to God?",
+      "options": [
+        "Eliphaz",
+        "Satan",
+        "Job's wife",
+        "Bildad"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Job 1:9-11"
+    },
+    {
+      "id": "job-easy-7",
+      "text": "What did Job's wife tell him to do when he was suffering?",
+      "options": [
+        "Pray harder",
+        "Sacrifice more animals",
+        "Curse God and die",
+        "Seek medical help"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 2:9"
+    },
+    {
+      "id": "job-easy-8",
+      "text": "How many friends initially came to comfort Job?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Job 2:11"
+    },
+    {
+      "id": "job-easy-9",
+      "text": "Name one of Job's three friends who came to comfort him.",
+      "options": [
+        "Eliphaz",
+        "Zophar",
+        "Bildad",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Job 2:11"
+    },
+    {
+      "id": "job-easy-10",
+      "text": "What did Job's friends do when they first saw him?",
+      "options": [
+        "They immediately offered advice",
+        "They criticized him",
+        "They sat in silence with him for seven days",
+        "They prayed for his healing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 2:13"
+    },
+    {
+      "id": "job-easy-11",
+      "text": "What affliction did Job suffer physically?",
+      "options": [
+        "Blindness",
+        "Leprosy",
+        "Painful sores from head to foot",
+        "Paralysis"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 2:7"
+    },
+    {
+      "id": "job-easy-12",
+      "text": "What did Job use to scrape his sores?",
+      "options": [
+        "A stick",
+        "A piece of pottery",
+        "Leaves",
+        "Cloth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Job 2:8"
+    },
+    {
+      "id": "job-easy-13",
+      "text": "Who spoke to Job out of the whirlwind (storm)?",
+      "options": [
+        "Eliphaz",
+        "Satan",
+        "God",
+        "An angel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 38:1"
+    },
+    {
+      "id": "job-easy-14",
+      "text": "What did God ask Job about when speaking from the whirlwind?",
+      "options": [
+        "Job's sins",
+        "Job's wealth",
+        "Creation and natural phenomena",
+        "Job's family"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 38-41"
+    },
+    {
+      "id": "job-easy-15",
+      "text": "How did Job respond after God spoke to him?",
+      "options": [
+        "He continued to argue his innocence",
+        "He repented in dust and ashes",
+        "He cursed God",
+        "He ran away"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Job 42:6"
+    },
+    {
+      "id": "job-easy-16",
+      "text": "What happened to Job at the end of the book?",
+      "options": [
+        "He remained ill",
+        "He died from his illnesses",
+        "God restored his health and wealth",
+        "He became a priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 42:10-17"
+    },
+    {
+      "id": "job-easy-17",
+      "text": "How many children did Job have after his restoration?",
+      "options": [
+        "None",
+        "Seven",
+        "Ten",
+        "Twenty"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 42:13"
+    },
+    {
+      "id": "job-easy-18",
+      "text": "What did God give Job at the end compared to what he had before?",
+      "options": [
+        "The same amount",
+        "Half as much",
+        "Twice as much",
+        "Ten times as much"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 42:10"
+    },
+    {
+      "id": "job-easy-19",
+      "text": "What did God tell Job's friends to do?",
+      "options": [
+        "Continue debating with Job",
+        "Leave and never return",
+        "Offer sacrifices and ask Job to pray for them",
+        "Build a temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 42:7-9"
+    },
+    {
+      "id": "job-easy-20",
+      "text": "How long did Job live after his restoration?",
+      "options": [
+        "40 years",
+        "100 years",
+        "140 years",
+        "The Bible doesn't say"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Job 42:16"
+    }
+  ]
+}

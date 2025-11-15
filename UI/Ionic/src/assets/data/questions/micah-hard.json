@@ -1,0 +1,266 @@
+{
+  "bookId": "micah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "micah-hard-1",
+      "text": "What specific title is given to Micah in the opening verse?",
+      "options": [
+        "The seer",
+        "The Morashtite",
+        "The priest",
+        "The son of Imlah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 1:1"
+    },
+    {
+      "id": "micah-hard-2",
+      "text": "In Micah 1, what specific action does the prophet say he will take because of the coming judgment?",
+      "options": [
+        "Fast for forty days",
+        "Go stripped and naked",
+        "Shave his head",
+        "Put on sackcloth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 1:8"
+    },
+    {
+      "id": "micah-hard-3",
+      "text": "Which city does Micah tell not to declare their grief in?",
+      "options": [
+        "Jerusalem",
+        "Samaria",
+        "Gath",
+        "Bethlehem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 1:10"
+    },
+    {
+      "id": "micah-hard-4",
+      "text": "What wordplay does Micah use with the town of Beth Aphrah?",
+      "options": [
+        "Building/destruction",
+        "Life/death",
+        "Dust/rolling",
+        "House/field"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 1:10"
+    },
+    {
+      "id": "micah-hard-5",
+      "text": "According to Micah 2, what do the powerful people covet?",
+      "options": [
+        "Gold and silver",
+        "Fields and houses",
+        "Thrones and kingdoms",
+        "Fame and glory"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 2:2"
+    },
+    {
+      "id": "micah-hard-6",
+      "text": "What does Micah say the false prophets prohibit?",
+      "options": [
+        "Preaching",
+        "Worship",
+        "Sacrifices",
+        "Prophesying"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Micah 2:6"
+    },
+    {
+      "id": "micah-hard-7",
+      "text": "Who does Micah say will go before the remnant of Israel?",
+      "options": [
+        "The Lord",
+        "The king",
+        "The breaker",
+        "The prophet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 2:13"
+    },
+    {
+      "id": "micah-hard-8",
+      "text": "What specific body parts does Micah say the rulers tear from the people?",
+      "options": [
+        "Hearts and souls",
+        "Skin and flesh",
+        "Hands and feet",
+        "Eyes and ears"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 3:2-3"
+    },
+    {
+      "id": "micah-hard-9",
+      "text": "In Micah's condemnation, what are the rulers doing to the people's bones?",
+      "options": [
+        "Breaking them",
+        "Crushing them to dust",
+        "Throwing them away",
+        "Chopping them in pieces as for the pot"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Micah 3:3"
+    },
+    {
+      "id": "micah-hard-10",
+      "text": "What does Micah say the Lord will do to prophets who make the people err?",
+      "options": [
+        "Make it night for them with no vision",
+        "Strike them with leprosy",
+        "Remove them from the land",
+        "Turn their words against them"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Micah 3:6"
+    },
+    {
+      "id": "micah-hard-11",
+      "text": "How does Micah describe Jerusalem's destruction?",
+      "options": [
+        "Like a forest consumed by fire",
+        "Like a city overthrown by enemies",
+        "Zion shall be plowed as a field",
+        "Like a flood washing away a village"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 3:12"
+    },
+    {
+      "id": "micah-hard-12",
+      "text": "In Micah's vision of the future, from where will the law go forth?",
+      "options": [
+        "Bethlehem",
+        "Mount Sinai",
+        "Zion",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 4:2"
+    },
+    {
+      "id": "micah-hard-13",
+      "text": "What specific agricultural tools will swords be beaten into?",
+      "options": [
+        "Sickles",
+        "Plowshares",
+        "Axes",
+        "Rakes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 4:3"
+    },
+    {
+      "id": "micah-hard-14",
+      "text": "What will happen to the lame according to Micah's prophecy?",
+      "options": [
+        "They will be healed",
+        "They will become a remnant",
+        "They will be left behind",
+        "They will become priests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 4:7"
+    },
+    {
+      "id": "micah-hard-15",
+      "text": "Where does Micah say the daughter of Zion will go into exile?",
+      "options": [
+        "Egypt",
+        "Assyria",
+        "Babylon",
+        "Persia"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 4:10"
+    },
+    {
+      "id": "micah-hard-16",
+      "text": "What does Micah prophesy about the ruler from Bethlehem's family?",
+      "options": [
+        "They will rule forever",
+        "They will be priests",
+        "The rest of his brothers will return to the people of Israel",
+        "They will rebuild the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 5:3"
+    },
+    {
+      "id": "micah-hard-17",
+      "text": "How many shepherds and princes will be raised against Assyria?",
+      "options": [
+        "Five and four",
+        "Seven and eight",
+        "Three and four",
+        "Twelve and twelve"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 5:5"
+    },
+    {
+      "id": "micah-hard-18",
+      "text": "What does Micah say God will destroy from the midst of His people?",
+      "options": [
+        "False prophets and priests",
+        "Horses and chariots",
+        "Fortified cities and strongholds",
+        "Gold and silver idols"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 5:10"
+    },
+    {
+      "id": "micah-hard-19",
+      "text": "What specific items does Micah mention the Lord requiring instead of thousands of rams?",
+      "options": [
+        "A broken heart and contrite spirit",
+        "Justice, mercy, and humility",
+        "Love and faithfulness",
+        "Righteousness and peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Micah 6:7-8"
+    },
+    {
+      "id": "micah-hard-20",
+      "text": "To whom does Micah compare God in his final praise?",
+      "options": [
+        "A mighty warrior",
+        "A loving father",
+        "No one - he is incomparable",
+        "A righteous judge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Micah 7:18"
+    }
+  ]
+}

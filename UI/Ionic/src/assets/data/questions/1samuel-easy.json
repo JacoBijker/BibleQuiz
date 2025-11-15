@@ -1,0 +1,266 @@
+{
+  "bookId": "1samuel",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1samuel-easy-1",
+      "text": "Who was Samuel's mother?",
+      "options": [
+        "Ruth",
+        "Hannah",
+        "Naomi",
+        "Rachel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 1:20"
+    },
+    {
+      "id": "1samuel-easy-2",
+      "text": "What promise did Hannah make to God if He gave her a son?",
+      "options": [
+        "To name him after his father",
+        "To dedicate him to God's service",
+        "To give him the best education",
+        "To raise him as a king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 1:11"
+    },
+    {
+      "id": "1samuel-easy-3",
+      "text": "Who was the high priest when Samuel was born?",
+      "options": [
+        "Aaron",
+        "Zadok",
+        "Eli",
+        "Abiathar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 1:9"
+    },
+    {
+      "id": "1samuel-easy-4",
+      "text": "What did Eli mistakenly think about Hannah when she was praying?",
+      "options": [
+        "That she was sleeping",
+        "That she was drunk",
+        "That she was ill",
+        "That she was singing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 1:13-14"
+    },
+    {
+      "id": "1samuel-easy-5",
+      "text": "What were the names of Eli's sons?",
+      "options": [
+        "Nadab and Abihu",
+        "Cain and Abel",
+        "Hophni and Phinehas",
+        "Shem and Ham"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 1:3"
+    },
+    {
+      "id": "1samuel-easy-6",
+      "text": "How did God call to Samuel during the night?",
+      "options": [
+        "Through a dream",
+        "Through a burning bush",
+        "By calling his name",
+        "Through an angel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 3:4"
+    },
+    {
+      "id": "1samuel-easy-7",
+      "text": "Who did Samuel think was calling him during the night?",
+      "options": [
+        "His mother",
+        "God",
+        "Eli",
+        "An intruder"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 3:5"
+    },
+    {
+      "id": "1samuel-easy-8",
+      "text": "What did the Israelites ask Samuel for that displeased him?",
+      "options": [
+        "More food",
+        "A king",
+        "New sacrifices",
+        "To leave them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 8:6"
+    },
+    {
+      "id": "1samuel-easy-9",
+      "text": "Who was chosen as the first king of Israel?",
+      "options": [
+        "David",
+        "Samuel",
+        "Saul",
+        "Solomon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 10:24"
+    },
+    {
+      "id": "1samuel-easy-10",
+      "text": "From which tribe was Saul?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Levi",
+        "Ephraim"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 9:1-2"
+    },
+    {
+      "id": "1samuel-easy-11",
+      "text": "Why was Saul looking for Samuel initially?",
+      "options": [
+        "To be anointed king",
+        "To find his father's lost donkeys",
+        "To make a sacrifice",
+        "To get a blessing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 9:3"
+    },
+    {
+      "id": "1samuel-easy-12",
+      "text": "Who killed Goliath?",
+      "options": [
+        "Saul",
+        "Jonathan",
+        "Samuel",
+        "David"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 Samuel 17:49-50"
+    },
+    {
+      "id": "1samuel-easy-13",
+      "text": "What weapon did David use to kill Goliath?",
+      "options": [
+        "A sword",
+        "A spear",
+        "A sling",
+        "A bow and arrow"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 17:49"
+    },
+    {
+      "id": "1samuel-easy-14",
+      "text": "Who was David's closest friend in Saul's household?",
+      "options": [
+        "Saul",
+        "Jonathan",
+        "Michal",
+        "Abner"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 18:1"
+    },
+    {
+      "id": "1samuel-easy-15",
+      "text": "Why did Saul become jealous of David?",
+      "options": [
+        "David was taller",
+        "David was richer",
+        "People praised David more",
+        "God spoke only to David"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 18:7-8"
+    },
+    {
+      "id": "1samuel-easy-16",
+      "text": "What did Saul throw at David while he was playing music?",
+      "options": [
+        "A cup",
+        "A spear",
+        "A crown",
+        "A stone"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 18:10-11"
+    },
+    {
+      "id": "1samuel-easy-17",
+      "text": "Who helped David escape from Saul through a window?",
+      "options": [
+        "Jonathan",
+        "Samuel",
+        "Michal",
+        "Abigail"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 19:12"
+    },
+    {
+      "id": "1samuel-easy-18",
+      "text": "What did David cut from Saul in the cave?",
+      "options": [
+        "His hair",
+        "A piece of his robe",
+        "His belt",
+        "His sleeve"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 24:4"
+    },
+    {
+      "id": "1samuel-easy-19",
+      "text": "Which prophet anointed David as future king?",
+      "options": [
+        "Nathan",
+        "Elijah",
+        "Samuel",
+        "Gad"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Samuel 16:13"
+    },
+    {
+      "id": "1samuel-easy-20",
+      "text": "How did Samuel describe God's choice of David compared to his brothers?",
+      "options": [
+        "God looks at outward appearance",
+        "God looks at the heart",
+        "God prefers the youngest",
+        "God chooses the strongest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Samuel 16:7"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "jude",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "jude-medium-1",
+      "text": "What specific relationship does Jude claim to have with James?",
+      "options": [
+        "Father",
+        "Son",
+        "Brother",
+        "Cousin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:1"
+    },
+    {
+      "id": "jude-medium-2",
+      "text": "What three qualities does Jude attribute to the recipients of his letter?",
+      "options": [
+        "Called, beloved, and kept",
+        "Faithful, hopeful, and loving",
+        "Chosen, royal, and holy",
+        "Steadfast, immovable, and abounding"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jude 1:1"
+    },
+    {
+      "id": "jude-medium-3",
+      "text": "What does Jude say that the ungodly people are doing to the grace of God?",
+      "options": [
+        "Ignoring it",
+        "Perverting it into sensuality",
+        "Misunderstanding it",
+        "Preaching against it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:4"
+    },
+    {
+      "id": "jude-medium-4",
+      "text": "According to Jude, who are these ungodly people denying?",
+      "options": [
+        "The apostles",
+        "The prophets",
+        "Our only Master and Lord, Jesus Christ",
+        "The Holy Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:4"
+    },
+    {
+      "id": "jude-medium-5",
+      "text": "What happened to the people whom the Lord saved from Egypt, according to Jude?",
+      "options": [
+        "He later destroyed those who did not believe",
+        "He later scattered them among the nations",
+        "He later brought them back to Egypt",
+        "He later made them kings over many nations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jude 1:5"
+    },
+    {
+      "id": "jude-medium-6",
+      "text": "What does Jude say about the angels who did not stay within their own position of authority?",
+      "options": [
+        "They were forgiven and restored",
+        "They were kept in eternal chains under gloomy darkness until judgment",
+        "They were immediately destroyed",
+        "They were forced to serve humans"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:6"
+    },
+    {
+      "id": "jude-medium-7",
+      "text": "What specific sin does Jude attribute to Sodom and Gomorrah and the surrounding cities?",
+      "options": [
+        "Idolatry",
+        "Murder",
+        "Indulged in sexual immorality and pursued unnatural desire",
+        "Greed and theft"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:7"
+    },
+    {
+      "id": "jude-medium-8",
+      "text": "What punishment do Sodom and Gomorrah serve as an example of, according to Jude?",
+      "options": [
+        "Temporary judgment",
+        "The punishment of eternal fire",
+        "God's mercy",
+        "God's forgiveness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:7"
+    },
+    {
+      "id": "jude-medium-9",
+      "text": "What three things does Jude say the dreamers defile?",
+      "options": [
+        "The church, the faith, and the apostles",
+        "The body, the mind, and the spirit",
+        "The flesh, reject authority, and blaspheme the glorious ones",
+        "The law, the prophets, and the teachings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:8"
+    },
+    {
+      "id": "jude-medium-10",
+      "text": "What did Michael the archangel not do when disputing with the devil?",
+      "options": [
+        "He did not rebuke him",
+        "He did not pronounce a blasphemous judgment against him",
+        "He did not call on other angels",
+        "He did not refer to Scripture"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:9"
+    },
+    {
+      "id": "jude-medium-11",
+      "text": "What did Michael say to the devil during their dispute?",
+      "options": [
+        "\"Get behind me, Satan!\"",
+        "\"Be gone from here!\"",
+        "\"The Lord rebuke you!\"",
+        "\"I cast you out!\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:9"
+    },
+    {
+      "id": "jude-medium-12",
+      "text": "To what three Old Testament figures does Jude compare the ungodly people?",
+      "options": [
+        "Adam, Noah, and Abraham",
+        "Cain, Balaam, and Korah",
+        "Moses, Aaron, and Joshua",
+        "David, Solomon, and Saul"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:11"
+    },
+    {
+      "id": "jude-medium-13",
+      "text": "What metaphor does Jude use to describe these people at love feasts?",
+      "options": [
+        "Wolves among sheep",
+        "Hidden reefs",
+        "Weeds among wheat",
+        "Thorns among roses"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:12"
+    },
+    {
+      "id": "jude-medium-14",
+      "text": "What natural elements does Jude compare these ungodly people to?",
+      "options": [
+        "Mountains and valleys",
+        "Rivers and lakes",
+        "Clouds and trees and waves and stars",
+        "Sun and moon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:12-13"
+    },
+    {
+      "id": "jude-medium-15",
+      "text": "How does Jude describe the clouds in his metaphor?",
+      "options": [
+        "Dark and stormy",
+        "Waterless, swept along by winds",
+        "Full of rain and thunder",
+        "High and unreachable"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:12"
+    },
+    {
+      "id": "jude-medium-16",
+      "text": "How does Jude describe the trees in his metaphor?",
+      "options": [
+        "Fruitful autumn trees",
+        "Tall and strong trees",
+        "Fruitless autumn trees, twice dead, uprooted",
+        "Young and growing trees"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jude 1:12"
+    },
+    {
+      "id": "jude-medium-17",
+      "text": "How does Jude describe the waves in his metaphor?",
+      "options": [
+        "Calm and gentle",
+        "Wild waves of the sea, casting up the foam of their own shame",
+        "Powerful and destructive",
+        "Clear and refreshing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:13"
+    },
+    {
+      "id": "jude-medium-18",
+      "text": "How does Jude describe the stars in his metaphor?",
+      "options": [
+        "Bright and guiding",
+        "Wandering stars, for whom the gloom of utter darkness has been reserved forever",
+        "Numerous and countless",
+        "Rising and setting"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jude 1:13"
+    },
+    {
+      "id": "jude-medium-19",
+      "text": "What are the ungodly people following, according to Jude?",
+      "options": [
+        "Their own sinful desires",
+        "False teachers",
+        "Satan",
+        "Pagan religions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jude 1:16"
+    },
+    {
+      "id": "jude-medium-20",
+      "text": "What does Jude say these ungodly people do with their mouths?",
+      "options": [
+        "Speak the truth",
+        "Speak in tongues",
+        "Speak arrogantly",
+        "Speak arrogantly and show favoritism to gain advantage"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Jude 1:16"
+    }
+  ]
+}

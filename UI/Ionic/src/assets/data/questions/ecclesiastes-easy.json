@@ -1,0 +1,266 @@
+{
+  "bookId": "ecclesiastes",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "ecclesiastes-easy-1",
+      "text": "Who is traditionally believed to be the author of Ecclesiastes?",
+      "options": [
+        "David",
+        "Solomon",
+        "Isaiah",
+        "Jeremiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 1:1"
+    },
+    {
+      "id": "ecclesiastes-easy-2",
+      "text": "What Hebrew word, meaning 'vanity' or 'meaningless', is repeated throughout Ecclesiastes?",
+      "options": [
+        "Shalom",
+        "Hevel",
+        "Tov",
+        "Chesed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 1:2"
+    },
+    {
+      "id": "ecclesiastes-easy-3",
+      "text": "How does the author of Ecclesiastes refer to himself?",
+      "options": [
+        "The Preacher",
+        "The Prophet",
+        "The Priest",
+        "The King"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 1:1"
+    },
+    {
+      "id": "ecclesiastes-easy-4",
+      "text": "What is described as 'a chasing after the wind' in Ecclesiastes?",
+      "options": [
+        "Faith",
+        "Wisdom",
+        "Toil",
+        "Righteousness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 1:14"
+    },
+    {
+      "id": "ecclesiastes-easy-5",
+      "text": "According to Ecclesiastes, what happens to both the wise and the foolish?",
+      "options": [
+        "They both become rich",
+        "They both die",
+        "They both find happiness",
+        "They both gain wisdom eventually"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 2:16"
+    },
+    {
+      "id": "ecclesiastes-easy-6",
+      "text": "According to Ecclesiastes, what is there a time and season for?",
+      "options": [
+        "Only good things",
+        "Only important things",
+        "Everything",
+        "Only what God approves"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 3:1"
+    },
+    {
+      "id": "ecclesiastes-easy-7",
+      "text": "According to Ecclesiastes, what is a living dog better than?",
+      "options": [
+        "A living lion",
+        "A dead lion",
+        "Nothing",
+        "A dead dog"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 9:4"
+    },
+    {
+      "id": "ecclesiastes-easy-8",
+      "text": "What does Ecclesiastes say about trying to understand everything?",
+      "options": [
+        "It is possible with enough study",
+        "It is the purpose of life",
+        "It is wearisome",
+        "It is forbidden"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 12:12"
+    },
+    {
+      "id": "ecclesiastes-easy-9",
+      "text": "According to Ecclesiastes, what is better than one?",
+      "options": [
+        "Three",
+        "Two",
+        "None",
+        "Many"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 4:9"
+    },
+    {
+      "id": "ecclesiastes-easy-10",
+      "text": "In Ecclesiastes, what is said to be the 'end of the matter'?",
+      "options": [
+        "To fear God and keep his commandments",
+        "To enjoy life while you can",
+        "To gain wisdom and knowledge",
+        "To accept that everything is meaningless"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 12:13"
+    },
+    {
+      "id": "ecclesiastes-easy-11",
+      "text": "What does Ecclesiastes say about those who increase knowledge?",
+      "options": [
+        "They increase joy",
+        "They increase sorrow",
+        "They increase wealth",
+        "They increase status"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 1:18"
+    },
+    {
+      "id": "ecclesiastes-easy-12",
+      "text": "According to Ecclesiastes, what is better than the day of one's birth?",
+      "options": [
+        "The day of one's death",
+        "The day of one's marriage",
+        "The day of one's success",
+        "The day of one's retirement"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 7:1"
+    },
+    {
+      "id": "ecclesiastes-easy-13",
+      "text": "What is described as 'a grievous evil' in Ecclesiastes?",
+      "options": [
+        "Poverty",
+        "Sickness",
+        "Wealth hoarded to one's hurt",
+        "Pride"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 5:13"
+    },
+    {
+      "id": "ecclesiastes-easy-14",
+      "text": "What is the Preacher's conclusion about the value of wisdom?",
+      "options": [
+        "It has no value",
+        "It is better than folly",
+        "It is the same as folly",
+        "It only has value for the rich"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 2:13"
+    },
+    {
+      "id": "ecclesiastes-easy-15",
+      "text": "According to Ecclesiastes, what should you do in the days of your youth?",
+      "options": [
+        "Store up wealth",
+        "Remember your Creator",
+        "Gain education",
+        "Travel widely"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 12:1"
+    },
+    {
+      "id": "ecclesiastes-easy-16",
+      "text": "What metaphor does Ecclesiastes use to describe old age?",
+      "options": [
+        "A withering tree",
+        "A crumbling house",
+        "A setting sun",
+        "A broken pot"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 12:3-7"
+    },
+    {
+      "id": "ecclesiastes-easy-17",
+      "text": "What does Ecclesiastes recommend we do with our bread?",
+      "options": [
+        "Share it with neighbors",
+        "Cast it upon the waters",
+        "Save it for a rainy day",
+        "Bake it with honey"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 11:1"
+    },
+    {
+      "id": "ecclesiastes-easy-18",
+      "text": "According to Ecclesiastes, what is 'better than weapons of war'?",
+      "options": [
+        "Wisdom",
+        "Love",
+        "Peace",
+        "Prayer"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 9:18"
+    },
+    {
+      "id": "ecclesiastes-easy-19",
+      "text": "In Ecclesiastes, what is compared to a golden bowl being broken?",
+      "options": [
+        "Loss of wealth",
+        "Loss of health",
+        "Death",
+        "Loss of friendship"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 12:6"
+    },
+    {
+      "id": "ecclesiastes-easy-20",
+      "text": "What does Ecclesiastes say about money?",
+      "options": [
+        "It is the root of all evil",
+        "It answers everything",
+        "It cannot satisfy",
+        "It is a blessing from God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ecclesiastes 10:19"
+    }
+  ]
+}

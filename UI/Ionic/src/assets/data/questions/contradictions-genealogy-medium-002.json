@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-genealogy-med-011",
+      "text": "What contradiction exists regarding Judah's tribal genealogy connections to the Davidic line in different biblical accounts?",
+      "options": [
+        "Judah's sons are listed in different orders with conflicting tribal leadership claims",
+        "The genealogies are completely consistent across all biblical books",
+        "Only minor spelling variations exist without substantial contradictions",
+        "The differences reflect different manuscript traditions only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 38:3-5; 1 Chronicles 2:3-4; Matthew 1:3"
+    },
+    {
+      "id": "cont-genealogy-med-012",
+      "text": "How do the genealogical accounts of Jesus differ when tracing through Solomon versus Nathan as David's sons?",
+      "options": [
+        "Matthew traces through Solomon while Luke traces through Nathan, creating two different lineages",
+        "Both genealogies trace through Solomon identically",
+        "Both genealogies trace through Nathan identically", 
+        "The genealogies merge at David without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:6-7; Luke 3:31"
+    },
+    {
+      "id": "cont-genealogy-med-013",
+      "text": "What genealogical placement issues exist with Abiud and Eliakim in Matthew's genealogy?",
+      "options": [
+        "These names appear in Matthew's genealogy but have no clear Old Testament genealogical basis or verification",
+        "They are perfectly documented in Chronicles genealogies",
+        "They appear consistently in all genealogical records",
+        "They are alternative names for well-known biblical figures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium", 
+      "reference": "Matthew 1:13; 1 Chronicles 3:17-24"
+    },
+    {
+      "id": "cont-genealogy-med-014",
+      "text": "How does Zadok the priest's lineage create contradictions in biblical genealogies?",
+      "options": [
+        "Zadok's genealogical connections to Aaron's line are unclear and inconsistent across different accounts",
+        "Zadok's genealogy is perfectly clear in all biblical accounts",
+        "Zadok is consistently placed as a Levite in all records",
+        "No genealogical issues exist with Zadok's priestly line"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 8:17; 1 Chronicles 6:8-15; 1 Chronicles 24:3"
+    },
+    {
+      "id": "cont-genealogy-med-015",
+      "text": "What contradiction exists with Achim and Eliud's genealogical positioning in Jesus' lineage?",
+      "options": [
+        "These names appear in Matthew's post-exilic genealogy but lack verification in Old Testament genealogical records",
+        "They are clearly documented in Ezra and Nehemiah",
+        "They appear in multiple Old Testament genealogies",
+        "They are alternative spellings of known biblical names"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:14; Ezra 2:1-67; Nehemiah 7:6-68"
+    },
+    {
+      "id": "cont-genealogy-med-016",
+      "text": "How does the use of 'Jacob' versus 'Israel' in genealogies create interpretive contradictions?",
+      "options": [
+        "Some genealogies use Jacob while others use Israel for the same person, creating potential confusion about identity",
+        "The names are used consistently throughout all genealogies",
+        "Only 'Jacob' is used in genealogical records",
+        "Only 'Israel' is used in genealogical records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 35:10; Matthew 1:2; Luke 3:34"
+    },
+    {
+      "id": "cont-genealogy-med-017",
+      "text": "What genealogical contradictions exist regarding Benjamin's sons in different biblical enumerations?",
+      "options": [
+        "Different passages list varying numbers and names of Benjamin's sons with conflicting details",
+        "Benjamin's sons are listed identically in all biblical accounts",
+        "Only minor spelling variations exist without substantial differences",
+        "The accounts complement each other without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 46:21; 1 Chronicles 7:6-12; 1 Chronicles 8:1-40"
+    },
+    {
+      "id": "cont-genealogy-med-018",
+      "text": "How do Levi's descendant counting variations create genealogical contradictions?",
+      "options": [
+        "Different biblical books enumerate Levi's descendants with varying numbers and organizational structures",
+        "Levi's descendants are counted identically across all biblical books",
+        "Only the priestly lines show variations, not the genealogies",
+        "The variations reflect different time periods only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 3:14-39; 1 Chronicles 6:1-81; Ezra 2:36-42"
+    },
+    {
+      "id": "cont-genealogy-med-019",
+      "text": "What genealogical complications arise from Manasseh's half-tribe status in biblical records?",
+      "options": [
+        "Manasseh's genealogies are divided between territories with conflicting tribal connections and inheritance claims",
+        "Manasseh's genealogy is straightforward across all biblical accounts",
+        "The half-tribe designation creates no genealogical issues",
+        "All genealogical records handle Manasseh's status consistently"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 32:33; Joshua 17:1-6; 1 Chronicles 7:14-19"
+    },
+    {
+      "id": "cont-genealogy-med-020",
+      "text": "How do Ephraim and Manasseh's adoption versus inheritance create genealogical contradictions?",
+      "options": [
+        "Their status as adopted sons of Jacob versus grandsons creates conflicting genealogical positioning in tribal records",
+        "Their genealogical status is clearly consistent throughout all biblical accounts",
+        "The adoption has no impact on genealogical records",
+        "They are always treated as grandsons in genealogies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 48:5-6; Numbers 1:32-35; 1 Chronicles 7:20-29"
+    }
+  ]
+}

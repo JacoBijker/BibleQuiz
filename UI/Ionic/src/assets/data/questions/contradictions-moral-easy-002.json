@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-moral-011",
+      "text": "What contradiction exists between Jesus' teaching about caring for the poor and the wealth accumulation described for Solomon?",
+      "options": [
+        "Jesus said 'sell everything and give to the poor' while Solomon accumulated vast wealth that God blessed",
+        "Both teachings are consistent because wealth is always good when blessed by God",
+        "There is no contradiction because Jesus was speaking only to one rich man",
+        "Solomon's wealth was temporary while Jesus spoke of eternal riches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 19:21; Luke 18:22; 1 Kings 10:14-29"
+    },
+    {
+      "id": "cont-moral-012",
+      "text": "How do the hospitality commands in Hebrews contradict the exclusion practices commanded in Deuteronomy?",
+      "options": [
+        "Hebrews says 'show hospitality to strangers' while Deuteronomy commands driving out foreigners from the land",
+        "Both passages refer to different types of strangers so there's no contradiction",
+        "The commands apply to different time periods only",
+        "Hospitality and exclusion can coexist without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hebrews 13:2; Deuteronomy 7:1-5"
+    },
+    {
+      "id": "cont-moral-013",
+      "text": "What contradiction appears between the commandment against lying and the biblical accounts where deception is rewarded?",
+      "options": [
+        "The ninth commandment forbids bearing false witness, yet Rahab is praised for lying to protect the spies",
+        "Rahab wasn't technically lying because she was protecting God's people",
+        "The commandment only applies to false witness in legal settings",
+        "There is no contradiction because all deception in the Bible is condemned"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 20:16; Joshua 2:1-6; Hebrews 11:31"
+    },
+    {
+      "id": "cont-moral-014",
+      "text": "How do biblical teachings on individual responsibility contradict accounts of collective punishment?",
+      "options": [
+        "Ezekiel teaches 'the soul who sins shall die' while God punishes entire families for one person's sin",
+        "Individual and collective responsibility operate in different spheres without contradiction",
+        "Collective punishment only applied in the Old Testament period",
+        "The contradiction is resolved through understanding covenant relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 18:20; Exodus 20:5; Joshua 7:24-25"
+    },
+    {
+      "id": "cont-moral-015",
+      "text": "What tension exists between God's mercy and His strict justice as portrayed in different biblical passages?",
+      "options": [
+        "God is described as 'slow to anger and abounding in mercy' yet also as one who 'will by no means clear the guilty'",
+        "God's mercy and justice are always perfectly balanced without tension",
+        "Mercy applies only to believers while justice applies to unbelievers",
+        "The passages refer to different aspects of God's character that don't conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 34:6-7; Nahum 1:3"
+    },
+    {
+      "id": "cont-moral-016",
+      "text": "How do inclusive passages in the Bible contradict exclusive practices commanded elsewhere?",
+      "options": [
+        "Paul declares 'there is neither Jew nor Greek' while the law commands separation from foreign nations",
+        "Inclusion and exclusion refer to different contexts so there's no contradiction",
+        "The exclusive commands were only temporary until Christ came",
+        "Both teachings can be followed simultaneously without conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Galatians 3:28; Ezra 10:10-11; Nehemiah 13:23-27"
+    },
+    {
+      "id": "cont-moral-017",
+      "text": "What contradiction appears between biblical commands for humility and accounts of justified pride?",
+      "options": [
+        "Scripture commands 'do nothing from pride' yet Paul boasts about his accomplishments and sufferings",
+        "Paul's boasting was actually humility because he gave credit to God",
+        "The commands against pride apply only to sinful pride, not legitimate accomplishments",
+        "There is no contradiction because humility and pride serve different purposes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Philippians 2:3; 2 Corinthians 11:16-33; 2 Corinthians 12:1-10"
+    },
+    {
+      "id": "cont-moral-018",
+      "text": "How do Jesus' teachings on service contradict Old Testament models of domination?",
+      "options": [
+        "Jesus said 'whoever wants to be great must be a servant' while Old Testament kings ruled with absolute authority",
+        "Service and authority are different concepts that don't contradict each other",
+        "Jesus was only speaking about spiritual leadership, not civil government",
+        "The Old Testament kings were meant to be servant leaders too"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 10:43-44; 1 Samuel 8:11-18; 1 Kings 12:4-14"
+    },
+    {
+      "id": "cont-moral-019",
+      "text": "What tension exists between biblical calls for peace and instructions for conflict resolution through force?",
+      "options": [
+        "Jesus said 'blessed are the peacemakers' while Moses commanded Israel to 'utterly destroy' their enemies",
+        "Peace and warfare apply to different covenants without contradiction",
+        "Jesus was speaking about spiritual peace while Moses dealt with physical threats",
+        "Both peace and just war can coexist in biblical teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:9; Deuteronomy 20:16-17"
+    },
+    {
+      "id": "cont-moral-020",
+      "text": "How do teachings on generosity contradict instructions for self-preservation?",
+      "options": [
+        "Paul commands 'give to anyone who asks' while Proverbs warns against giving to sluggards and fools",
+        "Generosity and wisdom in giving are complementary, not contradictory",
+        "Paul's command applies only to giving within the church community",
+        "The Proverbs warnings refer to business relationships, not charitable giving"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:42; Luke 6:30; Proverbs 19:15; Proverbs 23:20-21"
+    }
+  ]
+}

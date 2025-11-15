@@ -1,0 +1,266 @@
+{
+  "bookId": "jonah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "jonah-easy-1",
+      "text": "To which city did God tell Jonah to go and preach?",
+      "options": [
+        "Jerusalem",
+        "Babylon",
+        "Nineveh",
+        "Tarshish"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 1:2"
+    },
+    {
+      "id": "jonah-easy-2",
+      "text": "What did Jonah do when God told him to go to Nineveh?",
+      "options": [
+        "He went immediately",
+        "He prayed for guidance",
+        "He fled in the opposite direction",
+        "He asked for a different assignment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 1:3"
+    },
+    {
+      "id": "jonah-easy-3",
+      "text": "Where did Jonah try to flee to?",
+      "options": [
+        "Egypt",
+        "Tarshish",
+        "Joppa",
+        "Damascus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 1:3"
+    },
+    {
+      "id": "jonah-easy-4",
+      "text": "What happened soon after Jonah boarded the ship?",
+      "options": [
+        "A great wind and storm arose",
+        "Pirates attacked the ship",
+        "The ship hit a reef",
+        "The crew discovered he was a prophet"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jonah 1:4"
+    },
+    {
+      "id": "jonah-easy-5",
+      "text": "What was Jonah doing during the storm?",
+      "options": [
+        "Praying",
+        "Helping the sailors",
+        "Sleeping",
+        "Crying"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 1:5"
+    },
+    {
+      "id": "jonah-easy-6",
+      "text": "How did the sailors decide who was responsible for the storm?",
+      "options": [
+        "They interrogated everyone",
+        "They cast lots",
+        "They asked Jonah directly",
+        "They prayed for a sign"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 1:7"
+    },
+    {
+      "id": "jonah-easy-7",
+      "text": "What did Jonah tell the sailors to do to him to calm the storm?",
+      "options": [
+        "Pray for him",
+        "Give him water",
+        "Let him steer the ship",
+        "Throw him into the sea"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Jonah 1:12"
+    },
+    {
+      "id": "jonah-easy-8",
+      "text": "What happened when the sailors threw Jonah overboard?",
+      "options": [
+        "He drowned immediately",
+        "The sea grew calm",
+        "A boat rescued him",
+        "Lightning struck the water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 1:15"
+    },
+    {
+      "id": "jonah-easy-9",
+      "text": "What did God provide to swallow Jonah?",
+      "options": [
+        "A whale",
+        "A great fish",
+        "A sea monster",
+        "A crocodile"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 1:17"
+    },
+    {
+      "id": "jonah-easy-10",
+      "text": "How long was Jonah inside the great fish?",
+      "options": [
+        "One day and one night",
+        "Two days and two nights",
+        "Three days and three nights",
+        "Seven days and seven nights"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 1:17"
+    },
+    {
+      "id": "jonah-easy-11",
+      "text": "What did Jonah do while inside the fish?",
+      "options": [
+        "He slept",
+        "He prayed",
+        "He tried to escape",
+        "He was unconscious"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 2:1"
+    },
+    {
+      "id": "jonah-easy-12",
+      "text": "What happened after Jonah prayed inside the fish?",
+      "options": [
+        "The fish sank to the bottom of the sea",
+        "The fish died",
+        "The fish vomited him onto dry land",
+        "The fish took him back to Joppa"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 2:10"
+    },
+    {
+      "id": "jonah-easy-13",
+      "text": "What did God tell Jonah to do after he was delivered from the fish?",
+      "options": [
+        "Return home",
+        "Go to Nineveh",
+        "Build an altar",
+        "Write a book"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 3:1-2"
+    },
+    {
+      "id": "jonah-easy-14",
+      "text": "What message did Jonah preach to the people of Nineveh?",
+      "options": [
+        "\"Turn from your evil ways\"",
+        "\"God loves you\"",
+        "\"Forty days and Nineveh will be overthrown\"",
+        "\"Build a temple to the Lord\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 3:4"
+    },
+    {
+      "id": "jonah-easy-15",
+      "text": "How did the people of Nineveh respond to Jonah's message?",
+      "options": [
+        "They ignored him",
+        "They believed God and declared a fast",
+        "They threw him in prison",
+        "They laughed at him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 3:5"
+    },
+    {
+      "id": "jonah-easy-16",
+      "text": "What did the king of Nineveh do when he heard Jonah's message?",
+      "options": [
+        "He ordered Jonah's arrest",
+        "He ignored the message",
+        "He put on sackcloth and sat in ashes",
+        "He consulted his advisors"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 3:6"
+    },
+    {
+      "id": "jonah-easy-17",
+      "text": "How did God respond to Nineveh's repentance?",
+      "options": [
+        "He still destroyed the city",
+        "He relented and did not bring destruction",
+        "He postponed judgment for 100 years",
+        "He made Jonah their king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jonah 3:10"
+    },
+    {
+      "id": "jonah-easy-18",
+      "text": "How did Jonah feel when God spared Nineveh?",
+      "options": [
+        "Happy",
+        "Relieved",
+        "Displeased and angry",
+        "Confused"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 4:1"
+    },
+    {
+      "id": "jonah-easy-19",
+      "text": "What did God provide to give Jonah shade outside the city?",
+      "options": [
+        "A cloud",
+        "A tent",
+        "A vine or plant",
+        "An umbrella"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jonah 4:6"
+    },
+    {
+      "id": "jonah-easy-20",
+      "text": "What happened to the plant that provided Jonah shade?",
+      "options": [
+        "It grew larger",
+        "It was struck by lightning",
+        "It was eaten by a goat",
+        "A worm attacked it and it withered"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Jonah 4:7"
+    }
+  ]
+}

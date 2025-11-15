@@ -1,0 +1,266 @@
+{
+  "bookId": "judges",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "judg-hard-1",
+      "text": "What was the name of Caleb's younger brother who captured Kiriath Sepher?",
+      "options": [
+        "Othniel",
+        "Kenaz",
+        "Jephunneh",
+        "Seraiah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 1:13"
+    },
+    {
+      "id": "judg-hard-2",
+      "text": "Which tribe could not drive out the Jebusites who lived in Jerusalem?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Ephraim",
+        "Manasseh"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Judges 1:21"
+    },
+    {
+      "id": "judg-hard-3",
+      "text": "What was the name of the place where the angel of the Lord appeared to rebuke Israel?",
+      "options": [
+        "Gilgal",
+        "Shiloh",
+        "Bokim",
+        "Bethel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Judges 2:1-5"
+    },
+    {
+      "id": "judg-hard-4",
+      "text": "How many years did Israel serve King Cushan-Rishathaim of Mesopotamia?",
+      "options": [
+        "8 years",
+        "18 years",
+        "20 years",
+        "40 years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 3:8"
+    },
+    {
+      "id": "judg-hard-5",
+      "text": "How many years did Israel have peace after Ehud delivered them from Moab?",
+      "options": [
+        "20 years",
+        "40 years",
+        "60 years",
+        "80 years"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Judges 3:30"
+    },
+    {
+      "id": "judg-hard-6",
+      "text": "Which tribe refused to join Barak in the battle against Sisera?",
+      "options": [
+        "Reuben",
+        "Gad",
+        "Dan",
+        "All of these"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Judges 5:15-17"
+    },
+    {
+      "id": "judg-hard-7",
+      "text": "How many camels did the Midianites and Amalekites have when they invaded Israel?",
+      "options": [
+        "As many as locusts",
+        "Too many to count",
+        "Like the sand on the seashore",
+        "Ten thousand"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 7:12"
+    },
+    {
+      "id": "judg-hard-8",
+      "text": "What was the name of the Midianite's dream that Gideon overheard?",
+      "options": [
+        "A sword striking the camp",
+        "A loaf of barley bread tumbling into the camp",
+        "An eagle swooping down on the camp",
+        "Fire consuming the camp"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Judges 7:13"
+    },
+    {
+      "id": "judg-hard-9",
+      "text": "What were the names of the two Midianite leaders Gideon captured and killed?",
+      "options": [
+        "Oreb and Zeeb",
+        "Zebah and Zalmunna",
+        "Adoni-Bezek and Sisera",
+        "Cushan and Rishathaim"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Judges 8:4-21"
+    },
+    {
+      "id": "judg-hard-10",
+      "text": "How many of his brothers did Abimelech kill on one stone?",
+      "options": [
+        "30",
+        "50",
+        "70",
+        "100"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Judges 9:5"
+    },
+    {
+      "id": "judg-hard-11",
+      "text": "What was the name of Jephthah's hometown?",
+      "options": [
+        "Mizpah",
+        "Gilead",
+        "Tob",
+        "Zaphon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Judges 11:3"
+    },
+    {
+      "id": "judg-hard-12",
+      "text": "How many years did Jephthah judge Israel?",
+      "options": [
+        "6 years",
+        "8 years",
+        "10 years",
+        "20 years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 12:7"
+    },
+    {
+      "id": "judg-hard-13",
+      "text": "Who judged Israel after Jephthah?",
+      "options": [
+        "Ibzan",
+        "Elon",
+        "Abdon",
+        "Samson"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 12:8"
+    },
+    {
+      "id": "judg-hard-14",
+      "text": "How many sons and grandsons did Abdon the judge have?",
+      "options": [
+        "30 sons and 30 grandsons",
+        "40 sons and 30 grandsons",
+        "40 sons and 40 grandsons",
+        "70 sons and 30 grandsons"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Judges 12:14"
+    },
+    {
+      "id": "judg-hard-15",
+      "text": "What was the name of Samson's father?",
+      "options": [
+        "Manoah",
+        "Zorah",
+        "Ethan",
+        "Eshtaol"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 13:2"
+    },
+    {
+      "id": "judg-hard-16",
+      "text": "What did Samson request from his parents to get for him?",
+      "options": [
+        "A sword",
+        "A Philistine woman as wife",
+        "Permission to join the army",
+        "A sacrifice to offer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Judges 14:1-3"
+    },
+    {
+      "id": "judg-hard-17",
+      "text": "How many days did Samson's wedding feast last?",
+      "options": [
+        "3 days",
+        "5 days",
+        "7 days",
+        "14 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Judges 14:12"
+    },
+    {
+      "id": "judg-hard-18",
+      "text": "What city's gates did Samson carry to the top of a hill?",
+      "options": [
+        "Gaza",
+        "Ashkelon",
+        "Timnah",
+        "Ekron"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 16:1-3"
+    },
+    {
+      "id": "judg-hard-19",
+      "text": "How much silver did Micah's mother use to make an idol?",
+      "options": [
+        "200 pieces",
+        "500 pieces",
+        "1,100 pieces",
+        "2,000 pieces"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 17:4"
+    },
+    {
+      "id": "judg-hard-20",
+      "text": "How many warriors from the tribe of Benjamin survived the civil war?",
+      "options": [
+        "600 men",
+        "1,000 men",
+        "1,200 men",
+        "2,000 men"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 20:47"
+    }
+  ]
+}

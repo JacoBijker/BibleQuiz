@@ -1,0 +1,266 @@
+{
+  "bookId": "proverbs",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "proverbs-medium-1",
+      "text": "Besides Solomon, what other people are mentioned as authors in Proverbs?",
+      "options": [
+        "Moses, Aaron, and Joshua",
+        "Agur and King Lemuel",
+        "Asaph and the sons of Korah",
+        "David and Nathan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 30:1, 31:1"
+    },
+    {
+      "id": "proverbs-medium-2",
+      "text": "How many proverbs did Solomon speak according to 1 Kings?",
+      "options": [
+        "1,000",
+        "3,000",
+        "5,000",
+        "10,000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:32"
+    },
+    {
+      "id": "proverbs-medium-3",
+      "text": "Which chapter in Proverbs begins with \"The proverbs of Solomon son of David, king of Israel\"?",
+      "options": [
+        "Chapter 1",
+        "Chapter 10",
+        "Chapter 25",
+        "Chapter 30"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Proverbs 1:1"
+    },
+    {
+      "id": "proverbs-medium-4",
+      "text": "What does Proverbs say happens to the borrower?",
+      "options": [
+        "He gains favor",
+        "He becomes slave to the lender",
+        "He prospers",
+        "He is blessed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 22:7"
+    },
+    {
+      "id": "proverbs-medium-5",
+      "text": "According to Proverbs, what is the result of sparing the rod?",
+      "options": [
+        "A child grows in wisdom",
+        "A child becomes independent",
+        "A child develops confidence",
+        "A child is spoiled"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Proverbs 13:24"
+    },
+    {
+      "id": "proverbs-medium-6",
+      "text": "In Proverbs, what is compared to choice silver?",
+      "options": [
+        "The tongue of the righteous",
+        "Wisdom",
+        "A good name",
+        "Knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Proverbs 10:20"
+    },
+    {
+      "id": "proverbs-medium-7",
+      "text": "What does Proverbs say about the person who hates correction?",
+      "options": [
+        "He is wise",
+        "He is prudent",
+        "He is stupid",
+        "He is honored"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 12:1"
+    },
+    {
+      "id": "proverbs-medium-8",
+      "text": "According to Proverbs, what happens to the one who covers his sins?",
+      "options": [
+        "He will prosper",
+        "He will be forgiven",
+        "He will not prosper",
+        "He will be honored"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 28:13"
+    },
+    {
+      "id": "proverbs-medium-9",
+      "text": "What does Proverbs say about the words of a whisperer?",
+      "options": [
+        "They are like wind",
+        "They are like delicious morsels",
+        "They are sweet to the ear",
+        "They bring life"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 18:8"
+    },
+    {
+      "id": "proverbs-medium-10",
+      "text": "What animal is used to describe a lazy person turning on their bed?",
+      "options": [
+        "A dog",
+        "An ox",
+        "A door",
+        "A lion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 26:14"
+    },
+    {
+      "id": "proverbs-medium-11",
+      "text": "According to Proverbs, what is better than gold?",
+      "options": [
+        "Silver",
+        "Rubies",
+        "Wisdom",
+        "A good name"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 16:16"
+    },
+    {
+      "id": "proverbs-medium-12",
+      "text": "In Proverbs 6, what six things does the Lord hate, and what is the seventh that is an abomination to him?",
+      "options": [
+        "The seventh is a false witness who breathes out lies",
+        "The seventh is feet that make haste to run to evil",
+        "The seventh is one who sows discord among brothers",
+        "The seventh is hands that shed innocent blood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 6:16-19"
+    },
+    {
+      "id": "proverbs-medium-13",
+      "text": "What does Proverbs say about a woman who fears the Lord?",
+      "options": [
+        "She will be rich",
+        "She will be praised",
+        "She will be beautiful",
+        "She will be powerful"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 31:30"
+    },
+    {
+      "id": "proverbs-medium-14",
+      "text": "According to Proverbs, how should you treat your enemy when they fall?",
+      "options": [
+        "Rejoice",
+        "Help them",
+        "Do not rejoice",
+        "Ignore them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 24:17"
+    },
+    {
+      "id": "proverbs-medium-15",
+      "text": "According to Proverbs 27, what sharpens what?",
+      "options": [
+        "Knowledge sharpens wisdom",
+        "Iron sharpens iron",
+        "Discipline sharpens character",
+        "Words sharpen the mind"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 27:17"
+    },
+    {
+      "id": "proverbs-medium-16",
+      "text": "In Proverbs, what is described as \"an ornament of grace unto thy head, and chains about thy neck\"?",
+      "options": [
+        "Wisdom",
+        "The fear of the Lord",
+        "The instruction of a father and law of a mother",
+        "Understanding"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 1:8-9"
+    },
+    {
+      "id": "proverbs-medium-17",
+      "text": "What does Proverbs say is \"the crown of the wise\"?",
+      "options": [
+        "Knowledge",
+        "Humility",
+        "Their riches",
+        "Their children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 14:24"
+    },
+    {
+      "id": "proverbs-medium-18",
+      "text": "According to Proverbs, what happens when there is no vision?",
+      "options": [
+        "The people wander",
+        "The people perish",
+        "The people rebel",
+        "The people suffer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 29:18"
+    },
+    {
+      "id": "proverbs-medium-19",
+      "text": "What does Proverbs say a righteous person does even to the life of his animal?",
+      "options": [
+        "Takes thought for it",
+        "Cares for it",
+        "Regards it",
+        "Provides for it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Proverbs 12:10"
+    },
+    {
+      "id": "proverbs-medium-20",
+      "text": "According to Proverbs, which is better: wealth with strife or a dinner of herbs with love?",
+      "options": [
+        "Wealth with strife",
+        "A dinner of herbs with love",
+        "Both are equal",
+        "Neither is good"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 15:17"
+    }
+  ]
+}

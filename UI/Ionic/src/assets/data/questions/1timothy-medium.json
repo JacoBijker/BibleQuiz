@@ -1,0 +1,266 @@
+{
+  "bookId": "1timothy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "1timothy-medium-1",
+      "text": "In 1 Timothy 1, what were some people devoting themselves to instead of sound doctrine?",
+      "options": [
+        "Greek philosophy",
+        "Myths and endless genealogies",
+        "Roman politics",
+        "Temple worship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 1:4"
+    },
+    {
+      "id": "1timothy-medium-2",
+      "text": "According to 1 Timothy 1, who did Paul hand over to Satan to be taught not to blaspheme?",
+      "options": [
+        "Alexander and Demetrius",
+        "Demas and Crescens",
+        "Hymenaeus and Alexander",
+        "Philetus and Hermogenes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 1:20"
+    },
+    {
+      "id": "1timothy-medium-3",
+      "text": "What did Paul instruct about women's adornment in 1 Timothy 2?",
+      "options": [
+        "They should wear expensive clothing",
+        "They should cover their heads at all times",
+        "They should dress modestly with good deeds",
+        "They should wear only black"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 2:9-10"
+    },
+    {
+      "id": "1timothy-medium-4",
+      "text": "In 1 Timothy 2, Paul mentions a woman being deceived. Who was this woman?",
+      "options": [
+        "Mary",
+        "Eve",
+        "Sarah",
+        "Jezebel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 2:14"
+    },
+    {
+      "id": "1timothy-medium-5",
+      "text": "What specific drink does Paul recommend Timothy take for his stomach problems?",
+      "options": [
+        "Oil",
+        "Water",
+        "Wine",
+        "Milk"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:23"
+    },
+    {
+      "id": "1timothy-medium-6",
+      "text": "What must an overseer not be, according to 1 Timothy 3?",
+      "options": [
+        "A recent convert",
+        "Married",
+        "A father",
+        "Wealthy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Timothy 3:6"
+    },
+    {
+      "id": "1timothy-medium-7",
+      "text": "What qualification is listed for deacons in 1 Timothy 3?",
+      "options": [
+        "Must be able to teach",
+        "Must be well educated",
+        "Must keep hold of the deep truths of the faith",
+        "Must be over 40 years old"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 3:9"
+    },
+    {
+      "id": "1timothy-medium-8",
+      "text": "What reason does Paul give for writing these instructions to Timothy?",
+      "options": [
+        "So people would know how to teach",
+        "So people would know how to conduct themselves in God's household",
+        "So people would know how to baptize",
+        "So people would know how to give offerings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 3:14-15"
+    },
+    {
+      "id": "1timothy-medium-9",
+      "text": "According to 1 Timothy 4, what false teachings would some follow in later times?",
+      "options": [
+        "To worship multiple gods",
+        "To reject all Jewish customs",
+        "To forbid marriage and certain foods",
+        "To only pray at specific times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 4:3"
+    },
+    {
+      "id": "1timothy-medium-10",
+      "text": "What does Paul say about physical training in 1 Timothy 4?",
+      "options": [
+        "It is useless",
+        "It is of some value",
+        "It is essential for salvation",
+        "It is more important than godliness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 4:8"
+    },
+    {
+      "id": "1timothy-medium-11",
+      "text": "What gift was given to Timothy according to 1 Timothy 4?",
+      "options": [
+        "Speaking in tongues",
+        "Healing",
+        "Prophecy",
+        "Not specified"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "1 Timothy 4:14"
+    },
+    {
+      "id": "1timothy-medium-12",
+      "text": "How does Paul instruct Timothy to treat younger women?",
+      "options": [
+        "As sisters, with absolute purity",
+        "As servants",
+        "As students",
+        "As children"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:2"
+    },
+    {
+      "id": "1timothy-medium-13",
+      "text": "What age requirement does Paul mention for widows to be put on the list?",
+      "options": [
+        "At least 50 years old",
+        "At least 60 years old",
+        "At least 70 years old",
+        "At least 40 years old"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:9"
+    },
+    {
+      "id": "1timothy-medium-14",
+      "text": "What reputation should a widow have to be put on the list according to 1 Timothy 5?",
+      "options": [
+        "Known for her wealth",
+        "Known for her large family",
+        "Known for her good deeds",
+        "Known for her education"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:10"
+    },
+    {
+      "id": "1timothy-medium-15",
+      "text": "What does Paul advise younger widows to do?",
+      "options": [
+        "Remain single forever",
+        "Marry and have children",
+        "Join a convent",
+        "Move to another city"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:14"
+    },
+    {
+      "id": "1timothy-medium-16",
+      "text": "What does Paul say about elders who direct the affairs of the church well?",
+      "options": [
+        "They should retire early",
+        "They should be considered worthy of double honor",
+        "They should travel to other churches",
+        "They should write books"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:17"
+    },
+    {
+      "id": "1timothy-medium-17",
+      "text": "What Scripture does Paul quote when talking about workers deserving their wages?",
+      "options": [
+        "Deuteronomy",
+        "Psalms",
+        "Leviticus",
+        "The words of Jesus"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:18"
+    },
+    {
+      "id": "1timothy-medium-18",
+      "text": "How should accusations against an elder be handled according to 1 Timothy 5?",
+      "options": [
+        "They should be ignored",
+        "They require two or three witnesses",
+        "They should be handled privately",
+        "They should be brought to Rome"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Timothy 5:19"
+    },
+    {
+      "id": "1timothy-medium-19",
+      "text": "What does Paul call contentment paired with godliness in 1 Timothy 6?",
+      "options": [
+        "Great gain",
+        "True wisdom",
+        "Perfect peace",
+        "Eternal blessing"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Timothy 6:6"
+    },
+    {
+      "id": "1timothy-medium-20",
+      "text": "What does Paul tell Timothy to fight?",
+      "options": [
+        "False teachers",
+        "Roman authorities",
+        "The good fight of the faith",
+        "Spiritual apathy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Timothy 6:12"
+    }
+  ]
+}

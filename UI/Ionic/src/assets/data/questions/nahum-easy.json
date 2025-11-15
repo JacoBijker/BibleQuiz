@@ -1,0 +1,266 @@
+{
+  "bookId": "nahum",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "nahum-easy-1",
+      "text": "Who was Nahum?",
+      "options": [
+        "A king of Israel",
+        "A prophet",
+        "A priest",
+        "A military leader"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 1:1"
+    },
+    {
+      "id": "nahum-easy-2",
+      "text": "What was Nahum's prophecy primarily about?",
+      "options": [
+        "The destruction of Jerusalem",
+        "The destruction of Nineveh",
+        "The restoration of Israel",
+        "The coming of the Messiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 1:1"
+    },
+    {
+      "id": "nahum-easy-3",
+      "text": "Which empire's capital was Nineveh?",
+      "options": [
+        "Babylonian",
+        "Persian",
+        "Assyrian",
+        "Egyptian"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 1:1"
+    },
+    {
+      "id": "nahum-easy-4",
+      "text": "How is God described in the beginning of Nahum?",
+      "options": [
+        "Merciful and forgiving",
+        "Jealous and avenging",
+        "Distant and uncaring",
+        "Joyful and celebratory"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 1:2"
+    },
+    {
+      "id": "nahum-easy-5",
+      "text": "What natural elements are said to respond to God's presence in Nahum 1?",
+      "options": [
+        "Stars and moon",
+        "Birds and animals",
+        "Mountains, hills, and seas",
+        "Trees and rivers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 1:5-6"
+    },
+    {
+      "id": "nahum-easy-6",
+      "text": "How does Nahum describe God to His people?",
+      "options": [
+        "As a distant ruler",
+        "As a good stronghold in the day of trouble",
+        "As an angry father",
+        "As a reluctant defender"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 1:7"
+    },
+    {
+      "id": "nahum-easy-7",
+      "text": "What does Nahum say will happen to those who plot against the Lord?",
+      "options": [
+        "They will be forgiven",
+        "They will receive mercy",
+        "They will be completely consumed",
+        "They will be imprisoned"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 1:9-11"
+    },
+    {
+      "id": "nahum-easy-8",
+      "text": "What good news does Nahum bring to Judah?",
+      "options": [
+        "A new king will arise",
+        "Peace will come with Assyria",
+        "Their oppressor will be destroyed",
+        "They will gain great wealth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 1:15"
+    },
+    {
+      "id": "nahum-easy-9",
+      "text": "How does Nahum describe the attackers of Nineveh?",
+      "options": [
+        "Peaceful negotiators",
+        "Shield is red, warriors are dressed in scarlet",
+        "Fearful and reluctant",
+        "Slow and methodical"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 2:3"
+    },
+    {
+      "id": "nahum-easy-10",
+      "text": "What animal is used to describe Nineveh in Nahum 2?",
+      "options": [
+        "Eagle",
+        "Lion",
+        "Bull",
+        "Serpent"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 2:11-12"
+    },
+    {
+      "id": "nahum-easy-11",
+      "text": "What title does Nahum give to Nineveh?",
+      "options": [
+        "City of gold",
+        "City of peace",
+        "City of blood",
+        "City of wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 3:1"
+    },
+    {
+      "id": "nahum-easy-12",
+      "text": "What is one reason given for Nineveh's punishment?",
+      "options": [
+        "They didn't build enough temples",
+        "They didn't have enough wealth",
+        "Their endless cruelty",
+        "They didn't pray enough"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 3:19"
+    },
+    {
+      "id": "nahum-easy-13",
+      "text": "What does Nahum say about Nineveh's defenses?",
+      "options": [
+        "They are impenetrable",
+        "They will be breached",
+        "They need to be stronger",
+        "They should be dismantled by the people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 2:6"
+    },
+    {
+      "id": "nahum-easy-14",
+      "text": "How does Nahum describe Nineveh's destruction?",
+      "options": [
+        "Gradual and peaceful",
+        "Partial and repairable",
+        "Complete and without remedy",
+        "Temporary and reversible"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 3:19"
+    },
+    {
+      "id": "nahum-easy-15",
+      "text": "What comparison does Nahum make about Nineveh's fortresses?",
+      "options": [
+        "Like mountains",
+        "Like fig trees with first-ripe fruit",
+        "Like iron walls",
+        "Like gold towers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 3:12"
+    },
+    {
+      "id": "nahum-easy-16",
+      "text": "According to Nahum, what will people do when they hear of Nineveh's fall?",
+      "options": [
+        "They will mourn",
+        "They will send help",
+        "They will clap their hands",
+        "They will build monuments"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 3:19"
+    },
+    {
+      "id": "nahum-easy-17",
+      "text": "How does Nahum describe the Assyrian leaders at the time of destruction?",
+      "options": [
+        "Strong and ready",
+        "Your shepherds slumber",
+        "Organized and prepared",
+        "Unified and determined"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 3:18"
+    },
+    {
+      "id": "nahum-easy-18",
+      "text": "What ancient city does Nahum mention as an example of destruction?",
+      "options": [
+        "Babylon",
+        "Sodom",
+        "No-amon (Thebes)",
+        "Jericho"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nahum 3:8"
+    },
+    {
+      "id": "nahum-easy-19",
+      "text": "How does Nahum describe the sound of the battle against Nineveh?",
+      "options": [
+        "Silent and stealthy",
+        "Whip, rushing wheels, galloping horses",
+        "Thunder and lightning",
+        "Trumpets and shouts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 3:2"
+    },
+    {
+      "id": "nahum-easy-20",
+      "text": "What does Nahum say will happen to Nineveh's wealth?",
+      "options": [
+        "It will be given to the poor",
+        "It will be plundered",
+        "It will be buried",
+        "It will be preserved"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nahum 2:9"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "psalms",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "psalms-medium-1",
+      "text": "Which Psalm is known as the 'Shepherd's Psalm'?",
+      "options": [
+        "Psalm 19",
+        "Psalm 23",
+        "Psalm 27",
+        "Psalm 51"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 23"
+    },
+    {
+      "id": "psalms-medium-2",
+      "text": "Which Psalm is often called the 'Penitential Psalm' where David asks for forgiveness after his sin with Bathsheba?",
+      "options": [
+        "Psalm 32",
+        "Psalm 38",
+        "Psalm 51",
+        "Psalm 103"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 51"
+    },
+    {
+      "id": "psalms-medium-3",
+      "text": "According to Psalm 90, how long is a thousand years in God's sight?",
+      "options": [
+        "Like a day that has just gone by",
+        "Like a watch in the night",
+        "Like the morning mist",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Psalm 90:4"
+    },
+    {
+      "id": "psalms-medium-4",
+      "text": "Which group of Psalms are known as the 'Songs of Ascent'?",
+      "options": [
+        "Psalms 1-15",
+        "Psalms 42-72",
+        "Psalms 90-106",
+        "Psalms 120-134"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Psalm 120-134 titles"
+    },
+    {
+      "id": "psalms-medium-5",
+      "text": "Which Psalm proclaims \"For you created my inmost being; you knit me together in my mother's womb\"?",
+      "options": [
+        "Psalm 51",
+        "Psalm 103",
+        "Psalm 119",
+        "Psalm 139"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Psalm 139:13"
+    },
+    {
+      "id": "psalms-medium-6",
+      "text": "In Psalm 8, what does the psalmist say God has crowned mankind with?",
+      "options": [
+        "Joy and peace",
+        "Strength and honor",
+        "Glory and honor",
+        "Power and dominion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 8:5"
+    },
+    {
+      "id": "psalms-medium-7",
+      "text": "How many times in Psalm 136 is the phrase \"His love endures forever\" repeated?",
+      "options": [
+        "12 times",
+        "18 times",
+        "26 times",
+        "36 times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 136"
+    },
+    {
+      "id": "psalms-medium-8",
+      "text": "According to Psalm 119, how many sections based on Hebrew alphabet letters does it contain?",
+      "options": [
+        "12",
+        "18",
+        "22",
+        "24"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 119 structure"
+    },
+    {
+      "id": "psalms-medium-9",
+      "text": "In Psalm 2, what does God say to the Son?",
+      "options": [
+        "\"You are my shield and glory\"",
+        "\"You are my Son; today I have become your Father\"",
+        "\"I have set my King on Zion\"",
+        "\"Sit at my right hand\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 2:7"
+    },
+    {
+      "id": "psalms-medium-10",
+      "text": "Which Psalm begins \"My God, my God, why have you forsaken me?\"",
+      "options": [
+        "Psalm 13",
+        "Psalm 22",
+        "Psalm 42",
+        "Psalm 69"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 22:1"
+    },
+    {
+      "id": "psalms-medium-11",
+      "text": "In which Psalm does David say \"I was young and now I am old, yet I have never seen the righteous forsaken or their children begging bread\"?",
+      "options": [
+        "Psalm 27",
+        "Psalm 34",
+        "Psalm 37",
+        "Psalm 71"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 37:25"
+    },
+    {
+      "id": "psalms-medium-12",
+      "text": "According to Psalm 104, what does God make a messenger?",
+      "options": [
+        "The sun",
+        "The stars",
+        "The winds",
+        "The seas"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 104:4"
+    },
+    {
+      "id": "psalms-medium-13",
+      "text": "In Psalm 42, what does the psalmist's soul thirst for?",
+      "options": [
+        "Living water",
+        "God",
+        "Wisdom",
+        "Peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 42:2"
+    },
+    {
+      "id": "psalms-medium-14",
+      "text": "According to Psalm 90, attributed to Moses, how long is the typical human life span?",
+      "options": [
+        "70 years, or 80 if we have the strength",
+        "120 years at maximum",
+        "Three score and ten years",
+        "Both A and C"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Psalm 90:10"
+    },
+    {
+      "id": "psalms-medium-15",
+      "text": "In Psalm 127, what does the psalmist say is vain unless the Lord builds it?",
+      "options": [
+        "A temple",
+        "A house",
+        "A city",
+        "A family"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 127:1"
+    },
+    {
+      "id": "psalms-medium-16",
+      "text": "In Psalm 133, what is pictured as flowing down Aaron's beard?",
+      "options": [
+        "Water",
+        "Oil",
+        "Wine",
+        "Honey"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 133:2"
+    },
+    {
+      "id": "psalms-medium-17",
+      "text": "In Psalm 84, the psalmist would rather be what in God's house than dwell in the tents of the wicked?",
+      "options": [
+        "A servant",
+        "A doorkeeper",
+        "A priest",
+        "A singer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Psalm 84:10"
+    },
+    {
+      "id": "psalms-medium-18",
+      "text": "What musical term often appears in the Psalms, indicating a pause or musical interlude?",
+      "options": [
+        "Amen",
+        "Selah",
+        "Hallelujah",
+        "Miktam"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Various Psalms"
+    },
+    {
+      "id": "psalms-medium-19",
+      "text": "Which Psalm begins with \"By the rivers of Babylon we sat and wept when we remembered Zion\"?",
+      "options": [
+        "Psalm 126",
+        "Psalm 130",
+        "Psalm 137",
+        "Psalm 143"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 137:1"
+    },
+    {
+      "id": "psalms-medium-20",
+      "text": "In Psalm 91, what promises to carry you in their hands so that you will not strike your foot against a stone?",
+      "options": [
+        "God's strength",
+        "God's love",
+        "God's angels",
+        "God's mercy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 91:11-12"
+    }
+  ]
+}

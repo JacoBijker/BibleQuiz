@@ -1,0 +1,266 @@
+{
+  "bookId": "lamentations",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "lamentations-easy-1",
+      "text": "Who is traditionally believed to be the author of Lamentations?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel",
+        "Daniel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Traditional attribution"
+    },
+    {
+      "id": "lamentations-easy-2",
+      "text": "What event is being mourned in the book of Lamentations?",
+      "options": [
+        "The exile to Assyria",
+        "The destruction of Jerusalem",
+        "The death of King Josiah",
+        "The famine in the land"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 1:1-3"
+    },
+    {
+      "id": "lamentations-easy-3",
+      "text": "How many chapters are in the book of Lamentations?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Book structure"
+    },
+    {
+      "id": "lamentations-easy-4",
+      "text": "What literary form is used in most of Lamentations?",
+      "options": [
+        "Narrative",
+        "Poetry",
+        "Prophecy",
+        "Proverbs"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Book style"
+    },
+    {
+      "id": "lamentations-easy-5",
+      "text": "In Lamentations 1:1, Jerusalem is compared to what?",
+      "options": [
+        "A barren field",
+        "A widow",
+        "A broken vessel",
+        "A lost sheep"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 1:1"
+    },
+    {
+      "id": "lamentations-easy-6",
+      "text": "According to Lamentations, why did God allow Jerusalem to be destroyed?",
+      "options": [
+        "To test the faith of the people",
+        "Because of the sins of the people",
+        "To demonstrate His power",
+        "To fulfill the prophecies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 1:5, 8"
+    },
+    {
+      "id": "lamentations-easy-7",
+      "text": "What does the author say has filled his eyes in Lamentations 2:11?",
+      "options": [
+        "Darkness",
+        "Blood",
+        "Tears",
+        "Dust"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Lamentations 2:11"
+    },
+    {
+      "id": "lamentations-easy-8",
+      "text": "What hopeful phrase appears in the middle of Lamentations?",
+      "options": [
+        "\"God will restore Jerusalem\"",
+        "\"The Lord's mercies are new every morning\"",
+        "\"Our redemption draws near\"",
+        "\"Jerusalem will rise again\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 3:22-23"
+    },
+    {
+      "id": "lamentations-easy-9",
+      "text": "What does the author say is good for a person in Lamentations 3:27?",
+      "options": [
+        "To bear the yoke in youth",
+        "To pray continuously",
+        "To study the law",
+        "To make sacrifices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Lamentations 3:27"
+    },
+    {
+      "id": "lamentations-easy-10",
+      "text": "According to Lamentations 4:7, what were the nobles of Jerusalem once like?",
+      "options": [
+        "Bright as gold",
+        "Strong as lions",
+        "Purer than snow",
+        "Tall as cedars"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Lamentations 4:7"
+    },
+    {
+      "id": "lamentations-easy-11",
+      "text": "What happened to the children during the siege according to Lamentations?",
+      "options": [
+        "They were taken as slaves",
+        "They were hidden in caves",
+        "They fainted from hunger in the streets",
+        "They were sent away to safety"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Lamentations 2:11-12, 4:4"
+    },
+    {
+      "id": "lamentations-easy-12",
+      "text": "In Lamentations 5, what is the author asking God to do?",
+      "options": [
+        "Restore Jerusalem to its former glory",
+        "Remember what has happened to the people",
+        "Return the people from exile",
+        "Rebuild the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 5:1"
+    },
+    {
+      "id": "lamentations-easy-13",
+      "text": "What do the people admit in Lamentations 5:16?",
+      "options": [
+        "\"The crown has fallen from our head\"",
+        "\"We have lost our inheritance\"",
+        "\"We are orphans without a father\"",
+        "\"We have been scattered among the nations\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Lamentations 5:16"
+    },
+    {
+      "id": "lamentations-easy-14",
+      "text": "According to the author, what has God done to his teeth?",
+      "options": [
+        "Made them white as snow",
+        "Broken them with gravel",
+        "Caused them to decay",
+        "Made them strong as iron"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 3:16"
+    },
+    {
+      "id": "lamentations-easy-15",
+      "text": "What animal is Jerusalem compared to in Lamentations 1:6?",
+      "options": [
+        "A wounded lion",
+        "A scattered flock",
+        "Deer without pasture",
+        "Birds without a nest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Lamentations 1:6"
+    },
+    {
+      "id": "lamentations-easy-16",
+      "text": "What emotion does the author express most frequently in Lamentations?",
+      "options": [
+        "Anger",
+        "Fear",
+        "Grief",
+        "Hope"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Throughout Lamentations"
+    },
+    {
+      "id": "lamentations-easy-17",
+      "text": "What does the author say about God's compassion in Lamentations 3?",
+      "options": [
+        "It is rare to find",
+        "It never fails",
+        "It is only for the righteous",
+        "It will come after punishment"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 3:22"
+    },
+    {
+      "id": "lamentations-easy-18",
+      "text": "How does Lamentations 5 end?",
+      "options": [
+        "With a prayer for restoration",
+        "With a warning of future judgment",
+        "With praise for God's mercy",
+        "With a prophecy of return"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Lamentations 5:21-22"
+    },
+    {
+      "id": "lamentations-easy-19",
+      "text": "What does the author say has become like a bear lying in wait?",
+      "options": [
+        "The enemies of Jerusalem",
+        "The Lord",
+        "The king of Babylon",
+        "Death"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Lamentations 3:10"
+    },
+    {
+      "id": "lamentations-easy-20",
+      "text": "What positive quality of God does the author emphasize despite the suffering?",
+      "options": [
+        "His power",
+        "His wisdom",
+        "His faithfulness",
+        "His justice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Lamentations 3:22-23"
+    }
+  ]
+}

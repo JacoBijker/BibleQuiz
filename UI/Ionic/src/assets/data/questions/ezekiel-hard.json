@@ -1,0 +1,266 @@
+{
+  "bookId": "ezekiel",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "ezekiel-hard-1",
+      "text": "In Ezekiel 1, what color was the fire that appeared in the vision of the four living creatures?",
+      "options": [
+        "Red like blood",
+        "Blue like sapphire",
+        "White like snow",
+        "Gleaming amber"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezekiel 1:4, 27"
+    },
+    {
+      "id": "ezekiel-hard-2",
+      "text": "What sound did Ezekiel hear from the wings of the living creatures?",
+      "options": [
+        "Like the sound of many waters",
+        "Like the voice of the Almighty",
+        "Like the noise of an army",
+        "All of these"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezekiel 1:24"
+    },
+    {
+      "id": "ezekiel-hard-3",
+      "text": "How old was Ezekiel when he began his prophetic ministry?",
+      "options": [
+        "Twenty-five years old",
+        "Thirty years old",
+        "Thirty-three years old",
+        "Forty years old"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 1:1"
+    },
+    {
+      "id": "ezekiel-hard-4",
+      "text": "What exact mixture of grains was Ezekiel commanded to make bread from during his symbolic siege?",
+      "options": [
+        "Wheat, barley, and millet",
+        "Wheat, barley, beans, lentils, millet, and spelt",
+        "Barley, millet, and spelt",
+        "Wheat, rye, and barley"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 4:9"
+    },
+    {
+      "id": "ezekiel-hard-5",
+      "text": "How much water per day was Ezekiel allowed to drink during his symbolic siege?",
+      "options": [
+        "One-fourth of a hin",
+        "One-third of a hin",
+        "One-half of a hin",
+        "One-sixth of a hin"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezekiel 4:11"
+    },
+    {
+      "id": "ezekiel-hard-6",
+      "text": "What was the precise weight of food Ezekiel was to eat each day during his symbolic siege?",
+      "options": [
+        "Ten shekels",
+        "Twenty shekels",
+        "Thirty shekels",
+        "Forty shekels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 4:10"
+    },
+    {
+      "id": "ezekiel-hard-7",
+      "text": "In Ezekiel's vision of Jerusalem's judgment, what was the man with the writing kit wearing?",
+      "options": [
+        "A golden crown",
+        "Linen with a writing case at his waist",
+        "A purple robe",
+        "A breastplate with precious stones"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 9:2-3"
+    },
+    {
+      "id": "ezekiel-hard-8",
+      "text": "What specific sin did the twenty-five men commit at the door of the temple in Ezekiel's vision?",
+      "options": [
+        "They were worshipping the sun",
+        "They were sacrificing to Baal",
+        "They were consulting foreign oracles",
+        "They were eating unclean food"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 8:16"
+    },
+    {
+      "id": "ezekiel-hard-9",
+      "text": "In Ezekiel's lament over the king of Tyre, what was the king said to have been before his fall?",
+      "options": [
+        "A mighty warrior",
+        "A wise counselor",
+        "An anointed guardian cherub",
+        "A master craftsman"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezekiel 28:14"
+    },
+    {
+      "id": "ezekiel-hard-10",
+      "text": "How many precious stones adorned the king of Tyre in Ezekiel's lament?",
+      "options": [
+        "Seven",
+        "Nine",
+        "Twelve",
+        "Fifteen"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 28:13"
+    },
+    {
+      "id": "ezekiel-hard-11",
+      "text": "What specific measurement separated the holy from the common in Ezekiel's temple vision?",
+      "options": [
+        "A wall six cubits high and six cubits thick",
+        "A space of ten cubits",
+        "A curtain of twenty cubits",
+        "A barrier of bronze"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 42:20"
+    },
+    {
+      "id": "ezekiel-hard-12",
+      "text": "What were the exact dimensions of the altar in Ezekiel's temple vision?",
+      "options": [
+        "Ten cubits by ten cubits",
+        "Twelve cubits by twelve cubits",
+        "Fourteen cubits by fourteen cubits",
+        "Twenty cubits by twenty cubits"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 43:16"
+    },
+    {
+      "id": "ezekiel-hard-13",
+      "text": "What was unique about the east gate of the outer court in Ezekiel's temple vision?",
+      "options": [
+        "It was made of gold",
+        "It remained permanently closed",
+        "It had twelve steps",
+        "It was larger than all other gates"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 44:2"
+    },
+    {
+      "id": "ezekiel-hard-14",
+      "text": "In Ezekiel's vision, who was allowed to enter the temple through the east gate?",
+      "options": [
+        "The high priest only",
+        "All priests",
+        "The prince",
+        "No one except the LORD"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezekiel 44:2-3"
+    },
+    {
+      "id": "ezekiel-hard-15",
+      "text": "What were the priests in Ezekiel's temple vision forbidden to wear while ministering?",
+      "options": [
+        "Anything made of wool",
+        "Anything dyed with color",
+        "Anything with gold or silver",
+        "Anything not made by their own hands"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 44:17-18"
+    },
+    {
+      "id": "ezekiel-hard-16",
+      "text": "What specific area was designated as the 'holy portion' of the land in Ezekiel's vision?",
+      "options": [
+        "25,000 by 25,000 cubits",
+        "25,000 by 20,000 cubits",
+        "10,000 by 10,000 cubits",
+        "50,000 by 50,000 cubits"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 45:1"
+    },
+    {
+      "id": "ezekiel-hard-17",
+      "text": "In Ezekiel's vision, what was the prince required to provide on the Sabbath?",
+      "options": [
+        "Six lambs and a ram",
+        "Two bulls and seven lambs",
+        "A bull, a ram, and seven lambs",
+        "A bull and six lambs"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 46:4-5"
+    },
+    {
+      "id": "ezekiel-hard-18",
+      "text": "What unusual detail did Ezekiel's vision give about the river flowing from the temple?",
+      "options": [
+        "It flowed uphill",
+        "It had fish like those in the Great Sea",
+        "It changed colors with the seasons",
+        "It froze solid once a year"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 47:10"
+    },
+    {
+      "id": "ezekiel-hard-19",
+      "text": "Which tribe was allocated land both to the north and south in Ezekiel's vision of the land division?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Joseph",
+        "Benjamin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezekiel 47:13, 48:4-5"
+    },
+    {
+      "id": "ezekiel-hard-20",
+      "text": "What name was given to the city in Ezekiel's final vision?",
+      "options": [
+        "New Jerusalem",
+        "The LORD is There",
+        "City of Peace",
+        "Restoration"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezekiel 48:35"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-theo-021",
+      "text": "What theological tension exists between perfect justice and mercy in God's character as described in the Old Testament?",
+      "options": [
+        "God's justice requires punishment for sin while His mercy forgives without payment, creating an unresolved contradiction",
+        "Justice and mercy are perfectly balanced through substitutionary atonement in the sacrificial system",
+        "The Old Testament presents inconsistent portraits of God's character across different books",
+        "Justice and mercy operate in different dispensations without any real tension"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 34:6-7; Psalm 85:10; Micah 6:8"
+    },
+    {
+      "id": "cont-theo-022",
+      "text": "How do biblical passages about divine sovereignty conflict with teachings on genuine human responsibility?",
+      "options": [
+        "Scripture teaches both absolute divine control and genuine human choice without fully resolving the apparent contradiction",
+        "Human responsibility is merely an illusion since God predetermines all actions",
+        "Divine sovereignty is limited to allow for true human freedom",
+        "The Bible presents a clear compatibility between sovereignty and responsibility"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 9:16-21; Philippians 2:12-13; Joshua 24:15"
+    },
+    {
+      "id": "cont-theo-023",
+      "text": "What contradiction appears between Paul's teaching on predestination and the biblical emphasis on evangelistic urgency?",
+      "options": [
+        "If God has already chosen who will be saved, evangelistic efforts seem logically unnecessary",
+        "Predestination only applies to sanctification, not initial salvation",
+        "Evangelism is the means by which God's predetermined plan unfolds",
+        "Paul taught election but not predestination to salvation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 8:29-30; 1 Timothy 2:3-4; 2 Peter 3:9"
+    },
+    {
+      "id": "cont-theo-024",
+      "text": "How do different New Testament passages present conflicting views on substitutionary versus moral influence theories of atonement?",
+      "options": [
+        "Some passages emphasize Christ bearing God's wrath while others focus on demonstrating love to transform hearts",
+        "All atonement passages consistently teach substitutionary sacrifice",
+        "Moral influence theory is clearly rejected throughout the New Testament",
+        "The Bible presents a unified theory combining both approaches seamlessly"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 3:25; 2 Corinthians 5:14-15; 1 John 4:9-10"
+    },
+    {
+      "id": "cont-theo-025",
+      "text": "What theological tension exists between justification by faith alone and passages about judgment according to works?",
+      "options": [
+        "Paul emphasizes faith alone while James and Jesus speak of works-based judgment, creating apparent contradiction",
+        "Works are only evidence of faith, never the basis for justification",
+        "Different authors had different understandings of salvation",
+        "Justification and judgment operate in completely separate spheres"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 3:28; James 2:24; Matthew 25:31-46"
+    },
+    {
+      "id": "cont-theo-026",
+      "text": "How do biblical teachings on eternal security conflict with warnings about falling away from faith?",
+      "options": [
+        "Some passages assure believers of eternal security while others warn that apostasy is possible",
+        "All warning passages refer to false professors, not true believers",
+        "Eternal security passages are misinterpreted; all believers can lose salvation",
+        "The Bible clearly teaches that salvation can be lost and regained repeatedly"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 10:28-29; Hebrews 6:4-6; 1 Corinthians 10:12"
+    },
+    {
+      "id": "cont-theo-027",
+      "text": "What contradiction exists between biblical descriptions of spiritual gifts as temporary versus permanently available?",
+      "options": [
+        "Paul suggests some gifts would cease while other passages imply their continuation until Christ's return",
+        "All spiritual gifts clearly ended with the apostolic age",
+        "The Bible consistently teaches that all gifts continue today",
+        "Only speaking gifts were temporary; serving gifts are permanent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 13:8-10; Ephesians 4:11-13; Joel 2:28-29"
+    },
+    {
+      "id": "cont-theo-028",
+      "text": "How do New Testament passages about church unity conflict with acceptance of denominational diversity?",
+      "options": [
+        "Scripture emphasizes visible unity while acknowledging diverse gifts and perspectives that could justify separation",
+        "The Bible clearly endorses denominational structures",
+        "Church unity refers only to spiritual, not organizational, connection",
+        "Denominational diversity directly contradicts biblical teaching without exception"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 17:20-23; 1 Corinthians 1:10-13; Ephesians 4:3-6"
+    },
+    {
+      "id": "cont-theo-029",
+      "text": "What theological tension exists between biblical authority and progressive revelation adaptation?",
+      "options": [
+        "Scripture is presented as eternally authoritative while also showing God revealing truth progressively over time",
+        "Progressive revelation only applies to the Old Testament period",
+        "Biblical authority means no development or growth in understanding",
+        "Progressive revelation invalidates the authority of earlier Scriptures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Timothy 3:16; Hebrews 1:1-2; John 16:12-13"
+    },
+    {
+      "id": "cont-theo-030",
+      "text": "How do biblical passages about creation ex nihilo conflict with descriptions of organizing pre-existing material?",
+      "options": [
+        "Genesis 1:1 suggests creation from nothing while verses 2-3 imply working with existing chaotic waters",
+        "The Bible consistently teaches creation from absolutely nothing",
+        "Ancient Hebrew thought had no concept of creation from nothing",
+        "All creation accounts clearly describe organization of pre-existing matter"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 1:1-2; Hebrews 11:3; Romans 4:17"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "joel",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "joel-easy-1",
+      "text": "Who was Joel's father?",
+      "options": [
+        "Pethuel",
+        "Beeri",
+        "Amoz",
+        "Jotham"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joel 1:1"
+    },
+    {
+      "id": "joel-easy-2",
+      "text": "What natural disaster is prominently featured in the book of Joel?",
+      "options": [
+        "Earthquake",
+        "Flood",
+        "Locust plague",
+        "Drought"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joel 1:4"
+    },
+    {
+      "id": "joel-easy-3",
+      "text": "What does Joel call the people to do in response to the disaster?",
+      "options": [
+        "Build stronger buildings",
+        "Move to another country",
+        "Declare a holy fast",
+        "Offer more sacrifices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joel 1:14"
+    },
+    {
+      "id": "joel-easy-4",
+      "text": "Joel describes the day of the Lord as what?",
+      "options": [
+        "A day of joy",
+        "A day of dread and darkness",
+        "A day of feasting",
+        "A day of building"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 2:1-2"
+    },
+    {
+      "id": "joel-easy-5",
+      "text": "What does God promise to do if the people repent?",
+      "options": [
+        "Make them wealthy",
+        "Give them military victory",
+        "Restore what the locusts have eaten",
+        "Give them a new king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joel 2:25"
+    },
+    {
+      "id": "joel-easy-6",
+      "text": "What does Joel say God will pour out on all people?",
+      "options": [
+        "Gold and silver",
+        "His Spirit",
+        "His anger",
+        "Clean water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 2:28"
+    },
+    {
+      "id": "joel-easy-7",
+      "text": "According to Joel, who will prophesy when God pours out His Spirit?",
+      "options": [
+        "Only the priests",
+        "Only the elders",
+        "Sons and daughters",
+        "Only the prophets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joel 2:28"
+    },
+    {
+      "id": "joel-easy-8",
+      "text": "What signs in nature does Joel say will accompany the day of the Lord?",
+      "options": [
+        "Snow and hail",
+        "Earthquakes and floods",
+        "Wonders in the heavens and on the earth",
+        "Lightning and thunder"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joel 2:30"
+    },
+    {
+      "id": "joel-easy-9",
+      "text": "What will happen to those who call on the name of the Lord?",
+      "options": [
+        "They will be wealthy",
+        "They will be delivered",
+        "They will become kings",
+        "They will go to heaven immediately"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 2:32"
+    },
+    {
+      "id": "joel-easy-10",
+      "text": "What does Joel say God will do to the nations in chapter 3?",
+      "options": [
+        "Bless them",
+        "Bring them to the Valley of Jehoshaphat for judgment",
+        "Destroy them immediately",
+        "Make them all wealthy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:2"
+    },
+    {
+      "id": "joel-easy-11",
+      "text": "What did the nations do to God's people according to Joel 3?",
+      "options": [
+        "They blessed them",
+        "They scattered them and divided up their land",
+        "They made peace with them",
+        "They built temples for them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:2"
+    },
+    {
+      "id": "joel-easy-12",
+      "text": "What does Joel say about Tyre, Sidon, and Philistia?",
+      "options": [
+        "They will be blessed",
+        "They will be judged for their actions against God's people",
+        "They will become part of Israel",
+        "They will help rebuild Jerusalem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:4-8"
+    },
+    {
+      "id": "joel-easy-13",
+      "text": "What unusual call does Joel make to the nations in chapter 3?",
+      "options": [
+        "Beat your plowshares into swords",
+        "Build bigger cities",
+        "Plant more crops",
+        "Make peace with each other"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joel 3:10"
+    },
+    {
+      "id": "joel-easy-14",
+      "text": "In the judgment scene of Joel 3, what is described as being full?",
+      "options": [
+        "The temple treasuries",
+        "The winepress",
+        "The grain storehouses",
+        "The armies of heaven"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:13"
+    },
+    {
+      "id": "joel-easy-15",
+      "text": "What will God be for His people according to Joel 3:16?",
+      "options": [
+        "A provider of riches",
+        "A refuge and stronghold",
+        "A conquering king",
+        "A judge of their enemies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:16"
+    },
+    {
+      "id": "joel-easy-16",
+      "text": "What will happen to Jerusalem according to Joel 3:17?",
+      "options": [
+        "It will be destroyed",
+        "It will be holy; no foreigners will ever pass through it again",
+        "It will be abandoned",
+        "It will be rebuilt twice as large"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:17"
+    },
+    {
+      "id": "joel-easy-17",
+      "text": "What will flow from the house of the Lord according to Joel 3:18?",
+      "options": [
+        "Gold and silver",
+        "A fountain that will water the Valley of Shittim",
+        "Fire and smoke",
+        "Oil and wine"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:18"
+    },
+    {
+      "id": "joel-easy-18",
+      "text": "What will happen to Egypt according to Joel 3:19?",
+      "options": [
+        "It will be blessed",
+        "It will become a desolate wilderness",
+        "It will become part of Israel",
+        "It will be flooded"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:19"
+    },
+    {
+      "id": "joel-easy-19",
+      "text": "What will happen to Edom according to Joel 3:19?",
+      "options": [
+        "It will be blessed",
+        "It will become a desolate desert",
+        "It will become part of Israel",
+        "It will be flooded"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:19"
+    },
+    {
+      "id": "joel-easy-20",
+      "text": "What does Joel say about Judah and Jerusalem in the closing verse?",
+      "options": [
+        "They will be destroyed",
+        "They will be inhabited forever",
+        "They will be abandoned",
+        "They will be rebuilt elsewhere"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joel 3:20"
+    }
+  ]
+}

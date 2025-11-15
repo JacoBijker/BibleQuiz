@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gospels-chronology-001",
+      "text": "What chronological contradiction exists regarding John the Baptist's imprisonment in relation to Jesus' ministry start?",
+      "options": [
+        "Matthew and Mark suggest John was imprisoned before Jesus' ministry began, while Luke implies Jesus' ministry overlapped with John's freedom",
+        "All Gospels agree John was imprisoned after Jesus' ministry started",
+        "John's Gospel places the imprisonment during Jesus' final year",
+        "The Gospels provide no clear timeline for John's imprisonment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:12; Mark 1:14; Luke 3:19-20; John 3:22-24"
+    },
+    {
+      "id": "cont-gospels-chronology-002", 
+      "text": "How many Passover celebrations during Jesus' ministry can be identified, and what chronological problem does this create?",
+      "options": [
+        "John's Gospel mentions 3-4 Passovers suggesting a 3+ year ministry, while the Synoptics seem to describe only one year",
+        "All Gospels consistently describe exactly two Passovers",
+        "The Synoptics mention more Passovers than John's Gospel",
+        "No Passover celebrations are specifically dated in any Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium", 
+      "reference": "John 2:13, 6:4, 11:55; Matthew 26:2; Mark 14:1; Luke 22:1"
+    },
+    {
+      "id": "cont-gospels-chronology-003",
+      "text": "What sequence contradiction exists regarding the Sabbath controversies in Jesus' ministry?",
+      "options": [
+        "The Gospels place similar Sabbath healing incidents at different points in Jesus' ministry timeline",
+        "All Gospels agree the Sabbath controversies occurred only in the final month",
+        "Matthew places all Sabbath controversies before the calling of the twelve",
+        "Luke suggests no Sabbath controversies occurred until after the resurrection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 12:1-14; Mark 2:23-3:6; Luke 6:1-11, 13:10-17; John 5:1-18"
+    },
+    {
+      "id": "cont-gospels-chronology-004",
+      "text": "How do the Gospels differ in presenting the timeline of Jesus' Galilean versus Judean ministry emphasis?",
+      "options": [
+        "John shows extensive early Judean ministry while Synoptics focus on Galilean ministry first, creating different chronological frameworks",
+        "All Gospels show identical geographical and chronological progression",
+        "The Synoptics emphasize Judean ministry more than John",
+        "Only Luke mentions Jesus' Galilean ministry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 2:13-3:36; Matthew 4:12-17; Mark 1:14-15; Luke 4:14-15"
+    },
+    {
+      "id": "cont-gospels-chronology-005",
+      "text": "What chronological contradiction exists in the calling of the twelve apostles across the Gospels?",
+      "options": [
+        "Some Gospels present the calling as a gradual process while others suggest a specific moment, creating timeline inconsistencies",
+        "All Gospels place the calling on the same specific day",
+        "Only John's Gospel mentions the calling of twelve apostles",
+        "The Synoptics agree but place it after the resurrection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:18-22, 10:1-4; Mark 1:16-20, 3:13-19; Luke 5:1-11, 6:12-16; John 1:35-51"
+    },
+    {
+      "id": "cont-gospels-chronology-006",
+      "text": "How do the Gospel accounts create chronological problems regarding Jesus' missionary journeys and their timing?",
+      "options": [
+        "The Gospels place similar teaching and healing activities at different points in Jesus' ministry, suggesting different chronological frameworks",
+        "All Gospels follow an identical geographical and temporal sequence",
+        "Only Matthew describes any missionary journeys",
+        "The missionary journeys are placed consistently after the resurrection in all accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 9:35-11:1; Mark 6:6-13; Luke 9:1-6, 10:1-20; John 4:1-42"
+    },
+    {
+      "id": "cont-gospels-chronology-007",
+      "text": "What timing contradiction exists regarding when opposition to Jesus became deadly serious?",
+      "options": [
+        "John places lethal opposition early in Jesus' ministry while Synoptics show it developing later, creating different chronological pictures",
+        "All Gospels show deadly opposition only in the final week",
+        "The Synoptics show earlier deadly opposition than John",
+        "No Gospel mentions deadly opposition until after the resurrection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 5:18, 7:1; Matthew 12:14; Mark 3:6; Luke 6:11"
+    },
+    {
+      "id": "cont-gospels-chronology-008",
+      "text": "How do the Gospels differ chronologically in presenting the peaks of Jesus' popularity with crowds?",
+      "options": [
+        "The timing of Jesus' greatest popularity varies between Gospels, with some placing it early and others in the middle of his ministry",
+        "All Gospels place peak popularity in the same final month",
+        "Only John describes Jesus having any popularity",
+        "The Synoptics show no variation in crowd enthusiasm timing"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 6:15; Matthew 4:25, 15:30; Mark 1:45, 3:7-8; Luke 5:15, 8:40"
+    },
+    {
+      "id": "cont-gospels-chronology-009",
+      "text": "What chronological contradiction exists in the development of Jesus' teaching from simple to complex messages?",
+      "options": [
+        "The Gospels present different timelines for when Jesus began using parables and complex theological teaching",
+        "All Gospels show identical progression from simple to complex teaching",
+        "Jesus only taught simple messages according to all Gospels",
+        "Complex teaching appears only after the resurrection in all accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 13:1-53; Mark 4:1-34; Luke 8:4-18; John 3:1-21, 6:25-71"
+    },
+    {
+      "id": "cont-gospels-chronology-010",
+      "text": "How do the Gospels create chronological problems regarding the sequence and timing of Jesus' miracle demonstrations?",
+      "options": [
+        "Similar miracles are placed at different chronological points across the Gospels, suggesting different timing for Jesus' power demonstrations",
+        "All miracles occur in identical sequence across all four Gospels",
+        "Only the final week contains any miracle accounts",
+        "Miracles are mentioned only in retrospective summaries"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 8:1-9:38; Mark 1:21-2:12; Luke 4:31-5:26; John 2:1-11, 4:46-54"
+    }
+  ]
+}

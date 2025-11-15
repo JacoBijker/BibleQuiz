@@ -1,0 +1,266 @@
+{
+  "bookId": "philippians",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "phil-medium-1",
+      "text": "How does Paul identify himself and Timothy at the beginning of Philippians?",
+      "options": [
+        "Apostles of Christ Jesus",
+        "Servants of Christ Jesus",
+        "Elders of the church",
+        "Brothers in Christ"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 1:1"
+    },
+    {
+      "id": "phil-medium-2",
+      "text": "To whom does Paul address his letter to the Philippians?",
+      "options": [
+        "The elders and deacons",
+        "All the saints in Christ Jesus who are at Philippi",
+        "The saints in Christ Jesus who are at Philippi, with the overseers and deacons",
+        "The church of God at Philippi"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 1:1"
+    },
+    {
+      "id": "phil-medium-3",
+      "text": "What does Paul say he is confident of regarding the Philippians?",
+      "options": [
+        "That they will remain faithful until the end",
+        "That they will support his ministry financially",
+        "That he who began a good work in them will bring it to completion",
+        "That they will overcome persecution"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 1:6"
+    },
+    {
+      "id": "phil-medium-4",
+      "text": "What does Paul pray for regarding the Philippians' love?",
+      "options": [
+        "That it may be sincere and without hypocrisy",
+        "That it may abound more and more with knowledge and discernment",
+        "That it may be expressed in good deeds",
+        "That it may bring unity to the church"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 1:9"
+    },
+    {
+      "id": "phil-medium-5",
+      "text": "How did Paul's imprisonment affect other Christians?",
+      "options": [
+        "It made them afraid to speak about their faith",
+        "It caused them to abandon the gospel",
+        "It emboldened most of them to speak the word without fear",
+        "It led them to move to safer locations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 1:14"
+    },
+    {
+      "id": "phil-medium-6",
+      "text": "Why were some people preaching Christ, according to Paul?",
+      "options": [
+        "Out of love and goodwill",
+        "Out of envy and rivalry",
+        "Out of obligation and duty",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Philippians 1:15-17"
+    },
+    {
+      "id": "phil-medium-7",
+      "text": "What did Paul say would happen to him through the Philippians' prayers?",
+      "options": [
+        "He would be released from prison",
+        "He would receive financial support",
+        "Christ would be honored in his body",
+        "He would be delivered through the Spirit of Jesus Christ"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Philippians 1:19"
+    },
+    {
+      "id": "phil-medium-8",
+      "text": "What did Paul say was the reason he would remain alive?",
+      "options": [
+        "To complete his missionary journeys",
+        "To write more letters to churches",
+        "For the Philippians' progress and joy in the faith",
+        "To testify before Caesar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 1:25"
+    },
+    {
+      "id": "phil-medium-9",
+      "text": "What does Paul urge the Philippians to do in a manner worthy of the gospel?",
+      "options": [
+        "Give generously to the poor",
+        "Stand firm in one spirit, striving side by side for the faith",
+        "Practice spiritual disciplines",
+        "Avoid false teachers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 1:27"
+    },
+    {
+      "id": "phil-medium-10",
+      "text": "What does Paul say has been granted to the Philippians on behalf of Christ?",
+      "options": [
+        "Salvation and eternal life",
+        "Spiritual gifts and wisdom",
+        "To believe in him and to suffer for his sake",
+        "Victory over their enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 1:29"
+    },
+    {
+      "id": "phil-medium-11",
+      "text": "What four qualities does Paul call for to make his joy complete?",
+      "options": [
+        "Faith, hope, love, and patience",
+        "Being of the same mind, having the same love, being in full accord, and of one mind",
+        "Wisdom, knowledge, discernment, and understanding",
+        "Prayer, fasting, giving, and service"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 2:2"
+    },
+    {
+      "id": "phil-medium-12",
+      "text": "What does Paul say about how we should count others?",
+      "options": [
+        "As brothers and sisters in Christ",
+        "As more important than ourselves",
+        "As equal to ourselves",
+        "As those needing our help"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 2:3"
+    },
+    {
+      "id": "phil-medium-13",
+      "text": "What form did Christ take when he came to earth?",
+      "options": [
+        "The form of a king",
+        "The form of a prophet",
+        "The form of a servant",
+        "The form of a teacher"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 2:7"
+    },
+    {
+      "id": "phil-medium-14",
+      "text": "How far did Christ's obedience go?",
+      "options": [
+        "To teaching the truth",
+        "To healing the sick",
+        "To death on a cross",
+        "To giving up heaven temporarily"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 2:8"
+    },
+    {
+      "id": "phil-medium-15",
+      "text": "What does Paul say every knee will do at the name of Jesus?",
+      "options": [
+        "Bow",
+        "Worship",
+        "Tremble",
+        "Stand"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Philippians 2:10"
+    },
+    {
+      "id": "phil-medium-16",
+      "text": "What does Paul tell the Philippians to work out with fear and trembling?",
+      "options": [
+        "Their differences with others",
+        "Their salvation",
+        "Their spiritual gifts",
+        "Their understanding of Scripture"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 2:12"
+    },
+    {
+      "id": "phil-medium-17",
+      "text": "What does Paul say God works in believers?",
+      "options": [
+        "Faith, hope, and love",
+        "Wisdom and knowledge",
+        "To will and to work for his good pleasure",
+        "Spiritual gifts and abilities"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 2:13"
+    },
+    {
+      "id": "phil-medium-18",
+      "text": "What does Paul say about Timothy's concern for the Philippians?",
+      "options": [
+        "He cares for them but is too busy to visit",
+        "He will genuinely care for their welfare",
+        "He has visited them many times",
+        "He plans to stay with them permanently"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Philippians 2:20"
+    },
+    {
+      "id": "phil-medium-19",
+      "text": "Why was Epaphroditus distressed?",
+      "options": [
+        "Because he was homesick",
+        "Because Paul was in prison",
+        "Because the Philippians had heard he was ill",
+        "Because he could not complete his mission"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 2:26"
+    },
+    {
+      "id": "phil-medium-20",
+      "text": "Why did Paul say to honor people like Epaphroditus?",
+      "options": [
+        "Because they are church leaders",
+        "Because they are financially generous",
+        "Because they nearly died for the work of Christ",
+        "Because they are spiritually mature"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Philippians 2:29-30"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-theological", 
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-theo-hard-011",
+      "text": "How does Liberation theology's emphasis on socio-economic transformation challenge the traditional theological focus on individual salvation?",
+      "options": [
+        "Liberation theology contradicts biblical individualism by prioritizing collective social action over personal spiritual transformation",
+        "Traditional theology ignores Jesus' social gospel message that Liberation theology correctly emphasizes",
+        "Both approaches are complementary aspects of biblical holism without contradiction",
+        "Liberation theology represents a modern heretical departure from apostolic Christianity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 4:18-19; Matthew 28:19-20; Galatians 3:28; James 2:14-26",
+      "explanation": "Liberation theology's methodological emphasis on structural transformation through political praxis creates tension with traditional evangelical emphasis on personal conversion and spiritual regeneration, representing different theological anthropologies and soteriological priorities."
+    },
+    {
+      "id": "cont-theo-hard-012", 
+      "text": "What theological contradiction arises between Feminist theology's critique of patriarchal biblical interpretation and traditional claims of scriptural authority?",
+      "options": [
+        "Feminist theology contradicts biblical authority by subordinating scripture to contemporary cultural values",
+        "Traditional interpretation contradicts biblical egalitarianism by imposing patriarchal cultural assumptions",
+        "Both perspectives represent valid hermeneutical approaches to culturally conditioned texts",
+        "Feminist theology corrects centuries of misinterpretation without challenging scriptural authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard", 
+      "reference": "1 Corinthians 11:3-16; Galatians 3:28; Ephesians 5:21-33; 1 Timothy 2:8-15",
+      "explanation": "Feminist theological hermeneutics creates methodological tension with traditional scriptural authority claims by prioritizing experiential liberation criteria over textual submission, representing fundamentally different approaches to interpretive authority."
+    },
+    {
+      "id": "cont-theo-hard-013",
+      "text": "How does Process theology's dipolar theism contradict classical theological concepts of divine immutability?",
+      "options": [
+        "Process theology contradicts biblical monotheism by making God dependent on temporal becoming",
+        "Classical theism contradicts biblical anthropomorphism by denying God's emotional responsiveness",
+        "Both models represent different but valid approaches to divine transcendence and immanence",
+        "Process theology corrects Greek philosophical contamination of biblical theology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Malachi 3:6; James 1:17; Psalm 102:25-27; Hebrews 13:8",
+      "explanation": "Process theology's concept of God's consequent nature changing through interaction with the world fundamentally contradicts classical theological assertions of divine immutability, representing incompatible metaphysical frameworks."
+    },
+    {
+      "id": "cont-theo-hard-014",
+      "text": "What contradiction exists between Postmodern theology's deconstructive hermeneutics and systematic theology's constructive systematization?",
+      "options": [
+        "Postmodern theology contradicts biblical unity by fragmenting coherent doctrinal systems",
+        "Systematic theology contradicts biblical diversity by imposing artificial logical coherence",
+        "Both approaches serve different but complementary theological functions",
+        "Postmodern theology reveals the cultural conditioning of all systematic formulations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16; 1 Corinthians 14:33; Isaiah 55:8-9; Romans 11:33-36",
+      "explanation": "Postmodern theological deconstruction of truth claims fundamentally contradicts systematic theology's assumption of coherent doctrinal unity, representing irreconcilable epistemological foundations."
+    },
+    {
+      "id": "cont-theo-hard-015",
+      "text": "How does Contextual theology's cultural adaptation methodology conflict with universal theological truth claims?",
+      "options": [
+        "Contextual theology contradicts biblical universalism by relativizing doctrinal content to cultural contexts",
+        "Universal theology contradicts biblical incarnationalism by ignoring cultural specificity",
+        "Both approaches represent necessary aspects of theological translation",
+        "Contextual theology preserves biblical authenticity through cultural sensitivity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 1:16; 1 Corinthians 9:19-23; Ephesians 4:4-6; Jude 1:3",
+      "explanation": "Contextual theology's methodological priority of cultural adaptation creates tension with traditional claims about unchanging doctrinal truth, representing different approaches to theological authority and cultural engagement."
+    },
+    {
+      "id": "cont-theo-hard-016",
+      "text": "What theological contradiction emerges between philosophical theology's rational systematization and mystical theology's experiential immediacy?",
+      "options": [
+        "Philosophical theology contradicts biblical mystery by reducing divine revelation to rational categories",
+        "Mystical theology contradicts biblical rationality by prioritizing experience over scriptural content",
+        "Both approaches represent valid but limited human responses to divine transcendence",
+        "Philosophical theology provides necessary intellectual foundation for mystical experience"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Corinthians 2:6-16; Deuteronomy 29:29; Romans 1:20; Isaiah 40:28",
+      "explanation": "Mystical theology's emphasis on direct experiential knowledge creates methodological tension with philosophical theology's commitment to rational discourse and scriptural mediation of divine knowledge."
+    },
+    {
+      "id": "cont-theo-hard-017",
+      "text": "How does Scientific theology's adaptation to evolutionary theory contradict traditional theological anthropology?",
+      "options": [
+        "Scientific theology contradicts biblical creationism by accepting materialistic evolutionary mechanisms",
+        "Traditional theology contradicts natural revelation by ignoring scientific evidence",
+        "Both perspectives can be harmonized through theistic evolutionary frameworks",
+        "Scientific theology corrects literalistic misinterpretation of Genesis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard", 
+      "reference": "Genesis 1:27; Genesis 2:7; Psalm 8:3-6; Romans 5:12-21",
+      "explanation": "Scientific theology's acceptance of evolutionary anthropogenesis creates fundamental tension with traditional theological claims about special human creation and the fall, representing incompatible understandings of human nature and sin."
+    },
+    {
+      "id": "cont-theo-hard-018",
+      "text": "What contradiction exists between Historical-critical theology's methodological skepticism and devotional theology's trust assumptions?",
+      "options": [
+        "Historical-critical theology contradicts biblical faith by subjecting scripture to secular methodological criteria",
+        "Devotional theology contradicts biblical scholarship by ignoring textual and historical evidence",
+        "Both approaches serve different but necessary functions in theological reflection",
+        "Historical-critical methods enhance rather than undermine devotional reading"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16; 2 Peter 1:20-21; Luke 1:1-4; Acts 17:11",
+      "explanation": "Historical-critical theology's methodological commitment to secular academic criteria creates fundamental tension with devotional theology's assumption of scriptural authority and spiritual edification priorities."
+    },
+    {
+      "id": "cont-theo-hard-019",
+      "text": "How does Comparative religious theology's interfaith dialogue approach contradict evangelical theological exclusivity claims?",
+      "options": [
+        "Comparative theology contradicts biblical exclusivism by relativizing Christian truth claims",
+        "Evangelical theology contradicts biblical inclusivism by limiting divine grace",
+        "Both approaches represent different but valid aspects of Christian mission",
+        "Comparative theology enhances Christian self-understanding through dialogue"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 14:6; Acts 4:12; 1 Timothy 2:5; Romans 1:16",
+      "explanation": "Comparative religious theology's methodological commitment to interfaith dialogue creates fundamental tension with evangelical theology's claims about exclusive salvation through Christ, representing irreconcilable soteriological frameworks."
+    },
+    {
+      "id": "cont-theo-hard-020",
+      "text": "What theological contradiction emerges between Ecological theology's creation-centered focus and anthropocentric theological traditions?",
+      "options": [
+        "Ecological theology contradicts biblical anthropocentrism by subordinating human dignity to environmental concerns",
+        "Traditional theology contradicts biblical creation care by prioritizing human salvation over ecological stewardship",
+        "Both perspectives represent necessary aspects of comprehensive biblical theology",
+        "Ecological theology corrects centuries of anti-environmental theological neglect"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:28; Psalm 8:4-8; Genesis 2:15; Romans 8:19-22",
+      "explanation": "Ecological theology's methodological priority of creation care creates tension with traditional theological anthropocentrism focused on human salvation, representing different hierarchies of theological value and pastoral priority."
+    }
+  ]
+}

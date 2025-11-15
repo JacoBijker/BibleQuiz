@@ -1,0 +1,266 @@
+{
+  "bookId": "ezra",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "ezra-medium-1",
+      "text": "What items did Cyrus return to the Jews that Nebuchadnezzar had taken from the temple?",
+      "options": [
+        "Only the gold items",
+        "Only the bronze altar",
+        "Gold and silver vessels",
+        "The Ark of the Covenant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 1:7-11"
+    },
+    {
+      "id": "ezra-medium-2",
+      "text": "How many people returned in the first wave from exile?",
+      "options": [
+        "12,000",
+        "29,818",
+        "42,360",
+        "49,897"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 2:64"
+    },
+    {
+      "id": "ezra-medium-3",
+      "text": "What was the name of the Persian official who governed the region and questioned the Jews' right to rebuild?",
+      "options": [
+        "Rehum",
+        "Bishlam",
+        "Tattenai",
+        "Shimshai"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 5:3"
+    },
+    {
+      "id": "ezra-medium-4",
+      "text": "Where did King Darius search for Cyrus's decree about rebuilding the temple?",
+      "options": [
+        "In the palace at Susa",
+        "In the treasury at Jerusalem",
+        "In the archives in Babylon",
+        "In the archives at Ecbatana"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Ezra 6:1-2"
+    },
+    {
+      "id": "ezra-medium-5",
+      "text": "According to Darius's decree, what would happen to anyone who altered his command about the temple?",
+      "options": [
+        "They would be fined heavily",
+        "They would be imprisoned",
+        "They would be banished from the empire",
+        "A beam would be pulled from their house and they would be impaled on it"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Ezra 6:11-12"
+    },
+    {
+      "id": "ezra-medium-6",
+      "text": "How many bulls were sacrificed at the dedication of the new temple?",
+      "options": [
+        "12",
+        "100",
+        "200",
+        "1,000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezra 6:17"
+    },
+    {
+      "id": "ezra-medium-7",
+      "text": "How many male sheep were sacrificed at the dedication of the new temple?",
+      "options": [
+        "200",
+        "600",
+        "700",
+        "1,000"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 6:17"
+    },
+    {
+      "id": "ezra-medium-8",
+      "text": "How was Ezra related to Aaron?",
+      "options": [
+        "He was Aaron's grandson",
+        "He was not related to Aaron",
+        "He was a direct descendant of Aaron",
+        "He was Aaron's nephew"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 7:1-5"
+    },
+    {
+      "id": "ezra-medium-9",
+      "text": "How long did Ezra's journey from Babylon to Jerusalem take?",
+      "options": [
+        "About 1 month",
+        "About 3 months",
+        "About 4 months",
+        "About 6 months"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 7:8-9"
+    },
+    {
+      "id": "ezra-medium-10",
+      "text": "What was unusual about Ezra's journey to Jerusalem?",
+      "options": [
+        "He traveled alone",
+        "He refused a military escort despite carrying valuables",
+        "He traveled by sea",
+        "He went through Egypt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezra 8:21-23"
+    },
+    {
+      "id": "ezra-medium-11",
+      "text": "Who did Ezra appoint to guard the offerings during the journey to Jerusalem?",
+      "options": [
+        "Twelve chief priests",
+        "Levites and priests",
+        "Persian soldiers",
+        "His own family members"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezra 8:24-30"
+    },
+    {
+      "id": "ezra-medium-12",
+      "text": "What did Ezra do when he first heard about the intermarriages?",
+      "options": [
+        "He immediately confronted the guilty parties",
+        "He consulted with the Persian officials",
+        "He tore his clothes and pulled hair from his head and beard",
+        "He ordered a public assembly"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 9:3"
+    },
+    {
+      "id": "ezra-medium-13",
+      "text": "In Ezra's prayer of confession, what reason did he give for Israel's exile?",
+      "options": [
+        "Military weakness",
+        "Political instability",
+        "Iniquities and guilt",
+        "Bad leadership"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 9:6-7"
+    },
+    {
+      "id": "ezra-medium-14",
+      "text": "Who proposed the solution to the problem of intermarriage?",
+      "options": [
+        "Ezra",
+        "The Persian governor",
+        "Shecaniah son of Jehiel",
+        "The high priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 10:2-4"
+    },
+    {
+      "id": "ezra-medium-15",
+      "text": "What punishment was proposed for those who did not come to the assembly about intermarriage?",
+      "options": [
+        "Execution",
+        "Banishment",
+        "Confiscation of property and separation from the assembly",
+        "Public humiliation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 10:8"
+    },
+    {
+      "id": "ezra-medium-16",
+      "text": "Why did some people request more time to deal with the intermarriage issue?",
+      "options": [
+        "They were too busy with harvest",
+        "It was the rainy season and they couldn't stand outside",
+        "They needed to consult with Persian officials",
+        "They wanted to appeal to the king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezra 10:13"
+    },
+    {
+      "id": "ezra-medium-17",
+      "text": "Which group had the highest number of men who had married foreign women?",
+      "options": [
+        "The common people",
+        "The priests",
+        "The Levites",
+        "The temple servants"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezra 10:18-44"
+    },
+    {
+      "id": "ezra-medium-18",
+      "text": "What did King Artaxerxes give Ezra permission to do with the silver and gold offerings?",
+      "options": [
+        "Use it only for temple vessels",
+        "Use it to pay Persian taxes",
+        "Use it according to God's will",
+        "Use it to build city walls"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 7:18"
+    },
+    {
+      "id": "ezra-medium-19",
+      "text": "What exemption did Artaxerxes grant to the priests, Levites and other temple workers?",
+      "options": [
+        "From military service",
+        "From taxes, tribute, or custom",
+        "From Persian law",
+        "From public works projects"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezra 7:24"
+    },
+    {
+      "id": "ezra-medium-20",
+      "text": "What authority did Artaxerxes give Ezra regarding those who didn't obey God's law or the king's law?",
+      "options": [
+        "To fine them",
+        "To imprison them",
+        "To execute judgment including death, banishment, confiscation, or imprisonment",
+        "To send them back to Babylon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezra 7:25-26"
+    }
+  ]
+}

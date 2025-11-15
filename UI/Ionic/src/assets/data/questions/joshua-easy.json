@@ -1,0 +1,266 @@
+{
+  "bookId": "joshua",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "josh-easy-1",
+      "text": "Who led the Israelites into the Promised Land after Moses died?",
+      "options": [
+        "Aaron",
+        "Joshua",
+        "Caleb",
+        "Eleazar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 1:1-2"
+    },
+    {
+      "id": "josh-easy-2",
+      "text": "What famous city had walls that collapsed after the Israelites marched around it?",
+      "options": [
+        "Jerusalem",
+        "Bethlehem",
+        "Jericho",
+        "Ai"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 6:1-21"
+    },
+    {
+      "id": "josh-easy-3",
+      "text": "What miracle did God perform at the Jordan River when the Israelites entered Canaan?",
+      "options": [
+        "He turned the water into blood",
+        "He made the river part so they could cross on dry ground",
+        "He created a bridge of stones",
+        "He sent fish to carry them across"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 3:14-17"
+    },
+    {
+      "id": "josh-easy-4",
+      "text": "What did Joshua command to stand still during a battle?",
+      "options": [
+        "The Israelite army",
+        "The enemy soldiers",
+        "The sun and moon",
+        "The river Jordan"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 10:12-14"
+    },
+    {
+      "id": "josh-easy-5",
+      "text": "What did the Israelites set up as a memorial after crossing the Jordan River?",
+      "options": [
+        "A golden calf",
+        "Twelve stones",
+        "A bronze serpent",
+        "An altar of gold"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 4:1-9"
+    },
+    {
+      "id": "josh-easy-6",
+      "text": "What did God tell Joshua to do to be successful?",
+      "options": [
+        "Build a large army",
+        "Make alliances with Canaanite kings",
+        "Meditate on the Book of the Law day and night",
+        "Consult with the elders before every decision"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 1:8"
+    },
+    {
+      "id": "josh-easy-7",
+      "text": "Who hid the Israelite spies in Jericho?",
+      "options": [
+        "Rahab",
+        "Deborah",
+        "Ruth",
+        "Delilah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joshua 2:1-7"
+    },
+    {
+      "id": "josh-easy-8",
+      "text": "What object did Achan steal that brought trouble to Israel?",
+      "options": [
+        "The Ark of the Covenant",
+        "A golden idol",
+        "Forbidden plunder including a Babylonian garment and gold",
+        "King of Ai's crown"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 7:20-21"
+    },
+    {
+      "id": "josh-easy-9",
+      "text": "How many days did the Israelites march around Jericho before the walls fell?",
+      "options": [
+        "3 days",
+        "7 days",
+        "10 days",
+        "40 days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 6:3-5"
+    },
+    {
+      "id": "josh-easy-10",
+      "text": "What did Joshua say Israel should choose between?",
+      "options": [
+        "War or peace",
+        "Leaving Canaan or staying",
+        "Serving God or other gods",
+        "Following him or following the elders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 24:15"
+    },
+    {
+      "id": "josh-easy-11",
+      "text": "What group of people tricked the Israelites into making a peace treaty?",
+      "options": [
+        "Amorites",
+        "Gibeonites",
+        "Hittites",
+        "Jebusites"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 9:3-15"
+    },
+    {
+      "id": "josh-easy-12",
+      "text": "How was the Promised Land divided among the Israelites?",
+      "options": [
+        "By drawing lots",
+        "By the size of each tribe",
+        "By Joshua's decision",
+        "By military conquest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joshua 14:1-2"
+    },
+    {
+      "id": "josh-easy-13",
+      "text": "What happened to Rahab after Jericho was destroyed?",
+      "options": [
+        "She was killed with the other inhabitants",
+        "She was taken prisoner",
+        "She was spared and lived among the Israelites",
+        "She became queen of another city"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 6:25"
+    },
+    {
+      "id": "josh-easy-14",
+      "text": "What was Joshua's final challenge to the Israelites?",
+      "options": [
+        "To defeat all remaining Canaanites",
+        "To choose who they would serve",
+        "To build a grand temple",
+        "To appoint a new leader"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 24:14-15"
+    },
+    {
+      "id": "josh-easy-15",
+      "text": "How old was Joshua when he died?",
+      "options": [
+        "90 years old",
+        "110 years old",
+        "120 years old",
+        "130 years old"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 24:29"
+    },
+    {
+      "id": "josh-easy-16",
+      "text": "What did the Israelites do to commemorate the Passover after entering Canaan?",
+      "options": [
+        "They built a new tabernacle",
+        "They ate the produce of Canaan and the manna ceased",
+        "They sacrificed 1000 lambs",
+        "They created a new holiday"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 5:10-12"
+    },
+    {
+      "id": "josh-easy-17",
+      "text": "Who did Joshua see before the battle of Jericho?",
+      "options": [
+        "Moses and Elijah",
+        "The commander of the Lord's army",
+        "An angel with a flaming sword",
+        "God in a burning bush"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Joshua 5:13-15"
+    },
+    {
+      "id": "josh-easy-18",
+      "text": "What famous statement did Joshua make to his household?",
+      "options": [
+        "\"Give me this mountain!\"",
+        "\"The Lord bless you and keep you\"",
+        "\"As for me and my household, we will serve the Lord\"",
+        "\"Today you will be with me in paradise\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 24:15"
+    },
+    {
+      "id": "josh-easy-19",
+      "text": "What special cities did God command Israel to establish in the Promised Land?",
+      "options": [
+        "Trading centers",
+        "Military fortresses",
+        "Temple cities",
+        "Cities of refuge"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Joshua 20:1-9"
+    },
+    {
+      "id": "josh-easy-20",
+      "text": "What did God promise Joshua at the beginning of the book?",
+      "options": [
+        "Victory over all enemies",
+        "Wealth and prosperity",
+        "That He would be with him just as He was with Moses",
+        "A long and peaceful reign"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Joshua 1:5"
+    }
+  ]
+}

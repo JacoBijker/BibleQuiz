@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-theo-hard-021",
+      "text": "How does Process theology's rejection of divine immutability create theological tensions with biblical passages depicting God's unchanging nature (Malachi 3:6, James 1:17)?",
+      "options": [
+        "Process theology resolves the tension by reinterpreting divine immutability as relational consistency rather than metaphysical stasis",
+        "Biblical immutability passages reflect ancient Near Eastern static deity concepts incompatible with dynamic biblical narratives",
+        "The contradiction demonstrates Process theology's philosophical inadequacy in addressing classical theistic attributes",
+        "Divine immutability and divine relationality represent complementary rather than contradictory theological truths"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Malachi 3:6; James 1:17; Hebrews 13:8",
+      "explanation": "Process theology argues that divine immutability should be understood relationally - God's character and love remain constant while God's experiences and relationships develop dynamically, challenging traditional metaphysical interpretations of unchangeability."
+    },
+    {
+      "id": "cont-theo-hard-022",
+      "text": "What theological contradiction emerges between Postmodern theology's deconstruction of absolute truth claims and biblical assertions of definitive divine revelation?",
+      "options": [
+        "Postmodern hermeneutics reveals the cultural conditioning of all theological interpretation while maintaining space for divine encounter",
+        "Biblical revelation claims reflect pre-critical consciousness incompatible with contemporary epistemological sophistication",
+        "The contradiction exposes Postmodernism's relativistic inadequacy for addressing transcendent truth claims",
+        "Divine revelation transcends human epistemological limitations while accommodating interpretive diversity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 14:6; 2 Timothy 3:16; Hebrews 1:1-2",
+      "explanation": "Postmodern theology acknowledges the cultural-linguistic mediation of all truth claims while arguing that this recognition actually creates space for genuine divine encounter beyond rigid propositional formulations."
+    },
+    {
+      "id": "cont-theo-hard-023",
+      "text": "How does Contextual theology's emphasis on cultural adaptation challenge biblical theological claims to universal validity across diverse cultural contexts?",
+      "options": [
+        "Contextual theology demonstrates that authentic gospel proclamation requires cultural translation while preserving essential theological content",
+        "Biblical universality claims reflect ancient imperial consciousness incompatible with contemporary multicultural awareness",
+        "The tension reveals Contextual theology's relativistic compromise of essential Christian theological distinctiveness",
+        "Universal theological truth manifests through particular cultural expressions without compromising doctrinal integrity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 28:19-20; Acts 17:26-27; Galatians 3:28",
+      "explanation": "Contextual theology argues that the gospel's universal significance is actually realized through authentic cultural contextualization rather than cultural imperialism, requiring sophisticated theological discernment between essential content and cultural expression."
+    },
+    {
+      "id": "cont-theo-hard-024",
+      "text": "What theological contradiction exists between Philosophical theology's rational systematization and biblical theological paradox acceptance (divine sovereignty/human freedom)?",
+      "options": [
+        "Philosophical theology demonstrates that apparent biblical paradoxes reflect incomplete systematic analysis requiring rigorous logical resolution",
+        "Biblical paradoxes represent ancient cognitive limitations incompatible with contemporary philosophical sophistication",
+        "The contradiction reveals philosophical theology's rationalistic inadequacy for addressing mystery-embracing biblical faith",
+        "Systematic theological analysis and paradoxical faith acceptance represent complementary approaches to divine mystery"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Romans 9:16-21; Philippians 2:12-13; Isaiah 55:8-9",
+      "explanation": "The tension reflects different methodological approaches to divine mystery - systematic analysis seeks comprehensive understanding while biblical faith embraces mystery as inherent to finite creatures encountering infinite reality."
+    },
+    {
+      "id": "cont-theo-hard-025",
+      "text": "How does Scientific theological adaptation to evolutionary theory challenge biblical theological anthropology regarding human uniqueness and divine image?",
+      "options": [
+        "Scientific theology reinterprets divine image functionally rather than ontologically, preserving human theological significance within evolutionary frameworks",
+        "Biblical anthropology reflects ancient cosmological assumptions incompatible with evolutionary biological understanding",
+        "The contradiction demonstrates scientific materialism's reductionist inadequacy for addressing spiritual reality",
+        "Human uniqueness transcends biological evolution while accommodating natural developmental processes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:26-27; Psalm 8:4-6; Romans 1:20",
+      "explanation": "Scientific theology argues that the imago Dei should be understood functionally in terms of human capacity for relationship with God, moral responsibility, and creative stewardship rather than requiring special biological creation."
+    },
+    {
+      "id": "cont-theo-hard-026",
+      "text": "What theological tension arises between Historical-critical theological methodology and biblical authority claims regarding textual inspiration and reliability?",
+      "options": [
+        "Historical criticism reveals the human historical conditioning of biblical texts while maintaining their capacity for divine revelatory function",
+        "Biblical inspiration claims reflect pre-critical textual assumptions incompatible with scholarly historical methodology",
+        "The contradiction exposes historical criticism's naturalistic bias against supernatural divine textual activity",
+        "Divine inspiration operates through rather than despite human historical processes of textual composition"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16; 2 Peter 1:20-21; Luke 1:1-4",
+      "explanation": "Historical-critical theology argues that understanding the human historical processes of biblical composition actually enhances rather than undermines appreciation for divine revelatory activity through human authors and communities."
+    },
+    {
+      "id": "cont-theo-hard-027",
+      "text": "How does Comparative religious theological dialogue challenge biblical theological exclusivity claims regarding salvation and divine revelation?",
+      "options": [
+        "Comparative theology recognizes authentic divine activity across religious traditions while maintaining Christianity's unique revelatory contribution",
+        "Biblical exclusivity claims reflect ancient particularistic consciousness incompatible with contemporary religious pluralism",
+        "The tension reveals comparative theology's relativistic compromise of essential Christian theological distinctiveness",
+        "Divine revelation operates universally while achieving particular fulfillment through Christian theological tradition"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 14:6; Acts 4:12; Romans 1:19-20",
+      "explanation": "Comparative theology argues that recognizing divine activity in other religious traditions actually enhances rather than diminishes appreciation for Christianity's distinctive contribution to human understanding of divine reality."
+    },
+    {
+      "id": "cont-theo-hard-028",
+      "text": "What theological contradiction emerges between Ecological theological development and traditional biblical theological anthropocentrism?",
+      "options": [
+        "Ecological theology recovers biblical creation theology's cosmic scope while challenging anthropocentric interpretive traditions",
+        "Biblical anthropocentrism reflects ancient hierarchical assumptions incompatible with contemporary ecological awareness",
+        "The contradiction reveals ecological theology's pantheistic compromise of human theological distinctiveness",
+        "Human stewardship responsibility requires both ecological sensitivity and anthropological theological uniqueness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:28; Psalm 104:10-30; Romans 8:19-22",
+      "explanation": "Ecological theology argues that biblical anthropocentrism represents later interpretive overlay rather than original creation theology, which emphasized human responsibility within rather than dominion over creation's interconnected community."
+    },
+    {
+      "id": "cont-theo-hard-029",
+      "text": "How does Political theological engagement challenge biblical theological claims to spiritual transcendence of worldly political concerns?",
+      "options": [
+        "Political theology demonstrates that authentic spiritual concern necessarily engages concrete social justice rather than retreating into privatized spirituality",
+        "Biblical spiritual transcendence reflects ancient otherworldly assumptions incompatible with contemporary social responsibility",
+        "The tension reveals political theology's ideological compromise of essential spiritual theological priorities",
+        "Spiritual transcendence and political engagement represent complementary rather than competing theological imperatives"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Micah 6:8; Matthew 25:31-46; James 2:14-17",
+      "explanation": "Political theology argues that biblical spirituality necessarily includes rather than transcends concrete concern for social justice, economic equity, and political liberation as expressions of divine character."
+    },
+    {
+      "id": "cont-theo-hard-030",
+      "text": "What theological contradiction exists between Economic theological critique and biblical theological prosperity implications found in covenant blessing traditions?",
+      "options": [
+        "Economic theology distinguishes between material well-being as divine blessing and wealth accumulation as systemic injustice",
+        "Biblical prosperity theology reflects ancient agricultural assumptions incompatible with contemporary economic complexity",
+        "The contradiction reveals economic theology's ideological bias against legitimate material blessing",
+        "Divine blessing includes both material provision and spiritual wealth without endorsing economic exploitation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 28:1-14; Luke 6:20-24; 1 Timothy 6:17-19",
+      "explanation": "Economic theology argues that biblical blessing traditions emphasize community well-being and just distribution rather than individual wealth accumulation, requiring careful distinction between divine provision and exploitative economics."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "philippians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "phil-hard-1",
+      "text": "According to Philippians 1:5, what specifically was Paul thankful for regarding the Philippians?",
+      "options": [
+        "Their financial gifts",
+        "Their prayers for him",
+        "Their partnership in the gospel",
+        "Their growth in knowledge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 1:5"
+    },
+    {
+      "id": "phil-hard-2",
+      "text": "In Philippians 1:10, what does Paul pray the Philippians would be able to do?",
+      "options": [
+        "Speak in tongues",
+        "Approve what is excellent",
+        "Understand deep mysteries",
+        "Resist false teachers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 1:10"
+    },
+    {
+      "id": "phil-hard-3",
+      "text": "In Philippians 1:13, who specifically does Paul say had come to know that his imprisonment was for Christ?",
+      "options": [
+        "The entire Roman church",
+        "The whole imperial guard and all the rest",
+        "The Roman officials",
+        "The Jewish leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 1:13"
+    },
+    {
+      "id": "phil-hard-4",
+      "text": "What specific phrase does Paul use to describe people who preach Christ from envy and rivalry?",
+      "options": [
+        "They preach out of selfish ambition",
+        "They preach out of greed",
+        "They preach out of false motives",
+        "They preach out of ignorance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Philippians 1:17"
+    },
+    {
+      "id": "phil-hard-5",
+      "text": "What specific outcome of his possible execution does Paul mention in Philippians 1:20?",
+      "options": [
+        "His reward in heaven",
+        "The gospel continuing to spread",
+        "Christ being honored in his body",
+        "His reunion with Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 1:20"
+    },
+    {
+      "id": "phil-hard-6",
+      "text": "What specific sign does Paul say opposition is to their opponents?",
+      "options": [
+        "A sign of their ignorance",
+        "A sign of their destruction",
+        "A sign of their hardheartedness",
+        "A sign of their spiritual blindness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 1:28"
+    },
+    {
+      "id": "phil-hard-7",
+      "text": "In Philippians 2:3, what does Paul contrast with 'selfish ambition or conceit'?",
+      "options": [
+        "Generosity and faith",
+        "Humility and service",
+        "Love and patience",
+        "Humility"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Philippians 2:3"
+    },
+    {
+      "id": "phil-hard-8",
+      "text": "What specific phrase does Paul use to describe Jesus' status before his incarnation?",
+      "options": [
+        "The Son of God",
+        "The image of God",
+        "In the form of God",
+        "Equal with God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 2:6"
+    },
+    {
+      "id": "phil-hard-9",
+      "text": "According to Philippians 2:9, what specifically did God give to Jesus after his exaltation?",
+      "options": [
+        "All authority in heaven and earth",
+        "The name that is above every name",
+        "The throne of David",
+        "Power over all creation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 2:9"
+    },
+    {
+      "id": "phil-hard-10",
+      "text": "What metaphor does Paul use in Philippians 2:15 to describe how believers should appear in the world?",
+      "options": [
+        "Salt of the earth",
+        "A city on a hill",
+        "Lights in the world",
+        "Trees planted by water"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 2:15"
+    },
+    {
+      "id": "phil-hard-11",
+      "text": "In Philippians 2:17, what metaphor does Paul use to describe his possible death?",
+      "options": [
+        "Being poured out as a drink offering",
+        "A sacrifice on the altar",
+        "A seed falling into the ground",
+        "A sheep led to slaughter"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Philippians 2:17"
+    },
+    {
+      "id": "phil-hard-12",
+      "text": "What specific reason does Paul give for sending Timothy to the Philippians?",
+      "options": [
+        "To teach them more about Christ",
+        "To be cheered by news of them",
+        "To help resolve church conflicts",
+        "To collect their financial gift"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 2:19"
+    },
+    {
+      "id": "phil-hard-13",
+      "text": "What specific role did Epaphroditus have in relation to Paul?",
+      "options": [
+        "Messenger and minister to his need",
+        "Fellow prisoner",
+        "Scribe for his letters",
+        "Spiritual mentor"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Philippians 2:25"
+    },
+    {
+      "id": "phil-hard-14",
+      "text": "What phrase does Paul use to describe circumcision in Philippians 3:2?",
+      "options": [
+        "The mark of the covenant",
+        "The sign of Abraham",
+        "The mutilation",
+        "The cutting of the flesh"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 3:2"
+    },
+    {
+      "id": "phil-hard-15",
+      "text": "In Philippians 3:5, what specific tribe does Paul say he is from?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Benjamin",
+        "Simeon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 3:5"
+    },
+    {
+      "id": "phil-hard-16",
+      "text": "What specific knowledge does Paul consider worth more than everything else?",
+      "options": [
+        "Knowledge of the Scriptures",
+        "Knowledge of Christ Jesus my Lord",
+        "Knowledge of God's will",
+        "Knowledge of spiritual truths"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 3:8"
+    },
+    {
+      "id": "phil-hard-17",
+      "text": "What does Paul specifically say he wants to know about Christ in Philippians 3:10?",
+      "options": [
+        "His teachings and parables",
+        "His power and glory",
+        "Him and the power of his resurrection and sharing his sufferings",
+        "His miracles and wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 3:10"
+    },
+    {
+      "id": "phil-hard-18",
+      "text": "In Philippians 3:19, what does Paul say is the god of those who are enemies of the cross?",
+      "options": [
+        "Money",
+        "Their belly",
+        "Their pride",
+        "Satan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 3:19"
+    },
+    {
+      "id": "phil-hard-19",
+      "text": "According to Philippians 4:3, where does Paul say the names of his fellow workers are written?",
+      "options": [
+        "In his prayers",
+        "In the book of life",
+        "In the records of the church",
+        "In his heart"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philippians 4:3"
+    },
+    {
+      "id": "phil-hard-20",
+      "text": "In Philippians 4:15, what specifically does Paul recall about the Philippians' financial support?",
+      "options": [
+        "They were the first church to support him",
+        "They gave sacrificially from their poverty",
+        "No church shared with him in giving and receiving except them",
+        "They sent gifts through Epaphroditus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philippians 4:15"
+    }
+  ]
+}

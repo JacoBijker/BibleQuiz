@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-geography-hard",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-geo-hard-001",
+      "text": "How do ancient Near Eastern cartographic traditions challenge the geographical accuracy of biblical territorial descriptions?",
+      "options": [
+        "ANE maps show different river courses and mountain ranges than biblical descriptions suggest",
+        "Biblical geography perfectly matches archaeological evidence and ancient maps",
+        "Ancient cartographers were less accurate than biblical writers",
+        "Geographical accuracy was not a concern for ancient writers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:10-14; Ezekiel 47:13-23",
+      "explanation": "Ancient Near Eastern cartographic evidence from Mesopotamian and Egyptian sources often shows different geographical features than those described in biblical texts, suggesting either different geographical knowledge or symbolic rather than literal geographical descriptions."
+    },
+    {
+      "id": "cont-geo-hard-002",
+      "text": "What contradiction exists between Mesopotamian geographical administrative records and biblical territorial claims?",
+      "options": [
+        "Mesopotamian records show different territorial boundaries and administrative divisions than biblical accounts",
+        "All Mesopotamian records confirm biblical territorial descriptions exactly",
+        "Administrative records were intentionally falsified by foreign powers",
+        "Biblical writers had access to all Mesopotamian administrative documents"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 1:4; 1 Kings 4:21; Assyrian provincial records",
+      "explanation": "Mesopotamian administrative records, particularly from Assyrian and Babylonian periods, often describe territorial divisions and boundaries that differ significantly from biblical claims about Israelite territorial extent and administrative organization."
+    },
+    {
+      "id": "cont-geo-hard-003",
+      "text": "How do Egyptian geographical records contradict biblical location accuracy claims?",
+      "options": [
+        "Egyptian records place certain cities and landmarks in different locations than biblical descriptions",
+        "Egyptian geography perfectly aligns with all biblical geographical references",
+        "Ancient Egyptians had no knowledge of Palestinian geography",
+        "Biblical writers copied directly from Egyptian geographical sources"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 13:17-18; Numbers 33:1-49; Egyptian topographical lists",
+      "explanation": "Egyptian topographical lists from pharaonic campaigns and administrative records sometimes locate cities, routes, and geographical features differently than biblical accounts, raising questions about geographical accuracy or different naming conventions."
+    },
+    {
+      "id": "cont-geo-hard-004",
+      "text": "What geographical contradiction emerges from ancient Mediterranean geographical understanding versus biblical coastal descriptions?",
+      "options": [
+        "Ancient Mediterranean sources describe different coastline configurations and harbor locations than biblical texts",
+        "All ancient sources agree perfectly with biblical coastal geography",
+        "Biblical writers never described coastal regions accurately",
+        "Mediterranean geography has remained completely unchanged since biblical times"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 19:29; Ezekiel 27:3; ancient Mediterranean sailing directions",
+      "explanation": "Ancient Mediterranean geographical sources, including Phoenician, Greek, and Roman navigation records, sometimes describe coastal features, harbors, and maritime routes differently than biblical references to the same regions."
+    },
+    {
+      "id": "cont-geo-hard-005",
+      "text": "How do Assyrian geographical administrative records contradict biblical territorial claims?",
+      "options": [
+        "Assyrian records show different provincial boundaries and city locations than biblical descriptions",
+        "Assyrian records perfectly confirm all biblical geographical claims",
+        "Assyrian administrators deliberately falsified geographical information",
+        "Biblical writers had complete access to Assyrian administrative archives"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Kings 15:19-20; Isaiah 10:9-11; Assyrian provincial inscriptions",
+      "explanation": "Assyrian administrative inscriptions and records often describe provincial boundaries, city locations, and territorial divisions that differ from biblical accounts of the same regions and time periods, suggesting different geographical knowledge or perspectives."
+    },
+    {
+      "id": "cont-geo-hard-006",
+      "text": "What contradiction exists between Babylonian geographical documentation and biblical exile location accuracy?",
+      "options": [
+        "Babylonian records place exiled populations in different locations than biblical exile accounts suggest",
+        "Babylonian geography perfectly matches all biblical exile descriptions",
+        "Babylonian administrators kept no records of population movements",
+        "Biblical exile accounts are purely theological with no geographical content"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Kings 25:21; Jeremiah 52:28-30; Babylonian administrative tablets",
+      "explanation": "Babylonian administrative tablets and records from the exile period sometimes describe deportation destinations and settlement locations that differ from biblical accounts, raising questions about the precision of biblical geographical information."
+    },
+    {
+      "id": "cont-geo-hard-007",
+      "text": "How do Persian geographical administrative systems contradict biblical restoration geography?",
+      "options": [
+        "Persian administrative records describe different provincial boundaries and settlement patterns than biblical restoration accounts",
+        "Persian geography perfectly aligns with all biblical restoration descriptions",
+        "Persian administrators had no knowledge of Palestinian geography",
+        "Biblical restoration accounts contain no specific geographical information"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 2:1-70; Nehemiah 7:6-73; Persian administrative inscriptions",
+      "explanation": "Persian period administrative documents and inscriptions sometimes describe provincial boundaries, administrative centers, and settlement patterns that differ from biblical accounts of the restoration period geography."
+    },
+    {
+      "id": "cont-geo-hard-008",
+      "text": "What geographical contradiction emerges from Greek geographical knowledge versus biblical Hellenistic period accuracy?",
+      "options": [
+        "Greek geographical sources describe different city locations and territorial boundaries than biblical accounts from the same period",
+        "Greek geography perfectly confirms all biblical geographical references",
+        "Greek geographers never visited or described Palestinian regions",
+        "Biblical writers from the Hellenistic period had no geographical knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Maccabees 1:1-9; Daniel 11:1-45; Greek geographical treatises",
+      "explanation": "Greek geographical works and historical accounts from the Hellenistic period sometimes describe territorial divisions, city locations, and geographical features differently than biblical texts from or about the same period."
+    },
+    {
+      "id": "cont-geo-hard-009",
+      "text": "How does Roman geographical surveying contradict biblical imperial period accuracy?",
+      "options": [
+        "Roman surveying records and itineraries show different distances, routes, and locations than biblical references to the same areas",
+        "Roman geographical surveys perfectly match all New Testament geographical references",
+        "Roman surveyors never worked in Palestinian territories",
+        "Biblical writers had access to all Roman surveying documents"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 3:1; Acts 23:23-24; Roman milestone inscriptions and itineraries",
+      "explanation": "Roman surveying records, milestone inscriptions, and geographical itineraries sometimes provide different measurements, route descriptions, and location identifications than biblical accounts from the Roman period."
+    },
+    {
+      "id": "cont-geo-hard-010",
+      "text": "What contradiction exists between archaeological geographical evidence and biblical topographical claims?",
+      "options": [
+        "Archaeological surveys reveal different settlement patterns, site locations, and geographical features than biblical descriptions",
+        "Archaeological evidence perfectly confirms all biblical geographical claims",
+        "Archaeological methods are too unreliable to challenge biblical geography",
+        "Biblical writers never made specific topographical claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 11:10-13; Judges 1:8-36; archaeological site surveys",
+      "explanation": "Archaeological geographical surveys and excavations sometimes reveal settlement patterns, site locations, water sources, and topographical features that differ from biblical descriptions of the same areas and time periods."
+    }
+  ]
+}

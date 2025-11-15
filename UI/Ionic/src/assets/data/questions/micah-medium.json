@@ -1,0 +1,266 @@
+{
+  "bookId": "micah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "micah-medium-1",
+      "text": "What is the meaning of Micah's name?",
+      "options": [
+        "God is mighty",
+        "Who is like Yahweh?",
+        "The Lord saves",
+        "Messenger of God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 1:1"
+    },
+    {
+      "id": "micah-medium-2",
+      "text": "In Micah's opening vision, what did the Lord do?",
+      "options": [
+        "Sent fire from heaven",
+        "Came down and tread upon the high places of the earth",
+        "Spoke from a burning bush",
+        "Appeared in a chariot of fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 1:3-4"
+    },
+    {
+      "id": "micah-medium-3",
+      "text": "What would happen to the mountains under the Lord's feet?",
+      "options": [
+        "They would crumble to dust",
+        "They would be split in two",
+        "They would melt like wax",
+        "They would be thrown into the sea"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 1:4"
+    },
+    {
+      "id": "micah-medium-4",
+      "text": "What did Micah say would happen to Samaria?",
+      "options": [
+        "It would be rebuilt",
+        "It would become a heap of ruins in the field",
+        "It would be taken over by Babylon",
+        "It would become a sanctuary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 1:6"
+    },
+    {
+      "id": "micah-medium-5",
+      "text": "How does Micah describe his lamentation in chapter 1?",
+      "options": [
+        "Like a lion's roar",
+        "Like a mother's cry",
+        "Like an eagle's screech",
+        "Like a jackal's wail and an ostrich's moan"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Micah 1:8"
+    },
+    {
+      "id": "micah-medium-6",
+      "text": "What does Micah say about the prophets who lead the people astray?",
+      "options": [
+        "They will be forgiven if they repent",
+        "They will cry out to God but won't be heard",
+        "They will be sent into exile",
+        "They proclaim peace when they have food"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Micah 3:5"
+    },
+    {
+      "id": "micah-medium-7",
+      "text": "What does Micah say will happen to the false prophets?",
+      "options": [
+        "They will be stoned",
+        "Night will overtake them with no vision",
+        "They will be forgiven",
+        "They will be made kings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 3:6"
+    },
+    {
+      "id": "micah-medium-8",
+      "text": "With what is Micah filled to declare Jacob's transgression?",
+      "options": [
+        "The Spirit of the Lord, with justice and might",
+        "Anger and wrath",
+        "Wisdom and knowledge",
+        "Compassion and mercy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Micah 3:8"
+    },
+    {
+      "id": "micah-medium-9",
+      "text": "According to Micah, how do the leaders of Jerusalem judge?",
+      "options": [
+        "With justice and equity",
+        "For a bribe",
+        "According to the law of Moses",
+        "With compassion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 3:11"
+    },
+    {
+      "id": "micah-medium-10",
+      "text": "In Micah's vision of the future, who will judge between many peoples?",
+      "options": [
+        "The king of Israel",
+        "The high priest",
+        "The Lord",
+        "The prophet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 4:3"
+    },
+    {
+      "id": "micah-medium-11",
+      "text": "What does Micah say people will do in the peaceful kingdom?",
+      "options": [
+        "Build great armies",
+        "Sit under their own vine and fig tree",
+        "Offer daily sacrifices",
+        "Build a new temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 4:4"
+    },
+    {
+      "id": "micah-medium-12",
+      "text": "Before the peace comes, what does Micah prophesy will happen to the daughter of Zion?",
+      "options": [
+        "She will be greatly blessed",
+        "She will be in labor like a woman giving birth",
+        "She will be crowned with glory",
+        "She will be hidden from her enemies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Micah 4:9-10"
+    },
+    {
+      "id": "micah-medium-13",
+      "text": "What specific characteristic does Micah attribute to Bethlehem Ephrathah?",
+      "options": [
+        "Large and powerful",
+        "Wealthy and prosperous",
+        "Little among the clans of Judah",
+        "Ancient and honorable"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 5:2"
+    },
+    {
+      "id": "micah-medium-14",
+      "text": "According to Micah, how far back do the origins of the ruler from Bethlehem go?",
+      "options": [
+        "To the time of David",
+        "To the time of Abraham",
+        "From ancient days, from everlasting",
+        "To the creation of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 5:2"
+    },
+    {
+      "id": "micah-medium-15",
+      "text": "What will the remnant of Jacob be like among the nations?",
+      "options": [
+        "Like dew from the Lord",
+        "Like a roaring lion",
+        "Like a bright light",
+        "Like a small flock"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Micah 5:7"
+    },
+    {
+      "id": "micah-medium-16",
+      "text": "What does the Lord require according to Micah 6:8?",
+      "options": [
+        "Animal sacrifices and burnt offerings",
+        "To love God and keep His commandments",
+        "To do justly, love mercy, and walk humbly with God",
+        "To build a temple and worship regularly"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 6:8"
+    },
+    {
+      "id": "micah-medium-17",
+      "text": "What does Micah say about the state of society in Micah 7:2-3?",
+      "options": [
+        "The faithful have disappeared and everyone hunts his brother",
+        "Everyone lives in peace and harmony",
+        "The poor are cared for by the wealthy",
+        "Justice is administered fairly by all"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Micah 7:2-3"
+    },
+    {
+      "id": "micah-medium-18",
+      "text": "In Micah 7:6, what does Micah say about family relationships?",
+      "options": [
+        "Families will remain strong despite troubles",
+        "A son will honor his father above all",
+        "A daughter will rise against her mother",
+        "Families will grow larger during difficult times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 7:6"
+    },
+    {
+      "id": "micah-medium-19",
+      "text": "What metaphor does Micah use to describe Israel's enemies seeing God's power?",
+      "options": [
+        "They will be like snakes crawling from their holes",
+        "They will be like dust in the wind",
+        "They will be like sheep scattered by wolves",
+        "They will be like mountains crumbling"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Micah 7:17"
+    },
+    {
+      "id": "micah-medium-20",
+      "text": "What does Micah say God will do with our iniquities?",
+      "options": [
+        "Record them in a book",
+        "Demand payment for each one",
+        "Tread them underfoot and cast them into the sea",
+        "Use them as evidence on judgment day"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Micah 7:19"
+    }
+  ]
+}

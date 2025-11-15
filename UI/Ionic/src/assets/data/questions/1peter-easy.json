@@ -1,0 +1,266 @@
+{
+  "bookId": "1peter",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1peter-easy-1",
+      "text": "How does Peter identify himself at the beginning of 1 Peter?",
+      "options": [
+        "A servant of Jesus Christ",
+        "An apostle of Jesus Christ",
+        "A brother of Jesus",
+        "The chief elder"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:1"
+    },
+    {
+      "id": "1peter-easy-2",
+      "text": "To whom does Peter address his first letter?",
+      "options": [
+        "The church in Jerusalem",
+        "All believers everywhere",
+        "Exiles of the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia",
+        "Jewish Christians only"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:1"
+    },
+    {
+      "id": "1peter-easy-3",
+      "text": "According to 1 Peter, what kind of inheritance do believers have?",
+      "options": [
+        "Material wealth and prosperity",
+        "An inheritance that is perishable",
+        "An inheritance that is imperishable, undefiled, and unfading",
+        "The promised land of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:4"
+    },
+    {
+      "id": "1peter-easy-4",
+      "text": "What does Peter say is more precious than gold that perishes?",
+      "options": [
+        "Wisdom",
+        "Love",
+        "The tested genuineness of your faith",
+        "Good works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:7"
+    },
+    {
+      "id": "1peter-easy-5",
+      "text": "What does Peter instruct believers to be in their thinking?",
+      "options": [
+        "Sober-minded",
+        "Critical of others",
+        "Politically engaged",
+        "Constantly worried"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:13"
+    },
+    {
+      "id": "1peter-easy-6",
+      "text": "According to 1 Peter, what should believers be holy in?",
+      "options": [
+        "In church attendance",
+        "In all their conduct",
+        "In giving money",
+        "In their private lives only"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:15"
+    },
+    {
+      "id": "1peter-easy-7",
+      "text": "What does Peter say believers were ransomed with?",
+      "options": [
+        "Gold and silver",
+        "Good works and prayers",
+        "The precious blood of Christ",
+        "Their own faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 1:18-19"
+    },
+    {
+      "id": "1peter-easy-8",
+      "text": "What does Peter tell believers to put away?",
+      "options": [
+        "All worship and prayer",
+        "All malice, deceit, hypocrisy, envy, and slander",
+        "All relationships with unbelievers",
+        "All material possessions"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:1"
+    },
+    {
+      "id": "1peter-easy-9",
+      "text": "What does Peter say believers should long for?",
+      "options": [
+        "Material prosperity",
+        "Political power",
+        "Pure spiritual milk",
+        "Spiritual gifts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:2"
+    },
+    {
+      "id": "1peter-easy-10",
+      "text": "How does Peter describe Jesus in relation to the spiritual house?",
+      "options": [
+        "The door",
+        "The living stone and cornerstone",
+        "The roof",
+        "The window"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:4-7"
+    },
+    {
+      "id": "1peter-easy-11",
+      "text": "What does Peter call believers collectively?",
+      "options": [
+        "A chosen race, a royal priesthood, a holy nation, a people for God's own possession",
+        "Sinners saved by grace",
+        "The church of the firstborn",
+        "The body of Christ"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:9"
+    },
+    {
+      "id": "1peter-easy-12",
+      "text": "What does Peter urge believers to abstain from?",
+      "options": [
+        "All forms of entertainment",
+        "Interaction with unbelievers",
+        "The passions of the flesh that wage war against the soul",
+        "Political involvement"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:11"
+    },
+    {
+      "id": "1peter-easy-13",
+      "text": "According to 1 Peter, why should believers submit to human institutions?",
+      "options": [
+        "Because they are perfect",
+        "For the Lord's sake",
+        "Out of fear of punishment",
+        "To gain political favor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:13"
+    },
+    {
+      "id": "1peter-easy-14",
+      "text": "What example does Peter say Christ left for believers to follow?",
+      "options": [
+        "An example of political revolution",
+        "An example of suffering",
+        "An example of wealth and prosperity",
+        "An example of isolation from the world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 2:21"
+    },
+    {
+      "id": "1peter-easy-15",
+      "text": "What does Peter encourage wives to cultivate?",
+      "options": [
+        "Physical beauty",
+        "Educational achievements",
+        "A gentle and quiet spirit",
+        "Career success"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 3:4"
+    },
+    {
+      "id": "1peter-easy-16",
+      "text": "How does Peter instruct husbands to live with their wives?",
+      "options": [
+        "In an understanding way, showing honor",
+        "With strict discipline",
+        "With indifference to their needs",
+        "As their spiritual superior"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Peter 3:7"
+    },
+    {
+      "id": "1peter-easy-17",
+      "text": "According to 1 Peter, how should believers respond to evil?",
+      "options": [
+        "With greater evil",
+        "With legal action",
+        "Not returning evil for evil",
+        "By cutting off relationship"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 3:9"
+    },
+    {
+      "id": "1peter-easy-18",
+      "text": "What does Peter say believers should always be prepared to give?",
+      "options": [
+        "Money to the church",
+        "A defense for the hope that is in them",
+        "Their time to religious activities",
+        "Up on their faith when challenged"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 3:15"
+    },
+    {
+      "id": "1peter-easy-19",
+      "text": "According to 1 Peter, how should believers arm themselves?",
+      "options": [
+        "With physical weapons",
+        "With the same way of thinking as Christ (who suffered)",
+        "With theological arguments",
+        "With political influence"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Peter 4:1"
+    },
+    {
+      "id": "1peter-easy-20",
+      "text": "What does Peter say covers a multitude of sins?",
+      "options": [
+        "Good works",
+        "Regular church attendance",
+        "Love",
+        "Knowledge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Peter 4:8"
+    }
+  ]
+}

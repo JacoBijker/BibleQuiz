@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral-hard-006",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-moral-hard-051",
+      "text": "What complex moral tension exists between ancient memorial ethics and biblical remembrance morality regarding the preservation of cultural identity?",
+      "options": [
+        "Ancient memorial ethics focused on immortalizing rulers while biblical remembrance emphasizes God's covenantal faithfulness to ordinary people",
+        "Both systems equally valued collective memory preservation",
+        "Biblical remembrance completely rejected all forms of memorial practices",
+        "Ancient memorial ethics were identical to biblical remembrance concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 12:14; Deuteronomy 6:6-9; Ecclesiastes 9:5; vs. Mesopotamian royal memorial inscriptions"
+    },
+    {
+      "id": "cont-moral-hard-052",
+      "text": "How do Egyptian ritual ethics contradict biblical spiritual morality in their understanding of religious authenticity?",
+      "options": [
+        "Egyptian ritual ethics emphasized precise ceremonial performance for divine favor while biblical morality prioritizes heart transformation over ritual correctness",
+        "Both traditions equally valued internal spiritual development",
+        "Biblical morality completely rejected all ritual practices",
+        "Egyptian and biblical ritual approaches were essentially identical"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 15:22; Hosea 6:6; Micah 6:6-8; vs. Egyptian Book of the Dead ritual requirements"
+    },
+    {
+      "id": "cont-moral-hard-053",
+      "text": "What moral contradiction emerges between ancient festival ethics and biblical celebration morality regarding community inclusion?",
+      "options": [
+        "Ancient festival ethics often reinforced social hierarchies through exclusive celebrations while biblical morality demands inclusive joy that breaks down social barriers",
+        "Both systems equally promoted social equality in celebrations",
+        "Biblical celebration morality completely rejected all forms of festive gathering",
+        "Ancient and biblical festival approaches had no significant differences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 16:11-14; Nehemiah 8:10-12; Luke 14:13-14; vs. Mesopotamian royal festival hierarchies"
+    },
+    {
+      "id": "cont-moral-hard-054",
+      "text": "How do Mesopotamian burial ethics conflict with biblical death morality in their treatment of human dignity?",
+      "options": [
+        "Mesopotamian burial ethics reflected social stratification in death with elaborate royal tombs versus simple commoner burials, while biblical morality affirms equal human dignity regardless of social status",
+        "Both traditions equally honored all social classes in death",
+        "Biblical death morality completely ignored burial practices",
+        "Mesopotamian and biblical burial approaches were functionally equivalent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 23:3-4; 2 Kings 23:6; Jeremiah 26:23; vs. Mesopotamian royal cemetery stratification"
+    },
+    {
+      "id": "cont-moral-hard-055",
+      "text": "What ethical tension exists between ancient marriage ethics and biblical covenant morality regarding gender reciprocity?",
+      "options": [
+        "Ancient marriage ethics typically granted men unilateral divorce rights and multiple wives while biblical covenant morality emphasizes mutual commitment and equal dignity in marriage relationships",
+        "Both systems equally valued gender equality in marriage",
+        "Biblical covenant morality completely rejected all marriage institutions",
+        "Ancient marriage practices perfectly aligned with biblical marriage ideals"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:24; Malachi 2:14-16; Matthew 19:3-9; vs. ancient Near Eastern marriage contracts"
+    },
+    {
+      "id": "cont-moral-hard-056",
+      "text": "How do Egyptian birth ethics contradict biblical procreation morality in their understanding of human creation?",
+      "options": [
+        "Egyptian birth ethics often included infanticide and child sacrifice practices while biblical procreation morality views every child as created in God's image with inherent value",
+        "Both traditions equally protected all newborn children",
+        "Biblical procreation morality was identical to Egyptian birth practices",
+        "Egyptian birth ethics were more protective of children than biblical morality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:27; Psalm 139:13-16; Jeremiah 1:5; vs. Egyptian infanticide practices and child sacrifice"
+    },
+    {
+      "id": "cont-moral-hard-057",
+      "text": "What moral contradiction exists between ancient maturation ethics and biblical development morality regarding personal agency?",
+      "options": [
+        "Ancient maturation ethics often predetermined social roles based on birth class with limited personal choice, while biblical development morality emphasizes individual responsibility and potential for moral growth",
+        "Both systems equally valued personal development opportunities",
+        "Biblical development morality completely rejected individual moral responsibility",
+        "Ancient maturation systems provided more personal freedom than biblical morality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 22:6; Ecclesiastes 12:1; 1 Timothy 4:12; vs. ancient caste-based maturation systems"
+    },
+    {
+      "id": "cont-moral-hard-058",
+      "text": "How do Mesopotamian dietary ethics conflict with biblical sustenance morality in their approach to food justice?",
+      "options": [
+        "Mesopotamian dietary ethics often hoarded food among elites during famines while biblical sustenance morality demands sharing resources with the hungry and vulnerable",
+        "Both systems equally prioritized food distribution justice",
+        "Biblical sustenance morality supported hoarding food for security",
+        "Mesopotamian dietary practices were more generous than biblical food ethics"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 19:9-10; Deuteronomy 15:7-8; Isaiah 58:7; vs. Mesopotamian elite food hoarding practices"
+    },
+    {
+      "id": "cont-moral-hard-059",
+      "text": "What ethical tension emerges between ancient clothing ethics and biblical modesty morality regarding social signification?",
+      "options": [
+        "Ancient clothing ethics used elaborate garments to display wealth and power while biblical modesty morality emphasizes inner character over external appearance and warns against prideful display",
+        "Both traditions equally valued modest dress principles",
+        "Biblical modesty morality encouraged elaborate displays of wealth",
+        "Ancient clothing ethics were more modest than biblical standards"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 16:7; Isaiah 3:16-24; 1 Peter 3:3-4; vs. ancient royal clothing displays"
+    },
+    {
+      "id": "cont-moral-hard-060",
+      "text": "How do Egyptian housing ethics contradict biblical shelter morality in their understanding of communal responsibility?",
+      "options": [
+        "Egyptian housing ethics often created palatial compounds for elites while workers lived in squalid conditions, whereas biblical shelter morality demands adequate housing for all and condemns oppressive inequality",
+        "Both systems equally provided adequate housing for all social classes",
+        "Biblical shelter morality supported extreme housing inequality",
+        "Egyptian housing systems were more equitable than biblical housing ideals"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 25:35-37; Nehemiah 5:3-5; Isaiah 5:8; vs. Egyptian palace-worker housing disparity"
+    }
+  ]
+}

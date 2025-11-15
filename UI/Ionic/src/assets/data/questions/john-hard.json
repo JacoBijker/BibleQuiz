@@ -1,0 +1,266 @@
+{
+  "bookId": "john",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "john-hard-1",
+      "text": "What specific term does John use to describe Jesus in John 1:14?",
+      "options": [
+        "The Alpha and Omega",
+        "The Only Begotten",
+        "The Christ",
+        "The Son of Man"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 1:14"
+    },
+    {
+      "id": "john-hard-2",
+      "text": "What title did Nathanael use when he first acknowledged Jesus?",
+      "options": [
+        "Rabbi, Son of God, King of Israel",
+        "Lord and Savior",
+        "Messiah and Christ",
+        "Prophet and Teacher"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 1:49"
+    },
+    {
+      "id": "john-hard-3",
+      "text": "What specific capacity were the water jars used for at the wedding in Cana?",
+      "options": [
+        "Drinking water",
+        "Cooking",
+        "Jewish purification rites",
+        "Washing dishes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "John 2:6"
+    },
+    {
+      "id": "john-hard-4",
+      "text": "How many gallons did each water jar at the Cana wedding hold?",
+      "options": [
+        "5-10 gallons",
+        "20-30 gallons",
+        "50-75 gallons",
+        "100 gallons"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 2:6"
+    },
+    {
+      "id": "john-hard-5",
+      "text": "What prophecy did Jesus fulfill when cleansing the temple?",
+      "options": [
+        "\"My house shall be called a house of prayer\"",
+        "\"Zeal for your house will consume me\"",
+        "\"The glory of this present house will be greater\"",
+        "\"I will purify the Levites\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 2:17"
+    },
+    {
+      "id": "john-hard-6",
+      "text": "How long did Jesus say it would take to raise up the temple of his body?",
+      "options": [
+        "One day",
+        "Three days",
+        "Seven days",
+        "Forty days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 2:19-21"
+    },
+    {
+      "id": "john-hard-7",
+      "text": "What does John tell us about Nicodemus' position?",
+      "options": [
+        "He was a tax collector",
+        "He was a Pharisee and ruler of the Jews",
+        "He was a priest",
+        "He was a Sadducee"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 3:1"
+    },
+    {
+      "id": "john-hard-8",
+      "text": "According to John 3, what must happen for someone to be born again?",
+      "options": [
+        "They must be baptized",
+        "They must be born of water and the Spirit",
+        "They must believe in Jesus",
+        "They must keep the commandments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 3:5"
+    },
+    {
+      "id": "john-hard-9",
+      "text": "What was the name of the Samaritan well where Jesus met the woman?",
+      "options": [
+        "Jacob's well",
+        "Abraham's well",
+        "Isaac's well",
+        "Joseph's well"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 4:6"
+    },
+    {
+      "id": "john-hard-10",
+      "text": "What does John tell us about the location of the well in Samaria?",
+      "options": [
+        "It was near Jerusalem",
+        "It was near the plot of ground Jacob gave to Joseph",
+        "It was on Mount Gerizim",
+        "It was beside the Jordan River"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 4:5-6"
+    },
+    {
+      "id": "john-hard-11",
+      "text": "What sign did Jesus perform in Cana of Galilee when he returned from Judea?",
+      "options": [
+        "Feeding the 5,000",
+        "Healing a nobleman's son",
+        "Walking on water",
+        "Raising Lazarus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 4:46-54"
+    },
+    {
+      "id": "john-hard-12",
+      "text": "How long had the man at the pool of Bethesda been trying to get into the water?",
+      "options": [
+        "A few days",
+        "Several months",
+        "Many years",
+        "The text doesn't specify"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "John 5:1-15"
+    },
+    {
+      "id": "john-hard-13",
+      "text": "What specific command did Jesus give to the man healed at Bethesda?",
+      "options": [
+        "\"Go and sin no more\"",
+        "\"Tell no one what happened\"",
+        "\"Give thanks to God\"",
+        "\"Sin no more, lest a worse thing come upon you\""
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "John 5:14"
+    },
+    {
+      "id": "john-hard-14",
+      "text": "What specific works did Jesus say testify about him?",
+      "options": [
+        "The testimony of John, his works, the Father, and the Scriptures",
+        "His miracles only",
+        "His teaching only",
+        "The disciples' testimony"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 5:31-39"
+    },
+    {
+      "id": "john-hard-15",
+      "text": "How many baskets of fragments were collected after feeding the 5,000?",
+      "options": [
+        "Seven",
+        "Ten",
+        "Twelve",
+        "Twenty"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "John 6:13"
+    },
+    {
+      "id": "john-hard-16",
+      "text": "How far had the disciples rowed when they saw Jesus walking on the water?",
+      "options": [
+        "About one mile",
+        "About three or four miles",
+        "Halfway across the sea",
+        "Nearly to the other side"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 6:19"
+    },
+    {
+      "id": "john-hard-17",
+      "text": "What specific word did Jesus use to describe himself that caused many disciples to turn away?",
+      "options": [
+        "Messiah",
+        "Bread from heaven",
+        "Living water",
+        "His flesh to be eaten"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "John 6:51-66"
+    },
+    {
+      "id": "john-hard-18",
+      "text": "On what day of the Feast of Tabernacles did Jesus stand and cry out about living water?",
+      "options": [
+        "First day",
+        "Third day",
+        "Last and greatest day",
+        "Preparation day"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "John 7:37"
+    },
+    {
+      "id": "john-hard-19",
+      "text": "What specific condition did Jesus attach to His promise of rivers of living water?",
+      "options": [
+        "If anyone is thirsty",
+        "If anyone believes in Him",
+        "If anyone keeps His commandments",
+        "If anyone follows Him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 7:38"
+    },
+    {
+      "id": "john-hard-20",
+      "text": "What was the name of the high priest who advised that Jesus should die for the nation?",
+      "options": [
+        "Annas",
+        "Caiaphas",
+        "Alexander",
+        "Malchus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "John 11:49-51"
+    }
+  ]
+}

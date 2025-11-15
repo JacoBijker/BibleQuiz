@@ -1,0 +1,266 @@
+{
+  "bookId": "ephesians",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "eph-medium-1",
+      "text": "In Ephesians 1, what phrase does Paul use to describe our spiritual location?",
+      "options": [
+        "In the church",
+        "In the kingdom",
+        "In Christ",
+        "In the covenant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 1:1-14"
+    },
+    {
+      "id": "eph-medium-2",
+      "text": "According to Ephesians 1, what did God make known to us?",
+      "options": [
+        "The end times",
+        "The mystery of his will",
+        "The plan of salvation",
+        "The law of Moses"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ephesians 1:9"
+    },
+    {
+      "id": "eph-medium-3",
+      "text": "In Ephesians 1, what does Paul pray that the Ephesians would know?",
+      "options": [
+        "More spiritual gifts",
+        "The hope of God's calling, the riches of his inheritance, and the greatness of his power",
+        "The depth of their sin",
+        "The secrets of the kingdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ephesians 1:18-19"
+    },
+    {
+      "id": "eph-medium-4",
+      "text": "According to Ephesians 1, where is Christ now seated?",
+      "options": [
+        "On David's throne",
+        "At the right hand of God",
+        "In the holy of holies",
+        "Among the cherubim"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ephesians 1:20"
+    },
+    {
+      "id": "eph-medium-5",
+      "text": "In Ephesians 2, what is the condition of those who are dead in trespasses and sins?",
+      "options": [
+        "They are seeking God",
+        "They are following the course of this world and the prince of the power of the air",
+        "They are religious but misguided",
+        "They are ignorant of God's law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ephesians 2:1-2"
+    },
+    {
+      "id": "eph-medium-6",
+      "text": "According to Ephesians 2, why did God save us by grace?",
+      "options": [
+        "Because we had potential",
+        "Because of his mercy",
+        "Because of his rich mercy and great love",
+        "Because of our faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 2:4-5"
+    },
+    {
+      "id": "eph-medium-7",
+      "text": "In Ephesians 2, what does Paul say about our good works?",
+      "options": [
+        "They earn our salvation",
+        "They are meaningless",
+        "God prepared them beforehand for us to walk in",
+        "They are evidence of salvation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 2:10"
+    },
+    {
+      "id": "eph-medium-8",
+      "text": "According to Ephesians 2, what were Gentiles called by the Jews?",
+      "options": [
+        "Pagans",
+        "Idolaters",
+        "The uncircumcision",
+        "Foreigners"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 2:11"
+    },
+    {
+      "id": "eph-medium-9",
+      "text": "In Ephesians 2, how does Paul describe the former condition of the Gentiles?",
+      "options": [
+        "Separated from Christ, alienated from Israel, strangers to the covenants",
+        "Ignorant of God but seeking him",
+        "Religious but following false gods",
+        "Unable to understand spiritual things"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ephesians 2:12"
+    },
+    {
+      "id": "eph-medium-10",
+      "text": "According to Ephesians 2, what is the cornerstone of the church?",
+      "options": [
+        "The apostles",
+        "The prophets",
+        "The Bible",
+        "Christ Jesus himself"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Ephesians 2:20"
+    },
+    {
+      "id": "eph-medium-11",
+      "text": "In Ephesians 3, what does Paul call himself?",
+      "options": [
+        "The chief of sinners",
+        "An apostle of Christ",
+        "The least of all the saints",
+        "A bondservant of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 3:8"
+    },
+    {
+      "id": "eph-medium-12",
+      "text": "According to Ephesians 3, through what does the church make known God's wisdom to the rulers and authorities?",
+      "options": [
+        "Evangelism",
+        "Spiritual warfare",
+        "Its very existence",
+        "Political activism"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 3:10"
+    },
+    {
+      "id": "eph-medium-13",
+      "text": "In Ephesians 4, what are the seven aspects of unity that Paul lists?",
+      "options": [
+        "One body, one Spirit, one hope, one Lord, one faith, one baptism, one God",
+        "One church, one doctrine, one practice, one leadership, one mission, one vision, one purpose",
+        "One mind, one heart, one soul, one strength, one will, one desire, one goal",
+        "One Bible, one gospel, one salvation, one kingdom, one heaven, one hell, one judgment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ephesians 4:4-6"
+    },
+    {
+      "id": "eph-medium-14",
+      "text": "According to Ephesians 4, what is the purpose of the gifts Christ gave?",
+      "options": [
+        "For personal spiritual growth",
+        "To demonstrate God's power",
+        "To equip the saints for ministry and build up the body",
+        "To convert unbelievers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 4:12"
+    },
+    {
+      "id": "eph-medium-15",
+      "text": "In Ephesians 4, how does Paul describe the former way of life?",
+      "options": [
+        "Religious but misguided",
+        "Ignorant but seeking",
+        "The old self, corrupt through deceitful desires",
+        "Following the law but missing grace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 4:22"
+    },
+    {
+      "id": "eph-medium-16",
+      "text": "According to Ephesians 4, what specifically should Christians not do that grieves the Holy Spirit?",
+      "options": [
+        "Idol worship",
+        "Corrupt speech",
+        "Sexual immorality",
+        "Pride"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ephesians 4:29-30"
+    },
+    {
+      "id": "eph-medium-17",
+      "text": "In Ephesians 5, what reason does Paul give for avoiding sexual immorality and impurity?",
+      "options": [
+        "It harms your witness",
+        "It damages your relationship with God",
+        "These sins bring God's wrath on the disobedient",
+        "It enslaves you to sin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 5:5-6"
+    },
+    {
+      "id": "eph-medium-18",
+      "text": "According to Ephesians 5, what should Christians do instead of getting drunk with wine?",
+      "options": [
+        "Abstain from all alcohol",
+        "Drink in moderation",
+        "Be filled with the Spirit",
+        "Focus on good works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ephesians 5:18"
+    },
+    {
+      "id": "eph-medium-19",
+      "text": "In Ephesians 6, what promise is attached to the command for children to obey their parents?",
+      "options": [
+        "That it may go well with you",
+        "That you may live long in the land",
+        "That God will bless you",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Ephesians 6:2-3"
+    },
+    {
+      "id": "eph-medium-20",
+      "text": "According to Ephesians 6, what is the shield of faith able to do?",
+      "options": [
+        "Protect from all harm",
+        "Extinguish all the flaming darts of the evil one",
+        "Guarantee victory",
+        "Strengthen other believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ephesians 6:16"
+    }
+  ]
+}

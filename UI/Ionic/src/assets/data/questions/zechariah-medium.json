@@ -1,0 +1,266 @@
+{
+  "bookId": "zechariah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "zechariah-medium-1",
+      "text": "In what month did Zechariah receive his first vision?",
+      "options": [
+        "The first month (Nisan)",
+        "The sixth month (Elul)",
+        "The eighth month (Chislev)",
+        "The eleventh month (Shebat)"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Zechariah 1:7"
+    },
+    {
+      "id": "zechariah-medium-2",
+      "text": "Where were the horses in Zechariah's first vision standing?",
+      "options": [
+        "By the king's palace",
+        "Among the myrtle trees in the hollow",
+        "At the temple entrance",
+        "On the Mount of Olives"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 1:8"
+    },
+    {
+      "id": "zechariah-medium-3",
+      "text": "How long had God been indignant with Jerusalem before Zechariah's prophecy?",
+      "options": [
+        "Forty years",
+        "Fifty years",
+        "Seventy years",
+        "A hundred years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zechariah 1:12"
+    },
+    {
+      "id": "zechariah-medium-4",
+      "text": "What did the four horns in Zechariah's vision represent?",
+      "options": [
+        "Four kings who would arise",
+        "Four corners of the earth",
+        "Four powers that had scattered Judah",
+        "Four leaders of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zechariah 1:18-19"
+    },
+    {
+      "id": "zechariah-medium-5",
+      "text": "What did the man with the measuring line intend to measure?",
+      "options": [
+        "The temple",
+        "Jerusalem",
+        "The altar",
+        "The holy of holies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 2:2"
+    },
+    {
+      "id": "zechariah-medium-6",
+      "text": "What did God say He would be for Jerusalem in the future?",
+      "options": [
+        "A strong tower",
+        "A wall of fire around it",
+        "A mighty fortress",
+        "A shield of protection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 2:5"
+    },
+    {
+      "id": "zechariah-medium-7",
+      "text": "Who stood at Satan's right hand to accuse Joshua the high priest?",
+      "options": [
+        "Sanballat",
+        "Tobiah",
+        "Satan",
+        "The angel of the LORD"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zechariah 3:1"
+    },
+    {
+      "id": "zechariah-medium-8",
+      "text": "What did God say He would remove in one day?",
+      "options": [
+        "The enemy nations",
+        "The iniquity of the land",
+        "The temple ruins",
+        "The king of Babylon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 3:9"
+    },
+    {
+      "id": "zechariah-medium-9",
+      "text": "What woke Zechariah up during his vision of the lampstand?",
+      "options": [
+        "A loud voice",
+        "An earthquake",
+        "An angel",
+        "A trumpet blast"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zechariah 4:1"
+    },
+    {
+      "id": "zechariah-medium-10",
+      "text": "Who would complete the temple according to the angel's message?",
+      "options": [
+        "Joshua",
+        "Zerubbabel",
+        "Zechariah",
+        "Haggai"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 4:9"
+    },
+    {
+      "id": "zechariah-medium-11",
+      "text": "What were the two olive trees called that stood by the lampstand?",
+      "options": [
+        "Sons of light",
+        "Trees of righteousness",
+        "Two witnesses",
+        "Two anointed ones"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Zechariah 4:14"
+    },
+    {
+      "id": "zechariah-medium-12",
+      "text": "What were the dimensions of the flying scroll in Zechariah's vision?",
+      "options": [
+        "Ten by five cubits",
+        "Twenty by ten cubits",
+        "Thirty by fifteen cubits",
+        "Seven by three cubits"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 5:2"
+    },
+    {
+      "id": "zechariah-medium-13",
+      "text": "What was the curse on the flying scroll directed against?",
+      "options": [
+        "Idolaters and blasphemers",
+        "Thieves and those who swear falsely",
+        "Adulterers and murderers",
+        "Sabbath-breakers and oppressors"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 5:3-4"
+    },
+    {
+      "id": "zechariah-medium-14",
+      "text": "To where was the basket with the woman taken?",
+      "options": [
+        "Egypt",
+        "Babylon",
+        "Shinar",
+        "Persia"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zechariah 5:11"
+    },
+    {
+      "id": "zechariah-medium-15",
+      "text": "From between what did the chariots come in Zechariah's vision?",
+      "options": [
+        "Two mountains of bronze",
+        "Gates of Jerusalem",
+        "Two olive trees",
+        "Temple pillars"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Zechariah 6:1"
+    },
+    {
+      "id": "zechariah-medium-16",
+      "text": "What did God say about the fasts in the fifth and seventh months?",
+      "options": [
+        "They should continue forever",
+        "They were to end immediately",
+        "They were never commanded by Him",
+        "They should become joyful feasts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Zechariah 7:5"
+    },
+    {
+      "id": "zechariah-medium-17",
+      "text": "What age would people reach in the restored Jerusalem according to Zechariah?",
+      "options": [
+        "One hundred years",
+        "Old age with staff in hand",
+        "The age of the patriarchs",
+        "Eternal life"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 8:4"
+    },
+    {
+      "id": "zechariah-medium-18",
+      "text": "What nations did Zechariah prophesy against in chapter 9?",
+      "options": [
+        "Egypt and Assyria",
+        "Hadrach, Damascus, and Philistia",
+        "Babylon and Persia",
+        "Edom and Moab"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Zechariah 9:1-8"
+    },
+    {
+      "id": "zechariah-medium-19",
+      "text": "What does Zechariah say the Lord will do to the sea?",
+      "options": [
+        "Dry it up completely",
+        "Turn it to blood",
+        "Part it like the Red Sea",
+        "Strike the waves"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Zechariah 10:11"
+    },
+    {
+      "id": "zechariah-medium-20",
+      "text": "Where does Zechariah say the Lord will make Jerusalem?",
+      "options": [
+        "A cup of trembling to all nations",
+        "The greatest city in the world",
+        "A burden to its enemies",
+        "A refuge for the nations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Zechariah 12:2"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "2timothy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2timothy-medium-1",
+      "text": "What specific blessing does Paul wish for Timothy in his greeting?",
+      "options": [
+        "Health and prosperity",
+        "Grace, mercy and peace",
+        "Wisdom and knowledge",
+        "Strength and courage"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:2"
+    },
+    {
+      "id": "2timothy-medium-2",
+      "text": "What does Paul say he does night and day regarding Timothy?",
+      "options": [
+        "Prays for him",
+        "Remembers him in his prayers",
+        "Teaches him",
+        "Sends messengers to him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:3"
+    },
+    {
+      "id": "2timothy-medium-3",
+      "text": "What emotion does Paul mention when he recalls Timothy's tears?",
+      "options": [
+        "Anger",
+        "Joy",
+        "Longing",
+        "Concern"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:4"
+    },
+    {
+      "id": "2timothy-medium-4",
+      "text": "What specific action does Paul tell Timothy to take regarding the gift of God?",
+      "options": [
+        "Share it with others",
+        "Fan it into flame",
+        "Hide it from enemies",
+        "Use it for miracles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:6"
+    },
+    {
+      "id": "2timothy-medium-5",
+      "text": "Of what does Paul tell Timothy not to be ashamed?",
+      "options": [
+        "His youth",
+        "His family background",
+        "The testimony about our Lord or of Paul, his prisoner",
+        "His Greek heritage"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:8"
+    },
+    {
+      "id": "2timothy-medium-6",
+      "text": "According to Paul, what was brought to light through the gospel?",
+      "options": [
+        "Sin in the world",
+        "The coming judgment",
+        "Life and immortality",
+        "God's wrath against wickedness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:10"
+    },
+    {
+      "id": "2timothy-medium-7",
+      "text": "How does Paul describe his confidence in what he has entrusted to God?",
+      "options": [
+        "He is hoping for the best",
+        "He is convinced God is able to guard it",
+        "He sometimes has doubts",
+        "He trusts his own efforts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:12"
+    },
+    {
+      "id": "2timothy-medium-8",
+      "text": "What pattern does Paul tell Timothy to follow?",
+      "options": [
+        "The pattern of the apostles",
+        "The pattern of the sound teaching from Paul",
+        "The pattern of the Old Testament prophets",
+        "The pattern of church elders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:13"
+    },
+    {
+      "id": "2timothy-medium-9",
+      "text": "Who does Paul say deserted him in the province of Asia?",
+      "options": [
+        "Demas and Luke",
+        "Mark and Timothy",
+        "Phygelus and Hermogenes",
+        "Alexander and Hymenaeus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:15"
+    },
+    {
+      "id": "2timothy-medium-10",
+      "text": "Who does Paul praise for often refreshing him and not being ashamed of his chains?",
+      "options": [
+        "Timothy",
+        "Onesiphorus",
+        "Titus",
+        "Philemon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 1:16"
+    },
+    {
+      "id": "2timothy-medium-11",
+      "text": "To whom does Paul tell Timothy to entrust the things he heard from Paul?",
+      "options": [
+        "All believers",
+        "Church elders only",
+        "His family members",
+        "Reliable people who will teach others"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:2"
+    },
+    {
+      "id": "2timothy-medium-12",
+      "text": "To what three occupations does Paul compare the Christian life in 2 Timothy 2?",
+      "options": [
+        "Farmer, builder, and teacher",
+        "Soldier, athlete, and farmer",
+        "Shepherd, fisherman, and carpenter",
+        "King, priest, and prophet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:3-6"
+    },
+    {
+      "id": "2timothy-medium-13",
+      "text": "What saying does Paul quote about dying and living with Christ?",
+      "options": [
+        "\"If we believe, we will be saved\"",
+        "\"If we die with him, we will also live with him\"",
+        "\"All who call on the name of the Lord will be saved\"",
+        "\"Be faithful unto death, and I will give you the crown of life\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:11"
+    },
+    {
+      "id": "2timothy-medium-14",
+      "text": "What two people does Paul mention whose teaching spread like gangrene?",
+      "options": [
+        "Demas and Alexander",
+        "Phygelus and Hermogenes",
+        "Hymenaeus and Philetus",
+        "Jannes and Jambres"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:17"
+    },
+    {
+      "id": "2timothy-medium-15",
+      "text": "What false teaching were Hymenaeus and Philetus spreading?",
+      "options": [
+        "That Jesus was not divine",
+        "That the resurrection had already taken place",
+        "That the law must be kept for salvation",
+        "That there is no final judgment"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:18"
+    },
+    {
+      "id": "2timothy-medium-16",
+      "text": "To what does Paul compare a large house with different kinds of articles?",
+      "options": [
+        "The Roman Empire",
+        "The Temple in Jerusalem",
+        "The body of Christ",
+        "Not specified - it's a general analogy"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:20"
+    },
+    {
+      "id": "2timothy-medium-17",
+      "text": "Along with fleeing evil desires, what does Paul tell Timothy to pursue?",
+      "options": [
+        "Wealth and success",
+        "Righteousness, faith, love and peace",
+        "Knowledge and wisdom",
+        "Power and authority"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:22"
+    },
+    {
+      "id": "2timothy-medium-18",
+      "text": "How should the Lord's servant correct opponents according to 2 Timothy 2?",
+      "options": [
+        "With harsh rebuke",
+        "By avoiding them",
+        "With gentleness",
+        "By public debate"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Timothy 2:25"
+    },
+    {
+      "id": "2timothy-medium-19",
+      "text": "What does Paul say some people in the last days will be lovers of instead of God?",
+      "options": [
+        "Money",
+        "Pleasure",
+        "Themselves",
+        "All of these"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Timothy 3:1-5"
+    },
+    {
+      "id": "2timothy-medium-20",
+      "text": "What Egyptian magicians does Paul mention as opposing Moses?",
+      "options": [
+        "Balaam and Balak",
+        "Nadab and Abihu",
+        "Korah and Dathan",
+        "Jannes and Jambres"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Timothy 3:8"
+    }
+  ]
+}

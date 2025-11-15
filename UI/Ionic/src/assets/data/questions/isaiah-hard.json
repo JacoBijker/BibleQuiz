@@ -1,0 +1,266 @@
+{
+  "bookId": "isaiah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "isaiah-hard-1",
+      "text": "In Isaiah 3, what specific female ornaments does God say he will take away from the daughters of Zion?",
+      "options": [
+        "Anklets, headbands, and crescents",
+        "Bracelets, rings, and earrings",
+        "Necklaces, nose rings, and veils",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Isaiah 3:18-23"
+    },
+    {
+      "id": "isaiah-hard-2",
+      "text": "According to Isaiah 7, what would happen before the child Immanuel would know to refuse evil and choose good?",
+      "options": [
+        "The king of Assyria would come",
+        "The land of the two kings would be forsaken",
+        "Jerusalem would be destroyed",
+        "The Messiah would be born"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 7:16"
+    },
+    {
+      "id": "isaiah-hard-3",
+      "text": "In Isaiah 10, what specific image is used to describe God's punishment of Assyria?",
+      "options": [
+        "A flood washing away a city",
+        "A fire consuming thorns and briers",
+        "A lion tearing its prey",
+        "A farmer threshing grain"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 10:17"
+    },
+    {
+      "id": "isaiah-hard-4",
+      "text": "According to Isaiah 15-16, what nation is the subject of the oracle that begins, \"In one night Ar of Moab is laid waste and brought to silence\"?",
+      "options": [
+        "Edom",
+        "Moab",
+        "Ammon",
+        "Philistia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 15:1"
+    },
+    {
+      "id": "isaiah-hard-5",
+      "text": "In Isaiah 17, what city is primarily addressed in the oracle that begins, \"See, Damascus will no longer be a city but will become a heap of ruins\"?",
+      "options": [
+        "Damascus",
+        "Samaria",
+        "Jerusalem",
+        "Tyre"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 17:1"
+    },
+    {
+      "id": "isaiah-hard-6",
+      "text": "According to Isaiah 21, what three locations are specifically named in the oracle concerning the wilderness of the sea?",
+      "options": [
+        "Elam, Media, and Babylon",
+        "Persia, Greece, and Rome",
+        "Egypt, Ethiopia, and Libya",
+        "Tarshish, Kittim, and Dedan"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 21:2, 9"
+    },
+    {
+      "id": "isaiah-hard-7",
+      "text": "In Isaiah 23, what city is referred to as the \"marketplace of nations\"?",
+      "options": [
+        "Jerusalem",
+        "Babylon",
+        "Tyre",
+        "Damascus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 23:3"
+    },
+    {
+      "id": "isaiah-hard-8",
+      "text": "According to Isaiah 27, what monster does God punish with his fierce, great, and powerful sword?",
+      "options": [
+        "Behemoth",
+        "Leviathan",
+        "The Dragon",
+        "The Beast"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 27:1"
+    },
+    {
+      "id": "isaiah-hard-9",
+      "text": "In Isaiah 33, who is described as the \"sinners in Zion\" being afraid?",
+      "options": [
+        "Those who oppress the poor",
+        "Those who worship idols",
+        "The hypocrites",
+        "The rulers who take bribes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 33:14"
+    },
+    {
+      "id": "isaiah-hard-10",
+      "text": "According to Isaiah 37, how many of Sennacherib's army were killed by the angel of the Lord?",
+      "options": [
+        "100,000",
+        "150,000",
+        "185,000",
+        "200,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 37:36"
+    },
+    {
+      "id": "isaiah-hard-11",
+      "text": "In Isaiah 38, what did Hezekiah ask to be put on his boil to heal it?",
+      "options": [
+        "Oil and wine",
+        "Balm of Gilead",
+        "A cake of figs",
+        "Hyssop and clay"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 38:21"
+    },
+    {
+      "id": "isaiah-hard-12",
+      "text": "According to Isaiah 39, what did Hezekiah show the envoys from Babylon?",
+      "options": [
+        "His army",
+        "His treasures and armory",
+        "The temple",
+        "The city walls"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 39:2"
+    },
+    {
+      "id": "isaiah-hard-13",
+      "text": "In Isaiah 47, what is Babylon called that indicates its previous status?",
+      "options": [
+        "Queen of kingdoms",
+        "Lady of kingdoms",
+        "Mother of nations",
+        "Princess of the East"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 47:5"
+    },
+    {
+      "id": "isaiah-hard-14",
+      "text": "According to Isaiah 48, what does God say he has refined Israel in, but not as silver?",
+      "options": [
+        "The furnace of affliction",
+        "The crucible of testing",
+        "The fire of judgment",
+        "The waters of tribulation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 48:10"
+    },
+    {
+      "id": "isaiah-hard-15",
+      "text": "In Isaiah 51, what two creatures are used to describe the temporariness of the earth compared to God's salvation?",
+      "options": [
+        "Birds and fish",
+        "Lions and lambs",
+        "Moths and worms",
+        "Eagles and ants"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 51:8"
+    },
+    {
+      "id": "isaiah-hard-16",
+      "text": "According to Isaiah 54, what precious stones are mentioned as the foundations, battlements, and gates of the restored Jerusalem?",
+      "options": [
+        "Sapphires, rubies, and emeralds",
+        "Gold, silver, and bronze",
+        "Sapphires, rubies, and carbuncles",
+        "Emeralds, amethysts, and pearls"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 54:11-12"
+    },
+    {
+      "id": "isaiah-hard-17",
+      "text": "In Isaiah 60, what animals are mentioned as bringing people to Jerusalem?",
+      "options": [
+        "Horses and mules",
+        "Camels and dromedaries",
+        "Oxen and donkeys",
+        "Eagles and doves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Isaiah 60:6-7"
+    },
+    {
+      "id": "isaiah-hard-18",
+      "text": "According to Isaiah 63, with whom does God say he was angry for seventy years?",
+      "options": [
+        "Judah",
+        "Israel",
+        "Edom",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 63:10"
+    },
+    {
+      "id": "isaiah-hard-19",
+      "text": "In Isaiah 65, what specific age is mentioned for the length of people's lives in the new creation?",
+      "options": [
+        "One hundred years",
+        "One hundred and twenty years",
+        "Seven hundred years",
+        "A thousand years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 65:20"
+    },
+    {
+      "id": "isaiah-hard-20",
+      "text": "According to Isaiah 8, what was the name of the prophetess who bore Isaiah a son?",
+      "options": [
+        "Gomer",
+        "Huldah",
+        "The prophetess",
+        "No name is given"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Isaiah 8:3"
+    }
+  ]
+}

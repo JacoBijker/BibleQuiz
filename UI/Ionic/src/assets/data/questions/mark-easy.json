@@ -1,0 +1,266 @@
+{
+  "bookId": "mark",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "mark-easy-1",
+      "text": "Who does Mark identify as the messenger who prepared the way for Jesus?",
+      "options": [
+        "Isaiah",
+        "Elijah",
+        "John the Baptist",
+        "Malachi"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 1:2-8"
+    },
+    {
+      "id": "mark-easy-2",
+      "text": "What did John the Baptist wear?",
+      "options": [
+        "Fine linen",
+        "Camel's hair with a leather belt",
+        "Sheep's wool",
+        "Priestly garments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 1:6"
+    },
+    {
+      "id": "mark-easy-3",
+      "text": "What descended on Jesus at his baptism?",
+      "options": [
+        "Fire",
+        "A dove",
+        "A cloud",
+        "Lightning"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 1:10"
+    },
+    {
+      "id": "mark-easy-4",
+      "text": "How long was Jesus in the wilderness being tempted?",
+      "options": [
+        "40 hours",
+        "7 days",
+        "40 days",
+        "3 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 1:13"
+    },
+    {
+      "id": "mark-easy-5",
+      "text": "What were Simon and Andrew doing when Jesus called them?",
+      "options": [
+        "Fishing",
+        "Mending nets",
+        "Eating",
+        "Praying"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 1:16-18"
+    },
+    {
+      "id": "mark-easy-6",
+      "text": "What illness did Simon Peter's mother-in-law have?",
+      "options": [
+        "Leprosy",
+        "Blindness",
+        "Fever",
+        "Paralysis"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 1:30"
+    },
+    {
+      "id": "mark-easy-7",
+      "text": "How did the paralyzed man get to Jesus?",
+      "options": [
+        "He walked with crutches",
+        "His friends lowered him through the roof",
+        "Jesus went to his house",
+        "He was carried on a stretcher through the door"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 2:1-12"
+    },
+    {
+      "id": "mark-easy-8",
+      "text": "What was Levi's profession when Jesus called him?",
+      "options": [
+        "Fisherman",
+        "Carpenter",
+        "Tax collector",
+        "Priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 2:14"
+    },
+    {
+      "id": "mark-easy-9",
+      "text": "According to Jesus, who is the Sabbath made for?",
+      "options": [
+        "The Jews",
+        "The priests",
+        "Man",
+        "God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 2:27"
+    },
+    {
+      "id": "mark-easy-10",
+      "text": "How many apostles did Jesus appoint?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 3:14"
+    },
+    {
+      "id": "mark-easy-11",
+      "text": "In the parable of the sower, what happened to the seed that fell on rocky ground?",
+      "options": [
+        "Birds ate it",
+        "It grew but withered in the sun",
+        "It was choked by thorns",
+        "It produced a good crop"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 4:5-6"
+    },
+    {
+      "id": "mark-easy-12",
+      "text": "What did Jesus do during the storm on the sea?",
+      "options": [
+        "He prayed",
+        "He was sleeping",
+        "He was teaching",
+        "He was fishing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 4:38"
+    },
+    {
+      "id": "mark-easy-13",
+      "text": "Where did the demon-possessed man in Mark 5 live?",
+      "options": [
+        "In a house",
+        "In the tombs",
+        "In the temple",
+        "In the wilderness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 5:2-3"
+    },
+    {
+      "id": "mark-easy-14",
+      "text": "What happened to the pigs after Jesus cast out the demons?",
+      "options": [
+        "They became tame",
+        "They ran into the sea and drowned",
+        "They scattered into the fields",
+        "They attacked the people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 5:13"
+    },
+    {
+      "id": "mark-easy-15",
+      "text": "How old was Jairus's daughter when Jesus raised her from death?",
+      "options": [
+        "7 years",
+        "10 years",
+        "12 years",
+        "16 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Mark 5:42"
+    },
+    {
+      "id": "mark-easy-16",
+      "text": "How many loaves did Jesus use to feed the five thousand?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 6:38"
+    },
+    {
+      "id": "mark-easy-17",
+      "text": "How did Jesus walk to the disciples during the storm?",
+      "options": [
+        "In a boat",
+        "On the water",
+        "Along the shore",
+        "Swimming"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 6:48-49"
+    },
+    {
+      "id": "mark-easy-18",
+      "text": "What did the Pharisees criticize Jesus' disciples for?",
+      "options": [
+        "Not fasting enough",
+        "Not eating with unwashed hands",
+        "Breaking the Sabbath",
+        "Not paying taxes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 7:1-5"
+    },
+    {
+      "id": "mark-easy-19",
+      "text": "Who did Peter say Jesus was?",
+      "options": [
+        "A prophet",
+        "The Christ",
+        "Elijah returned",
+        "John the Baptist"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 8:29"
+    },
+    {
+      "id": "mark-easy-20",
+      "text": "Who appeared with Jesus during the Transfiguration?",
+      "options": [
+        "Abraham and Isaac",
+        "Moses and Elijah",
+        "David and Solomon",
+        "John the Baptist and Samuel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Mark 9:4"
+    }
+  ]
+}

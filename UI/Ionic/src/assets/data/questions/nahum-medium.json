@@ -1,0 +1,266 @@
+{
+  "bookId": "nahum",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "nahum-medium-1",
+      "text": "Where was Nahum from?",
+      "options": [
+        "Jerusalem",
+        "Elkosh",
+        "Nineveh",
+        "Bethlehem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 1:1"
+    },
+    {
+      "id": "nahum-medium-2",
+      "text": "How does Nahum describe God's power over nature?",
+      "options": [
+        "He causes earthquakes and volcanoes",
+        "He stills the seas with a word",
+        "The mountains quake, hills melt, and earth heaves at His presence",
+        "He creates storms and lightning"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 1:5"
+    },
+    {
+      "id": "nahum-medium-3",
+      "text": "What comparison does Nahum make about God's anger?",
+      "options": [
+        "Like a raging sea",
+        "Like a consuming fire",
+        "Like a terrible storm",
+        "Like a devouring lion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 1:6"
+    },
+    {
+      "id": "nahum-medium-4",
+      "text": "According to Nahum, what will the Lord do to His enemies?",
+      "options": [
+        "Forgive them if they repent",
+        "Give them one more chance",
+        "Pursue them with darkness",
+        "Send them into exile"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 1:8"
+    },
+    {
+      "id": "nahum-medium-5",
+      "text": "What metaphor does Nahum use to describe the completeness of destruction?",
+      "options": [
+        "Like chaff blown away",
+        "Like thorns tangled together, consumed like dry stubble",
+        "Like dust in the wind",
+        "Like a city burned with fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 1:10"
+    },
+    {
+      "id": "nahum-medium-6",
+      "text": "What does Nahum say has come to an end for Judah?",
+      "options": [
+        "Their joy",
+        "Their affliction",
+        "Their worship",
+        "Their prosperity"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 1:12-13"
+    },
+    {
+      "id": "nahum-medium-7",
+      "text": "What does Nahum encourage Judah to do?",
+      "options": [
+        "Take up arms against Assyria",
+        "Celebrate their feasts and perform their vows",
+        "Hide until the danger passes",
+        "Move to a different land"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 1:15"
+    },
+    {
+      "id": "nahum-medium-8",
+      "text": "What image does Nahum use to describe the attacking forces?",
+      "options": [
+        "A swarm of locusts",
+        "A pride of lions",
+        "A scatterer or destroyer (one who dashes in pieces)",
+        "A great eagle"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 2:1"
+    },
+    {
+      "id": "nahum-medium-9",
+      "text": "What is described as 'racing in the streets' during Nineveh's fall?",
+      "options": [
+        "Soldiers",
+        "Horses",
+        "Chariots",
+        "People fleeing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 2:4"
+    },
+    {
+      "id": "nahum-medium-10",
+      "text": "What happens to the gates of the rivers in Nahum's prophecy?",
+      "options": [
+        "They are closed",
+        "They are opened",
+        "They are guarded",
+        "They are rebuilt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 2:6"
+    },
+    {
+      "id": "nahum-medium-11",
+      "text": "What happens to the queen of Nineveh according to Nahum?",
+      "options": [
+        "She is honored",
+        "She is taken captive",
+        "She escapes",
+        "She dies in battle"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 2:7"
+    },
+    {
+      "id": "nahum-medium-12",
+      "text": "What does Nahum say Nineveh was like in the past?",
+      "options": [
+        "A peaceful village",
+        "A pool of water",
+        "A den of lions",
+        "A mountain fortress"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 2:11"
+    },
+    {
+      "id": "nahum-medium-13",
+      "text": "Who does God say He is against in Nahum 2:13?",
+      "options": [
+        "The people of Judah",
+        "The false prophets",
+        "The surrounding nations",
+        "Nineveh"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Nahum 2:13"
+    },
+    {
+      "id": "nahum-medium-14",
+      "text": "What does God say He will do to Nineveh's chariots?",
+      "options": [
+        "Capture them",
+        "Burn them",
+        "Turn them against Nineveh",
+        "Give them to Judah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 2:13"
+    },
+    {
+      "id": "nahum-medium-15",
+      "text": "How does Nahum describe the woe pronounced on Nineveh?",
+      "options": [
+        "Woe to the powerful city",
+        "Woe to the city that trusts in idols",
+        "Woe to the city of blood, full of lies",
+        "Woe to the city that oppressed Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 3:1"
+    },
+    {
+      "id": "nahum-medium-16",
+      "text": "What vivid imagery does Nahum use to describe the battle in Nineveh?",
+      "options": [
+        "Horsemen charging, flashing swords, glittering spears",
+        "Arrows flying, shields clashing",
+        "Walls crumbling, towers falling",
+        "Fire spreading, smoke rising"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Nahum 3:3"
+    },
+    {
+      "id": "nahum-medium-17",
+      "text": "To what is Nineveh compared because of her harlotries and sorceries?",
+      "options": [
+        "A poisonous serpent",
+        "A beautiful but deadly flower",
+        "A harlot and sorceress",
+        "A spider in its web"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 3:4"
+    },
+    {
+      "id": "nahum-medium-18",
+      "text": "What does God say He will do to Nineveh that will make her a spectacle?",
+      "options": [
+        "Make her walls transparent",
+        "Lift her skirts over her face",
+        "Put her on a high mountain",
+        "Place her in chains"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 3:5"
+    },
+    {
+      "id": "nahum-medium-19",
+      "text": "What Egyptian city does Nahum use as an example of a fallen power?",
+      "options": [
+        "Memphis",
+        "Thebes (No-amon)",
+        "Alexandria",
+        "Cairo"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nahum 3:8"
+    },
+    {
+      "id": "nahum-medium-20",
+      "text": "What does Nahum say about finding comfort for Nineveh's wound?",
+      "options": [
+        "It will be healed by their allies",
+        "It will be bandaged by the victors",
+        "There is no healing, the wound is grievous",
+        "It will heal with time"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nahum 3:19"
+    }
+  ]
+}

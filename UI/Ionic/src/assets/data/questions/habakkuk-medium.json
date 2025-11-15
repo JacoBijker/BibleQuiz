@@ -1,0 +1,266 @@
+{
+  "bookId": "habakkuk",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "habakkuk-medium-1",
+      "text": "How does Habakkuk describe his first complaint to God?",
+      "options": [
+        "A prayer",
+        "A burden",
+        "A vision",
+        "A oracle"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:1"
+    },
+    {
+      "id": "habakkuk-medium-2",
+      "text": "What specific issue troubled Habakkuk about God's justice?",
+      "options": [
+        "Why the righteous suffer",
+        "Why God seemed silent when the wicked surrounded the righteous",
+        "Why Israel was punished more than other nations",
+        "Why false prophets were successful"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:4"
+    },
+    {
+      "id": "habakkuk-medium-3",
+      "text": "How does God describe the Chaldeans He is raising up?",
+      "options": [
+        "A peaceful nation",
+        "A bitter and hasty nation",
+        "A righteous people",
+        "A nation of builders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:6"
+    },
+    {
+      "id": "habakkuk-medium-4",
+      "text": "What metaphor is used to describe how the Chaldeans collect captives?",
+      "options": [
+        "Like a hunter with prey",
+        "Like a farmer harvesting grain",
+        "Like a fisherman gathering fish",
+        "Like a shepherd gathering sheep"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:14-15"
+    },
+    {
+      "id": "habakkuk-medium-5",
+      "text": "What does Habakkuk call God in his second complaint?",
+      "options": [
+        "The Almighty",
+        "Lord of Hosts",
+        "My Rock and my Fortress",
+        "O Rock"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:12"
+    },
+    {
+      "id": "habakkuk-medium-6",
+      "text": "What attribute of God does Habakkuk appeal to in questioning how God could use the wicked Chaldeans?",
+      "options": [
+        "God's power",
+        "God's mercy",
+        "God's purity of eyes",
+        "God's wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:13"
+    },
+    {
+      "id": "habakkuk-medium-7",
+      "text": "What does Habakkuk compare himself to as he waits for God's answer?",
+      "options": [
+        "A watchman on a tower",
+        "A guard at a gate",
+        "A shepherd with his flock",
+        "A soldier in battle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:1"
+    },
+    {
+      "id": "habakkuk-medium-8",
+      "text": "What does God tell Habakkuk about the timing of the vision?",
+      "options": [
+        "It will happen immediately",
+        "It awaits an appointed time and hastens to the end",
+        "It will not happen for many generations",
+        "It is conditional on people's repentance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:3"
+    },
+    {
+      "id": "habakkuk-medium-9",
+      "text": "What contrast does God make between the proud and the righteous?",
+      "options": [
+        "The proud will fail while the righteous will succeed",
+        "The proud are visible while the righteous are hidden",
+        "The proud person's soul is not upright, but the righteous shall live by faith",
+        "The proud love wealth while the righteous love wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:4"
+    },
+    {
+      "id": "habakkuk-medium-10",
+      "text": "What metaphor does God use to describe the insatiable desire of the Chaldeans?",
+      "options": [
+        "Like a wolf among sheep",
+        "Like death that is never satisfied",
+        "Like a fire that never goes out",
+        "Like a desert that cannot be filled with water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:5"
+    },
+    {
+      "id": "habakkuk-medium-11",
+      "text": "What does God say the stones and beams of houses built by bloodshed will do?",
+      "options": [
+        "They will crumble to dust",
+        "They will cry out from the wall and the beam will answer",
+        "They will become witnesses against the builders",
+        "They will be used to rebuild the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:11"
+    },
+    {
+      "id": "habakkuk-medium-12",
+      "text": "What does God say will happen to those who make their neighbors drunk?",
+      "options": [
+        "They will be made drunk themselves",
+        "Their shame will be exposed",
+        "They will lose their wealth",
+        "They will be exiled"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:15-16"
+    },
+    {
+      "id": "habakkuk-medium-13",
+      "text": "What does God say about idols and their makers?",
+      "options": [
+        "They will be destroyed together",
+        "The idols will turn against their makers",
+        "They trust in their own creation - a teacher of lies",
+        "They will be forgiven if they repent"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 2:18-19"
+    },
+    {
+      "id": "habakkuk-medium-14",
+      "text": "What musical term appears in Habakkuk's prayer?",
+      "options": [
+        "Selah",
+        "Miktam",
+        "Shigionoth",
+        "Maskil"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:1"
+    },
+    {
+      "id": "habakkuk-medium-15",
+      "text": "How does Habakkuk describe God's glory in his prayer?",
+      "options": [
+        "Like the rising sun",
+        "Like a consuming fire",
+        "His glory covered the heavens and the earth was full of His praise",
+        "Brighter than a thousand stars"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:3"
+    },
+    {
+      "id": "habakkuk-medium-16",
+      "text": "What did Habakkuk say God measured in His anger?",
+      "options": [
+        "The nations' sins",
+        "The earth",
+        "The temple",
+        "The mountains"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:6"
+    },
+    {
+      "id": "habakkuk-medium-17",
+      "text": "What natural elements did Habakkuk describe as responding to God's presence?",
+      "options": [
+        "The wind and the clouds",
+        "The sun and the moon",
+        "The rivers and mountains",
+        "The birds and the beasts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:8-10"
+    },
+    {
+      "id": "habakkuk-medium-18",
+      "text": "What weapons does Habakkuk describe God using?",
+      "options": [
+        "A sword and shield",
+        "Fire and brimstone",
+        "Sun and moon standing still",
+        "Arrows and spear"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:11-13"
+    },
+    {
+      "id": "habakkuk-medium-19",
+      "text": "What specific physical reactions did Habakkuk experience when contemplating God's coming judgment?",
+      "options": [
+        "He fainted and fell ill",
+        "His belly trembled, his lips quivered, and decay entered his bones",
+        "He wept and tore his clothes",
+        "He shouted for joy and danced"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:16"
+    },
+    {
+      "id": "habakkuk-medium-20",
+      "text": "What specific crop failures does Habakkuk mention in his final statement of faith?",
+      "options": [
+        "Wheat and barley",
+        "Grapes and olives",
+        "Fig tree, vines, olive tree, and fields",
+        "Pomegranates and dates"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Habakkuk 3:17"
+    }
+  ]
+}

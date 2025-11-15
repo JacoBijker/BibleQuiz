@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-gospels-chronology-011",
+      "text": "What chronological contradiction exists regarding the order of post-resurrection appearances in the Gospels?",
+      "options": [
+        "Luke has Jesus appear first to the two on the road to Emmaus, while John has Him appear first to Mary Magdalene",
+        "All Gospels agree on the exact order of appearances",
+        "Only Matthew records post-resurrection appearances",
+        "The appearances happened simultaneously so there's no contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Luke 24:13-35; John 20:11-18"
+    },
+    {
+      "id": "cont-gospels-chronology-012",
+      "text": "What timing contradiction exists regarding John the Baptist's death in relation to Jesus' ministry?",
+      "options": [
+        "Mark suggests John was still alive during Jesus' ministry, while Matthew implies he died earlier",
+        "All Gospels place John's death at the same time",
+        "Only Luke mentions John the Baptist's death",
+        "John the Baptist never died according to the Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 14:1-12; Mark 6:14-29"
+    },
+    {
+      "id": "cont-gospels-chronology-013",
+      "text": "What chronological issue exists regarding the sequence of events in Jesus' Galilean ministry?",
+      "options": [
+        "Matthew places the Sermon on the Mount early in ministry, while Luke places similar teachings later",
+        "All Gospels follow identical chronological order for Galilean events",
+        "Only Mark records Galilean ministry events",
+        "The Galilean ministry lasted exactly one year in all accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5-7; Luke 6:17-49"
+    },
+    {
+      "id": "cont-gospels-chronology-014",
+      "text": "What timing contradiction exists regarding Jesus' journey to Jerusalem?",
+      "options": [
+        "Luke describes one long journey, while John describes multiple trips to Jerusalem",
+        "All Gospels describe exactly three trips to Jerusalem",
+        "Only Matthew mentions Jesus going to Jerusalem",
+        "Jesus never traveled to Jerusalem according to the Synoptic Gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Luke 9:51-19:44; John 2:13, 5:1, 7:10"
+    },
+    {
+      "id": "cont-gospels-chronology-015",
+      "text": "What chronological contradiction exists regarding the order of conflicts with religious leaders?",
+      "options": [
+        "Mark places early conflicts with Pharisees before the calling of the Twelve, while Luke places them after",
+        "All Gospels show conflicts beginning only in the final week",
+        "Only John records conflicts with religious authorities",
+        "There were no conflicts with religious leaders in any Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 2:15-3:6; Luke 5:30-6:11"
+    },
+    {
+      "id": "cont-gospels-chronology-016",
+      "text": "What timing issue exists regarding when certain parables were taught?",
+      "options": [
+        "Matthew groups parables together in chapter 13, while Mark and Luke scatter them throughout Jesus' ministry",
+        "All Gospels place every parable in the same location",
+        "Only Luke records parables from Jesus",
+        "Parables were only taught during the final week in Jerusalem"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 13; Mark 4:1-34; Luke 8:4-18"
+    },
+    {
+      "id": "cont-gospels-chronology-017",
+      "text": "What chronological contradiction exists regarding the sequence of healing miracles?",
+      "options": [
+        "The order of healing the centurion's servant and the paralytic differs between Matthew and Luke",
+        "All healings occurred in identical order in every Gospel",
+        "Only Mark records healing miracles",
+        "All healings happened on the same day"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:5-13, 9:1-8; Luke 7:1-10, 5:17-26"
+    },
+    {
+      "id": "cont-gospels-chronology-018",
+      "text": "What timing contradiction exists regarding family visits during Jesus' ministry?",
+      "options": [
+        "Mark places Jesus' family coming to see him early in ministry, while Luke places it later",
+        "All Gospels agree on the exact timing of family visits",
+        "Jesus' family never visited him during his ministry",
+        "Only Matthew records family interactions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 3:20-35; Luke 8:19-21"
+    },
+    {
+      "id": "cont-gospels-chronology-019",
+      "text": "What chronological issue exists regarding the order of teaching episodes in the Gospels?",
+      "options": [
+        "Matthew places the Great Commission after resurrection, while Luke includes it before ascension",
+        "All teaching episodes occur in identical order",
+        "Only John records Jesus' teachings",
+        "All teachings were given in a single sermon"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 28:16-20; Luke 24:44-49"
+    },
+    {
+      "id": "cont-gospels-chronology-020",
+      "text": "What timing contradiction exists regarding Jesus' prophetic declarations about his death?",
+      "options": [
+        "Mark has Jesus predict his death three times in sequence, while John scatters these predictions throughout the ministry",
+        "All Gospels place death predictions at exactly the same moments",
+        "Only Luke records predictions about Jesus' death",
+        "Jesus never predicted his own death in any Gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 8:31, 9:31, 10:33-34; John 2:19-21, 12:32-33"
+    }
+  ]
+}

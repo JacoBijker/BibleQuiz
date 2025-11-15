@@ -1,0 +1,266 @@
+{
+  "bookId": "2thessalonians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "2thess-easy-1",
+      "text": "Who wrote 2 Thessalonians?",
+      "options": [
+        "John",
+        "Peter",
+        "Paul",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 1:1"
+    },
+    {
+      "id": "2thess-easy-2",
+      "text": "Who were Paul's companions mentioned in the opening of 2 Thessalonians?",
+      "options": [
+        "Timothy and Titus",
+        "Silvanus and Timothy",
+        "Barnabas and Mark",
+        "Luke and John"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 1:1"
+    },
+    {
+      "id": "2thess-easy-3",
+      "text": "What does Paul thank God for regarding the Thessalonian church in chapter 1?",
+      "options": [
+        "Their financial contributions",
+        "Their growing faith and increasing love",
+        "Their new church building",
+        "Their missionary work"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 1:3"
+    },
+    {
+      "id": "2thess-easy-4",
+      "text": "What were the Thessalonians enduring according to 2 Thessalonians 1?",
+      "options": [
+        "Economic hardship",
+        "Natural disasters",
+        "Persecutions and afflictions",
+        "Doctrinal confusion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 1:4"
+    },
+    {
+      "id": "2thess-easy-5",
+      "text": "What will happen to those who don't know God when Jesus returns according to 2 Thessalonians 1?",
+      "options": [
+        "They will be given another chance",
+        "They will suffer the punishment of eternal destruction",
+        "Nothing will happen to them",
+        "They will immediately recognize Jesus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 1:8-9"
+    },
+    {
+      "id": "2thess-easy-6",
+      "text": "What was causing confusion among the Thessalonians about the day of the Lord?",
+      "options": [
+        "False teachings that the day had already come",
+        "Lack of teaching about the subject",
+        "Too many conflicting opinions",
+        "Their inability to understand Greek"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:1-2"
+    },
+    {
+      "id": "2thess-easy-7",
+      "text": "What must happen before the day of the Lord according to 2 Thessalonians 2?",
+      "options": [
+        "Global peace",
+        "The rebuilding of the temple",
+        "The apostasy and the revealing of the man of lawlessness",
+        "The evangelization of all nations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:3"
+    },
+    {
+      "id": "2thess-easy-8",
+      "text": "What does the man of lawlessness do according to 2 Thessalonians 2?",
+      "options": [
+        "He will build a new temple",
+        "He will oppose God and exalt himself above every so-called god",
+        "He will make peace with all nations",
+        "He will perform great miracles to help people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:4"
+    },
+    {
+      "id": "2thess-easy-9",
+      "text": "What is currently restraining the man of lawlessness according to Paul?",
+      "options": [
+        "The church",
+        "Something/someone that the Thessalonians knew about",
+        "The Roman Empire",
+        "Angels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:6"
+    },
+    {
+      "id": "2thess-easy-10",
+      "text": "How will the Lord Jesus destroy the lawless one?",
+      "options": [
+        "With an army of angels",
+        "With the breath of his mouth",
+        "With a flood",
+        "With fire from heaven"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:8"
+    },
+    {
+      "id": "2thess-easy-11",
+      "text": "Why will God send a strong delusion according to 2 Thessalonians 2?",
+      "options": [
+        "To test people's faith",
+        "Because He is angry",
+        "So that those who did not believe the truth will believe a lie",
+        "To confuse Satan's plans"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:11-12"
+    },
+    {
+      "id": "2thess-easy-12",
+      "text": "How does Paul describe the Thessalonians in 2 Thessalonians 2:13?",
+      "options": [
+        "As poor and needy",
+        "As beloved by the Lord",
+        "As lacking in faith",
+        "As spiritually immature"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 2:13"
+    },
+    {
+      "id": "2thess-easy-13",
+      "text": "What does Paul ask the Thessalonians to pray for in 2 Thessalonians 3?",
+      "options": [
+        "For his release from prison",
+        "For financial support",
+        "That the word of the Lord may speed ahead and be honored",
+        "For more converts in Thessalonica"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:1"
+    },
+    {
+      "id": "2thess-easy-14",
+      "text": "What problem among some Thessalonians does Paul address in 2 Thessalonians 3?",
+      "options": [
+        "Idol worship",
+        "Idleness and not working",
+        "Arguing with church leaders",
+        "False teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:6-12"
+    },
+    {
+      "id": "2thess-easy-15",
+      "text": "What example did Paul set for the Thessalonians regarding work?",
+      "options": [
+        "He worked night and day to support himself",
+        "He accepted their financial support",
+        "He asked other churches to support him",
+        "He lived as simply as possible"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:7-8"
+    },
+    {
+      "id": "2thess-easy-16",
+      "text": "What famous saying about work does Paul give in 2 Thessalonians 3?",
+      "options": [
+        "Work brings its own reward",
+        "If anyone is not willing to work, let him not eat",
+        "All work and no play makes a dull Christian",
+        "Work as if everything depends on you, pray as if everything depends on God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:10"
+    },
+    {
+      "id": "2thess-easy-17",
+      "text": "How should the church treat someone who doesn't obey Paul's instructions in the letter?",
+      "options": [
+        "Expel them permanently",
+        "Have nothing to do with them, that they may be ashamed",
+        "Punish them severely",
+        "Ignore their behavior"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:14"
+    },
+    {
+      "id": "2thess-easy-18",
+      "text": "How does Paul tell the church to regard the disobedient person?",
+      "options": [
+        "As an enemy",
+        "As a pagan",
+        "As a brother to be warned",
+        "As someone to be feared"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:15"
+    },
+    {
+      "id": "2thess-easy-19",
+      "text": "How does Paul authenticate his letter to the Thessalonians?",
+      "options": [
+        "With a seal",
+        "With a greeting in his own handwriting",
+        "With a witness signature",
+        "With an official stamp"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:17"
+    },
+    {
+      "id": "2thess-easy-20",
+      "text": "What blessing does Paul give at the end of 2 Thessalonians?",
+      "options": [
+        "The grace of the Lord Jesus Christ be with you all",
+        "May God bless you and keep you",
+        "Peace to all who follow this rule",
+        "May your days be long in the land"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Thessalonians 3:18"
+    }
+  ]
+}

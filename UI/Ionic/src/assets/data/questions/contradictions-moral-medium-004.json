@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-moral-031",
+      "text": "What ethical tension exists between individual rights and community welfare in biblical teaching?",
+      "options": [
+        "Scripture consistently prioritizes individual rights over collective good",
+        "The Bible balances personal freedom with community responsibility, creating interpretive challenges",
+        "Community welfare always takes precedence over individual concerns",
+        "There is no tension - individual and community interests align perfectly"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 10:23-24; Romans 14:13-21; Acts 5:1-11"
+    },
+    {
+      "id": "cont-moral-032",
+      "text": "How do biblical passages about environmental stewardship conflict with human dominion mandates?",
+      "options": [
+        "Genesis grants unlimited exploitation rights over creation",
+        "Environmental stewardship and dominion create tension between preservation and use",
+        "The Bible only focuses on human needs, ignoring environmental concerns",
+        "Stewardship and dominion are identical concepts with no contradiction"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 1:28; Genesis 2:15; Psalm 24:1; Romans 8:19-22"
+    },
+    {
+      "id": "cont-moral-033",
+      "text": "What contradiction appears between economic equality ideals and merit-based reward systems in Scripture?",
+      "options": [
+        "The Bible consistently supports pure economic equality without regard to effort",
+        "Scripture presents tension between equal distribution and rewarding diligence",
+        "Merit-based rewards are the only economic system endorsed",
+        "Economic systems are never addressed in biblical teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 2:44-47; 2 Thessalonians 3:10; Matthew 20:1-16; Proverbs 10:4"
+    },
+    {
+      "id": "cont-moral-034",
+      "text": "How do biblical teachings on religious freedom conflict with truth proclamation mandates?",
+      "options": [
+        "Religious freedom always overrides truth proclamation in Scripture",
+        "The Bible creates tension between respecting others' beliefs and proclaiming exclusive truth",
+        "Truth proclamation eliminates any consideration of religious freedom",
+        "Scripture provides clear guidelines that resolve this tension completely"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 28:19-20; 1 Peter 3:15; Acts 17:22-31; Romans 1:16"
+    },
+    {
+      "id": "cont-moral-035",
+      "text": "What ethical contradiction exists between cultural accommodation and prophetic challenge in biblical models?",
+      "options": [
+        "Scripture demands complete cultural accommodation without challenge",
+        "The Bible shows tension between contextualizing ministry and confronting cultural wrongs",
+        "Prophetic challenge eliminates any possibility of cultural accommodation",
+        "Cultural issues are never addressed in biblical teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 9:19-23; Acts 17:16-34; Jeremiah 1:10; Matthew 23:1-36"
+    },
+    {
+      "id": "cont-moral-036",
+      "text": "How do biblical approaches to gradual change conflict with calls for radical transformation?",
+      "options": [
+        "Scripture only endorses gradual, incremental change",
+        "The Bible presents tension between patient reform and urgent transformation",
+        "Radical transformation is the only acceptable approach in Scripture",
+        "Change methodology is never discussed in biblical teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 3:28; Philemon 1:8-21; Matthew 19:3-9; Acts 15:1-35"
+    },
+    {
+      "id": "cont-moral-037",
+      "text": "What contradiction appears between practical wisdom and idealistic vision in biblical ethics?",
+      "options": [
+        "The Bible only presents practical, achievable ethical standards",
+        "Scripture creates tension between realistic application and perfect ideals",
+        "Idealistic vision eliminates any consideration of practical constraints",
+        "Wisdom literature and visionary passages never conflict"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Proverbs 27:14; Matthew 5:39-44; Ecclesiastes 3:1-8; Isaiah 2:4"
+    },
+    {
+      "id": "cont-moral-038",
+      "text": "How do biblical teachings on defensive violence conflict with non-resistance principles?",
+      "options": [
+        "Scripture consistently endorses defensive violence in all situations",
+        "The Bible presents tension between protecting others and non-resistance teaching",
+        "Non-resistance is absolute with no exceptions for protection",
+        "Violence and non-resistance are never discussed together"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Luke 22:36; Matthew 5:39; Nehemiah 4:13-14; Luke 6:29"
+    },
+    {
+      "id": "cont-moral-039",
+      "text": "What ethical contradiction exists between judicial severity and rehabilitative compassion in biblical justice?",
+      "options": [
+        "Biblical justice focuses only on severe punishment without mercy",
+        "Scripture shows tension between proportional punishment and restorative healing",
+        "Rehabilitative compassion eliminates any need for judicial consequences",
+        "Justice and compassion are perfectly balanced without any tension"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Exodus 21:23-25; Hosea 11:8-9; Matthew 18:21-35; Galatians 6:1"
+    },
+    {
+      "id": "cont-moral-040",
+      "text": "How do biblical approaches to ethnic preservation conflict with multicultural integration mandates?",
+      "options": [
+        "Scripture demands complete ethnic separation without integration",
+        "The Bible creates tension between maintaining identity and embracing diversity",
+        "Multicultural integration eliminates any consideration of ethnic distinctiveness",
+        "Ethnic and cultural issues are never addressed in biblical teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 7:3-4; Ruth 1:16; Galatians 3:28; Revelation 7:9"
+    }
+  ]
+}

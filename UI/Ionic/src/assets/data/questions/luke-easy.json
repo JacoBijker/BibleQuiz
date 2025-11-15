@@ -1,0 +1,266 @@
+{
+  "bookId": "luke",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "luke-easy-1",
+      "text": "To whom did Luke address his gospel?",
+      "options": [
+        "Theophilus",
+        "Felix",
+        "Paul",
+        "Timothy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Luke 1:3"
+    },
+    {
+      "id": "luke-easy-2",
+      "text": "What relation was John the Baptist to Jesus?",
+      "options": [
+        "Brother",
+        "Cousin",
+        "Uncle",
+        "No relation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Luke 1:36"
+    },
+    {
+      "id": "luke-easy-3",
+      "text": "Who was the Roman Emperor when Jesus was born?",
+      "options": [
+        "Herod",
+        "Tiberius",
+        "Augustus",
+        "Nero"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 2:1"
+    },
+    {
+      "id": "luke-easy-4",
+      "text": "Where was Jesus born?",
+      "options": [
+        "Nazareth",
+        "Jerusalem",
+        "Bethlehem",
+        "Rome"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 2:4-7"
+    },
+    {
+      "id": "luke-easy-5",
+      "text": "Who announced Jesus' birth to the shepherds?",
+      "options": [
+        "Wise men",
+        "An angel",
+        "A star",
+        "John the Baptist"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Luke 2:9-10"
+    },
+    {
+      "id": "luke-easy-6",
+      "text": "How old was Jesus when his parents found him in the temple?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 2:42-46"
+    },
+    {
+      "id": "luke-easy-7",
+      "text": "What was Jesus' first public miracle in Luke's gospel?",
+      "options": [
+        "Turning water into wine",
+        "Feeding the 5,000",
+        "Healing a leper",
+        "Casting out an unclean spirit"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Luke 4:33-35"
+    },
+    {
+      "id": "luke-easy-8",
+      "text": "What was Matthew's profession before following Jesus?",
+      "options": [
+        "Fisherman",
+        "Tax collector",
+        "Carpenter",
+        "Priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Luke 5:27-28"
+    },
+    {
+      "id": "luke-easy-9",
+      "text": "How many disciples did Jesus choose as apostles?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "120"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 6:13"
+    },
+    {
+      "id": "luke-easy-10",
+      "text": "In the parable of the Good Samaritan, who helped the injured man?",
+      "options": [
+        "A priest",
+        "A Levite",
+        "A Samaritan",
+        "A scribe"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 10:33-35"
+    },
+    {
+      "id": "luke-easy-11",
+      "text": "What prayer did Jesus teach his disciples?",
+      "options": [
+        "The Ten Commandments",
+        "The Lord's Prayer",
+        "The Apostles' Creed",
+        "The Beatitudes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Luke 11:1-4"
+    },
+    {
+      "id": "luke-easy-12",
+      "text": "In the parable of the prodigal son, what did the father do when his son returned?",
+      "options": [
+        "Rejected him",
+        "Made him work as a servant",
+        "Welcomed him with a celebration",
+        "Sent him away again"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 15:20-24"
+    },
+    {
+      "id": "luke-easy-13",
+      "text": "What happened to the rich man and Lazarus after they died?",
+      "options": [
+        "Both went to heaven",
+        "Both went to Hades",
+        "Rich man to heaven, Lazarus to Hades",
+        "Lazarus to Abraham's bosom, rich man to Hades"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Luke 16:22-23"
+    },
+    {
+      "id": "luke-easy-14",
+      "text": "How many lepers did Jesus heal who were on their way to show themselves to the priests?",
+      "options": [
+        "1",
+        "5",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 17:12-14"
+    },
+    {
+      "id": "luke-easy-15",
+      "text": "What did Zacchaeus climb to see Jesus?",
+      "options": [
+        "A mountain",
+        "A roof",
+        "A sycamore tree",
+        "A wall"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 19:4"
+    },
+    {
+      "id": "luke-easy-16",
+      "text": "What animal did Jesus ride into Jerusalem?",
+      "options": [
+        "Horse",
+        "Camel",
+        "Donkey/colt",
+        "Ox"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Luke 19:30-35"
+    },
+    {
+      "id": "luke-easy-17",
+      "text": "Who denied knowing Jesus three times?",
+      "options": [
+        "John",
+        "Peter",
+        "Judas",
+        "Thomas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Luke 22:54-62"
+    },
+    {
+      "id": "luke-easy-18",
+      "text": "Who was released instead of Jesus?",
+      "options": [
+        "Barabbas",
+        "Simon",
+        "John the Baptist",
+        "Lazarus"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Luke 23:18-25"
+    },
+    {
+      "id": "luke-easy-19",
+      "text": "Where was Jesus crucified?",
+      "options": [
+        "Mount of Olives",
+        "Golgotha/Calvary",
+        "Mount Sinai",
+        "Temple Mount"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Luke 23:33"
+    },
+    {
+      "id": "luke-easy-20",
+      "text": "On what road did Jesus appear to two disciples after his resurrection?",
+      "options": [
+        "Damascus Road",
+        "Jerusalem Road",
+        "Jericho Road",
+        "Emmaus Road"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Luke 24:13-15"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-021",
+      "text": "What contradiction exists regarding the context in which Jesus told parables about the kingdom of heaven?",
+      "options": [
+        "Matthew presents them as part of systematic teaching to crowds, while Mark shows them as responses to specific controversies",
+        "Luke places them in formal synagogue settings, while Matthew shows them as outdoor teachings",
+        "Mark indicates they were told privately to disciples, while Luke shows them as public proclamations",
+        "All gospels agree on the contexts in which parables were told"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 13:1-3; Mark 4:1-2, 10-11; Luke 8:4-10"
+    },
+    {
+      "id": "cont-gospels-synoptic-022",
+      "text": "How do the Synoptic Gospels differ in describing the blessing of the bread during the feeding miracles?",
+      "options": [
+        "Matthew and Mark use 'blessed' (eulogesen), while Luke uses 'gave thanks' (eucharistesen)",
+        "Mark uses 'blessed' while Matthew and Luke use 'broke'",
+        "Luke uses 'blessed' while Matthew and Mark use 'sanctified'",
+        "All three gospels use identical terminology for the blessing"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 14:19; Mark 6:41; Luke 9:16"
+    },
+    {
+      "id": "cont-gospels-synoptic-023",
+      "text": "What discrepancy exists in the accounts of the Transfiguration regarding the voice from heaven?",
+      "options": [
+        "Matthew and Mark record 'This is my beloved Son,' while Luke adds 'chosen' instead of 'beloved'",
+        "Matthew includes 'in whom I am well pleased,' while Mark and Luke omit this phrase",
+        "Luke records additional words about listening to Jesus that Matthew and Mark don't include",
+        "All three accounts record identical words from the heavenly voice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 17:5; Mark 9:7; Luke 9:35"
+    },
+    {
+      "id": "cont-gospels-synoptic-024",
+      "text": "How do the gospels differ in their presentation of Jesus' healing methodology?",
+      "options": [
+        "Matthew emphasizes healing by word alone, Mark includes touch and saliva, Luke focuses on compassionate presence",
+        "Mark shows only touch healing, while Matthew and Luke emphasize spoken commands",
+        "Luke presents systematic healing procedures, while Matthew and Mark show spontaneous healing",
+        "All gospels present identical healing methods throughout"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 8:8, 15; Mark 7:33, 8:23; Luke 4:40, 8:44"
+    },
+    {
+      "id": "cont-gospels-synoptic-025",
+      "text": "What contradiction appears in the accounts of Jesus' entry into Jerusalem regarding the prophecy fulfillment?",
+      "options": [
+        "Matthew cites Zechariah about riding on a donkey and colt, while Mark and Luke mention only one animal",
+        "Mark emphasizes the Hosanna cries, while Matthew and Luke focus on the Messianic claims",
+        "Luke connects it to David's kingdom, while Matthew and Mark emphasize humble kingship",
+        "All three gospels present identical prophetic connections"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 21:4-5; Mark 11:7; Luke 19:35; Zechariah 9:9"
+    },
+    {
+      "id": "cont-gospels-synoptic-026",
+      "text": "How do the gospels differ in describing the scope and motivation of Jesus' temple cleansing?",
+      "options": [
+        "Matthew emphasizes fulfillment of Scripture, Mark focuses on prayer house restoration, Luke highlights concern for the poor",
+        "Mark shows violent cleansing, while Matthew and Luke present peaceful reform",
+        "Luke indicates temple reform, while Matthew and Mark show complete condemnation",
+        "All gospels present identical motivations and scope for the temple cleansing"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 21:12-13; Mark 11:15-17; Luke 19:45-46"
+    },
+    {
+      "id": "cont-gospels-synoptic-027",
+      "text": "What discrepancy exists regarding the timing relationship between the Last Supper and Passover?",
+      "options": [
+        "Matthew and Mark present it as a Passover meal, while Luke's account suggests preparation for Passover",
+        "Mark shows it occurring after Passover, while Matthew and Luke place it before",
+        "Luke presents it as coinciding with Passover, while Matthew and Mark show it as separate",
+        "All three gospels clearly agree it was the Passover meal"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 26:17-19; Mark 14:12-16; Luke 22:7-15"
+    },
+    {
+      "id": "cont-gospels-synoptic-028",
+      "text": "How do the accounts of Jesus' prayer in Gethsemane differ in content and frequency?",
+      "options": [
+        "Matthew records three prayer sessions with specific content, Mark mentions three times briefly, Luke focuses on one intense prayer with an angel",
+        "Mark shows continuous prayer, while Matthew and Luke present intermittent prayer",
+        "Luke records only one prayer, while Matthew and Mark show sustained prayer",
+        "All gospels present identical prayer content and frequency"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 26:39-44; Mark 14:35-41; Luke 22:41-44"
+    },
+    {
+      "id": "cont-gospels-synoptic-029",
+      "text": "What contradiction exists in the arrest accounts regarding the sword incident and ear healing?",
+      "options": [
+        "Matthew and Mark mention a sword strike without healing, while Luke includes Jesus healing the ear",
+        "Mark shows Jesus condemning violence, while Matthew and Luke show approval",
+        "Luke presents the sword use as defensive, while Matthew and Mark show it as aggressive",
+        "All three gospels present identical details about the sword incident"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 26:51-52; Mark 14:47; Luke 22:49-51"
+    },
+    {
+      "id": "cont-gospels-synoptic-030",
+      "text": "How do the gospels differ in their presentation of the trial proceedings and charges against Jesus?",
+      "options": [
+        "Matthew emphasizes blasphemy charges before religious leaders, Mark focuses on the political threat to Rome, Luke presents both religious and political accusations",
+        "Mark shows only religious trials, while Matthew and Luke include political proceedings",
+        "Luke emphasizes Roman proceedings, while Matthew and Mark focus on Jewish trials",
+        "All three gospels present identical trial proceedings and charges"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 26:59-66; Mark 14:55-64; Luke 22:66-71, 23:1-5"
+    }
+  ]
+}

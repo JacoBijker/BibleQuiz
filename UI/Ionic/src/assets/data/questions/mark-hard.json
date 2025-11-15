@@ -1,0 +1,266 @@
+{
+  "bookId": "mark",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "mark-hard-1",
+      "text": "Which Old Testament prophet does Mark quote at the beginning of his gospel?",
+      "options": [
+        "Jeremiah",
+        "Isaiah",
+        "Malachi",
+        "Ezekiel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 1:2-3"
+    },
+    {
+      "id": "mark-hard-2",
+      "text": "What exact words did the voice from heaven say at Jesus' baptism?",
+      "options": [
+        "\"This is my Son, whom I love; with him I am well pleased\"",
+        "\"You are my Son, whom I love; with you I am well pleased\"",
+        "\"This is my beloved Son, hear him\"",
+        "\"You are the Chosen One, in whom I delight\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 1:11"
+    },
+    {
+      "id": "mark-hard-3",
+      "text": "What were the names of the sons of Zebedee whom Jesus called?",
+      "options": [
+        "Peter and Andrew",
+        "Matthew and Thomas",
+        "James and John",
+        "Philip and Bartholomew"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 1:19-20"
+    },
+    {
+      "id": "mark-hard-4",
+      "text": "When Jesus healed the paralytic, what specific accusation did the teachers of the law make in their hearts?",
+      "options": [
+        "\"He's violating the Sabbath\"",
+        "\"He's speaking blasphemy\"",
+        "\"He's misleading the people\"",
+        "\"He's challenging our authority\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 2:6-7"
+    },
+    {
+      "id": "mark-hard-5",
+      "text": "What example did Jesus give to justify his disciples' actions on the Sabbath?",
+      "options": [
+        "Moses allowing the Israelites to gather manna",
+        "The priests working in the temple on the Sabbath",
+        "David eating the consecrated bread",
+        "The circumcision of children on the Sabbath"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 2:25-26"
+    },
+    {
+      "id": "mark-hard-6",
+      "text": "Who was the high priest when David ate the consecrated bread, according to Jesus?",
+      "options": [
+        "Eli",
+        "Samuel",
+        "Ahimelech",
+        "Zadok"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 2:26"
+    },
+    {
+      "id": "mark-hard-7",
+      "text": "Which disciple was the son of Alphaeus?",
+      "options": [
+        "Peter",
+        "Matthew",
+        "James",
+        "Judas"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 3:18"
+    },
+    {
+      "id": "mark-hard-8",
+      "text": "What did Jesus say about a kingdom divided against itself?",
+      "options": [
+        "It will fall",
+        "It cannot stand",
+        "It will be conquered",
+        "It will be rebuilt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 3:24"
+    },
+    {
+      "id": "mark-hard-9",
+      "text": "In the parable of the sower, what does the seed represent?",
+      "options": [
+        "Money",
+        "Blessings",
+        "The word",
+        "Faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 4:14"
+    },
+    {
+      "id": "mark-hard-10",
+      "text": "How many demons did Jesus cast out of the man in the region of the Gerasenes?",
+      "options": [
+        "Seven",
+        "Thousands",
+        "One",
+        "The text doesn't specify a number"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Mark 5:1-20"
+    },
+    {
+      "id": "mark-hard-11",
+      "text": "What language did Jesus use when he said \"Talitha koum\" to Jairus's daughter?",
+      "options": [
+        "Hebrew",
+        "Greek",
+        "Aramaic",
+        "Latin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 5:41"
+    },
+    {
+      "id": "mark-hard-12",
+      "text": "What was Jesus' occupation before his ministry, as mentioned by those in his hometown?",
+      "options": [
+        "Fisherman",
+        "Carpenter",
+        "Tentmaker",
+        "Shepherd"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 6:3"
+    },
+    {
+      "id": "mark-hard-13",
+      "text": "Who did Herod think Jesus was?",
+      "options": [
+        "Elijah",
+        "A new prophet",
+        "The Messiah",
+        "John the Baptist risen from the dead"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Mark 6:16"
+    },
+    {
+      "id": "mark-hard-14",
+      "text": "What was the name of Herodias's daughter who danced for Herod?",
+      "options": [
+        "The text doesn't name her",
+        "Salome",
+        "Herodias",
+        "Joanna"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Mark 6:22"
+    },
+    {
+      "id": "mark-hard-15",
+      "text": "How much money did the disciples say it would take to feed the five thousand?",
+      "options": [
+        "100 denarii",
+        "200 denarii",
+        "300 denarii",
+        "500 denarii"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 6:37"
+    },
+    {
+      "id": "mark-hard-16",
+      "text": "What did the Pharisees call their tradition of dedicating money to God instead of supporting parents?",
+      "options": [
+        "Tithe",
+        "Alms",
+        "Corban",
+        "Nazarite vow"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 7:11"
+    },
+    {
+      "id": "mark-hard-17",
+      "text": "What region was the Syrophoenician woman from?",
+      "options": [
+        "Galilee",
+        "Judea",
+        "Syria",
+        "Tyre"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Mark 7:24, 26"
+    },
+    {
+      "id": "mark-hard-18",
+      "text": "What word did Jesus use when healing the deaf and mute man?",
+      "options": [
+        "Talitha koum",
+        "Ephphatha",
+        "Maranatha",
+        "Abba"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 7:34"
+    },
+    {
+      "id": "mark-hard-19",
+      "text": "What town did Jesus visit after healing the blind man at Bethsaida?",
+      "options": [
+        "Capernaum",
+        "Nazareth",
+        "Caesarea Philippi",
+        "Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Mark 8:22-27"
+    },
+    {
+      "id": "mark-hard-20",
+      "text": "What instruction did Jesus give to the disciples after the Transfiguration?",
+      "options": [
+        "To tell everyone what they had seen",
+        "To tell no one until after his resurrection",
+        "To build three tabernacles on the mountain",
+        "To prepare for his suffering"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mark 9:9"
+    }
+  ]
+}

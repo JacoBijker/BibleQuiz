@@ -1,0 +1,266 @@
+{
+  "bookId": "james",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "james-easy-1",
+      "text": "How does James describe himself at the beginning of his letter?",
+      "options": [
+        "A brother of Jesus",
+        "A servant of God and of the Lord Jesus Christ",
+        "An apostle of Jesus Christ",
+        "The elder of the Jerusalem church"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 1:1"
+    },
+    {
+      "id": "james-easy-2",
+      "text": "According to James, how should believers consider various trials?",
+      "options": [
+        "As punishment for sin",
+        "As pure joy",
+        "As something to avoid at all costs",
+        "As signs of God's disapproval"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 1:2"
+    },
+    {
+      "id": "james-easy-3",
+      "text": "What does James say the testing of faith produces?",
+      "options": [
+        "Wealth",
+        "Steadfastness (or patience/perseverance)",
+        "Spiritual gifts",
+        "Immediate answers to prayer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 1:3"
+    },
+    {
+      "id": "james-easy-4",
+      "text": "According to James, what should a person who lacks wisdom do?",
+      "options": [
+        "Study more",
+        "Consult many advisors",
+        "Ask God for it",
+        "Look to ancient philosophers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 1:5"
+    },
+    {
+      "id": "james-easy-5",
+      "text": "How does James say we should ask God for wisdom?",
+      "options": [
+        "With elaborate rituals",
+        "With many words",
+        "In faith, without doubting",
+        "Through intermediaries"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 1:6"
+    },
+    {
+      "id": "james-easy-6",
+      "text": "What does James compare a doubter to?",
+      "options": [
+        "A wave of the sea driven and tossed by the wind",
+        "A tree without roots",
+        "A bird without wings",
+        "A house built on sand"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "James 1:6"
+    },
+    {
+      "id": "james-easy-7",
+      "text": "According to James, where does temptation come from?",
+      "options": [
+        "God",
+        "Satan only",
+        "One's own desires",
+        "The world system"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 1:13-14"
+    },
+    {
+      "id": "james-easy-8",
+      "text": "What does James say is pure and undefiled religion before God?",
+      "options": [
+        "Regular church attendance",
+        "Reading the Bible daily",
+        "Visiting orphans and widows in affliction and keeping oneself unstained from the world",
+        "Giving large amounts of money to charity"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 1:27"
+    },
+    {
+      "id": "james-easy-9",
+      "text": "What sin does James condemn regarding treatment of the rich and poor?",
+      "options": [
+        "Showing favoritism",
+        "Charging interest on loans",
+        "Requiring tithes",
+        "Demanding labor"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "James 2:1-4"
+    },
+    {
+      "id": "james-easy-10",
+      "text": "According to James, what is faith without works?",
+      "options": [
+        "Incomplete",
+        "Dead",
+        "Just beginning",
+        "Spiritual"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 2:17"
+    },
+    {
+      "id": "james-easy-11",
+      "text": "Which Old Testament figure does James use as an example of faith accompanied by works?",
+      "options": [
+        "Moses",
+        "David",
+        "Abraham",
+        "Joshua"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 2:21-24"
+    },
+    {
+      "id": "james-easy-12",
+      "text": "According to James, how much of the law must one keep to be considered a lawbreaker?",
+      "options": [
+        "None of it",
+        "Most of it",
+        "Breaking just one point makes one guilty of all",
+        "Only the Ten Commandments"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 2:10"
+    },
+    {
+      "id": "james-easy-13",
+      "text": "What does James say about controlling the tongue?",
+      "options": [
+        "It's easy with practice",
+        "It's impossible to fully control",
+        "Only spiritual leaders need to control it",
+        "It doesn't matter what we say"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 3:8"
+    },
+    {
+      "id": "james-easy-14",
+      "text": "To what does James compare the tongue?",
+      "options": [
+        "A sharp sword",
+        "A small fire that sets a forest ablaze",
+        "A gentle stream",
+        "A healing balm"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 3:5-6"
+    },
+    {
+      "id": "james-easy-15",
+      "text": "According to James, what is the source of quarrels and conflicts among believers?",
+      "options": [
+        "Theological disagreements",
+        "Cultural differences",
+        "Desires that battle within",
+        "External persecution"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 4:1"
+    },
+    {
+      "id": "james-easy-16",
+      "text": "How does James say we should respond to the devil?",
+      "options": [
+        "Ignore him",
+        "Debate with him",
+        "Resist him",
+        "Fear him"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 4:7"
+    },
+    {
+      "id": "james-easy-17",
+      "text": "What does James say about the rich who have lived in luxury?",
+      "options": [
+        "They will be blessed in heaven",
+        "They should be honored in the church",
+        "They will face judgment for exploiting workers",
+        "They have earned their comfort"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 5:1-6"
+    },
+    {
+      "id": "james-easy-18",
+      "text": "What virtue does James encourage believers to have as they wait for the Lord's coming?",
+      "options": [
+        "Excitement",
+        "Fear",
+        "Patience",
+        "Indifference"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "James 5:7-8"
+    },
+    {
+      "id": "james-easy-19",
+      "text": "According to James, what should a person who is suffering do?",
+      "options": [
+        "Complain to others",
+        "Pray",
+        "Seek revenge",
+        "Give up"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 5:13"
+    },
+    {
+      "id": "james-easy-20",
+      "text": "What should be done for a person who is sick, according to James?",
+      "options": [
+        "Leave them alone to rest",
+        "Call for the elders to pray and anoint them with oil",
+        "Give them medicine only",
+        "Tell them to have more faith"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "James 5:14-15"
+    }
+  ]
+}

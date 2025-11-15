@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-old-vs-new-hard-005",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-hard-041",
+      "text": "How does ancient genealogical theology in the Hebrew Bible conflict with New Testament spiritual kinship theology regarding the basis of religious community membership?",
+      "options": [
+        "Hebrew Bible emphasizes biological descent through Abraham while New Testament emphasizes spiritual adoption through faith in Christ",
+        "Both traditions equally value biological and spiritual kinship without any theological tension",
+        "New Testament completely abandons genealogical concerns while Hebrew Bible only recognizes biological descent",
+        "The apparent conflict reflects different manuscript traditions rather than theological development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 17:7-8; Romans 4:16-17; Galatians 3:26-29",
+      "explanation": "The Hebrew Bible establishes covenantal community through biological descent from Abraham, while Paul's theology transforms this into spiritual adoption, creating theological tension between ethnic and faith-based community definition."
+    },
+    {
+      "id": "cont-old-vs-new-hard-042",
+      "text": "What contradiction exists between Levitical holiness codes and New Testament ethical transformation regarding the mechanism of moral purification?",
+      "options": [
+        "Levitical codes require external ritual purification while New Testament emphasizes internal spiritual transformation through divine grace",
+        "Both systems use identical purification mechanisms without any methodological differences",
+        "New Testament maintains all Levitical requirements while adding supplementary spiritual elements",
+        "The contradiction results from mistranslation of Hebrew purification terminology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11:44-45; 2 Corinthians 7:1; 1 John 3:3",
+      "explanation": "Levitical holiness depends on ritual compliance with ceremonial laws, while New Testament purification occurs through internal spiritual regeneration, representing fundamentally different theological approaches to sanctification."
+    },
+    {
+      "id": "cont-old-vs-new-hard-043",
+      "text": "How do ancient purity boundary systems in the Torah contradict New Testament inclusion boundaries regarding community membership criteria?",
+      "options": [
+        "Torah establishes ethnic and ritual boundaries excluding gentiles while New Testament eliminates these barriers for universal inclusion",
+        "Both systems maintain identical membership requirements without any boundary modifications",
+        "New Testament strengthens Torah purity requirements while maintaining ethnic exclusivity",
+        "The apparent contradiction reflects different historical contexts rather than theological principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 23:1-8; Acts 10:9-16; Ephesians 2:11-16",
+      "explanation": "Torah purity laws create boundaries excluding various groups from covenant community, while New Testament theology breaks down these barriers, creating tension between exclusionary and inclusionary theologies."
+    },
+    {
+      "id": "cont-old-vs-new-hard-044",
+      "text": "What theological contradiction exists between Deuteronomistic historical theology and New Testament providential theology regarding divine causation in historical events?",
+      "options": [
+        "Deuteronomistic theology attributes historical events directly to divine reward/punishment while New Testament providence allows for complex causation including human agency",
+        "Both theological systems explain historical causation through identical divine intervention patterns",
+        "New Testament eliminates divine involvement in history while Deuteronomistic theology overemphasizes it",
+        "The contradiction reflects different literary genres rather than theological differences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Kings 17:7-23; Romans 8:28; 1 Corinthians 10:13",
+      "explanation": "Deuteronomistic theology presents direct correlation between covenant obedience and historical outcomes, while New Testament providence acknowledges divine sovereignty within complex historical causation including suffering of the righteous."
+    },
+    {
+      "id": "cont-old-vs-new-hard-045",
+      "text": "How does ancient cosmic order theology in the Hebrew Bible conflict with New Testament eschatological transformation regarding the permanence of created order?",
+      "options": [
+        "Hebrew Bible presents cosmic order as eternally stable while New Testament anticipates radical transformation of heaven and earth",
+        "Both traditions maintain identical views of cosmic permanence without eschatological differences",
+        "New Testament preserves cosmic stability while Hebrew Bible anticipates constant change",
+        "The apparent conflict results from different metaphorical uses of cosmological language"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Psalm 104:5; Ecclesiastes 1:4; 2 Peter 3:10-13; Revelation 21:1",
+      "explanation": "Hebrew Bible often presents creation as eternally established by divine decree, while New Testament eschatology anticipates the dissolution and renewal of the present cosmic order, creating tension between stability and transformation themes."
+    },
+    {
+      "id": "cont-old-vs-new-hard-046",
+      "text": "What contradiction exists between Temple spatial theology and New Testament spiritual geography regarding the location of divine presence?",
+      "options": [
+        "Temple theology localizes divine presence in Jerusalem sanctuary while New Testament universalizes divine presence through spiritual indwelling",
+        "Both systems equally emphasize both localized and universal divine presence without tension",
+        "New Testament maintains Temple centralization while Hebrew Bible emphasizes universal presence",
+        "The contradiction reflects different understandings of metaphorical versus literal language"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 8:10-13; John 4:19-24; 1 Corinthians 6:19",
+      "explanation": "Temple theology requires pilgrimage to Jerusalem for encounter with divine presence, while New Testament teaches omnipresent divine indwelling, fundamentally altering the geography of sacred space."
+    },
+    {
+      "id": "cont-old-vs-new-hard-047",
+      "text": "How do ancient calendar theology and New Testament temporal transcendence contradict regarding the significance of sacred time?",
+      "options": [
+        "Hebrew calendar theology sanctifies specific times and seasons while New Testament transcends temporal limitations through spiritual reality",
+        "Both systems maintain identical approaches to sacred time without temporal theological differences",
+        "New Testament adds more sacred times while Hebrew Bible minimizes temporal significance",
+        "The apparent contradiction reflects different cultural contexts rather than theological principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 23:1-44; Colossians 2:16-17; Galatians 4:8-11",
+      "explanation": "Hebrew Bible establishes elaborate sacred calendar with mandatory observances, while Paul argues these are shadows pointing to spiritual reality, creating tension between temporal observance and spiritual transcendence."
+    },
+    {
+      "id": "cont-old-vs-new-hard-048",
+      "text": "What theological contradiction exists between Levitical dietary theology and New Testament freedom theology regarding food consumption restrictions?",
+      "options": [
+        "Levitical laws mandate strict dietary boundaries for holiness while New Testament declares all foods clean through spiritual transformation",
+        "Both systems maintain identical dietary requirements without any theological modifications",
+        "New Testament adds more dietary restrictions while Levitical laws provide complete freedom",
+        "The contradiction results from different medical understandings rather than theological principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11:1-47; Mark 7:14-23; Acts 10:9-16",
+      "explanation": "Levitical dietary laws create holiness boundaries through food restrictions, while Jesus and Peter declare all foods clean, representing a fundamental shift from external to internal purity concepts."
+    },
+    {
+      "id": "cont-old-vs-new-hard-049",
+      "text": "How does ancient circumcision theology contradict New Testament spiritual circumcision regarding the sign of covenant membership?",
+      "options": [
+        "Hebrew Bible requires physical circumcision as covenant sign while New Testament emphasizes spiritual circumcision of the heart through faith",
+        "Both traditions equally emphasize physical and spiritual circumcision without any theological tension",
+        "New Testament mandates physical circumcision while Hebrew Bible spiritualizes the requirement",
+        "The apparent contradiction reflects different understandings of symbolic versus literal interpretation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 17:9-14; Romans 2:25-29; Colossians 2:11-13",
+      "explanation": "Abraham receives circumcision as eternal covenant sign for all male descendants, while Paul argues that true circumcision is spiritual, not physical, creating tension between embodied and spiritual covenant markers."
+    },
+    {
+      "id": "cont-old-vs-new-hard-050",
+      "text": "What contradiction exists between Temple festival theology and New Testament celebration theology regarding the purpose and method of religious observance?",
+      "options": [
+        "Temple festivals require specific rituals at appointed times in Jerusalem while New Testament celebrates spiritual reality transcending temporal and spatial limitations",
+        "Both systems use identical festival observance methods without any theological differences",
+        "New Testament adds more festival requirements while Temple theology eliminates religious celebration",
+        "The contradiction reflects different cultural preferences rather than theological transformation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 16:1-17; 1 Corinthians 5:7-8; Hebrews 10:1-4",
+      "explanation": "Hebrew Bible mandates pilgrimage festivals with specific Temple rituals, while New Testament interprets these as shadows of spiritual reality fulfilled in Christ, transforming celebration from ritual observance to spiritual worship."
+    }
+  ]
+}

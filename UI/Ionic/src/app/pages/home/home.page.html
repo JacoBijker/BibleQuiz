@@ -1,0 +1,37 @@
+<ion-header class="gradient-header">
+  <ion-toolbar>
+    <ion-title class="ion-text-center">
+      <strong>Bible Quiz</strong>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding gradient-background">
+  <div id="container" class="ion-text-center">
+    <div class="logo-container">
+      <ion-icon name="book" class="app-logo"></ion-icon>
+
+      <div class="scripture-quote">
+        "Study to show yourself approved unto God, a workman who needs not to be ashamed, rightly dividing the word of
+        truth." - 2 Timothy 2:15
+      </div>
+    </div>
+
+    <div class="main-buttons">
+      <ion-button size="large" expand="block" class="gradient-button campaign-button" (click)="navigateToCampaign()">
+        <ion-icon name="book-outline" slot="start"></ion-icon>
+        Start Campaign
+      </ion-button>
+
+      <!-- <ion-button size="large" expand="block" class="gradient-button quick-play-button" (click)="navigateToQuickPlay()">
+        <ion-icon name="flash-outline" slot="start"></ion-icon>
+        Quick Play
+      </ion-button> -->
+
+      <ion-button size="large" expand="block" class="gradient-button settings-button" (click)="navigateToSettings()">
+        <ion-icon name="settings-outline" slot="start"></ion-icon>
+        Settings
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

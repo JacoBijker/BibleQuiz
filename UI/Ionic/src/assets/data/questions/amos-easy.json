@@ -1,0 +1,266 @@
+{
+  "bookId": "amos",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "amos-easy-1",
+      "text": "What was Amos's occupation before he became a prophet?",
+      "options": [
+        "Priest",
+        "Farmer",
+        "Shepherd",
+        "Carpenter"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 1:1, 7:14"
+    },
+    {
+      "id": "amos-easy-2",
+      "text": "During whose reigns did Amos prophesy?",
+      "options": [
+        "David and Solomon",
+        "Uzziah of Judah and Jeroboam II of Israel",
+        "Ahab and Jehoshaphat",
+        "Hezekiah and Josiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 1:1"
+    },
+    {
+      "id": "amos-easy-3",
+      "text": "What natural disaster does Amos mention that occurred two years before his prophecy?",
+      "options": [
+        "Flood",
+        "Drought",
+        "Earthquake",
+        "Fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 1:1"
+    },
+    {
+      "id": "amos-easy-4",
+      "text": "What repeated phrase does Amos use when pronouncing judgment on the nations?",
+      "options": [
+        "\"Thus says the LORD\"",
+        "\"For three transgressions and for four\"",
+        "\"Woe to you\"",
+        "\"In that day\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 1:3, 1:6, 1:9, etc."
+    },
+    {
+      "id": "amos-easy-5",
+      "text": "What fruit did Amos see in one of his visions?",
+      "options": [
+        "Grapes",
+        "Figs",
+        "Summer fruit",
+        "Olives"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 8:1-2"
+    },
+    {
+      "id": "amos-easy-6",
+      "text": "What did God show Amos in his first vision?",
+      "options": [
+        "A basket of summer fruit",
+        "A plumb line",
+        "A swarm of locusts",
+        "Fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 7:1"
+    },
+    {
+      "id": "amos-easy-7",
+      "text": "What did God show Amos in his second vision?",
+      "options": [
+        "A basket of summer fruit",
+        "A plumb line",
+        "A swarm of locusts",
+        "Fire"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Amos 7:4"
+    },
+    {
+      "id": "amos-easy-8",
+      "text": "What did God show Amos in his third vision?",
+      "options": [
+        "A basket of summer fruit",
+        "A plumb line",
+        "A swarm of locusts",
+        "Fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 7:7-8"
+    },
+    {
+      "id": "amos-easy-9",
+      "text": "Which priest opposed Amos and told him to go back to Judah?",
+      "options": [
+        "Amaziah",
+        "Zechariah",
+        "Abiathar",
+        "Jehoiada"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Amos 7:10-13"
+    },
+    {
+      "id": "amos-easy-10",
+      "text": "What does Amos say will happen to the altars of Bethel?",
+      "options": [
+        "They will be restored",
+        "They will be covered in gold",
+        "They will be destroyed",
+        "They will be moved to Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 3:14"
+    },
+    {
+      "id": "amos-easy-11",
+      "text": "What kind of famine does Amos prophesy will come?",
+      "options": [
+        "A famine of bread",
+        "A famine of water",
+        "A famine of hearing the words of the LORD",
+        "A famine of meat"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 8:11"
+    },
+    {
+      "id": "amos-easy-12",
+      "text": "What does Amos say people will seek but not find during the famine?",
+      "options": [
+        "Food and water",
+        "Gold and silver",
+        "The word of the LORD",
+        "Shelter"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 8:12"
+    },
+    {
+      "id": "amos-easy-13",
+      "text": "What did Amos say he was not?",
+      "options": [
+        "A prophet or son of a prophet",
+        "A priest or son of a priest",
+        "A king or son of a king",
+        "A warrior or son of a warrior"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Amos 7:14"
+    },
+    {
+      "id": "amos-easy-14",
+      "text": "What tree does Amos mention that he took care of?",
+      "options": [
+        "Fig trees",
+        "Olive trees",
+        "Sycamore-fig trees",
+        "Palm trees"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 7:14"
+    },
+    {
+      "id": "amos-easy-15",
+      "text": "What does Amos say will happen to the high places of Isaac?",
+      "options": [
+        "They will be rebuilt",
+        "They will be destroyed",
+        "They will be expanded",
+        "They will be ignored"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 7:9"
+    },
+    {
+      "id": "amos-easy-16",
+      "text": "What does Amos say about justice in 5:24?",
+      "options": [
+        "It should be sought for all people",
+        "It should roll down like waters",
+        "It will be rare in the land",
+        "It will come from the king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 5:24"
+    },
+    {
+      "id": "amos-easy-17",
+      "text": "What does Amos say will happen to the house of Jeroboam?",
+      "options": [
+        "It will be blessed",
+        "It will be destroyed by the sword",
+        "It will be exalted",
+        "It will be moved to Jerusalem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 7:9"
+    },
+    {
+      "id": "amos-easy-18",
+      "text": "What did Amos say was the reason God rejected Israel's feasts and offerings?",
+      "options": [
+        "They were offering to other gods",
+        "They were too small",
+        "They lacked justice and righteousness",
+        "They were offered on the wrong days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Amos 5:21-24"
+    },
+    {
+      "id": "amos-easy-19",
+      "text": "According to Amos, what would happen to the fallen booth of David?",
+      "options": [
+        "It would remain fallen forever",
+        "It would be raised up",
+        "It would be burned with fire",
+        "It would be moved to Babylon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Amos 9:11"
+    },
+    {
+      "id": "amos-easy-20",
+      "text": "What positive promise does Amos end his book with?",
+      "options": [
+        "Israel will be restored to their land",
+        "The temple will be rebuilt",
+        "The king will return",
+        "The enemies will be destroyed"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Amos 9:14-15"
+    }
+  ]
+}

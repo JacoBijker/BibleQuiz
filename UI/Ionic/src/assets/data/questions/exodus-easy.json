@@ -1,0 +1,266 @@
+{
+  "bookId": "exodus",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "exod-easy-1",
+      "text": "Who found baby Moses in a basket?",
+      "options": [
+        "Miriam",
+        "Pharaoh's daughter",
+        "A servant girl",
+        "Jochebed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 2:5-6"
+    },
+    {
+      "id": "exod-easy-2",
+      "text": "What did God appear as when he spoke to Moses from the bush?",
+      "options": [
+        "A bright light",
+        "A burning bush",
+        "A pillar of cloud",
+        "An angel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 3:2"
+    },
+    {
+      "id": "exod-easy-3",
+      "text": "What was the first plague God sent on Egypt?",
+      "options": [
+        "Frogs",
+        "Locusts",
+        "Darkness",
+        "Water turning to blood"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Exodus 7:20"
+    },
+    {
+      "id": "exod-easy-4",
+      "text": "How many plagues did God send on Egypt?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Exodus 7-12"
+    },
+    {
+      "id": "exod-easy-5",
+      "text": "What did Moses use to part the Red Sea?",
+      "options": [
+        "His hand",
+        "His staff",
+        "A prayer",
+        "A song"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 14:16"
+    },
+    {
+      "id": "exod-easy-6",
+      "text": "What did God provide for the Israelites to eat in the wilderness?",
+      "options": [
+        "Manna",
+        "Fruit",
+        "Vegetables",
+        "Bread"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 16:15"
+    },
+    {
+      "id": "exod-easy-7",
+      "text": "Where did God give Moses the Ten Commandments?",
+      "options": [
+        "Mount Sinai",
+        "Mount Carmel",
+        "Mount Nebo",
+        "Mount Horeb"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 19:20"
+    },
+    {
+      "id": "exod-easy-8",
+      "text": "What did the Israelites build to worship while Moses was on the mountain?",
+      "options": [
+        "A temple",
+        "A golden calf",
+        "An altar",
+        "An ark"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 32:4"
+    },
+    {
+      "id": "exod-easy-9",
+      "text": "Who was Moses' brother who helped him speak to Pharaoh?",
+      "options": [
+        "Joshua",
+        "Aaron",
+        "Hur",
+        "Caleb"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 4:14"
+    },
+    {
+      "id": "exod-easy-10",
+      "text": "What was the last plague that convinced Pharaoh to let the Israelites go?",
+      "options": [
+        "Darkness",
+        "Locusts",
+        "Death of firstborn",
+        "Hail"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Exodus 12:29-30"
+    },
+    {
+      "id": "exod-easy-11",
+      "text": "What feast did God instruct the Israelites to keep to remember their deliverance from Egypt?",
+      "options": [
+        "Feast of Tabernacles",
+        "Feast of Weeks",
+        "Passover",
+        "Feast of Trumpets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Exodus 12:14"
+    },
+    {
+      "id": "exod-easy-12",
+      "text": "What did Moses strike to get water for the Israelites?",
+      "options": [
+        "The ground",
+        "A rock",
+        "The Red Sea",
+        "A tree"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 17:6"
+    },
+    {
+      "id": "exod-easy-13",
+      "text": "How many commandments did God give to Moses?",
+      "options": [
+        "5",
+        "7",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Exodus 20:1-17"
+    },
+    {
+      "id": "exod-easy-14",
+      "text": "What did God tell Moses to make to hold the tablets of the Law?",
+      "options": [
+        "A golden box",
+        "The Ark of the Covenant",
+        "A stone container",
+        "A wooden chest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 25:10-16"
+    },
+    {
+      "id": "exod-easy-15",
+      "text": "Who led the Israelites out of Egypt?",
+      "options": [
+        "Abraham",
+        "Joseph",
+        "Moses",
+        "Joshua"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Exodus 3:10"
+    },
+    {
+      "id": "exod-easy-16",
+      "text": "What miracle did God perform at the Red Sea?",
+      "options": [
+        "He made it rain fish",
+        "He parted the waters",
+        "He froze the water",
+        "He made it shallow"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 14:21-22"
+    },
+    {
+      "id": "exod-easy-17",
+      "text": "What did God provide when the Israelites were thirsty?",
+      "options": [
+        "Milk",
+        "Wine",
+        "Water",
+        "Juice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Exodus 17:6"
+    },
+    {
+      "id": "exod-easy-18",
+      "text": "How did God guide the Israelites by day in the wilderness?",
+      "options": [
+        "With a star",
+        "With a pillar of cloud",
+        "With thunder",
+        "With an angel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 13:21"
+    },
+    {
+      "id": "exod-easy-19",
+      "text": "How did God guide the Israelites by night in the wilderness?",
+      "options": [
+        "With a moon",
+        "With stars",
+        "With a pillar of fire",
+        "With lightning"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Exodus 13:21"
+    },
+    {
+      "id": "exod-easy-20",
+      "text": "What happened to the Egyptian army that pursued the Israelites?",
+      "options": [
+        "They got lost",
+        "They drowned in the Red Sea",
+        "They turned back",
+        "They surrendered"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Exodus 14:28"
+    }
+  ]
+}

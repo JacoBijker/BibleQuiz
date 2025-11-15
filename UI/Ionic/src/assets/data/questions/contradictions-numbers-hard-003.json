@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-numbers-hard-021",
+      "text": "How do archaeological settlement patterns from the Israelite period challenge the biblical numerical descriptions of urban development?",
+      "options": [
+        "Archaeological evidence shows much smaller settlement sizes than biblical accounts suggest, indicating numerical hyperbole in urban descriptions",
+        "Settlement patterns perfectly match biblical numerical accounts, confirming historical accuracy",
+        "Archaeological data is too incomplete to make meaningful comparisons with biblical urban statistics",
+        "The settlements were all destroyed, leaving no archaeological evidence to compare"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 10:2; 1 Kings 9:15-19; Archaeological surveys of Iron Age sites"
+    },
+    {
+      "id": "cont-numbers-hard-022",
+      "text": "What contradiction exists between ancient transportation capacity and biblical logistical numerical claims for military campaigns?",
+      "options": [
+        "Ancient transportation systems could not support the massive armies and supply trains described in biblical numerical accounts",
+        "Ancient civilizations had advanced transportation that easily supported biblical military logistics",
+        "Biblical accounts only describe local conflicts requiring minimal transportation",
+        "Transportation was unnecessary since armies lived entirely off the land"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 14:9; 16:8; Ancient logistics and supply chain studies"
+    },
+    {
+      "id": "cont-numbers-hard-023",
+      "text": "How do archaeological artifact quantification studies contradict biblical material numerical accounts?",
+      "options": [
+        "Archaeological artifact densities indicate much smaller populations and less material wealth than biblical numerical descriptions",
+        "Artifact quantities exactly match what biblical numerical accounts would predict",
+        "Most artifacts have been looted, making numerical comparisons impossible",
+        "Biblical accounts don't provide specific enough numbers for comparison"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 10:14-29; 2 Chronicles 9:13-28; Archaeological material culture studies"
+    },
+    {
+      "id": "cont-numbers-hard-024",
+      "text": "What numerical contradiction emerges from comparing ancient educational systems with biblical literacy numerical implications?",
+      "options": [
+        "Ancient literacy rates were far too low to support the widespread textual literacy implied by biblical numerical references to scribes and teachers",
+        "Ancient societies had universal literacy making biblical educational numbers reasonable",
+        "Biblical accounts never provide specific numbers about education or literacy",
+        "Literacy was limited to priests who memorized everything orally"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nehemiah 8:1-8; 2 Chronicles 17:7-9; Ancient Near Eastern literacy studies"
+    },
+    {
+      "id": "cont-numbers-hard-025",
+      "text": "How does historical social stratification research contradict biblical hierarchical numerical descriptions?",
+      "options": [
+        "Archaeological evidence suggests more egalitarian societies with fewer administrative levels than biblical numerical hierarchies indicate",
+        "Ancient societies had exactly the complex hierarchies described in biblical numerical accounts",
+        "Social stratification left no archaeological evidence for comparison",
+        "Biblical accounts describe purely religious, not social, hierarchies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 4:1-19; 2 Chronicles 19:5-11; Social archaeology studies"
+    },
+    {
+      "id": "cont-numbers-hard-026",
+      "text": "What contradiction exists between ancient religious practices and biblical ceremonial numerical requirements?",
+      "options": [
+        "Archaeological evidence shows simpler religious practices requiring far fewer personnel and resources than biblical numerical specifications",
+        "Ancient religious practices were exactly as elaborate as biblical numerical descriptions indicate",
+        "Religious practices left no material evidence for numerical comparison",
+        "All biblical ceremonial numbers refer to future rather than contemporary practices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Chronicles 23-26; 2 Chronicles 8:14; Archaeological studies of ancient Near Eastern temples"
+    },
+    {
+      "id": "cont-numbers-hard-027",
+      "text": "How do archaeological trade evidence studies challenge biblical commercial numerical accounts?",
+      "options": [
+        "Archaeological trade evidence indicates much smaller commercial operations and fewer trade goods than biblical numerical accounts suggest",
+        "Trade evidence perfectly confirms the massive commercial operations described in biblical numbers",
+        "Ancient trade left no archaeological trace for numerical comparison",
+        "Biblical commercial numbers refer only to international, not local, trade"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 9:26-28; 10:11-12; 2 Chronicles 8:17-18; Ancient Near Eastern trade archaeology"
+    },
+    {
+      "id": "cont-numbers-hard-028",
+      "text": "What numerical contradiction emerges from ancient environmental conditions versus biblical natural numerical descriptions?",
+      "options": [
+        "Paleoclimatic data indicates environmental conditions that could not support the population densities and agricultural yields implied by biblical numbers",
+        "Ancient environmental conditions were ideal and could easily support biblical numerical claims",
+        "Environmental data is too uncertain to contradict biblical numerical accounts",
+        "Biblical numbers refer to supernatural rather than natural agricultural productivity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 4:20; 2 Chronicles 26:10; Paleoclimatic and agricultural archaeology studies"
+    },
+    {
+      "id": "cont-numbers-hard-029",
+      "text": "How does historical political organization research contradict biblical governmental numerical structures?",
+      "options": [
+        "Archaeological evidence suggests smaller, simpler governmental structures with fewer officials than biblical numerical administrative accounts describe",
+        "Ancient governments were exactly as complex as biblical numerical descriptions indicate",
+        "Political organization left no archaeological evidence for numerical comparison",
+        "Biblical governmental numbers describe religious rather than political administration"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 4:1-19; 2 Chronicles 19:5-11; Ancient Near Eastern administrative archaeology"
+    },
+    {
+      "id": "cont-numbers-hard-030",
+      "text": "What contradiction exists between ancient legal systems and biblical judicial numerical procedures?",
+      "options": [
+        "Archaeological evidence indicates simpler legal systems with fewer legal officials and courts than biblical numerical judicial descriptions suggest",
+        "Ancient legal systems were as complex as biblical numerical judicial accounts indicate",
+        "Legal systems left no material evidence for numerical comparison with biblical accounts",
+        "Biblical judicial numbers refer to religious rather than civil legal procedures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 16:18; 2 Chronicles 19:5-8; Ancient Near Eastern legal archaeology"
+    }
+  ]
+}

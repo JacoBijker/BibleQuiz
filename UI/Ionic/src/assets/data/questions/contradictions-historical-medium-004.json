@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-hist-031",
+      "text": "What contradiction appears between 1 Chronicles and 2 Samuel regarding chronological systems for dating events?",
+      "options": [
+        "Chronicles uses regnal dating while Samuel uses absolute chronology, creating dating conflicts",
+        "Both books use identical chronological systems with no contradictions",
+        "Samuel avoids all chronological references while Chronicles provides detailed dating",
+        "The books complement each other perfectly in their chronological approaches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 29:26-27; 2 Samuel 5:4-5"
+    },
+    {
+      "id": "cont-hist-032",
+      "text": "How do biblical accounts contradict regarding geographic descriptions of Israel's boundaries?",
+      "options": [
+        "Idealized boundaries in some texts conflict with practical territorial control described elsewhere",
+        "All biblical texts describe identical and consistent geographical boundaries",
+        "Geographic descriptions are purely symbolic with no literal meaning",
+        "Boundary descriptions refer only to spiritual rather than physical territories"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 15:18-21; Joshua 13:1-7; Judges 1:19-36"
+    },
+    {
+      "id": "cont-hist-033",
+      "text": "What contradiction exists in biblical genealogical records regarding completeness versus selectivity?",
+      "options": [
+        "Some passages claim complete genealogical preservation while others acknowledge selective recording",
+        "All biblical genealogies are equally complete and comprehensive",
+        "Genealogical records are purely fictional with no historical basis",
+        "Only priestly genealogies were preserved, all others were invented"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 9:1; Ezra 2:59-63; Nehemiah 7:61-65"
+    },
+    {
+      "id": "cont-hist-034",
+      "text": "How do accounts of economic transactions reveal contradictions between barter and monetary systems?",
+      "options": [
+        "Some periods show sophisticated monetary systems while others describe primitive barter only",
+        "Biblical economics consistently shows only barter systems throughout",
+        "All economic transactions used identical monetary standards",
+        "Economic descriptions are purely metaphorical with no historical basis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 23:16; 1 Kings 10:14-17; Ezra 2:69"
+    },
+    {
+      "id": "cont-hist-035",
+      "text": "What contradiction appears regarding social mobility between fixed versus fluid class structures?",
+      "options": [
+        "Some texts suggest rigid social hierarchy while others show significant class mobility",
+        "Biblical society consistently maintained completely fixed social classes",
+        "All social positions were completely fluid with no structural constraints",
+        "Social mobility only applied to religious positions, not secular ones"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 2:7-8; Ecclesiastes 4:13-14; Jeremiah 26:20-24"
+    },
+    {
+      "id": "cont-hist-036",
+      "text": "How do biblical accounts contradict regarding criminal justice emphasis on restitution versus punishment?",
+      "options": [
+        "Some laws emphasize restorative restitution while others focus on retributive punishment",
+        "All biblical justice consistently emphasizes only restitution",
+        "Criminal justice always focused exclusively on punishment with no restitution",
+        "Justice systems only applied to religious crimes, not civil matters"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 22:1-15; Leviticus 24:17-22; Numbers 35:31"
+    },
+    {
+      "id": "cont-hist-037",
+      "text": "What contradiction exists in descriptions of international law regarding treaty versus conquest relationships?",
+      "options": [
+        "Some accounts emphasize diplomatic treaties while others focus on military conquest as primary",
+        "All international relations were based solely on peaceful treaties",
+        "Military conquest was the only form of international relationship described",
+        "International law concepts are completely absent from biblical accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 9:3-27; 1 Kings 5:12; 2 Kings 18:13-16"
+    },
+    {
+      "id": "cont-hist-038",
+      "text": "How do accounts contradict regarding cultural practices between innovation and tradition maintenance?",
+      "options": [
+        "Some periods show cultural innovation while others strictly maintain traditional practices",
+        "Biblical culture consistently resisted all forms of innovation",
+        "Traditional practices were completely abandoned in favor of constant innovation",
+        "Cultural practices remained completely unchanged throughout biblical history"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 12:25-33; 2 Kings 18:3-6; Ezra 6:19-22"
+    },
+    {
+      "id": "cont-hist-039",
+      "text": "What contradiction appears regarding religious authority between institutional and charismatic leadership?",
+      "options": [
+        "Some periods emphasize institutional priesthood while others validate charismatic prophetic authority",
+        "Religious authority was always purely institutional with no charismatic elements",
+        "Charismatic authority completely replaced all institutional religious leadership",
+        "Religious leadership was purely secular with no spiritual authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 16:1-35; 1 Samuel 3:1-21; Jeremiah 1:4-10"
+    },
+    {
+      "id": "cont-hist-040",
+      "text": "How do biblical historical interpretations contradict between providential and natural causation?",
+      "options": [
+        "Some accounts attribute events to divine providence while others describe natural historical causes",
+        "All historical events are explained purely through natural causation",
+        "Divine providence is the only explanation given for any historical events",
+        "Biblical texts avoid providing any causal explanations for historical events"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 36:15-23; Ezra 1:1-4; Isaiah 45:1-7"
+    }
+  ]
+}

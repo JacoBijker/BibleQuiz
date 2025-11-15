@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-geo-001",
+      "text": "What geographical inconsistency exists regarding the rivers mentioned in connection with the Garden of Eden?",
+      "options": [
+        "The Tigris and Euphrates flow in opposite directions from what Genesis describes",
+        "The Pishon and Gihon rivers cannot be identified with any known water systems",
+        "All four rivers supposedly flowed from one source, which is geographically impossible",
+        "The rivers are purely symbolic and represent spiritual realities"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Genesis 2:10-14"
+    },
+    {
+      "id": "cont-geo-002",
+      "text": "What contradiction appears in the biblical descriptions of the Promised Land's boundaries?",
+      "options": [
+        "Different books give conflicting northern and southern limits",
+        "The idealized boundaries from 'Dan to Beersheba' never matched actual territorial control",
+        "Some passages include Transjordan while others exclude it entirely",
+        "The boundaries changed significantly between the conquest and monarchy periods"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Numbers 34:1-12; 1 Kings 4:21; Judges 20:1"
+    },
+    {
+      "id": "cont-geo-003",
+      "text": "What geographical problem exists with the traditional Exodus route through the Sinai Peninsula?",
+      "options": [
+        "Mount Sinai's location is disputed between multiple peaks in the region",
+        "The described journey time doesn't match the distances involved",
+        "Archaeological evidence contradicts the presence of large populations in Sinai",
+        "The route described would have led through heavily fortified Egyptian territories"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Exodus 13:17-18; Numbers 33:1-49"
+    },
+    {
+      "id": "cont-geo-004",
+      "text": "What inconsistency appears in the biblical accounts of the Israelite conquest territories?",
+      "options": [
+        "Joshua claims complete conquest while Judges describes ongoing Canaanite presence",
+        "The tribal inheritance lists don't align with geographical realities",
+        "Archaeological evidence shows continuous occupation rather than destruction",
+        "The conquest is described as both gradual and sudden in different passages"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 11:23; 21:43-45; Judges 1:1-36"
+    },
+    {
+      "id": "cont-geo-005",
+      "text": "What geographical contradiction exists in the tribal inheritance assignments?",
+      "options": [
+        "Some tribes received more land than their population could reasonably occupy",
+        "The inheritance boundaries overlap in several key regions",
+        "Genealogical relationships don't correspond to geographical proximity",
+        "The coastal regions were assigned despite Philistine occupation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joshua 13-19; Genesis 29-30"
+    },
+    {
+      "id": "cont-geo-006",
+      "text": "What inconsistency appears in biblical descriptions of Jerusalem's topography?",
+      "options": [
+        "It's called both a mountain and a valley in different contexts",
+        "The city is described as being higher than surrounding areas when topographically it's not",
+        "References to 'going up' to Jerusalem conflict with actual elevation changes",
+        "The temple's eastward orientation conflicts with the city's natural slope"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Psalm 125:2; Jeremiah 21:13; Isaiah 22:1"
+    },
+    {
+      "id": "cont-geo-007",
+      "text": "What geographical problem exists with the temple's described orientation and layout?",
+      "options": [
+        "The east-facing entrance conflicts with Jewish worship customs",
+        "The described dimensions don't fit the available space on the Temple Mount",
+        "Ezekiel's temple vision describes impossible architectural features",
+        "The temple's water source location contradicts Jerusalem's natural springs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 6:1-38; Ezekiel 40-48"
+    },
+    {
+      "id": "cont-geo-008",
+      "text": "What inconsistency exists in the biblical description of Babylon's rivers?",
+      "options": [
+        "Babylon is described as being 'by many waters' when it sits inland",
+        "The Tigris and Euphrates are described as flowing differently than they actually do",
+        "References to 'rivers of Babylon' suggest multiple waterways around the city",
+        "The psalm contradicts historical records of Babylon's water management system"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Psalm 137:1; Jeremiah 51:13"
+    },
+    {
+      "id": "cont-geo-009",
+      "text": "What geographical contradiction appears in descriptions of Assyrian territories?",
+      "options": [
+        "Multiple cities are identified as the Assyrian capital simultaneously",
+        "The empire's boundaries are described inconsistently across different books",
+        "Nineveh's size is exaggerated beyond geographical possibility",
+        "Trade routes described don't match known ancient commercial pathways"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 3:3; 2 Kings 19:36; Genesis 10:11-12"
+    },
+    {
+      "id": "cont-geo-010",
+      "text": "What problem exists with biblical descriptions of Egyptian geographical boundaries?",
+      "options": [
+        "The 'river of Egypt' is identified differently in various passages",
+        "Upper and Lower Egypt are confused in several biblical references",
+        "The Nile's seasonal flooding patterns contradict biblical timing",
+        "Trade route descriptions don't align with known Egyptian geography"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 34:5; 1 Kings 8:65; Isaiah 27:12"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "2corinthians",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2cor-medium-1",
+      "text": "In 2 Corinthians 1, what region does Paul mention he was in when he faced a serious trial?",
+      "options": [
+        "Judea",
+        "Galatia",
+        "Asia",
+        "Macedonia"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 1:8"
+    },
+    {
+      "id": "2cor-medium-2",
+      "text": "According to 2 Corinthians 1, what does Paul say God has done to guarantee our future inheritance?",
+      "options": [
+        "Sealed us",
+        "Baptized us",
+        "Given us the Spirit as a deposit",
+        "Marked us with a sign"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 1:22"
+    },
+    {
+      "id": "2cor-medium-3",
+      "text": "In 2 Corinthians 2, why did Paul decide not to make another painful visit to Corinth?",
+      "options": [
+        "He was too busy with other churches",
+        "He was afraid of persecution",
+        "To spare them pain",
+        "He was ill at the time"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 2:1-2"
+    },
+    {
+      "id": "2cor-medium-4",
+      "text": "In 2 Corinthians 2, what does Paul say we are to God?",
+      "options": [
+        "The aroma of Christ",
+        "The light of the world",
+        "The salt of the earth",
+        "The body of Christ"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 2:15"
+    },
+    {
+      "id": "2cor-medium-5",
+      "text": "In 2 Corinthians 3, what happens when people turn to the Lord according to Paul?",
+      "options": [
+        "The veil is taken away",
+        "They are filled with the Spirit",
+        "They receive spiritual gifts",
+        "They become part of the church"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 3:16"
+    },
+    {
+      "id": "2cor-medium-6",
+      "text": "According to 2 Corinthians 4, what did Paul say he and his companions did not do with the word of God?",
+      "options": [
+        "Compromise it",
+        "Change it",
+        "Tamper with it or practice deceit",
+        "Misinterpret it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 4:2"
+    },
+    {
+      "id": "2cor-medium-7",
+      "text": "In 2 Corinthians 4, Paul says \"we are afflicted in every way, but not...\"",
+      "options": [
+        "Crushed",
+        "Abandoned",
+        "Defeated",
+        "Overcome"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 4:8"
+    },
+    {
+      "id": "2cor-medium-8",
+      "text": "According to 2 Corinthians 5, what has God given us as a guarantee of what is to come?",
+      "options": [
+        "The Holy Spirit",
+        "The church",
+        "The Scriptures",
+        "Faith"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 5:5"
+    },
+    {
+      "id": "2cor-medium-9",
+      "text": "In 2 Corinthians 5, what does Paul say about those who live in Christ?",
+      "options": [
+        "They should only associate with believers",
+        "They should no longer live for themselves",
+        "They should separate from the world",
+        "They should focus on heavenly things"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 5:15"
+    },
+    {
+      "id": "2cor-medium-10",
+      "text": "According to 2 Corinthians 5, how did God reconcile the world to himself?",
+      "options": [
+        "Through the church",
+        "Through the apostles",
+        "In Christ, not counting people's sins against them",
+        "Through the law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 5:19"
+    },
+    {
+      "id": "2cor-medium-11",
+      "text": "In 2 Corinthians 6, what does Paul list to show his authenticity as a minister of God?",
+      "options": [
+        "His credentials and education",
+        "His miraculous powers",
+        "His sufferings and character qualities",
+        "His Jewish heritage"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 6:4-10"
+    },
+    {
+      "id": "2cor-medium-12",
+      "text": "In 2 Corinthians 7, who brought Paul news about the Corinthians that comforted him?",
+      "options": [
+        "Timothy",
+        "Titus",
+        "Apollos",
+        "Silas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 7:6-7"
+    },
+    {
+      "id": "2cor-medium-13",
+      "text": "According to 2 Corinthians 8, what example did Christ set regarding generosity?",
+      "options": [
+        "He gave tithes to the temple",
+        "He taught extensively about giving",
+        "Though rich, he became poor for our sakes",
+        "He praised the widow's mite"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 8:9"
+    },
+    {
+      "id": "2cor-medium-14",
+      "text": "In 2 Corinthians 8, who did Paul send ahead to help the Corinthians prepare their gift?",
+      "options": [
+        "Timothy and Silas",
+        "Titus and another brother",
+        "Apollos and Timothy",
+        "Peter and John"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 8:16-18"
+    },
+    {
+      "id": "2cor-medium-15",
+      "text": "According to 2 Corinthians 9, what principle does Paul give about sowing and reaping?",
+      "options": [
+        "Whoever sows sparingly will reap sparingly",
+        "God blesses those who give the most money",
+        "The amount given doesn't matter, only the attitude",
+        "Giving should always be in secret"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 9:6"
+    },
+    {
+      "id": "2cor-medium-16",
+      "text": "In 2 Corinthians 10, how does Paul say he judges himself and others?",
+      "options": [
+        "By their reputation",
+        "By comparing themselves with others",
+        "By the standard that God has assigned",
+        "By their accomplishments"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 10:12-13"
+    },
+    {
+      "id": "2cor-medium-17",
+      "text": "In 2 Corinthians 11, what animal does Paul say Satan disguises himself as?",
+      "options": [
+        "A wolf in sheep's clothing",
+        "A roaring lion",
+        "An angel of light",
+        "A serpent"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 11:14"
+    },
+    {
+      "id": "2cor-medium-18",
+      "text": "According to 2 Corinthians 11, how many times did Paul receive forty lashes minus one?",
+      "options": [
+        "Once",
+        "Three times",
+        "Five times",
+        "Seven times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 11:24"
+    },
+    {
+      "id": "2cor-medium-19",
+      "text": "In 2 Corinthians 12, what extraordinary experience does Paul describe having?",
+      "options": [
+        "Healing the sick",
+        "Being caught up to the third heaven",
+        "Raising someone from the dead",
+        "Speaking with angels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 12:2"
+    },
+    {
+      "id": "2cor-medium-20",
+      "text": "In 2 Corinthians 13, what benediction does Paul end the letter with?",
+      "options": [
+        "The grace of the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit",
+        "Grace and peace to you from God our Father",
+        "May the God of peace be with you all",
+        "The grace of our Lord Jesus Christ be with you"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 13:14"
+    }
+  ]
+}

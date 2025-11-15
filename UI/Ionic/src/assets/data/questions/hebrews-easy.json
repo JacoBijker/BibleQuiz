@@ -1,0 +1,266 @@
+{
+  "bookId": "hebrews",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "hebrews-easy-1",
+      "text": "According to Hebrews, who is the author and perfecter of our faith?",
+      "options": [
+        "Moses",
+        "Abraham",
+        "Jesus",
+        "Paul"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 12:2"
+    },
+    {
+      "id": "hebrews-easy-2",
+      "text": "How does Hebrews describe faith?",
+      "options": [
+        "A gift that only some receive",
+        "The assurance of things hoped for, the conviction of things not seen",
+        "A reward for good works",
+        "The ability to perform miracles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:1"
+    },
+    {
+      "id": "hebrews-easy-3",
+      "text": "What does Hebrews say is impossible to do without faith?",
+      "options": [
+        "Please God",
+        "Enter heaven",
+        "Perform miracles",
+        "Understand Scripture"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:6"
+    },
+    {
+      "id": "hebrews-easy-4",
+      "text": "Who is described as a high priest in the order of Melchizedek?",
+      "options": [
+        "Aaron",
+        "Moses",
+        "David",
+        "Jesus"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Hebrews 5:10"
+    },
+    {
+      "id": "hebrews-easy-5",
+      "text": "What did Abel offer that was better than Cain's offering?",
+      "options": [
+        "Gold and silver",
+        "A sacrifice of faith",
+        "A more excellent sacrifice",
+        "Grain offerings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:4"
+    },
+    {
+      "id": "hebrews-easy-6",
+      "text": "Who was commended for his faith when he prepared an ark to save his family?",
+      "options": [
+        "Abraham",
+        "Noah",
+        "Moses",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:7"
+    },
+    {
+      "id": "hebrews-easy-7",
+      "text": "According to Hebrews, what are believers encouraged to do with confidence?",
+      "options": [
+        "Challenge authorities",
+        "Draw near to the throne of grace",
+        "Build religious monuments",
+        "Isolate from non-believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hebrews 4:16"
+    },
+    {
+      "id": "hebrews-easy-8",
+      "text": "How does Hebrews describe God's word?",
+      "options": [
+        "Living and active, sharper than any two-edged sword",
+        "Sweet as honey and pleasant to the taste",
+        "A lamp to our feet and a light to our path",
+        "Written on tablets of stone"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hebrews 4:12"
+    },
+    {
+      "id": "hebrews-easy-9",
+      "text": "What city was Abraham looking forward to, according to Hebrews?",
+      "options": [
+        "Jerusalem",
+        "Babylon",
+        "A city with foundations, whose architect and builder is God",
+        "The promised land of Canaan"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:10"
+    },
+    {
+      "id": "hebrews-easy-10",
+      "text": "What did Moses consider greater wealth than the treasures of Egypt?",
+      "options": [
+        "The blessing of his father",
+        "The reproach of Christ",
+        "The promised land",
+        "The tablets of the law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:26"
+    },
+    {
+      "id": "hebrews-easy-11",
+      "text": "What happened to the walls of Jericho after they were encircled for seven days?",
+      "options": [
+        "They were burned down",
+        "They were rebuilt stronger",
+        "They fell down",
+        "They were painted with blood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:30"
+    },
+    {
+      "id": "hebrews-easy-12",
+      "text": "Who by faith did not fear the king's edict and hid her child for three months?",
+      "options": [
+        "Rahab",
+        "The parents of Moses",
+        "Sarah",
+        "Deborah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Hebrews 11:23"
+    },
+    {
+      "id": "hebrews-easy-13",
+      "text": "What did Hebrews say we should do with sin that easily entangles?",
+      "options": [
+        "Embrace it occasionally",
+        "Hide it from others",
+        "Lay it aside",
+        "Pay penance for it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 12:1"
+    },
+    {
+      "id": "hebrews-easy-14",
+      "text": "According to Hebrews, what should we hold fast to without wavering?",
+      "options": [
+        "The confession of our hope",
+        "Our material possessions",
+        "The traditions of our ancestors",
+        "Political allegiances"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hebrews 10:23"
+    },
+    {
+      "id": "hebrews-easy-15",
+      "text": "What does Hebrews say we should consider in order to stir up one another?",
+      "options": [
+        "How to tear down the government",
+        "How to make more money",
+        "How to provoke one another to anger",
+        "How to stimulate one another to love and good deeds"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Hebrews 10:24"
+    },
+    {
+      "id": "hebrews-easy-16",
+      "text": "According to Hebrews, whom should we not neglect to show hospitality to?",
+      "options": [
+        "Strangers",
+        "Only family members",
+        "Only fellow believers",
+        "Only the wealthy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hebrews 13:2"
+    },
+    {
+      "id": "hebrews-easy-17",
+      "text": "What should be honored among all, according to Hebrews?",
+      "options": [
+        "Wealth",
+        "Social status",
+        "Marriage",
+        "Education"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 13:4"
+    },
+    {
+      "id": "hebrews-easy-18",
+      "text": "What should our character be free from, according to Hebrews?",
+      "options": [
+        "The love of money",
+        "The love of family",
+        "The love of comfort",
+        "The love of knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hebrews 13:5"
+    },
+    {
+      "id": "hebrews-easy-19",
+      "text": "What does Hebrews say that Jesus Christ is?",
+      "options": [
+        "A good teacher",
+        "A political leader",
+        "The same yesterday and today and forever",
+        "A created being"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 13:8"
+    },
+    {
+      "id": "hebrews-easy-20",
+      "text": "What sacrifice does Hebrews encourage believers to continually offer to God?",
+      "options": [
+        "Animal sacrifices",
+        "Money and possessions",
+        "A sacrifice of praise",
+        "Their firstborn children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Hebrews 13:15"
+    }
+  ]
+}

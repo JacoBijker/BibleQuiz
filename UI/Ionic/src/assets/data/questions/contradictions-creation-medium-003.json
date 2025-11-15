@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-creation",
+  "difficulty": "medium", 
+  "questions": [
+    {
+      "id": "cont-creation-021",
+      "text": "What tension exists between Cain's agricultural curse and the blessing withdrawal in Genesis 3-4?",
+      "options": [
+        "Ground resistance vs blessing withdrawal represents different aspects of the same divine judgment",
+        "Agricultural curse applies only to Cain while blessing withdrawal affects all humanity",
+        "Ground resistance is temporary while blessing withdrawal is permanent",
+        "These represent completely separate theological concepts with no connection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:17-19; Genesis 4:11-12"
+    },
+    {
+      "id": "cont-creation-022",
+      "text": "How does the introduction of pain in childbearing relate to natural vs supernatural causation?",
+      "options": [
+        "Pain represents a supernatural addition to natural processes that were originally painless",
+        "Pain was always natural but awareness of it increased with moral knowledge",
+        "The text describes intensification of existing natural discomfort rather than new creation",
+        "Pain is metaphorical for spiritual difficulty in raising children in a fallen world"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:16"
+    },
+    {
+      "id": "cont-creation-023",
+      "text": "What contradiction appears in the death sentence timing between threat and execution?",
+      "options": [
+        "Immediate death was threatened but delayed execution occurred, requiring theological explanation",
+        "Death occurred immediately in spiritual terms while physical death was delayed",
+        "The threat was conditional and the condition was met through God's mercy",
+        "Different types of death (spiritual vs physical) were intended from the beginning"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:17; Genesis 3:19"
+    },
+    {
+      "id": "cont-creation-024",
+      "text": "How does Cain's protection mark create issues with fear of violence in early human history?",
+      "options": [
+        "The mark assumes a larger population that could threaten Cain beyond his immediate family",
+        "Divine protection was unnecessary if only family members existed who wouldn't harm him",
+        "The mark represents God's mercy overriding justice in the first murder case",
+        "Cain's fear was irrational given the small human population described"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:13-15"
+    },
+    {
+      "id": "cont-creation-025",
+      "text": "What population problem exists with Cain's wife and family reproduction in Genesis?",
+      "options": [
+        "Cain's marriage requires a larger human population than the text explicitly describes",
+        "Cain married his sister, which was acceptable before Mosaic law prohibited it",
+        "The wife came from a separate creation event not described in Genesis",
+        "Spiritual beings provided wives for early humans as suggested in Genesis 6"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:17"
+    },
+    {
+      "id": "cont-creation-026",
+      "text": "How does Cain's city building contradict the nomadic lifestyle after Eden?",
+      "options": [
+        "City building suggests settled civilization contradicting the cursed nomadic existence",
+        "The city was built for future generations rather than immediate habitation",
+        "Nomadic lifestyle applied only to agriculture while urban development was permitted",
+        "City building represents spiritual rather than literal construction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:12, 17"
+    },
+    {
+      "id": "cont-creation-027",
+      "text": "What tension exists between rapid technological development and cultural progress timelines?",
+      "options": [
+        "Metalworking and cultural achievements appear too advanced for the described early timeline",
+        "Divine inspiration accelerated technological development beyond natural progression",
+        "The genealogies represent longer time periods than literal interpretation suggests",
+        "Technology existed before the fall but was rediscovered after Eden"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:20-22"
+    },
+    {
+      "id": "cont-creation-028",
+      "text": "How does the gradual vs catastrophic lifespan decline create interpretive challenges?",
+      "options": [
+        "Gradual decline over generations conflicts with sudden environmental changes from the fall",
+        "Lifespan reduction was immediate but its effects were felt gradually over time",
+        "The numbers are symbolic rather than literal chronological measurements",
+        "Different family lines experienced different rates of lifespan decline"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 5:1-32; Genesis 6:3"
+    },
+    {
+      "id": "cont-creation-029",
+      "text": "What interpretive problem exists with sons of God as divine beings vs human lineage?",
+      "options": [
+        "Divine beings marrying humans contradicts the separation between heavenly and earthly realms",
+        "Sons of God refers to the godly line of Seth rather than supernatural beings",
+        "The text intentionally maintains ambiguity about the identity of sons of God",
+        "Divine beings temporarily took human form for procreation purposes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 6:1-4"
+    },
+    {
+      "id": "cont-creation-030",
+      "text": "How do Nephilim existing before and after the flood create logical difficulties?",
+      "options": [
+        "Post-flood Nephilim existence contradicts the flood's complete destruction of pre-flood giants",
+        "Nephilim refers to different groups of large people in different time periods",
+        "Some Nephilim survived the flood on the ark or in unconquered territories",
+        "The term Nephilim describes a recurring phenomenon rather than a specific lineage"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 6:4; Numbers 13:33"
+    }
+  ]
+}

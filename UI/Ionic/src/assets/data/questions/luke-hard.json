@@ -1,0 +1,266 @@
+{
+  "bookId": "luke",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "luke-hard-1",
+      "text": "What division of priests did Zechariah belong to?",
+      "options": [
+        "Abijah",
+        "Zadok",
+        "Aaron",
+        "Eleazar"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 1:5"
+    },
+    {
+      "id": "luke-hard-2",
+      "text": "How long was Zechariah unable to speak?",
+      "options": [
+        "Until he saw the child",
+        "Until he wrote the child's name",
+        "Three months",
+        "One year"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 1:20, 63-64"
+    },
+    {
+      "id": "luke-hard-3",
+      "text": "In what month of Elizabeth's pregnancy did the angel Gabriel visit Mary?",
+      "options": [
+        "Third month",
+        "Fourth month",
+        "Sixth month",
+        "Ninth month"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 1:26, 36"
+    },
+    {
+      "id": "luke-hard-4",
+      "text": "How many days after his birth was Jesus circumcised?",
+      "options": [
+        "3 days",
+        "7 days",
+        "8 days",
+        "40 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 2:21"
+    },
+    {
+      "id": "luke-hard-5",
+      "text": "How old was Anna the prophetess when she saw baby Jesus?",
+      "options": [
+        "She was a widow for 84 years",
+        "She was 84 years old",
+        "The text doesn't specify an exact age",
+        "She was married 7 years, then a widow for the rest of her life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 2:36-37"
+    },
+    {
+      "id": "luke-hard-6",
+      "text": "What tribe was Anna from?",
+      "options": [
+        "Judah",
+        "Levi",
+        "Asher",
+        "Benjamin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 2:36"
+    },
+    {
+      "id": "luke-hard-7",
+      "text": "What was the name of the high priest during John the Baptist's ministry?",
+      "options": [
+        "Caiaphas only",
+        "Annas only",
+        "Annas and Caiaphas",
+        "Neither is mentioned"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 3:2"
+    },
+    {
+      "id": "luke-hard-8",
+      "text": "According to Luke, who was the father of Cainan?",
+      "options": [
+        "Arphaxad",
+        "Shelah",
+        "Eber",
+        "Peleg"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 3:36"
+    },
+    {
+      "id": "luke-hard-9",
+      "text": "What scripture did Jesus read in the synagogue at Nazareth?",
+      "options": [
+        "Deuteronomy 6",
+        "Isaiah 61",
+        "Psalm 22",
+        "Jeremiah 31"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 4:17-19"
+    },
+    {
+      "id": "luke-hard-10",
+      "text": "Which Old Testament stories did Jesus reference when rejected at Nazareth?",
+      "options": [
+        "David and Goliath; Jonah and Nineveh",
+        "Moses and Pharaoh; Joshua and Jericho",
+        "Elijah and the widow; Elisha and Naaman",
+        "Abraham and Isaac; Jacob and Esau"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 4:25-27"
+    },
+    {
+      "id": "luke-hard-11",
+      "text": "What was the name of the tax collector who became a disciple in Luke 5?",
+      "options": [
+        "Matthew",
+        "Levi",
+        "Zacchaeus",
+        "Simon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 5:27"
+    },
+    {
+      "id": "luke-hard-12",
+      "text": "What was unusual about the centurion whose servant Jesus healed?",
+      "options": [
+        "He was a Roman citizen",
+        "He loved the Jewish nation and built a synagogue",
+        "He was secretly a follower of Judaism",
+        "He was related to Herod"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 7:4-5"
+    },
+    {
+      "id": "luke-hard-13",
+      "text": "Who financially supported Jesus' ministry according to Luke 8?",
+      "options": [
+        "The disciples only",
+        "Mary Magdalene, Joanna, and Susanna",
+        "The temple treasury",
+        "His family"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 8:2-3"
+    },
+    {
+      "id": "luke-hard-14",
+      "text": "What was the name of Jairus's position?",
+      "options": [
+        "Pharisee",
+        "Elder",
+        "Ruler of the synagogue",
+        "Scribe"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 8:41"
+    },
+    {
+      "id": "luke-hard-15",
+      "text": "When Jesus sent out the seventy-two, what animal did he say they would trample?",
+      "options": [
+        "Lions",
+        "Serpents and scorpions",
+        "Wolves",
+        "Bears"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 10:19"
+    },
+    {
+      "id": "luke-hard-16",
+      "text": "In Jesus' parable about prayer, what did the friend ask for at midnight?",
+      "options": [
+        "Money",
+        "Help with a traveler",
+        "Three loaves of bread",
+        "A place to stay"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 11:5-8"
+    },
+    {
+      "id": "luke-hard-17",
+      "text": "What did Jesus say was the 'sign of Jonah' for his generation?",
+      "options": [
+        "Preaching repentance",
+        "Being in the fish three days",
+        "The destruction of Nineveh",
+        "As Jonah was a sign to Nineveh, so will the Son of Man be to this generation"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Luke 11:30"
+    },
+    {
+      "id": "luke-hard-18",
+      "text": "How many times does Jesus mention 'Gehenna' (hell) in Luke's gospel?",
+      "options": [
+        "Once",
+        "Three times",
+        "Seven times",
+        "Never"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 12:5"
+    },
+    {
+      "id": "luke-hard-19",
+      "text": "In the parable of the rich fool, what did the man plan to do with his abundant harvest?",
+      "options": [
+        "Sell it all",
+        "Give to the poor",
+        "Build bigger barns",
+        "Share with his neighbors"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Luke 12:16-21"
+    },
+    {
+      "id": "luke-hard-20",
+      "text": "What did Pilate do with Jesus after Herod sent him back?",
+      "options": [
+        "Released him immediately",
+        "Proposed to chastise him and release him",
+        "Sentenced him to death immediately",
+        "Sent him to the Sanhedrin"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Luke 23:13-16"
+    }
+  ]
+}

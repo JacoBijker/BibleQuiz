@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-historical-hard-041",
+      "text": "What methodological challenge arises when comparing archaeological settlement patterns with biblical territorial descriptions in Joshua?",
+      "options": [
+        "Archaeological surveys show gradual peaceful infiltration patterns contradicting Joshua's rapid conquest narrative of fortified cities",
+        "Settlement patterns perfectly match biblical accounts with clear destruction layers at all mentioned sites",
+        "Archaeological evidence is too fragmentary to make any meaningful comparison with biblical accounts",
+        "Biblical territorial descriptions are purely symbolic and never intended as historical geography"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 6-12; Archaeological surveys of Late Bronze Age/Early Iron Age Palestine"
+    },
+    {
+      "id": "cont-historical-hard-042",
+      "text": "How do ancient political organization patterns challenge biblical governance accounts in Judges and Samuel?",
+      "options": [
+        "Archaeological evidence suggests continuous urban state organization contradicting biblical tribal confederation descriptions",
+        "Political organization exactly matches biblical accounts of transitional confederation to monarchy",
+        "Ancient Near Eastern politics had no bearing on Israelite governmental development",
+        "Biblical governance accounts are entirely metaphorical with no historical basis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Judges 1-21; 1 Samuel 8-12; Comparative ANE political structures"
+    },
+    {
+      "id": "cont-historical-hard-043",
+      "text": "What historiographical problem exists between ancient international relations evidence and biblical diplomatic accounts?",
+      "options": [
+        "Assyrian and Egyptian records show continuous vassal relationships contradicting biblical independence claims during certain periods",
+        "International diplomatic records perfectly corroborate all biblical foreign relations accounts",
+        "Ancient international relations operated completely differently with no relevance to biblical accounts",
+        "Biblical diplomatic accounts describe only internal religious matters with no historical claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Kings 15-25; Assyrian Annals; Egyptian records; Neo-Babylonian chronicles"
+    },
+    {
+      "id": "cont-historical-hard-044",
+      "text": "How do archaeological cultural exchange patterns complicate biblical interaction descriptions with neighboring peoples?",
+      "options": [
+        "Material culture shows continuous cultural integration contradicting biblical separation and distinctiveness narratives",
+        "Archaeological cultural patterns demonstrate complete Israeli cultural isolation as described in biblical accounts",
+        "Cultural exchange evidence is irrelevant to understanding biblical historical claims",
+        "Biblical cultural descriptions are purely theological with no intended historical content"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 7:1-6; Judges 3:5-6; Archaeological evidence of cultural syncretism"
+    },
+    {
+      "id": "cont-historical-hard-045",
+      "text": "What methodological issue arises from comparing archaeological territorial control evidence with biblical boundary claims?",
+      "options": [
+        "Archaeological evidence suggests fluid, contested boundaries contradicting biblical definitive territorial possession descriptions",
+        "Territorial control evidence perfectly matches biblical boundary descriptions in all periods",
+        "Archaeological territorial evidence cannot be meaningfully compared to biblical claims",
+        "Biblical boundary descriptions are purely eschatological with no historical territorial claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Joshua 13-21; Judges 1:1-36; Archaeological evidence of territorial control patterns"
+    },
+    {
+      "id": "cont-historical-hard-046",
+      "text": "How do ancient administrative systems challenge biblical bureaucracy historical accounts?",
+      "options": [
+        "Comparative administrative evidence suggests more complex bureaucratic systems contradicting biblical simplified governmental descriptions",
+        "Ancient administrative systems exactly match biblical governmental organization accounts",
+        "Administrative system evidence has no relevance to biblical governmental claims",
+        "Biblical administrative descriptions are purely idealistic with no historical governmental claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 4:1-28; 2 Chronicles 19:4-11; Comparative ANE administrative structures"
+    },
+    {
+      "id": "cont-historical-hard-047",
+      "text": "What historiographical challenge exists between historical legal development evidence and biblical justice evolution?",
+      "options": [
+        "Comparative legal development shows gradual institutional evolution contradicting biblical sudden divinely-revealed legal system claims",
+        "Legal development evidence perfectly supports biblical accounts of immediate complete legal revelation",
+        "Historical legal development has no bearing on understanding biblical legal accounts",
+        "Biblical legal accounts describe only spiritual principles with no intended legal historical claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20-23; Deuteronomy 12-26; Comparative ANE legal codes and development"
+    },
+    {
+      "id": "cont-historical-hard-048",
+      "text": "How do ancient religious institutional development patterns challenge biblical worship organization accounts?",
+      "options": [
+        "Comparative religious institutional evidence suggests gradual development contradicting biblical accounts of immediate complete cultic organization",
+        "Religious institutional development perfectly matches biblical worship organization descriptions",
+        "Ancient religious development patterns are irrelevant to biblical worship accounts",
+        "Biblical worship accounts describe only spiritual ideals with no historical institutional claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 25-40; Leviticus 1-27; 1 Kings 6-8; Comparative ANE religious institutions"
+    },
+    {
+      "id": "cont-historical-hard-049",
+      "text": "What methodological problem arises from archaeological family structure evidence versus biblical kinship descriptions?",
+      "options": [
+        "Archaeological family evidence shows diverse kinship patterns contradicting biblical uniform extended family organization descriptions",
+        "Family structure evidence exactly confirms biblical kinship organization in all periods and regions",
+        "Archaeological family evidence cannot be meaningfully related to biblical kinship accounts",
+        "Biblical kinship descriptions are purely symbolic with no intended historical family structure claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 12-50; Ruth 2-4; Archaeological evidence of family structures in ancient Palestine"
+    },
+    {
+      "id": "cont-historical-hard-050",
+      "text": "How do ancient gender role archaeological patterns challenge biblical social organization descriptions?",
+      "options": [
+        "Archaeological gender evidence shows more varied role patterns contradicting biblical more rigid gender organization descriptions",
+        "Gender role evidence perfectly supports biblical social organization accounts in all respects",
+        "Archaeological gender patterns have no relevance to biblical social descriptions",
+        "Biblical gender descriptions are entirely prescriptive with no descriptive historical content"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:18-25; Proverbs 31:10-31; Archaeological evidence of gender roles in ancient Near East"
+    }
+  ]
+}

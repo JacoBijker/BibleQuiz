@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-numbers-001",
+      "text": "What numerical contradiction exists between 2 Samuel 24:9 and 1 Chronicles 21:5 regarding David's census?",
+      "options": [
+        "2 Samuel reports 800,000 men of Israel while 1 Chronicles reports 1,100,000",
+        "Both passages report identical numbers",
+        "The difference is only in Judah's count, not Israel's",
+        "2 Samuel includes priests while 1 Chronicles doesn't"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 24:9; 1 Chronicles 21:5"
+    },
+    {
+      "id": "cont-numbers-002", 
+      "text": "How do the army sizes differ between 2 Chronicles 13:3 and the parallel account regarding Abijah's war?",
+      "options": [
+        "2 Chronicles gives 400,000 for Abijah and 800,000 for Jeroboam",
+        "The numbers are identical in all parallel accounts",
+        "Only the casualty figures differ, not army sizes",
+        "2 Chronicles inflates numbers while Kings gives realistic figures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "2 Chronicles 13:3; 1 Kings 15:7"
+    },
+    {
+      "id": "cont-numbers-003",
+      "text": "What contradiction exists regarding Solomon's reign length between 1 Kings 11:42 and 2 Chronicles 9:30?",
+      "options": [
+        "Both passages actually agree Solomon reigned 40 years",
+        "1 Kings says 40 years while 2 Chronicles says 42 years", 
+        "1 Kings counts from his anointing, 2 Chronicles from David's death",
+        "The Hebrew manuscripts show different numbers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 11:42; 2 Chronicles 9:30"
+    },
+    {
+      "id": "cont-numbers-004",
+      "text": "How do the numbers of temple workers differ between Ezra 2:58 and Nehemiah 7:60?",
+      "options": [
+        "Ezra records 392 while Nehemiah records 372 for the same group",
+        "The numbers are identical in both accounts",
+        "They're counting different groups of workers",
+        "One includes families while the other counts only men"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 2:58; Nehemiah 7:60"
+    },
+    {
+      "id": "cont-numbers-005",
+      "text": "What numerical discrepancy exists regarding horses between 1 Kings 4:26 and 2 Chronicles 9:25?",
+      "options": [
+        "1 Kings reports 40,000 stalls while 2 Chronicles reports 4,000 stalls",
+        "Both passages give identical numbers for Solomon's horses",
+        "The difference is only in chariots, not horses",
+        "They're measuring different time periods of Solomon's reign"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 4:26; 2 Chronicles 9:25"
+    },
+    {
+      "id": "cont-numbers-006",
+      "text": "How do the casualty numbers differ between 2 Samuel 10:18 and 1 Chronicles 19:18 for the same battle?",
+      "options": [
+        "2 Samuel: 700 charioteers; 1 Chronicles: 7,000 charioteers",
+        "Both passages report identical casualty figures",
+        "Only the foot soldier counts differ, not charioteers",
+        "One counts killed while the other counts wounded"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 10:18; 1 Chronicles 19:18"
+    },
+    {
+      "id": "cont-numbers-007",
+      "text": "What age discrepancy exists for Jehoiachin when he began to reign?",
+      "options": [
+        "2 Kings 24:8 says 18 years old; 2 Chronicles 36:9 says 8 years old",
+        "Both passages agree he was 18 years old",
+        "Both passages agree he was 8 years old", 
+        "The manuscripts are too unclear to determine any contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 24:8; 2 Chronicles 36:9"
+    },
+    {
+      "id": "cont-numbers-008",
+      "text": "How do the numbers of returned exiles differ between Ezra 2:64 and Nehemiah 7:66?",
+      "options": [
+        "Both report 42,360 total, but the individual tribal/family counts don't add up to this total",
+        "Ezra reports more returnees than Nehemiah",
+        "Nehemiah reports more returnees than Ezra",
+        "The totals match perfectly when all categories are included"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 2:64; Nehemiah 7:66"
+    },
+    {
+      "id": "cont-numbers-009",
+      "text": "What contradiction exists regarding the bronze pillars' measurements between 1 Kings 7:15 and 2 Chronicles 3:15?",
+      "options": [
+        "1 Kings: 18 cubits high each; 2 Chronicles: 35 cubits high total for both",
+        "Both passages give identical measurements",
+        "Only the circumference differs, not the height",
+        "2 Chronicles includes the capitals while 1 Kings doesn't"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 7:15; 2 Chronicles 3:15"
+    },
+    {
+      "id": "cont-numbers-010",
+      "text": "How do the tribute amounts differ between 2 Kings 18:14 and the historical context of Sennacherib's annals?",
+      "options": [
+        "2 Kings: 300 talents of silver; Sennacherib's records: 800 talents of silver",
+        "Both sources report identical tribute amounts",
+        "The difference is only in gold, not silver amounts",
+        "Biblical account includes additional payments not mentioned in Assyrian records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 18:14; Assyrian records"
+    }
+  ]
+}

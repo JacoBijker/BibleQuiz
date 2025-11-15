@@ -1,0 +1,266 @@
+{
+  "bookId": "romans",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "romans-easy-1",
+      "text": "Who wrote the book of Romans?",
+      "options": [
+        "Peter",
+        "Paul",
+        "John",
+        "Luke"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 1:1"
+    },
+    {
+      "id": "romans-easy-2",
+      "text": "To whom was the book of Romans written?",
+      "options": [
+        "The Corinthians",
+        "The Ephesians",
+        "The Romans",
+        "The Galatians"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Romans 1:7"
+    },
+    {
+      "id": "romans-easy-3",
+      "text": "According to Romans 1, how are God's invisible qualities known?",
+      "options": [
+        "Through Scripture",
+        "Through dreams and visions",
+        "Through creation",
+        "Through prophets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Romans 1:20"
+    },
+    {
+      "id": "romans-easy-4",
+      "text": "According to Romans 3, how many righteous people are there?",
+      "options": [
+        "Many",
+        "A few",
+        "None",
+        "Only believers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Romans 3:10"
+    },
+    {
+      "id": "romans-easy-5",
+      "text": "What does Paul say is the power of God for salvation?",
+      "options": [
+        "Prayer",
+        "The gospel",
+        "Good works",
+        "Baptism"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 1:16"
+    },
+    {
+      "id": "romans-easy-6",
+      "text": "According to Romans 5, what did sin bring into the world?",
+      "options": [
+        "Happiness",
+        "Death",
+        "Knowledge",
+        "Wisdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 5:12"
+    },
+    {
+      "id": "romans-easy-7",
+      "text": "According to Romans 6, what is the wages of sin?",
+      "options": [
+        "Sickness",
+        "Poverty",
+        "Death",
+        "Punishment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Romans 6:23"
+    },
+    {
+      "id": "romans-easy-8",
+      "text": "According to Romans 6, what is the gift of God?",
+      "options": [
+        "Wealth",
+        "Eternal life",
+        "Health",
+        "Happiness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 6:23"
+    },
+    {
+      "id": "romans-easy-9",
+      "text": "According to Romans 8, what helps us in our weakness and intercedes for us?",
+      "options": [
+        "Angels",
+        "The Holy Spirit",
+        "Jesus Christ",
+        "The church"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 8:26"
+    },
+    {
+      "id": "romans-easy-10",
+      "text": "According to Romans 8, what can separate us from the love of Christ?",
+      "options": [
+        "Tribulation or distress",
+        "Persecution or famine",
+        "Danger or sword",
+        "Nothing"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Romans 8:35-39"
+    },
+    {
+      "id": "romans-easy-11",
+      "text": "According to Romans 10, how does faith come?",
+      "options": [
+        "By seeing miracles",
+        "By hearing the message",
+        "By reading Scripture",
+        "By prayer and fasting"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 10:17"
+    },
+    {
+      "id": "romans-easy-12",
+      "text": "According to Romans 12, what should we do with our bodies?",
+      "options": [
+        "Present them as living sacrifices",
+        "Keep them healthy and strong",
+        "Deny their desires",
+        "Beautify them"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Romans 12:1"
+    },
+    {
+      "id": "romans-easy-13",
+      "text": "According to Romans 12, how should we treat those who persecute us?",
+      "options": [
+        "Curse them",
+        "Avoid them",
+        "Bless them",
+        "Report them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Romans 12:14"
+    },
+    {
+      "id": "romans-easy-14",
+      "text": "According to Romans 13, what should we do regarding governing authorities?",
+      "options": [
+        "Rebel against them",
+        "Ignore them",
+        "Submit to them",
+        "Overthrow them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Romans 13:1"
+    },
+    {
+      "id": "romans-easy-15",
+      "text": "According to Romans 13, what fulfills the law?",
+      "options": [
+        "Sacrifice",
+        "Faith",
+        "Hope",
+        "Love"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Romans 13:10"
+    },
+    {
+      "id": "romans-easy-16",
+      "text": "According to Romans 14, what should we not do regarding disputable matters?",
+      "options": [
+        "Discuss them",
+        "Judge others",
+        "Have opinions",
+        "Study them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 14:1-4"
+    },
+    {
+      "id": "romans-easy-17",
+      "text": "According to Romans 14, what is the kingdom of God not about?",
+      "options": [
+        "Righteousness",
+        "Peace",
+        "Joy in the Holy Spirit",
+        "Eating and drinking"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Romans 14:17"
+    },
+    {
+      "id": "romans-easy-18",
+      "text": "According to Romans 15, who did Paul say he was primarily called to serve?",
+      "options": [
+        "The Jews",
+        "The Gentiles",
+        "The Romans",
+        "The poor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 15:16"
+    },
+    {
+      "id": "romans-easy-19",
+      "text": "According to Romans 16, who served as a deacon in the church at Cenchreae?",
+      "options": [
+        "Priscilla",
+        "Phoebe",
+        "Junia",
+        "Mary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Romans 16:1"
+    },
+    {
+      "id": "romans-easy-20",
+      "text": "According to Romans 16, what should Christians watch out for?",
+      "options": [
+        "Those who cause divisions",
+        "False apostles",
+        "Rich people",
+        "Government officials"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Romans 16:17"
+    }
+  ]
+}

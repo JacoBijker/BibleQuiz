@@ -1,0 +1,266 @@
+{
+  "bookId": "titus",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "titus-easy-1",
+      "text": "Who wrote the book of Titus?",
+      "options": [
+        "Peter",
+        "Paul",
+        "John",
+        "Luke"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 1:1"
+    },
+    {
+      "id": "titus-easy-2",
+      "text": "To whom was the book of Titus written?",
+      "options": [
+        "Timothy",
+        "Titus",
+        "Philemon",
+        "Barnabas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 1:4"
+    },
+    {
+      "id": "titus-easy-3",
+      "text": "How does Paul describe Titus in the opening of the letter?",
+      "options": [
+        "My brother",
+        "My fellow worker",
+        "My true son in our common faith",
+        "My friend"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 1:4"
+    },
+    {
+      "id": "titus-easy-4",
+      "text": "Where did Paul leave Titus to continue the work?",
+      "options": [
+        "Athens",
+        "Ephesus",
+        "Crete",
+        "Rome"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 1:5"
+    },
+    {
+      "id": "titus-easy-5",
+      "text": "What was Titus supposed to do in every town?",
+      "options": [
+        "Build synagogues",
+        "Appoint elders",
+        "Start businesses",
+        "Teach Greek"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 1:5"
+    },
+    {
+      "id": "titus-easy-6",
+      "text": "According to Titus 1, what must an elder be?",
+      "options": [
+        "Wealthy",
+        "Blameless",
+        "Well-educated",
+        "Popular"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 1:6"
+    },
+    {
+      "id": "titus-easy-7",
+      "text": "What does Paul say about the Cretans in this letter?",
+      "options": [
+        "They are always generous and truthful",
+        "They are liars, evil brutes, and lazy gluttons",
+        "They are skilled craftsmen and builders",
+        "They are excellent sailors and fishermen"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 1:12"
+    },
+    {
+      "id": "titus-easy-8",
+      "text": "What does Paul say is corrupted in those who are impure and unbelieving?",
+      "options": [
+        "Their minds and consciences",
+        "Their hearts and souls",
+        "Their bodies and spirits",
+        "Their speech and actions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Titus 1:15"
+    },
+    {
+      "id": "titus-easy-9",
+      "text": "What does Paul tell Titus to teach that is in accord with sound doctrine?",
+      "options": [
+        "Complex theology",
+        "Jewish traditions",
+        "How different groups should behave",
+        "Roman customs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 2:1-10"
+    },
+    {
+      "id": "titus-easy-10",
+      "text": "According to Titus 2, what has appeared to all people?",
+      "options": [
+        "A new star",
+        "A chance for wealth",
+        "The grace of God that brings salvation",
+        "A new philosophy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 2:11"
+    },
+    {
+      "id": "titus-easy-11",
+      "text": "What does Paul say the grace of God teaches us to do?",
+      "options": [
+        "Pursue wealth and success",
+        "Say no to ungodliness and worldly passions",
+        "Study philosophy and literature",
+        "Ignore Roman authorities"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 2:12"
+    },
+    {
+      "id": "titus-easy-12",
+      "text": "What hope are Christians waiting for according to Titus 2?",
+      "options": [
+        "The blessed hope—the appearing of Jesus Christ",
+        "Peace with Rome",
+        "Financial prosperity",
+        "Freedom from persecution"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Titus 2:13"
+    },
+    {
+      "id": "titus-easy-13",
+      "text": "Why did Jesus give himself for us according to Titus 2?",
+      "options": [
+        "To make us wealthy",
+        "To free us from Roman rule",
+        "To redeem us from wickedness and purify us",
+        "To give us political power"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 2:14"
+    },
+    {
+      "id": "titus-easy-14",
+      "text": "What does Paul tell Titus to remind the people about rulers and authorities?",
+      "options": [
+        "To overthrow them",
+        "To be subject to them and be obedient",
+        "To avoid all contact with them",
+        "To refuse to pay taxes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 3:1"
+    },
+    {
+      "id": "titus-easy-15",
+      "text": "How does Paul describe our condition before salvation in Titus 3?",
+      "options": [
+        "Righteous and holy",
+        "Neutral and unbiased",
+        "Foolish, disobedient and enslaved by passions",
+        "Politically oppressed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 3:3"
+    },
+    {
+      "id": "titus-easy-16",
+      "text": "According to Titus 3, what appeared that saved us?",
+      "options": [
+        "Our good works",
+        "Our religious observances",
+        "The kindness and love of God our Savior",
+        "Our knowledge and wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 3:4-5"
+    },
+    {
+      "id": "titus-easy-17",
+      "text": "How were we saved according to Titus 3?",
+      "options": [
+        "Through our righteous deeds",
+        "Through our careful obedience to the law",
+        "Through the washing of rebirth and renewal by the Holy Spirit",
+        "Through our ancestry"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 3:5"
+    },
+    {
+      "id": "titus-easy-18",
+      "text": "What does Paul say we are heirs to according to Titus 3?",
+      "options": [
+        "The Roman Empire",
+        "The hope of eternal life",
+        "Material wealth",
+        "Political power"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 3:7"
+    },
+    {
+      "id": "titus-easy-19",
+      "text": "What does Paul tell Titus to avoid?",
+      "options": [
+        "Reading Greek literature",
+        "Associating with Gentiles",
+        "Foolish controversies and genealogies",
+        "Visiting Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Titus 3:9"
+    },
+    {
+      "id": "titus-easy-20",
+      "text": "How many times should Titus warn a divisive person before having nothing to do with them?",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "Seven times"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Titus 3:10"
+    }
+  ]
+}

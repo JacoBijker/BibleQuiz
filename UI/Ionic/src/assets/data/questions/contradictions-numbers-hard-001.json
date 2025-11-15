@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-numbers-hard-001",
+      "text": "What scholarly challenge arises when comparing ancient Near Eastern numerical notation systems with biblical numerical transmission accuracy?",
+      "options": [
+        "Hebrew letter-based numerals created more scribal copying errors than cuneiform number systems, affecting textual reliability",
+        "Ancient Mesopotamian base-60 systems were more accurate than Hebrew decimal notation",
+        "Biblical authors used symbolic rather than literal numbers, making comparison impossible",
+        "Archaeological evidence shows perfect numerical correspondence between biblical and ANE records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 24:9; 1 Chronicles 21:5; Numbers 1:46",
+      "explanation": "Hebrew numerical notation using letters (aleph=1, beth=2, etc.) was more susceptible to scribal errors during transmission than other ancient systems, particularly when similar letters could be confused, leading to the numerical discrepancies we observe between parallel biblical passages."
+    },
+    {
+      "id": "cont-numbers-hard-002",
+      "text": "How do textual critics explain the systematic numerical differences between the Masoretic Text and Septuagint in genealogical and census figures?",
+      "options": [
+        "The differences reflect deliberate theological editing rather than accidental transmission errors",
+        "Septuagint translators used different manuscript sources with variant numerical traditions",
+        "Greek scribes consistently misunderstood Hebrew numerical notation systems",
+        "All differences can be attributed to later medieval manuscript corruption"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Genesis 5:3-32; Genesis 11:10-26; Numbers 3:39",
+      "explanation": "Textual evidence suggests the Septuagint translators had access to Hebrew manuscripts with different numerical readings, indicating multiple textual traditions existed even in antiquity, rather than later scribal corruption alone."
+    },
+    {
+      "id": "cont-numbers-hard-003",
+      "text": "What paleographic evidence explains discrepancies in Hebrew manuscripts regarding David's census numbers?",
+      "options": [
+        "Carbon dating proves 2 Samuel predates 1 Chronicles, showing textual development",
+        "Similar Hebrew letters (dalet/resh, waw/yod) in numerical contexts created confusion during copying",
+        "The Chronicler deliberately altered numbers to minimize David's sin",
+        "All manuscripts show identical numbers when properly reconstructed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 24:9 (800,000 vs 1,100,000); 1 Chronicles 21:5",
+      "explanation": "Paleographic analysis shows that Hebrew letters used for numbers (dalet=4, resh=200; waw=6, yod=10) could be visually confused during copying, especially in worn manuscripts, leading to systematic numerical variations."
+    },
+    {
+      "id": "cont-numbers-hard-004",
+      "text": "How do Qumran numerical differences from proto-Masoretic texts challenge assumptions about biblical numerical stability?",
+      "options": [
+        "Qumran texts show identical numbers to the Masoretic tradition in all cases",
+        "Dead Sea Scrolls preserve alternative numerical traditions that predate standardization",
+        "Qumran scribes deliberately corrupted numbers for sectarian theological reasons",
+        "All Qumran numerical variants are clearly scribal errors without textual significance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "4QSam; 4QNum; 4QDeut",
+      "explanation": "Qumran manuscripts preserve numerical readings that differ from the Masoretic tradition but align with Septuagint or other ancient versions, demonstrating that multiple numerical traditions circulated before textual standardization."
+    },
+    {
+      "id": "cont-numbers-hard-005",
+      "text": "What archaeological demographic evidence challenges biblical population figures for ancient Israel?",
+      "options": [
+        "Excavations confirm exact biblical population numbers for all periods",
+        "Settlement patterns and carrying capacity studies suggest lower populations than census figures indicate",
+        "Archaeological evidence supports higher populations than biblical accounts report",
+        "Demographic archaeology is too imprecise to evaluate biblical numerical claims"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Numbers 1:46 (603,550 men); Numbers 26:51 (601,730 men)",
+      "explanation": "Archaeological surveys of settlement patterns, agricultural capacity, and ecological carrying capacity in ancient Palestine suggest populations significantly lower than the biblical census figures of ~600,000 fighting men (implying 2+ million total)."
+    },
+    {
+      "id": "cont-numbers-hard-006",
+      "text": "How do ancient measurement standards complicate evaluation of biblical architectural specifications?",
+      "options": [
+        "All ancient Near Eastern cultures used identical measurement systems",
+        "Varying cubit lengths (royal vs common) and regional standards create uncertainty about actual dimensions",
+        "Biblical measurements are purely symbolic with no connection to real dimensions",
+        "Modern archaeology has precisely determined all ancient measurement standards"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 6:2 (Temple length 60 cubits); 2 Chronicles 3:3",
+      "explanation": "Ancient cubits varied significantly (18-21+ inches) between cultures and time periods, with 'royal' vs 'common' cubits differing substantially, making precise evaluation of biblical architectural dimensions problematic."
+    },
+    {
+      "id": "cont-numbers-hard-007",
+      "text": "What mathematical analysis reveals about rhetorical vs literal usage of large numbers in biblical texts?",
+      "options": [
+        "Statistical analysis shows biblical numbers follow expected natural patterns",
+        "Large round numbers (thousands, ten thousands) cluster non-randomly, suggesting rhetorical usage",
+        "All biblical numbers show precise mathematical accuracy when properly calculated",
+        "Ancient authors had no concept of rhetorical number usage"
+      ],
+      "correctAnswerIndex": 1,
+      "difference": "hard",
+      "reference": "Judges 20:35 (25,100); 1 Samuel 6:19 (50,070); 2 Chronicles 17:14-18",
+      "explanation": "Mathematical analysis reveals that biblical large numbers cluster around 'impressive' round figures (multiples of 1000, etc.) more than random distribution would predict, suggesting some rhetorical rather than strictly literal usage."
+    },
+    {
+      "id": "cont-numbers-hard-008",
+      "text": "How do comparative ancient historiographical practices illuminate biblical numerical reporting conventions?",
+      "options": [
+        "Ancient historians universally reported exact numbers with mathematical precision",
+        "ANE historical texts show similar patterns of numerical approximation and rhetorical emphasis",
+        "Only biblical texts contain numerical inconsistencies among ancient literature",
+        "Ancient numbers were always purely factual with no literary function"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Chronicles 13:3 (800,000 vs 400,000 armies)",
+      "explanation": "Mesopotamian royal annals, Egyptian king lists, and other ANE historical texts show similar patterns of round numbers, numerical inflation for dramatic effect, and varying accounts of the same events, contextualizing biblical numerical practices."
+    },
+    {
+      "id": "cont-numbers-hard-009",
+      "text": "What manuscript evidence explains the transmission of numerical errors through scribal copying processes?",
+      "options": [
+        "All numerical variants result from modern scholarly mistakes, not ancient errors",
+        "Parablepsis (eye-skip) and similar phenomena caused systematic numerical corruptions during copying",
+        "Ancient scribes were infallible in copying numerical data",
+        "Numerical differences between manuscripts are always theologically motivated"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 4:26 (40,000) vs 2 Chronicles 9:25 (4,000 stalls)",
+      "explanation": "Manuscript analysis demonstrates that scribal copying errors like parablepsis (skipping similar text), dittography (writing twice), and haplography (writing once instead of twice) systematically affected numerical transmission."
+    },
+    {
+      "id": "cont-numbers-hard-010",
+      "text": "How do ancient mathematical systems affect interpretation of biblical chronological calculations?",
+      "options": [
+        "All ancient cultures calculated time identically to modern systems",
+        "Different calendrical systems, regnal year counting methods, and co-regencies create chronological complexity",
+        "Biblical chronology is purely fictional with no historical basis",
+        "Archaeological evidence perfectly confirms all biblical chronological claims"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Kings 15:1-2 vs 2 Chronicles 13:1-2 (Abijah's reign length)",
+      "explanation": "Ancient chronological systems varied in counting regnal years (accession vs non-accession year systems), handling co-regencies, and calendar adjustments, creating apparent discrepancies that reflect different calculation methods rather than errors."
+    }
+  ]
+}

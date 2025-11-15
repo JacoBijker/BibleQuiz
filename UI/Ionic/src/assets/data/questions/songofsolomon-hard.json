@@ -1,0 +1,266 @@
+{
+  "bookId": "songofsolomon",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "songofsolomon-hard-1",
+      "text": "In Song of Solomon 1:5, why does the female lover say she is dark?",
+      "options": [
+        "Because she is from another country",
+        "Because the sun has looked upon her",
+        "Because she is in mourning",
+        "Because she was born that way"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 1:5-6"
+    },
+    {
+      "id": "songofsolomon-hard-2",
+      "text": "What animals does the male lover ask to be caught in Song of Solomon 2:15?",
+      "options": [
+        "The little foxes",
+        "The wild gazelles",
+        "The young lions",
+        "The serpents"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 2:15"
+    },
+    {
+      "id": "songofsolomon-hard-3",
+      "text": "In Song of Solomon 3:6-11, who is coming up from the wilderness like pillars of smoke?",
+      "options": [
+        "The female lover",
+        "The male lover",
+        "King Solomon",
+        "The daughters of Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 3:6-11"
+    },
+    {
+      "id": "songofsolomon-hard-4",
+      "text": "What is the specific color of the male lover's appearance according to Song of Solomon 5:10?",
+      "options": [
+        "Ruddy",
+        "Bronze",
+        "Tanned",
+        "Golden"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 5:10"
+    },
+    {
+      "id": "songofsolomon-hard-5",
+      "text": "In Song of Solomon 1:14, where are the clusters of henna blossoms located?",
+      "options": [
+        "In the king's garden",
+        "In the vineyards of En Gedi",
+        "By the waters of Lebanon",
+        "In the valley of Sharon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 1:14"
+    },
+    {
+      "id": "songofsolomon-hard-6",
+      "text": "What specific gemstone are the male lover's hands compared to in Song of Solomon 5:14?",
+      "options": [
+        "Sapphires",
+        "Diamonds",
+        "Topaz",
+        "Beryl"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 5:14"
+    },
+    {
+      "id": "songofsolomon-hard-7",
+      "text": "In Song of Solomon 8:11, how much silver did each tenant pay for the fruit of Solomon's vineyard?",
+      "options": [
+        "Ten pieces",
+        "Fifty pieces",
+        "A hundred pieces",
+        "A thousand pieces"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 8:11"
+    },
+    {
+      "id": "songofsolomon-hard-8",
+      "text": "What is the name of the female lover's mother mentioned in Song of Solomon?",
+      "options": [
+        "Bathsheba",
+        "Abishag",
+        "No name is given",
+        "Shulammite"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 3:4, 8:2"
+    },
+    {
+      "id": "songofsolomon-hard-9",
+      "text": "What does the male lover call the female in Song of Solomon 6:13?",
+      "options": [
+        "My dove",
+        "O Shulammite",
+        "My sister",
+        "Daughter of Jerusalem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 6:13"
+    },
+    {
+      "id": "songofsolomon-hard-10",
+      "text": "What specific types of wood is Solomon's carriage made of according to Song of Solomon 3:9-10?",
+      "options": [
+        "Wood of Lebanon",
+        "Cedar and cypress",
+        "Wood of Lebanon and gold",
+        "Wood of Lebanon and silver"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 3:9-10"
+    },
+    {
+      "id": "songofsolomon-hard-11",
+      "text": "In Song of Solomon 8:5, who is described as coming up from the wilderness leaning on her beloved?",
+      "options": [
+        "The Shulammite",
+        "The queen",
+        "Solomon's mother",
+        "The beloved's sister"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 8:5"
+    },
+    {
+      "id": "songofsolomon-hard-12",
+      "text": "What body part of the female lover is compared to 'a piece of pomegranate'?",
+      "options": [
+        "Her lips",
+        "Her temples",
+        "Her cheeks",
+        "Her neck"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 4:3, 6:7"
+    },
+    {
+      "id": "songofsolomon-hard-13",
+      "text": "According to Song of Solomon 4:8, what animals dwell on the mountains mentioned?",
+      "options": [
+        "Eagles and hawks",
+        "Lions and leopards",
+        "Bears and wolves",
+        "Gazelles and deer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 4:8"
+    },
+    {
+      "id": "songofsolomon-hard-14",
+      "text": "What does the female lover's beloved find her doing in Song of Solomon 6:11?",
+      "options": [
+        "Dancing in the city",
+        "Sleeping in her chamber",
+        "Looking at the blossoms of the valley",
+        "Tending her own vineyard"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 6:11"
+    },
+    {
+      "id": "songofsolomon-hard-15",
+      "text": "In Song of Solomon 7:4, what is the female lover's nose compared to?",
+      "options": [
+        "The tower of Lebanon",
+        "A lily of the valley",
+        "A pomegranate",
+        "A jewel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 7:4"
+    },
+    {
+      "id": "songofsolomon-hard-16",
+      "text": "What does the female lover's breath smell like according to Song of Solomon 7:8?",
+      "options": [
+        "Spices",
+        "Apples",
+        "Honey",
+        "Frankincense"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 7:8"
+    },
+    {
+      "id": "songofsolomon-hard-17",
+      "text": "In Song of Solomon 8:1, what does the female lover wish her beloved was?",
+      "options": [
+        "Her husband",
+        "Her brother",
+        "Her king",
+        "Her shepherd"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 8:1"
+    },
+    {
+      "id": "songofsolomon-hard-18",
+      "text": "What comparison is made to the male lover's eyes in Song of Solomon 5:12?",
+      "options": [
+        "Stars in the night sky",
+        "Doves by streams of water",
+        "Pools of Heshbon",
+        "Flames of fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 5:12"
+    },
+    {
+      "id": "songofsolomon-hard-19",
+      "text": "What does the female lover say the male lover's cheeks are like in Song of Solomon 5:13?",
+      "options": [
+        "Mountains of spices",
+        "Beds of spices",
+        "Gold adorned with jewels",
+        "Marble pillars"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 5:13"
+    },
+    {
+      "id": "songofsolomon-hard-20",
+      "text": "In Song of Solomon 7:5, what is the female lover's head compared to?",
+      "options": [
+        "Mount Carmel",
+        "A crown of gold",
+        "The tower of David",
+        "The rising sun"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Song of Solomon 7:5"
+    }
+  ]
+}

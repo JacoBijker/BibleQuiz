@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-hist-011",
+      "text": "What contradiction exists between David's rise to power as described in 1 Samuel versus the account in 1 Chronicles regarding his early recognition?",
+      "options": [
+        "1 Samuel shows gradual recognition while Chronicles presents more immediate royal acknowledgment",
+        "Both accounts agree that David was immediately recognized as king",
+        "Chronicles omits David's conflict with Saul entirely",
+        "1 Samuel focuses only on David's military victories"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 16-31; 1 Chronicles 11-12"
+    },
+    {
+      "id": "cont-hist-012",
+      "text": "How do the accounts of Solomon's demonstration of wisdom differ between 1 Kings and 2 Chronicles in terms of when his reputation was established?",
+      "options": [
+        "1 Kings presents the famous judgment early while Chronicles emphasizes his later international reputation",
+        "Both accounts place the baby judgment at the same point in his reign",
+        "Chronicles omits the baby judgment story entirely",
+        "1 Kings focuses only on his building projects"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 3:16-28; 2 Chronicles 1:7-12; 9:1-12"
+    },
+    {
+      "id": "cont-hist-013",
+      "text": "What historical discrepancy exists between Kings and Chronicles regarding the process of the kingdom's division after Solomon's death?",
+      "options": [
+        "Kings presents it as immediate while Chronicles shows more gradual separation",
+        "Chronicles shows Rehoboam as wiser than Kings portrays him",
+        "Both accounts agree on the timeline of events",
+        "Kings omits the role of the northern tribes entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 12:1-24; 2 Chronicles 10:1-11:4"
+    },
+    {
+      "id": "cont-hist-014",
+      "text": "How do the evaluations of northern kingdom rulers differ between Kings and Chronicles in their historical assessment?",
+      "options": [
+        "Kings provides uniform negative assessment while Chronicles offers more nuanced evaluation",
+        "Chronicles is more negative than Kings about northern rulers",
+        "Both sources evaluate all northern kings identically",
+        "Chronicles ignores the northern kingdom entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 15:25-16:28; 2 Chronicles 13:1-20"
+    },
+    {
+      "id": "cont-hist-015",
+      "text": "What contradiction exists between 2 Kings and 2 Chronicles regarding how the Assyrian invasion of Judah was resolved?",
+      "options": [
+        "Kings emphasizes military siege while Chronicles focuses more on tribute payment",
+        "Chronicles presents a more militaristic solution",
+        "Both accounts describe identical resolution methods",
+        "Kings omits Hezekiah's role in the resolution"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 18:13-19:37; 2 Chronicles 32:1-22"
+    },
+    {
+      "id": "cont-hist-016",
+      "text": "How do the accounts of Judah's relationship with Babylon differ between Jeremiah and 2 Chronicles regarding diplomatic strategies?",
+      "options": [
+        "Jeremiah advocates submission while Chronicles emphasizes resistance as the proper strategy",
+        "Both sources advocate identical diplomatic approaches",
+        "Chronicles is more pro-Babylonian than Jeremiah",
+        "Jeremiah ignores diplomatic considerations entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 27:1-22; 2 Chronicles 36:11-21"
+    },
+    {
+      "id": "cont-hist-017",
+      "text": "What discrepancy exists between Ezra and Nehemiah regarding whether the exile involved complete or partial deportation?",
+      "options": [
+        "Ezra suggests more complete deportation while Nehemiah implies continuous population remained",
+        "Both agree that deportation was only partial",
+        "Nehemiah presents more complete deportation than Ezra",
+        "Both sources ignore the deportation question"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 1:1-4; Nehemiah 7:6-73"
+    },
+    {
+      "id": "cont-hist-018",
+      "text": "How do Ezra and Nehemiah present different perspectives on the return process from exile?",
+      "options": [
+        "Ezra presents organized waves while Nehemiah suggests more gradual individual return",
+        "Both present identical return processes",
+        "Nehemiah shows more organized return than Ezra",
+        "Both ignore the mechanics of return entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 2:1-70; Nehemiah 2:1-20"
+    },
+    {
+      "id": "cont-hist-019",
+      "text": "What contradiction exists between Ezra and Nehemiah regarding the primary opposition to temple reconstruction?",
+      "options": [
+        "Ezra focuses on external political opposition while Nehemiah emphasizes internal social resistance",
+        "Both identify identical sources of opposition",
+        "Nehemiah sees more external opposition than Ezra",
+        "Both sources minimize opposition entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 4:1-24; Nehemiah 4:1-23"
+    },
+    {
+      "id": "cont-hist-020",
+      "text": "How do the accounts of Ezra's mission differ from Nehemiah's regarding the primary type of authority they exercised?",
+      "options": [
+        "Ezra operated with religious authority while Nehemiah had political governmental power",
+        "Both operated with identical religious authority",
+        "Nehemiah had more religious authority than Ezra",
+        "Both focused only on construction projects"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 7:11-26; Nehemiah 2:7-9; 5:14-15"
+    }
+  ]
+}

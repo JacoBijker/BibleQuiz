@@ -1,0 +1,266 @@
+{
+  "bookId": "colossians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "col-hard-1",
+      "text": "According to Colossians 1:5, what was laid up for the Colossians?",
+      "options": [
+        "The crown of righteousness",
+        "Eternal rewards",
+        "The hope laid up in heaven",
+        "Treasure in heaven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:5"
+    },
+    {
+      "id": "col-hard-2",
+      "text": "In Colossians 1:6, what does Paul say the gospel is doing in the whole world?",
+      "options": [
+        "Converting sinners",
+        "Spreading rapidly",
+        "Bearing fruit and increasing",
+        "Transforming cultures"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:6"
+    },
+    {
+      "id": "col-hard-3",
+      "text": "What specific role does Paul attribute to Epaphras in Colossians 1:7?",
+      "options": [
+        "Founder of the Colossian church",
+        "Beloved fellow servant and faithful minister of Christ on their behalf",
+        "Paul's representative to the Gentiles",
+        "One who suffered imprisonment with Paul"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Colossians 1:7"
+    },
+    {
+      "id": "col-hard-4",
+      "text": "According to Colossians 1:10, what four things should result from being filled with the knowledge of God's will?",
+      "options": [
+        "Walking worthy, fully pleasing, bearing fruit, increasing in knowledge",
+        "Faith, hope, love, and joy",
+        "Prayer, fasting, giving, and serving",
+        "Wisdom, understanding, discernment, and insight"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Colossians 1:10"
+    },
+    {
+      "id": "col-hard-5",
+      "text": "In Colossians 1:11, what does Paul pray the Colossians would be strengthened for?",
+      "options": [
+        "Evangelism and ministry",
+        "Spiritual warfare",
+        "Endurance and patience with joy",
+        "Understanding Scripture"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:11"
+    },
+    {
+      "id": "col-hard-6",
+      "text": "In Colossians 1:15, what specific title is given to Christ in relation to creation?",
+      "options": [
+        "Creator",
+        "Lord",
+        "Firstborn of all creation",
+        "Master"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:15"
+    },
+    {
+      "id": "col-hard-7",
+      "text": "According to Colossians 1:16, what specific categories of created things are mentioned?",
+      "options": [
+        "Heaven and earth, land and sea",
+        "Animals, plants, humans, and angels",
+        "Things in heaven and on earth, visible and invisible, thrones, dominions, rulers, authorities",
+        "Sun, moon, stars, and planets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:16"
+    },
+    {
+      "id": "col-hard-8",
+      "text": "In Colossians 1:17, what two things does Paul say about Christ's relationship to creation?",
+      "options": [
+        "He is above all things and in all things",
+        "He is before all things and in him all things hold together",
+        "He created all things and rules all things",
+        "He is Lord of all things and Judge of all things"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Colossians 1:17"
+    },
+    {
+      "id": "col-hard-9",
+      "text": "What specific title is given to Christ in Colossians 1:18 regarding his resurrection?",
+      "options": [
+        "Victor over death",
+        "Conqueror of the grave",
+        "Firstborn from the dead",
+        "Lord of life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:18"
+    },
+    {
+      "id": "col-hard-10",
+      "text": "According to Colossians 1:20, through what specific means did God reconcile all things to himself?",
+      "options": [
+        "Through Christ's teaching",
+        "Through Christ's example",
+        "Through the blood of his cross",
+        "Through the incarnation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:20"
+    },
+    {
+      "id": "col-hard-11",
+      "text": "In Colossians 1:24, what does Paul say he is filling up?",
+      "options": [
+        "The measure of his faith",
+        "What is lacking in Christ's afflictions",
+        "The fullness of the Gentiles",
+        "The time of his ministry"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Colossians 1:24"
+    },
+    {
+      "id": "col-hard-12",
+      "text": "According to Colossians 1:27, what specific aspect of the mystery is emphasized regarding the Gentiles?",
+      "options": [
+        "Their inclusion in God's people",
+        "Their freedom from the law",
+        "Christ in them, the hope of glory",
+        "Their equality with Jewish believers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:27"
+    },
+    {
+      "id": "col-hard-13",
+      "text": "In Colossians 1:29, how does Paul describe his own labor for the gospel?",
+      "options": [
+        "With joy and satisfaction",
+        "With pain and sacrifice",
+        "Striving according to Christ's energy working powerfully within him",
+        "Through the support of many churches"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 1:29"
+    },
+    {
+      "id": "col-hard-14",
+      "text": "According to Colossians 2:3, what is hidden in Christ?",
+      "options": [
+        "The future of all believers",
+        "The mysteries of the kingdom",
+        "All the treasures of wisdom and knowledge",
+        "The secrets of creation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 2:3"
+    },
+    {
+      "id": "col-hard-15",
+      "text": "In Colossians 2:8, what specific sources of deception does Paul warn against?",
+      "options": [
+        "False prophets and teachers",
+        "Worldly wisdom and human traditions",
+        "Philosophy and empty deceit, according to human tradition, according to the elemental spirits of the world",
+        "Jewish legalism and pagan practices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 2:8"
+    },
+    {
+      "id": "col-hard-16",
+      "text": "According to Colossians 2:9, what dwells in Christ?",
+      "options": [
+        "The Spirit without measure",
+        "All the fullness of deity bodily",
+        "The wisdom of God",
+        "The power of God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Colossians 2:9"
+    },
+    {
+      "id": "col-hard-17",
+      "text": "In Colossians 2:11, what kind of circumcision does Paul say believers have received?",
+      "options": [
+        "A physical circumcision",
+        "A circumcision made without hands, by putting off the body of the flesh",
+        "A circumcision of the heart",
+        "The circumcision of Moses"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Colossians 2:11"
+    },
+    {
+      "id": "col-hard-18",
+      "text": "According to Colossians 2:14, what did God do with the record of debt that stood against us?",
+      "options": [
+        "Reduced it",
+        "Canceled it by paying it himself",
+        "Canceled it by nailing it to the cross",
+        "Erased it with Christ's blood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 2:14"
+    },
+    {
+      "id": "col-hard-19",
+      "text": "In Colossians 2:15, what did Christ do to the rulers and authorities?",
+      "options": [
+        "Forgave them",
+        "Disarmed them, put them to open shame, triumphing over them",
+        "Destroyed them completely",
+        "Banished them to hell"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Colossians 2:15"
+    },
+    {
+      "id": "col-hard-20",
+      "text": "According to Colossians 2:17, what are the regulations about food, drink, festivals, new moons, and Sabbaths?",
+      "options": [
+        "Necessary for salvation",
+        "Important for spiritual growth",
+        "A shadow of the things to come, but the substance belongs to Christ",
+        "Optional practices for believers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Colossians 2:17"
+    }
+  ]
+}

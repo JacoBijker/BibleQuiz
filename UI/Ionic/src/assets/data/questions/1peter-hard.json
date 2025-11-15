@@ -1,0 +1,266 @@
+{
+  "bookId": "1peter",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "1peter-hard-1",
+      "text": "Which specific regions does Peter mention when addressing the exiles of the Dispersion?",
+      "options": [
+        "Judea, Samaria, Galilee, and Damascus",
+        "Pontus, Galatia, Cappadocia, Asia, and Bithynia",
+        "Macedonia, Achaia, Thessalonica, and Philippi",
+        "Egypt, Libya, Cyrene, and Arabia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:1"
+    },
+    {
+      "id": "1peter-hard-2",
+      "text": "What specific prophetic topic does Peter say the prophets were inquiring about?",
+      "options": [
+        "The return of Israel from exile",
+        "The end of the world",
+        "The sufferings of Christ and the subsequent glories",
+        "The conversion of the Gentiles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:10-11"
+    },
+    {
+      "id": "1peter-hard-3",
+      "text": "According to Peter, who was it revealed to that the prophets were serving not themselves but believers?",
+      "options": [
+        "The kings of Israel",
+        "The apostles only",
+        "The prophets themselves",
+        "The high priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:12"
+    },
+    {
+      "id": "1peter-hard-4",
+      "text": "What does Peter compare the tested genuineness of faith to?",
+      "options": [
+        "Silver refined in fire",
+        "Gold tested by fire",
+        "Precious stones examined by light",
+        "Metal forged in heat"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:7"
+    },
+    {
+      "id": "1peter-hard-5",
+      "text": "What specific Scripture does Peter quote to support his command to be holy?",
+      "options": [
+        "The Ten Commandments",
+        "The Shema from Deuteronomy",
+        "'You shall be holy, for I am holy'",
+        "The Great Commission"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:16"
+    },
+    {
+      "id": "1peter-hard-6",
+      "text": "What does Peter specifically say has been made known to believers in the last times?",
+      "options": [
+        "The date of Christ's return",
+        "The mystery of God's will",
+        "Christ, who was foreknown before the foundation of the world",
+        "The identity of the Antichrist"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:20"
+    },
+    {
+      "id": "1peter-hard-7",
+      "text": "What specific Old Testament verse does Peter quote about all flesh being like grass?",
+      "options": [
+        "Psalm 103",
+        "Isaiah 40:6-8",
+        "Ecclesiastes 1:2",
+        "Job 14:1-2"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 1:24-25"
+    },
+    {
+      "id": "1peter-hard-8",
+      "text": "What specific metaphor does Peter use for newborn believers?",
+      "options": [
+        "New plants",
+        "Newborn lambs",
+        "Newborn infants",
+        "New branches"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 2:2"
+    },
+    {
+      "id": "1peter-hard-9",
+      "text": "What specific Psalm does Peter quote regarding Christ as the cornerstone rejected by builders?",
+      "options": [
+        "Psalm 2",
+        "Psalm 110",
+        "Psalm 118:22",
+        "Psalm 132"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 2:7"
+    },
+    {
+      "id": "1peter-hard-10",
+      "text": "What Old Testament passage does Peter quote when describing believers as a chosen race and royal priesthood?",
+      "options": [
+        "Deuteronomy 7:6",
+        "Exodus 19:5-6",
+        "Isaiah 43:20-21",
+        "Jeremiah 31:31-34"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 2:9"
+    },
+    {
+      "id": "1peter-hard-11",
+      "text": "What specific title does Peter give to the Roman Emperor?",
+      "options": [
+        "Caesar",
+        "Emperor",
+        "King",
+        "Supreme ruler"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 2:17"
+    },
+    {
+      "id": "1peter-hard-12",
+      "text": "What specific term does Peter use for the overseer of our souls?",
+      "options": [
+        "Pastor",
+        "Guardian",
+        "Shepherd and Overseer",
+        "Bishop"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 2:25"
+    },
+    {
+      "id": "1peter-hard-13",
+      "text": "What specific Old Testament woman does Peter mention as an example for wives?",
+      "options": [
+        "Ruth",
+        "Esther",
+        "Sarah",
+        "Deborah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:5-6"
+    },
+    {
+      "id": "1peter-hard-14",
+      "text": "According to Peter, what specific action of Sarah showed her submission to Abraham?",
+      "options": [
+        "Following him to a new land",
+        "Bearing him a son in old age",
+        "Calling him lord",
+        "Preparing his meals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:6"
+    },
+    {
+      "id": "1peter-hard-15",
+      "text": "What specific Psalm does Peter quote about loving life and seeing good days?",
+      "options": [
+        "Psalm 1",
+        "Psalm 23",
+        "Psalm 34:12-16",
+        "Psalm 91"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:10-12"
+    },
+    {
+      "id": "1peter-hard-16",
+      "text": "According to 1 Peter, to whom did Christ preach when He was put to death in the flesh?",
+      "options": [
+        "The disciples",
+        "The spirits in prison who formerly were disobedient in Noah's time",
+        "The Roman soldiers",
+        "The Jewish religious leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:18-20"
+    },
+    {
+      "id": "1peter-hard-17",
+      "text": "How many souls does Peter say were saved through water in Noah's ark?",
+      "options": [
+        "Ten",
+        "Twelve",
+        "Seven",
+        "Eight"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:20"
+    },
+    {
+      "id": "1peter-hard-18",
+      "text": "What specific location does Peter mention where Christ has gone?",
+      "options": [
+        "The right hand of God",
+        "Paradise",
+        "The third heaven",
+        "The Holy of Holies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:22"
+    },
+    {
+      "id": "1peter-hard-19",
+      "text": "What specific groups does Peter mention as being subject to Christ after his ascension?",
+      "options": [
+        "Demons, powers, and principalities",
+        "Angels, authorities, and powers",
+        "Kingdoms, nations, and peoples",
+        "Jews, Greeks, and Romans"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 3:22"
+    },
+    {
+      "id": "1peter-hard-20",
+      "text": "According to Peter, what specific time is near?",
+      "options": [
+        "The destruction of Jerusalem",
+        "The end of all things",
+        "The second coming of Christ",
+        "The millennium"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Peter 4:7"
+    }
+  ]
+}

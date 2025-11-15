@@ -1,0 +1,266 @@
+{
+  "bookId": "esther",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "esther-medium-1",
+      "text": "How long did the feast last that King Xerxes gave for all his nobles and officials?",
+      "options": [
+        "7 days",
+        "30 days",
+        "180 days",
+        "365 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 1:4"
+    },
+    {
+      "id": "esther-medium-2",
+      "text": "What reason did Queen Vashti give for refusing to appear before the king?",
+      "options": [
+        "She was ill",
+        "She was pregnant",
+        "No reason is given in the text",
+        "She was hosting her own banquet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 1:12"
+    },
+    {
+      "id": "esther-medium-3",
+      "text": "Who advised the king on what to do about Queen Vashti's refusal?",
+      "options": [
+        "Haman",
+        "Mordecai",
+        "Memucan",
+        "Hegai"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 1:16-20"
+    },
+    {
+      "id": "esther-medium-4",
+      "text": "How long did the beauty preparations for the young women last before seeing the king?",
+      "options": [
+        "6 months",
+        "12 months",
+        "18 months",
+        "24 months"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 2:12"
+    },
+    {
+      "id": "esther-medium-5",
+      "text": "What were the names of the two eunuchs who plotted against the king?",
+      "options": [
+        "Hegai and Shaashgaz",
+        "Bigthan and Teresh",
+        "Hathak and Harbona",
+        "Mehuman and Biztha"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 2:21"
+    },
+    {
+      "id": "esther-medium-6",
+      "text": "What was Haman's title in the Persian court?",
+      "options": [
+        "Chief advisor",
+        "Commander of the army",
+        "Highest of all the nobles",
+        "Chief of the eunuchs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 3:1"
+    },
+    {
+      "id": "esther-medium-7",
+      "text": "How much money did Haman offer to pay into the royal treasury for the destruction of the Jews?",
+      "options": [
+        "1,000 talents of silver",
+        "5,000 talents of silver",
+        "10,000 talents of silver",
+        "20,000 talents of silver"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 3:9"
+    },
+    {
+      "id": "esther-medium-8",
+      "text": "In what month was the decree to destroy the Jews issued?",
+      "options": [
+        "First month (Nisan)",
+        "Third month (Sivan)",
+        "Seventh month (Tishri)",
+        "Twelfth month (Adar)"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Esther 3:7, 12"
+    },
+    {
+      "id": "esther-medium-9",
+      "text": "What was the name of Haman's wife?",
+      "options": [
+        "Vashti",
+        "Zeresh",
+        "Abihail",
+        "Harbona"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 5:10"
+    },
+    {
+      "id": "esther-medium-10",
+      "text": "How tall were the gallows that Haman built for Mordecai?",
+      "options": [
+        "30 cubits",
+        "50 cubits",
+        "70 cubits",
+        "100 cubits"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 5:14"
+    },
+    {
+      "id": "esther-medium-11",
+      "text": "Who suggested that Mordecai should be paraded through the city streets?",
+      "options": [
+        "Esther",
+        "The king",
+        "Haman",
+        "Harbona"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 6:7-9"
+    },
+    {
+      "id": "esther-medium-12",
+      "text": "Who suggested to Haman that he would fall before Mordecai because Mordecai was Jewish?",
+      "options": [
+        "His wife Zeresh",
+        "His friends",
+        "His advisors",
+        "His wife and his advisors"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Esther 6:13"
+    },
+    {
+      "id": "esther-medium-13",
+      "text": "Who suggested that Haman should be hanged on the gallows he had prepared?",
+      "options": [
+        "Esther",
+        "Mordecai",
+        "Harbona",
+        "Xerxes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 7:9"
+    },
+    {
+      "id": "esther-medium-14",
+      "text": "What was given to Mordecai that had previously belonged to Haman?",
+      "options": [
+        "His house",
+        "His position",
+        "The king's signet ring",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Esther 8:1-2"
+    },
+    {
+      "id": "esther-medium-15",
+      "text": "On what date were the Jews originally to be destroyed?",
+      "options": [
+        "13th day of the first month",
+        "13th day of the twelfth month",
+        "14th day of the first month",
+        "14th day of the twelfth month"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 3:13"
+    },
+    {
+      "id": "esther-medium-16",
+      "text": "What did the new decree allow the Jews to do?",
+      "options": [
+        "Leave Persia permanently",
+        "Destroy their enemies",
+        "Build their own fortress",
+        "Refuse to pay taxes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 8:11"
+    },
+    {
+      "id": "esther-medium-17",
+      "text": "How many of their enemies did the Jews kill in Susa on the first day?",
+      "options": [
+        "300 men",
+        "500 men",
+        "700 men",
+        "800 men"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Esther 9:6"
+    },
+    {
+      "id": "esther-medium-18",
+      "text": "How many of Haman's sons were killed?",
+      "options": [
+        "Five",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 9:10"
+    },
+    {
+      "id": "esther-medium-19",
+      "text": "What did Esther request be done with the bodies of Haman's sons?",
+      "options": [
+        "Buried with honor",
+        "Burned",
+        "Displayed on the gallows",
+        "Thrown into the sea"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 9:13-14"
+    },
+    {
+      "id": "esther-medium-20",
+      "text": "How many total enemies did the Jews kill throughout the Persian Empire?",
+      "options": [
+        "7,500",
+        "50,070",
+        "75,000",
+        "100,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Esther 9:16"
+    }
+  ]
+}

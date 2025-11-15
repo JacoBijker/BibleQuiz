@@ -1,0 +1,266 @@
+{
+  "bookId": "obadiah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "obadiah-easy-1",
+      "text": "Which nation is the primary focus of Obadiah's prophecy?",
+      "options": [
+        "Babylon",
+        "Assyria",
+        "Edom",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:1"
+    },
+    {
+      "id": "obadiah-easy-2",
+      "text": "What relation did the Edomites have to the Israelites?",
+      "options": [
+        "They were descended from Abraham's son Ishmael",
+        "They were descended from Jacob's brother Esau",
+        "They were descended from Lot",
+        "They were Canaanites"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:10"
+    },
+    {
+      "id": "obadiah-easy-3",
+      "text": "What does Obadiah say about Edom's dwelling place?",
+      "options": [
+        "They lived in tents in the desert",
+        "They lived in clefts of rocks and on heights",
+        "They lived in fortified cities",
+        "They lived along the sea coast"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:3"
+    },
+    {
+      "id": "obadiah-easy-4",
+      "text": "What attitude of Edom does Obadiah condemn?",
+      "options": [
+        "Pride",
+        "Greed",
+        "Laziness",
+        "Idolatry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:3"
+    },
+    {
+      "id": "obadiah-easy-5",
+      "text": "What does Obadiah say will happen to Edom?",
+      "options": [
+        "They will be exalted",
+        "They will be brought down",
+        "They will conquer Israel",
+        "They will make peace with Israel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:4"
+    },
+    {
+      "id": "obadiah-easy-6",
+      "text": "What comparison does Obadiah use to describe the thoroughness of Edom's destruction?",
+      "options": [
+        "Like a forest fire",
+        "Like a flood",
+        "Like thieves or grape gatherers",
+        "Like an earthquake"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:5-6"
+    },
+    {
+      "id": "obadiah-easy-7",
+      "text": "Who does Obadiah say will betray Edom?",
+      "options": [
+        "Israel",
+        "Egypt",
+        "Their own allies",
+        "Babylon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:7"
+    },
+    {
+      "id": "obadiah-easy-8",
+      "text": "What does Obadiah say will happen to Edom's wise men?",
+      "options": [
+        "They will be honored",
+        "They will be destroyed",
+        "They will flee to other nations",
+        "They will advise the king to surrender"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:8"
+    },
+    {
+      "id": "obadiah-easy-9",
+      "text": "What does Obadiah say Edom did when foreigners attacked Jerusalem?",
+      "options": [
+        "They helped defend Jerusalem",
+        "They remained neutral",
+        "They rejoiced and helped the attackers",
+        "They offered sanctuary to refugees"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:10-14"
+    },
+    {
+      "id": "obadiah-easy-10",
+      "text": "What principle does Obadiah state about how Edom will be treated?",
+      "options": [
+        "They will be forgiven completely",
+        "As they have done, it will be done to them",
+        "They will be treated better than they deserve",
+        "They will be exiled but eventually restored"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:15"
+    },
+    {
+      "id": "obadiah-easy-11",
+      "text": "What does Obadiah say about the day of the LORD?",
+      "options": [
+        "It is far off",
+        "It is only for Israel",
+        "It is near for all nations",
+        "It will never come"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:15"
+    },
+    {
+      "id": "obadiah-easy-12",
+      "text": "What does Obadiah say will be on Mount Zion?",
+      "options": [
+        "Destruction",
+        "Deliverance and holiness",
+        "A new temple",
+        "A new king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:17"
+    },
+    {
+      "id": "obadiah-easy-13",
+      "text": "What does Obadiah say will happen to the house of Jacob?",
+      "options": [
+        "It will be destroyed",
+        "It will be like a fire",
+        "It will be scattered",
+        "It will make peace with Edom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:18"
+    },
+    {
+      "id": "obadiah-easy-14",
+      "text": "What does Obadiah say will happen to the house of Esau?",
+      "options": [
+        "It will be like stubble consumed by fire",
+        "It will be blessed",
+        "It will be scattered",
+        "It will make peace with Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:18"
+    },
+    {
+      "id": "obadiah-easy-15",
+      "text": "What area does Obadiah say the people of the Negev will possess?",
+      "options": [
+        "Egypt",
+        "The mountains of Esau",
+        "The coastal plain",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:19"
+    },
+    {
+      "id": "obadiah-easy-16",
+      "text": "What area does Obadiah say the people of the Shephelah will possess?",
+      "options": [
+        "The land of the Philistines",
+        "Egypt",
+        "The mountains of Esau",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:19"
+    },
+    {
+      "id": "obadiah-easy-17",
+      "text": "What territory does Obadiah say the house of Joseph will possess?",
+      "options": [
+        "The mountains of Esau",
+        "Egypt",
+        "The hill country of Ephraim and Samaria",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:19"
+    },
+    {
+      "id": "obadiah-easy-18",
+      "text": "What does Obadiah say the exiles from Jerusalem will possess?",
+      "options": [
+        "The cities of the Negev",
+        "The mountains of Esau",
+        "The land of Egypt",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:20"
+    },
+    {
+      "id": "obadiah-easy-19",
+      "text": "Who does Obadiah say will come up to govern the mountains of Esau?",
+      "options": [
+        "Foreign kings",
+        "Deliverers or saviors",
+        "Priests",
+        "Prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:21"
+    },
+    {
+      "id": "obadiah-easy-20",
+      "text": "Who does Obadiah say will ultimately have the kingdom?",
+      "options": [
+        "David's descendant",
+        "The house of Joseph",
+        "The LORD",
+        "The priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Obadiah 1:21"
+    }
+  ]
+}

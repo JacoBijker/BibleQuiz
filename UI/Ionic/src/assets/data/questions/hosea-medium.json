@@ -1,0 +1,266 @@
+{
+  "bookId": "hosea",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "hosea-medium-1",
+      "text": "Who was Hosea's father?",
+      "options": [
+        "Beeri",
+        "Amoz",
+        "Pethuel",
+        "Jotham"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 1:1"
+    },
+    {
+      "id": "hosea-medium-2",
+      "text": "During whose reigns did Hosea prophesy in the Northern Kingdom?",
+      "options": [
+        "Ahab and Jehu",
+        "Jeroboam II and those who followed",
+        "Omri and Ahab",
+        "Jehoahaz and Jehoash"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 1:1"
+    },
+    {
+      "id": "hosea-medium-3",
+      "text": "What meaning did God give to the name Jezreel?",
+      "options": [
+        "God will scatter",
+        "God will strengthen",
+        "God will punish the house of Jehu for the massacre at Jezreel",
+        "God will restore"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hosea 1:4"
+    },
+    {
+      "id": "hosea-medium-4",
+      "text": "How much did Hosea pay to redeem Gomer?",
+      "options": [
+        "10 shekels of silver",
+        "15 shekels of silver and a homer and a half of barley",
+        "30 pieces of silver",
+        "20 pieces of gold"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 3:2"
+    },
+    {
+      "id": "hosea-medium-5",
+      "text": "What did Hosea tell his wife she must do for many days after he bought her back?",
+      "options": [
+        "Weave clothing",
+        "Work in the fields",
+        "Remain faithful to him and not be with any other man",
+        "Make sacrifices at the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hosea 3:3"
+    },
+    {
+      "id": "hosea-medium-6",
+      "text": "What did Hosea say the Israelites would live without for many days?",
+      "options": [
+        "King, prince, sacrifice, sacred stones, ephod and household gods",
+        "Food, water, and shelter",
+        "The law, priests, and prophets",
+        "Joy, peace, and prosperity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 3:4"
+    },
+    {
+      "id": "hosea-medium-7",
+      "text": "In Hosea 4, with whom does God specifically say He has a charge against?",
+      "options": [
+        "The king and his officials",
+        "The people and the priests",
+        "The rich and powerful",
+        "The idolaters and adulterers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 4:4-9"
+    },
+    {
+      "id": "hosea-medium-8",
+      "text": "What specific places of idolatry does Hosea mention in chapter 4?",
+      "options": [
+        "Bethel and Gilgal",
+        "Dan and Beersheba",
+        "Tabor and Mizpah",
+        "Shechem and Bethel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 4:15"
+    },
+    {
+      "id": "hosea-medium-9",
+      "text": "What insect does Hosea say devours Ephraim's strength?",
+      "options": [
+        "Locusts",
+        "Moths",
+        "Worms",
+        "Bees"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 5:12"
+    },
+    {
+      "id": "hosea-medium-10",
+      "text": "What foreign nations did Israel turn to for help instead of turning to God?",
+      "options": [
+        "Egypt and Philistia",
+        "Assyria and Egypt",
+        "Babylon and Edom",
+        "Moab and Ammon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 5:13, 7:11, 12:1"
+    },
+    {
+      "id": "hosea-medium-11",
+      "text": "In Hosea 6:2, after how many days does it say God will revive Israel?",
+      "options": [
+        "One day",
+        "Two days",
+        "Three days",
+        "Seven days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 6:2"
+    },
+    {
+      "id": "hosea-medium-12",
+      "text": "What city is specifically mentioned as a place of wickedness in Hosea 6:8?",
+      "options": [
+        "Bethel",
+        "Samaria",
+        "Gilead",
+        "Shechem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hosea 6:8"
+    },
+    {
+      "id": "hosea-medium-13",
+      "text": "What metaphor does Hosea use to describe Israel's behavior toward God in 7:16?",
+      "options": [
+        "A faulty bow",
+        "A wild donkey",
+        "A withered plant",
+        "A broken vessel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 7:16"
+    },
+    {
+      "id": "hosea-medium-14",
+      "text": "What animal does God say He will be to Ephraim in Hosea 13:7-8?",
+      "options": [
+        "A lion, leopard, and bear",
+        "A lion and an eagle",
+        "A wolf and a serpent",
+        "A lion and a shepherd"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 13:7-8"
+    },
+    {
+      "id": "hosea-medium-15",
+      "text": "What nation does God compare Israel to in Hosea 7:8?",
+      "options": [
+        "Egypt",
+        "Assyria",
+        "Edom",
+        "The nations (gentiles)"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Hosea 7:8"
+    },
+    {
+      "id": "hosea-medium-16",
+      "text": "According to Hosea 9:7, what have the people called the prophet?",
+      "options": [
+        "A traitor",
+        "A liar",
+        "A fool and maniac",
+        "A false prophet"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hosea 9:7"
+    },
+    {
+      "id": "hosea-medium-17",
+      "text": "What historical event from Israel's past does Hosea refer to in chapter 9:10?",
+      "options": [
+        "The golden calf at Sinai",
+        "The crossing of the Red Sea",
+        "The incident at Baal Peor",
+        "The conquest of Canaan"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hosea 9:10"
+    },
+    {
+      "id": "hosea-medium-18",
+      "text": "What does God say He taught Ephraim to do in Hosea 11:3?",
+      "options": [
+        "Walk",
+        "Speak",
+        "Fight",
+        "Farm"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 11:3"
+    },
+    {
+      "id": "hosea-medium-19",
+      "text": "Which city does God mention would not be destroyed in Hosea 11:8?",
+      "options": [
+        "Sodom and Gomorrah",
+        "Admah and Zeboyim",
+        "Jericho and Ai",
+        "Nineveh and Babylon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hosea 11:8"
+    },
+    {
+      "id": "hosea-medium-20",
+      "text": "What person from Israel's history does Hosea mention in chapter 12 who wrestled with God?",
+      "options": [
+        "Abraham",
+        "Moses",
+        "Jacob",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hosea 12:3-4"
+    }
+  ]
+}

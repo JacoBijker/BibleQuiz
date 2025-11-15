@@ -1,0 +1,266 @@
+{
+  "bookId": "galatians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "gal-hard-1",
+      "text": "In Galatians 1, to which specific churches was this letter addressed?",
+      "options": [
+        "The churches of Asia Minor",
+        "The churches of Galatia",
+        "The churches of Macedonia",
+        "The churches of Judea"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 1:2"
+    },
+    {
+      "id": "gal-hard-2",
+      "text": "According to Galatians 1, what was Paul's status in Judaism before his conversion?",
+      "options": [
+        "A Pharisee of modest standing",
+        "Advanced beyond many contemporaries in Judaism",
+        "A member of the Sanhedrin",
+        "A temple priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 1:14"
+    },
+    {
+      "id": "gal-hard-3",
+      "text": "In Galatians 1, after his conversion, where did Paul go before going to Damascus?",
+      "options": [
+        "Jerusalem",
+        "Arabia",
+        "Antioch",
+        "Tarsus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 1:17"
+    },
+    {
+      "id": "gal-hard-4",
+      "text": "According to Galatians 1, how long did Paul stay with Peter during his first post-conversion visit to Jerusalem?",
+      "options": [
+        "Seven days",
+        "Fifteen days",
+        "One month",
+        "Three months"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 1:18"
+    },
+    {
+      "id": "gal-hard-5",
+      "text": "In Galatians 2, what specific issue prompted Paul's journey to Jerusalem with Barnabas and Titus?",
+      "options": [
+        "To receive approval for his ministry",
+        "To discuss a famine relief offering",
+        "To respond to a revelation",
+        "To defend against accusations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Galatians 2:2"
+    },
+    {
+      "id": "gal-hard-6",
+      "text": "According to Galatians 2, what did the Jerusalem leaders add to Paul's message?",
+      "options": [
+        "Requirements for Gentile believers",
+        "Instructions on worship practices",
+        "Nothing",
+        "Dietary restrictions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Galatians 2:6"
+    },
+    {
+      "id": "gal-hard-7",
+      "text": "In Galatians 2, what did the pillars of the church ask Paul and Barnabas to remember?",
+      "options": [
+        "To observe Jewish festivals",
+        "To continue to remember the poor",
+        "To report back regularly",
+        "To stay away from Gentile practices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 2:10"
+    },
+    {
+      "id": "gal-hard-8",
+      "text": "According to Galatians 2, who influenced Peter to withdraw from eating with Gentiles?",
+      "options": [
+        "James himself",
+        "Certain men from James",
+        "The Jerusalem council",
+        "Judaizers from Antioch"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 2:12"
+    },
+    {
+      "id": "gal-hard-9",
+      "text": "In Galatians 3, what specific evidence does Paul cite that the Galatians had received the Spirit?",
+      "options": [
+        "Speaking in tongues",
+        "Performing miracles",
+        "Their love for one another",
+        "Receiving the Spirit by hearing with faith"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Galatians 3:5"
+    },
+    {
+      "id": "gal-hard-10",
+      "text": "According to Galatians 3, Christ redeemed us from the curse of the law by becoming what?",
+      "options": [
+        "A sacrifice",
+        "A curse for us",
+        "The perfect law-keeper",
+        "The mediator"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 3:13"
+    },
+    {
+      "id": "gal-hard-11",
+      "text": "In Galatians 3, Paul argues that the law, coming 430 years after the promise, cannot do what?",
+      "options": [
+        "Save anyone",
+        "Justify believers",
+        "Annul the covenant previously established",
+        "Bring the inheritance"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Galatians 3:17"
+    },
+    {
+      "id": "gal-hard-12",
+      "text": "According to Galatians 3, through whom was the law ordained?",
+      "options": [
+        "Moses directly",
+        "Angels and a mediator",
+        "The high priest",
+        "The prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 3:19"
+    },
+    {
+      "id": "gal-hard-13",
+      "text": "In Galatians 4, what specific elements does Paul say the Galatians are turning back to?",
+      "options": [
+        "Idolatry and paganism",
+        "Jewish customs and traditions",
+        "Weak and miserable elemental principles",
+        "Philosophy and empty deceit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Galatians 4:9"
+    },
+    {
+      "id": "gal-hard-14",
+      "text": "According to Galatians 4, what specific observances were the Galatians paying attention to?",
+      "options": [
+        "Circumcision and kosher laws",
+        "Special days, months, seasons, and years",
+        "Temple rituals and sacrifices",
+        "Prayer times and fasting days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 4:10"
+    },
+    {
+      "id": "gal-hard-15",
+      "text": "In Galatians 4, what specific physical ailment might Paul be referring to when mentioning his first visit?",
+      "options": [
+        "He specifically mentions blindness",
+        "He specifically mentions a thorn in the flesh",
+        "He specifically mentions a disease of the eyes",
+        "He doesn't specify the exact condition"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Galatians 4:13-15"
+    },
+    {
+      "id": "gal-hard-16",
+      "text": "According to Galatians 4, who were the two sons of Abraham used in Paul's allegory?",
+      "options": [
+        "Isaac and Jacob",
+        "Isaac and Ishmael",
+        "Jacob and Esau",
+        "Ishmael and Esau"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 4:22"
+    },
+    {
+      "id": "gal-hard-17",
+      "text": "In Galatians 4, which mountain does Paul associate with the present Jerusalem?",
+      "options": [
+        "Mount Zion",
+        "Mount Sinai",
+        "Mount Moriah",
+        "Mount Carmel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 4:25"
+    },
+    {
+      "id": "gal-hard-18",
+      "text": "According to Galatians 5, what does Paul say will happen if you try to be justified by the law?",
+      "options": [
+        "You will be blessed",
+        "You have fallen away from grace",
+        "You must keep the whole law",
+        "Both B and C"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Galatians 5:3-4"
+    },
+    {
+      "id": "gal-hard-19",
+      "text": "In Galatians 5, Paul says that a little of what leavens the whole batch of dough?",
+      "options": [
+        "Sin",
+        "Yeast",
+        "False teaching",
+        "Circumcision"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Galatians 5:9"
+    },
+    {
+      "id": "gal-hard-20",
+      "text": "According to Galatians 6, what does Paul say he personally wrote in his own hand?",
+      "options": [
+        "The entire letter",
+        "Just the greeting",
+        "The large letters at the end",
+        "A special blessing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Galatians 6:11"
+    }
+  ]
+}

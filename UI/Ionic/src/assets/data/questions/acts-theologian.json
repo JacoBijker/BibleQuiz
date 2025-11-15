@@ -1,0 +1,286 @@
+{
+  "bookId": "acts",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "acts-theologian-1",
+      "text": "What theological connection does Luke make between his Gospel and Acts?",
+      "options": [
+        "Acts simply continues the historical narrative",
+        "Acts shows the fulfillment of Jesus' promises in the Gospel",
+        "Acts demonstrates how the Spirit continues Jesus' ministry through the apostles",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Acts 1:1-5",
+      "explanation": "Luke creates multiple theological connections between his Gospel and Acts, establishing them as two volumes of a unified work. In Acts 1:1-5, he explicitly links them through: (1) literary continuity ('In my former book...'); (2) narrative continuity, picking up precisely where the Gospel ended; (3) theological continuity, showing Acts as the fulfillment of Jesus' promises recorded in the Gospel (particularly regarding the Spirit and witnessing); and (4) Christological continuity, with Jesus' ministry continuing through the Spirit-empowered apostles. This theological framework presents church history as the ongoing work of the risen Christ: 'Jesus began to do and teach' (1:1) implies that Acts records what Jesus continues to do and teach through his followers. The 'many convincing proofs' (1:3) establish historical reliability while the command to wait for the Spirit (1:4-5) creates anticipation for Pentecost as the empowering event that launches the church's mission."
+    },
+    {
+      "id": "acts-theologian-2",
+      "text": "What is the theological significance of Luke's mention of Jesus eating with the disciples after resurrection?",
+      "options": [
+        "To show Jesus enjoyed fellowship",
+        "To establish the practice of communion",
+        "To prove the physical reality of Jesus' resurrection body",
+        "To demonstrate Jesus' continuing need for food"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 1:4",
+      "explanation": "Luke's specific mention of Jesus 'eating with' (συναλιζόμενος) the disciples carries profound theological significance in establishing the physical reality of Christ's resurrection. Against proto-Gnostic and docetic tendencies that would deny Jesus' physical resurrection, Luke emphasizes that the risen Christ had a tangible, material body capable of consuming food—an action impossible for a ghost or spiritual apparition. This detail reinforces Luke's careful apologetic in his Gospel (Luke 24:36-43), where Jesus explicitly invites the disciples to touch him and eats fish to prove he is not a spirit. Theologically, this established the resurrection as transformative but physical—Jesus has a glorified body but one with genuine materiality. This detail becomes doctrinally crucial for early Christianity's insistence on bodily resurrection against Greek philosophical views that saw escape from the body as salvation. By highlighting this physical act of eating, Luke grounds the nascent church's mission in the historical reality of the resurrection, providing a strong foundation for the apostolic witness that follows throughout Acts."
+    },
+    {
+      "id": "acts-theologian-3",
+      "text": "What theological pattern for church growth does Acts 1:8 establish?",
+      "options": [
+        "Growth through political influence",
+        "Growth through military conquest",
+        "Growth through cultural adaptation",
+        "Growth through Spirit-empowered witness in expanding geographical circles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Acts 1:8",
+      "explanation": "Acts 1:8 establishes a foundational theological pattern for church growth that serves as both prophecy and programmatic outline for the entire book. Jesus' statement, 'You will receive power when the Holy Spirit comes on you; and you will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth,' reveals several theological principles: First, the Holy Spirit is the essential source of power for authentic witness—human effort alone is insufficient. Second, witness (μάρτυρες) is the primary mode of church expansion, not political influence, cultural power, or military conquest. Third, the geographical progression outlines concentric circles of mission that systematically move from cultural center (Jerusalem) to cultural boundaries (ends of earth), crossing significant ethnic and social barriers. This pattern unfolds throughout Acts: chapters 1-7 focus on Jerusalem, chapters 8-12 on Judea and Samaria, and chapters 13-28 on expanding to the Gentile world, culminating in Rome. The verse thus presents mission as divinely empowered, testimony-centered, barrier-crossing, and universally expansive—a theological framework that has guided missiological understanding throughout church history."
+    },
+    {
+      "id": "acts-theologian-4",
+      "text": "What theological significance does Pentecost have in relation to Old Testament events?",
+      "options": [
+        "It reverses the confusion of languages at Babel",
+        "It fulfills the Sinai covenant with new hearts and the Spirit",
+        "It represents the firstfruits of the gospel harvest",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Acts 2:1-41",
+      "explanation": "Pentecost carries rich theological significance related to multiple Old Testament events, creating a tapestry of fulfillment and new beginning. First, the miraculous speaking in various languages reverses Babel's confusion (Genesis 11:1-9), as God unites what was divided through language, creating a new humanity in Christ that transcends linguistic barriers. Second, Pentecost occurred fifty days after Passover, paralleling how God gave the Law at Sinai shortly after the first Passover, thus fulfilling Jeremiah 31:31-34 and Ezekiel 36:26-27's promises of a new covenant with God's law written on hearts through the indwelling Spirit. Third, as the Feast of Weeks (Pentecost) celebrated the firstfruits of harvest (Exodus 23:16), the Spirit's outpouring inaugurated the gospel's harvest of souls, beginning with 3,000 converts. This theological convergence demonstrates how Luke presents Pentecost as the pivotal fulfillment of multiple Old Testament themes and the inauguration of the new covenant community."
+    },
+    {
+      "id": "acts-theologian-5",
+      "text": "What theological concept about the church does Acts 2:42-47 establish?",
+      "options": [
+        "The church as a building for worship",
+        "The church as a political organization",
+        "The church as a community with shared spiritual practices and mutual care",
+        "The church as a hierarchical institution"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 2:42-47",
+      "explanation": "Acts 2:42-47 establishes a foundational theological concept of the church (ekklesia) as a community defined by shared spiritual practices and mutual care rather than by institutional structures or physical buildings. This passage presents four core spiritual practices that shaped the early community: apostolic teaching, fellowship (koinonia), breaking of bread, and prayers. These practices created both vertical connection with God and horizontal connection among believers. The radical economic sharing ('they had everything in common') and meeting of needs demonstrates that authentic spiritual community produces tangible social expressions. Luke emphasizes both the inward aspects of community (devotion to teaching and worship) and outward manifestations (generosity and witness). This theological portrait presents the church not primarily as an institution but as a Spirit-formed community where individual transformation leads to social transformation. The daily gathering ('Day by day') and communal meals ('breaking bread in their homes') highlight how this community permeated everyday life rather than being confined to formal worship settings. This communal model became paradigmatic for understanding the church's essential nature throughout Christian history."
+    },
+    {
+      "id": "acts-theologian-6",
+      "text": "What theological principle about healing is illustrated in Peter's healing of the lame man?",
+      "options": [
+        "Healing is primarily about physical restoration",
+        "Healing comes through the name (authority) of Jesus Christ, not human power",
+        "Healing is only for those with sufficient faith",
+        "Healing is a reward for righteous living"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 3:1-16",
+      "explanation": "Peter's healing of the lame man establishes the theological principle that healing comes through the name and authority of Jesus Christ rather than human power or merit. When Peter declares, 'Silver and gold I do not have, but what I do have I give you. In the name of Jesus Christ of Nazareth, walk' (3:6), he identifies Jesus' authority as the source of healing power. This theological point is reinforced in Peter's subsequent explanation: 'Why do you stare at us as if by our own power or godliness we had made this man walk?' (3:12), and 'By faith in the name of Jesus, this man whom you see and know was made strong' (3:16). This episode establishes that the apostles are not independent miracle workers but channels of Christ's continuing ministry through them. The healing serves multiple theological purposes: it authenticates the apostolic message, demonstrates the resurrection power of the ascended Christ, and shows continuity between Jesus' earthly ministry of healing and the church's ongoing ministry. Additionally, the healing of lameness symbolizes the restoration that comes through the gospel, enabling those spiritually 'lame' to 'walk' in new life."
+    },
+    {
+      "id": "acts-theologian-7",
+      "text": "What theological view of Christ's death is presented in Peter's sermon in Acts 3?",
+      "options": [
+        "Christ died as a martyr only",
+        "Christ died accidentally due to political circumstances",
+        "Christ's death fulfilled God's sovereign plan while humans remain responsible for their actions",
+        "Christ died primarily as an example of self-sacrifice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 3:13-18",
+      "explanation": "In Acts 3:13-18, Peter presents a sophisticated theological understanding of Christ's death that holds in tension divine sovereignty and human responsibility. He directly accuses his audience of rejecting and killing Jesus (3:13-15), emphasizing human culpability. Yet he simultaneously affirms that these events fulfilled what 'God foretold by the mouth of all the prophets, that his Christ would suffer' (3:18). This paradoxical perspective avoids two theological extremes: it neither absolves humans of moral responsibility by appealing to divine determinism ('God made it happen'), nor does it portray Christ's death as merely a human tragedy outside God's control. Instead, Peter articulates a view where human actions, even sinful ones, mysteriously accomplish God's sovereign purposes without diminishing human accountability. This theological framework allows Peter to both confront his hearers with their guilt and offer them forgiveness through the very death they helped cause. The death of Christ is thus presented as both the greatest human crime and the fulfillment of God's redemptive plan—a perspective that becomes central to early Christian understanding of the crucifixion throughout the New Testament."
+    },
+    {
+      "id": "acts-theologian-8",
+      "text": "What theological principle is illustrated in the deaths of Ananias and Sapphira?",
+      "options": [
+        "The church should execute those who lie",
+        "God's holiness demands integrity in the community of faith",
+        "Generosity is the only acceptable Christian virtue",
+        "Church leaders have power over life and death"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 5:1-11",
+      "explanation": "The dramatic account of Ananias and Sapphira illustrates the theological principle that God's holiness demands integrity in the community of faith. This episode occurs at a critical juncture in the early church's formation and establishes several theological points: First, it reveals that the church is not merely a human organization but a divine creation where God's presence dwells—lying to the church is lying to the Holy Spirit (5:3) and to God (5:4). Second, it demonstrates that sin threatening the community's integrity is serious, particularly when it involves deception cloaked as spirituality. The issue wasn't their retention of some proceeds (Peter affirms this was their right), but their pretense of total generosity while secretly withholding portions—hypocrisy that undermined community trust. Third, the severity of the judgment emphasizes that the nascent church's purity was essential for its founding integrity. This account presents a theological perspective on the church as a holy community where God's presence demands truthfulness. However, the text gives no indication that the apostles or church were to replicate this divine judgment, nor does it establish execution as a normative church practice for sin."
+    },
+    {
+      "id": "acts-theologian-9",
+      "text": "What theological perspective on suffering is illustrated when the apostles rejoiced after being flogged?",
+      "options": [
+        "Christians should seek suffering as a good in itself",
+        "Suffering should be avoided at all costs",
+        "Suffering for Christ's name is a privilege that identifies believers with Jesus",
+        "Suffering is always a punishment for sin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 5:40-41",
+      "explanation": "The apostles' rejoicing after being flogged (Acts 5:41) illustrates a profound theological perspective on suffering unique to Christian faith: suffering for Christ's name is considered a privilege that identifies believers with Jesus. Luke records that they rejoiced 'because they had been counted worthy of suffering disgrace for the Name.' This response reveals several theological dimensions: First, it reconceptualizes suffering from misfortune to honor when endured for Christ's sake. Second, it reflects Jesus' beatitude, 'Blessed are you when people insult you, persecute you...' (Matthew 5:11-12). Third, it establishes participation in Christ's sufferings as a badge of authentic discipleship, creating solidarity with him. This perspective doesn't glorify suffering itself (option A) but recognizes its redemptive meaning when connected to faithful witness. The apostles' joy stands in stark contrast to natural human responses of resentment, fear, or compromise when facing persecution. This theological paradigm became foundational for early Christian communities facing hostility and explains how the church could flourish despite opposition. It distinguishes between general suffering (which carries no inherent spiritual value) and suffering specifically for Christ, which the apostles considered an honor that confirmed their authentic connection to Jesus."
+    },
+    {
+      "id": "acts-theologian-10",
+      "text": "What theological understanding about church leadership emerges from the appointment of the seven in Acts 6?",
+      "options": [
+        "Leaders should focus on their areas of gifting with proper delegation",
+        "Only apostles have real authority in the church",
+        "Service roles are less important than teaching roles",
+        "Church leadership should be restricted to one ethnicity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Acts 6:1-7",
+      "explanation": "Acts 6:1-7 presents a theological understanding of church leadership that emphasizes focus on areas of gifting with proper delegation, establishing several important principles. First, it recognizes the equal importance but distinct nature of different ministry functions—both the apostles' 'prayer and ministry of the word' and the seven's practical service are essential and sacred. The text avoids creating a hierarchy where practical service is devalued (rejecting option C). Second, it establishes that leadership should respond to community needs, including cultural tensions (Hellenistic widows being overlooked). Third, it demonstrates that leadership selection should be based on spiritual qualifications ('full of the Spirit and wisdom') rather than status, ethnicity, or mere administrative ability. Fourth, it shows that proper leadership structure facilitates church growth ('the number of disciples increased rapidly'). This episode established a theological foundation for differentiated but complementary ministry roles, where leaders focus on their areas of gifting while ensuring all essential functions are fulfilled. This understanding influenced subsequent Christian leadership models, emphasizing both the importance of all ministry functions and the need for leaders to focus rather than attempt to do everything personally."
+    },
+    {
+      "id": "acts-theologian-11",
+      "text": "What theological perspective on the temple does Stephen's speech develop?",
+      "options": [
+        "The temple is eternally central to true worship",
+        "The temple was never part of God's plan",
+        "God cannot be confined to man-made structures and true worship transcends physical locations",
+        "The temple will be rebuilt in the end times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 7:44-50",
+      "explanation": "Stephen's speech develops a nuanced theological perspective on the temple that challenges its absolutization while affirming its place in salvation history. Stephen doesn't reject the temple entirely (option B) but contextualizes it within a broader theological framework. Drawing on Isaiah 66:1-2, he declares, 'the Most High does not live in houses made by human hands' (7:48), establishing that God's presence transcends physical structures. Stephen's historical survey shows that God revealed himself to Abraham, Moses, and others outside the land and temple, demonstrating that divine-human encounter isn't geographically restricted. He acknowledges the temple's legitimacy ('Solomon built a house for him') while preventing its idolization. This theology directly challenged the accusation that he spoke against the 'holy place' (6:13) by showing that his perspective was rooted in Scripture and Israel's history. This perspective anticipates the gospel's expansion beyond Jerusalem and temple-centered worship to embrace Gentiles. Stephen thus develops a theology where the temple has legitimate but limited significance—it was part of God's plan but never intended to confine divine presence or become the ultimate focus of worship."
+    },
+    {
+      "id": "acts-theologian-12",
+      "text": "What theological understanding about baptism is presented in the conversion of the Ethiopian eunuch?",
+      "options": [
+        "Baptism is only for those with extensive theological training",
+        "Baptism requires the approval of Jerusalem leadership",
+        "Baptism follows understanding and belief in the gospel message",
+        "Baptism is not necessary for Gentile converts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 8:26-38",
+      "explanation": "The Ethiopian eunuch's conversion presents a theological understanding of baptism as following understanding of and belief in the gospel message, establishing a pattern of comprehension, faith, and then baptism. Several theological principles emerge: First, baptism requires prior understanding—Philip explains Isaiah 53 and its fulfillment in Jesus before baptism occurs. Second, baptism follows personal faith—the eunuch's request for baptism is predicated on his belief (as evidenced in some manuscripts by his confession, 'I believe that Jesus Christ is the Son of God'). Third, baptism doesn't require extensive theological training (rejecting option A) or formal ecclesiastical approval from Jerusalem (rejecting option B). Fourth, baptism is appropriate for all believers, including those traditionally excluded (as a eunuch, he was barred from full participation in temple worship). This account also demonstrates that baptism retains its importance for non-Jewish converts (rejecting option D). The narrative establishes a theological sequence where understanding leads to faith, which is then expressed and sealed through baptism. This Ethiopian's baptism also anticipates the gospel's universal scope, reaching 'the ends of the earth' (1:8) and crossing significant ethnic, geographic, and social boundaries."
+    },
+    {
+      "id": "acts-theologian-13",
+      "text": "What theological significance does Paul's conversion have for understanding God's sovereignty?",
+      "options": [
+        "God only calls those who are already seeking Him",
+        "God can transform even the most hostile opponent into His servant",
+        "God's election is based on human merit",
+        "God's plans can be thwarted by human resistance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 9:1-19",
+      "explanation": "Paul's dramatic conversion presents profound theological implications for understanding divine sovereignty. As Christianity's most zealous persecutor, actively 'breathing threats and murder against the disciples' (9:1), Paul exemplifies the furthest point from seeking God or meriting divine favor through his actions toward the church. His transformation demonstrates that God's sovereign choice operates independently of human merit or prior spiritual seeking, directly contradicting options A and C. The radical nature of this conversion—from chief persecutor to chief apostle—reveals the unlimited scope of divine sovereignty to transform even the most determined opponent. Paul's later reflections on his conversion consistently emphasize God's sovereign grace: 'He who had set me apart before I was born, and who called me by his grace' (Galatians 1:15). This episode also establishes that divine sovereignty works not by coercion but through transformation of the will—Paul asks, 'What shall I do, Lord?' indicating a complete reorientation of his volition. The sovereignty displayed in Paul's conversion became foundational for his theological understanding of election and grace developed in his epistles, and provided the early church with powerful testimony to God's ability to overcome even the most determined opposition."
+    },
+    {
+      "id": "acts-theologian-14",
+      "text": "What theological barrier was broken in Peter's vision and visit to Cornelius?",
+      "options": [
+        "The idea that some foods are unclean for Christians",
+        "The idea that Gentiles must become Jews to be included in God's people",
+        "The idea that Romans could not become Christians",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Acts 10:1-48",
+      "explanation": "Peter's vision and subsequent visit to Cornelius marks one of the most significant theological developments in Acts, breaking multiple deeply entrenched barriers simultaneously. First, the vision of clean and unclean animals directly challenged Jewish dietary restrictions, with God's declaration 'Do not call anything impure that God has made clean' (10:15). Second, Peter explicitly recognizes that Gentiles could be accepted by God without first converting to Judaism: 'I now realize how true it is that God does not show favoritism but accepts from every nation the one who fears him' (10:34-35). Third, the specific inclusion of Romans—representatives of the occupying imperial power most hated by Jews—was particularly revolutionary. The Holy Spirit's falling on uncircumcised Gentiles (10:44-46) provided divine confirmation of this theological breakthrough. This event represents a decisive shift from ethnic particularism to universal inclusion in God's people based on faith rather than ethnic identity or ritual observance. It established that the Gentile mission was not a human innovation but divine initiative, and that full inclusion without prior conversion to Judaism was God's intent. This theological breakthrough became the foundation for the Jerusalem Council's decision (Acts 15) and Paul's subsequent mission to the Gentile world."
+    },
+    {
+      "id": "acts-theologian-15",
+      "text": "What theological principle about the Holy Spirit is demonstrated in the conversion of Cornelius' household?",
+      "options": [
+        "The Spirit is only given through apostolic laying on of hands",
+        "The Spirit comes only to those who speak in tongues",
+        "The Spirit is given by God's sovereign choice to those who believe, regardless of ethnicity",
+        "The Spirit is given only after baptism"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Acts 10:44-48",
+      "explanation": "The conversion of Cornelius' household demonstrates the theological principle that the Holy Spirit is given by God's sovereign choice to those who believe, regardless of their ethnicity or ritual status. This event establishes several important theological points about the Spirit's work: First, it refutes the notion that the Spirit comes only through apostolic mediation (contradicting option A), as the Spirit fell on the Gentiles before Peter had laid hands on them or even finished his sermon. Second, it demonstrates that the Spirit precedes baptism rather than following it (contradicting option D), reversing the sequence seen at Pentecost. Third, while speaking in tongues occurred, the text presents this as evidence of the Spirit's presence rather than a prerequisite for receiving the Spirit (contradicting option B). Most significantly, this event establishes that Gentiles could receive the same Spirit-gift as Jewish believers without first becoming Jewish proselytes, demonstrating the Spirit's impartiality. Peter's later defense appeals precisely to this theological point: 'God gave them the same gift he gave us... who was I to think that I could stand in God's way?' (11:17). This theological breakthrough became the definitive evidence that full Gentile inclusion was God's initiative, not human innovation, and formed the foundation for the Jerusalem Council's decision in Acts 15."
+    },
+    {
+      "id": "acts-theologian-16",
+      "text": "What theological understanding about Christian identity emerges from the Jerusalem Council?",
+      "options": [
+        "Christian identity is tied to Jewish ritual observance",
+        "Christian identity is based on faith in Christ, not works of the law",
+        "Christian identity is determined by apostolic decree only",
+        "Christian identity is primarily ethnic"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 15:1-29",
+      "explanation": "The Jerusalem Council represents a pivotal theological moment where the early church formally defined Christian identity as based on faith in Christ rather than adherence to Jewish ritual law. This council addressed the fundamental question: 'Must Gentiles become Jewish (through circumcision and law observance) to be genuine Christians?' Peter's argument establishes the theological foundation: 'God...made no distinction between us and them, for he purified their hearts by faith' (15:9) and salvation comes 'through the grace of our Lord Jesus' (15:11). James confirms this with scriptural support from Amos. The council's decision—to require only minimal prohibitions related to idolatry and sexual immorality while not imposing circumcision or full Torah observance—affirms that Christian identity is rooted in faith in Christ rather than ethnic or ritual markers. While respecting Jewish sensibilities through certain prohibitions, the council established faith as the defining characteristic of Christian identity. This theological framework facilitated the inclusion of Gentiles without requiring them to culturally become Jews, creating a new identity that transcended previous ethnic and religious boundaries. The minimal prohibitions weren't presented as a means of salvation but as practices facilitating fellowship between Jewish and Gentile believers. This understanding of Christian identity became foundational for Paul's subsequent mission and theology."
+    },
+    {
+      "id": "acts-theologian-17",
+      "text": "What theological perspective on divine guidance is illustrated in Paul's Macedonian call?",
+      "options": [
+        "God guides through open and closed doors along with direct revelation",
+        "God only guides through dreams and visions",
+        "God's guidance comes only through Scripture",
+        "God's guidance comes only through church authorities"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Acts 16:6-10",
+      "explanation": "Paul's Macedonian call illustrates a multifaceted theological perspective on divine guidance that combines various modes of direction. The narrative shows a complex interplay between: 1) closed doors—'the Holy Spirit had forbidden them to speak the word in Asia' and 'the Spirit of Jesus did not allow them' to enter Bithynia; 2) geographical exploration as they attempted different routes; and 3) direct revelation through a night vision of a Macedonian man pleading for help. This pattern reveals that God guides through both negative constraints (closed doors) and positive direction (vision), with human reasoning functioning in the process of discernment. Notably, the text doesn't detail how the Spirit prevented their Asian mission—whether through external circumstances, internal conviction, prophetic utterance, or other means—suggesting flexibility in how divine prohibition might be experienced. The collective discernment process is also significant: 'we concluded that God had called us' (16:10), indicating that interpretation of guidance involved communal discernment rather than purely individual judgment. This theological perspective avoids both the extremes of passive waiting for direct revelation and purely pragmatic decision-making, instead presenting divine guidance as an active partnership between God's sovereign direction and human discernment within a community of faith."
+    },
+    {
+      "id": "acts-theologian-18",
+      "text": "What theological approach to evangelism does Paul demonstrate at the Areopagus?",
+      "options": [
+        "Condemning all aspects of pagan culture",
+        "Finding points of contact in culture while correcting misunderstandings",
+        "Demanding immediate acceptance of Jewish practices",
+        "Requiring philosophical training before conversion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 17:22-34",
+      "explanation": "Paul's Areopagus address demonstrates a sophisticated theological approach to cross-cultural evangelism that finds points of contact within the target culture while correcting misunderstandings. Rather than condemning Athenian culture wholesale (option A) or requiring adherence to Jewish practices (option C), Paul begins with cultural bridge-building: acknowledging their religiosity, citing their altar 'To an Unknown God,' and quoting their own poets ('we are his offspring'). Yet he simultaneously corrects fundamental theological misconceptions, particularly about divine nature (God doesn't dwell in temples or need human service) and proper worship. Paul presents core theological truths—God as Creator, sovereign Lord, source of life, and righteous Judge—in language accessible to philosophical Greeks without compromising essential content. His method acknowledges truth elements within pagan thought while redirecting them toward proper understanding, creating what theologians call 'points of contact' for the gospel. Paul contextualizes his message by minimizing Jewish scriptural references (which would be unfamiliar to his audience) and emphasizing concepts more accessible to Greek hearers. This demonstrates a theological principle that while the gospel's content remains unchangeable, its presentation can be contextualized to address different cultural frameworks—a missionary approach later developed in Christian theology as 'contextualization' or 'critical contextualization.'"
+    },
+    {
+      "id": "acts-theologian-19",
+      "text": "What theological understanding of the church does Paul present in his speech to the Ephesian elders?",
+      "options": [
+        "The church is primarily an organization with bylaws",
+        "The church is God's possession purchased with Christ's blood, requiring careful shepherding",
+        "The church is merely a human institution",
+        "The church exists primarily for social activities"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 20:28-32",
+      "explanation": "In his farewell speech to the Ephesian elders, Paul articulates a profound theological understanding of the church as God's blood-purchased possession requiring careful shepherding. This theology includes several interconnected dimensions: First, divine ownership—the church belongs to God, who 'obtained' or 'acquired' it with his own blood (20:28), referring to Christ's sacrificial death and establishing the church's immense value. Second, leadership responsibility—elders are to 'pay careful attention' and 'care for' (poimainein, 'shepherd') the church, imagery drawing on both Old Testament shepherding metaphors and Jesus' instruction to Peter to 'feed my sheep.' Third, accountability—leaders are appointed by the Holy Spirit and ultimately answerable to God, creating a sacred trust. Fourth, vulnerability—the church faces dangers from both external 'fierce wolves' and internal false teachers, requiring vigilant protection. This theological understanding presents the church not primarily as an organization defined by structures (option A) or a merely human institution (option C), but as a divinely established community of immeasurable worth requiring sacrificial leadership. Paul's emphasis on teaching 'the whole counsel of God' (20:27) and commending them to 'the word of his grace' (20:32) further establishes that theological instruction and God's grace are essential for the church's health and growth."
+    },
+    {
+      "id": "acts-theologian-20",
+      "text": "What theological perspective on divine providence is illustrated in Paul's journey to Rome?",
+      "options": [
+        "God's purposes are easily thwarted by human opposition",
+        "God's purposes advance through human free choices and even opposition",
+        "God's purposes exclude human participation",
+        "God's purposes only advance through miraculous intervention"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Acts 21-28",
+      "explanation": "Paul's journey to Rome in Acts 21-28 illustrates a sophisticated theological perspective on divine providence where God's purposes advance through, rather than despite, human free choices and even opposition. This narrative portrays divine providence working through multiple dimensions: First, through human opposition—Paul's arrest, intended to stop his ministry, instead creates new opportunities to testify before rulers and eventually reach Rome. Second, through natural events—the storm and shipwreck, rather than preventing Paul's arrival in Rome, display God's protection and create witness opportunities. Third, through human decisions—the Roman legal system, centurions' interventions, and even the sailors' actions all unwittingly advance God's purpose. Luke frames this theological perspective explicitly through divine assurances: 'You must stand trial before Caesar' (27:24) and earlier, 'As you have testified about me in Jerusalem, so you must also testify in Rome' (23:11). The narrative presents a view of providence where God's purposes are neither thwarted by opposition (option A) nor accomplished apart from human participation (option C), nor dependent solely on miraculous intervention (option D). Instead, it portrays God working through the complex interplay of human freedom, natural events, and occasional divine intervention to accomplish his purposes. This nuanced understanding of providence becomes the theological framework for understanding the unstoppable advance of the gospel despite opposition, the book's major theme."
+    }
+  ]
+}

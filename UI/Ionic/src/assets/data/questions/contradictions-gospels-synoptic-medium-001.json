@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-gos-syn-med-001",
+      "text": "What contradiction exists between Matthew and Luke regarding the centurion's approach to Jesus about his servant?",
+      "options": [
+        "Matthew says the centurion came directly to Jesus, while Luke says he sent Jewish elders and friends",
+        "Matthew says the servant was dying, while Luke says he was already dead",
+        "Matthew says Jesus went to the house, while Luke says he refused to go",
+        "There is no contradiction - both accounts describe the same approach method"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 8:5-13; Luke 7:1-10"
+    },
+    {
+      "id": "cont-gos-syn-med-002",
+      "text": "How do Matthew and Mark differ in their accounts of Jairus's daughter when he first approaches Jesus?",
+      "options": [
+        "Matthew says she has already died, while Mark says she is dying",
+        "Matthew says she is sick, while Mark says she is possessed",
+        "Matthew says Jairus is a ruler, while Mark says he is a teacher",
+        "Both accounts agree that she was dying when Jairus first came"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 9:18-19; Mark 5:22-23"
+    },
+    {
+      "id": "cont-gos-syn-med-003",
+      "text": "What discrepancy exists between Matthew and Mark regarding the blind men healed near Jericho?",
+      "options": [
+        "Matthew mentions two blind men, while Mark mentions only one (Bartimaeus)",
+        "Matthew says it happened when entering Jericho, while Mark says when leaving",
+        "Matthew says they followed Jesus, while Mark says they stayed behind",
+        "The accounts are identical in all details"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 20:29-34; Mark 10:46-52"
+    },
+    {
+      "id": "cont-gos-syn-med-004",
+      "text": "How do Matthew and Mark differ in their descriptions of when the fig tree withered after Jesus cursed it?",
+      "options": [
+        "Matthew says it withered immediately, while Mark says they noticed it the next day",
+        "Matthew says it took three days, while Mark says it was immediate",
+        "Matthew says it never withered, while Mark says it died instantly",
+        "Both gospels agree it withered the next morning"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 21:18-20; Mark 11:12-14, 20-21"
+    },
+    {
+      "id": "cont-gos-syn-med-005",
+      "text": "What contradiction appears between Matthew/Mark and Luke regarding Peter's denials and the rooster crowing?",
+      "options": [
+        "Matthew and Mark mention the rooster crowing twice, while Luke mentions it crowing once",
+        "Luke mentions the rooster crowing twice, while Matthew and Mark mention it once",
+        "Matthew mentions twice, Mark once, and Luke three times",
+        "All three gospels consistently mention the rooster crowing twice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 26:34, 74-75; Mark 14:30, 72; Luke 22:34, 60-61"
+    },
+    {
+      "id": "cont-gos-syn-med-006",
+      "text": "How do the Gospel accounts differ regarding Judas's method of identifying Jesus during the betrayal?",
+      "options": [
+        "All accounts consistently describe the kiss as the predetermined signal",
+        "Matthew and Mark mention a kiss, while Luke mentions a different signal",
+        "John's account lacks the kiss detail found in the synoptic gospels",
+        "Only Luke mentions the kiss, while others describe verbal identification"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 26:47-50; Mark 14:43-46; Luke 22:47-48; John 18:1-12"
+    },
+    {
+      "id": "cont-gos-syn-med-007",
+      "text": "What variation exists in the Gospel accounts regarding the inscription on Jesus's cross?",
+      "options": [
+        "Each Gospel records a slightly different wording of the inscription",
+        "Only Matthew mentions an inscription",
+        "All four Gospels record identical wording",
+        "Mark and Luke omit any mention of an inscription"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 27:37; Mark 15:26; Luke 23:38; John 19:19"
+    },
+    {
+      "id": "cont-gos-syn-med-008",
+      "text": "How do the Gospels differ in identifying which women were present at Jesus's crucifixion?",
+      "options": [
+        "Each Gospel provides identical lists of women present",
+        "Each Gospel mentions different groups of women with some overlap",
+        "Only John mentions women being present at the crucifixion",
+        "Matthew and Mark agree completely, while Luke and John differ"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 27:55-56; Mark 15:40-41; Luke 23:49; John 19:25"
+    },
+    {
+      "id": "cont-gos-syn-med-009",
+      "text": "What contradiction exists between the Gospel accounts regarding Joseph of Arimathea's relationship to Jesus?",
+      "options": [
+        "Matthew calls him a rich disciple, while Mark calls him a respected council member waiting for God's kingdom",
+        "Luke says he was a secret follower, while John says he was bold and public",
+        "Mark presents him as seeking God's kingdom, while John describes him as a secret disciple",
+        "All accounts consistently describe him as a wealthy, secret disciple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 27:57; Mark 15:43; Luke 23:50-51; John 19:38"
+    },
+    {
+      "id": "cont-gos-syn-med-010",
+      "text": "How do Matthew and Mark differ from Luke regarding the timing of the resurrection discovery?",
+      "options": [
+        "Matthew and Mark say 'very early in the morning,' while Luke says 'at early dawn'",
+        "All three use identical timing descriptions",
+        "Matthew says midday, while Mark and Luke say early morning",
+        "The timing descriptions reveal different theological emphases rather than contradictions"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Matthew 28:1; Mark 16:2; Luke 24:1"
+    }
+  ]
+}

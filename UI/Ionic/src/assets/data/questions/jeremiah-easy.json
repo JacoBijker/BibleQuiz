@@ -1,0 +1,266 @@
+{
+  "bookId": "jeremiah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "jeremiah-easy-1",
+      "text": "Who was Jeremiah's father?",
+      "options": [
+        "Hilkiah",
+        "Josiah",
+        "Shaphan",
+        "Zedekiah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 1:1"
+    },
+    {
+      "id": "jeremiah-easy-2",
+      "text": "What was Jeremiah's hometown?",
+      "options": [
+        "Jerusalem",
+        "Bethlehem",
+        "Anathoth",
+        "Tekoa"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 1:1"
+    },
+    {
+      "id": "jeremiah-easy-3",
+      "text": "What did God say when Jeremiah protested that he was too young to be a prophet?",
+      "options": [
+        "\"Wait until you are older\"",
+        "\"Do not say, 'I am too young'\"",
+        "\"Find someone else\"",
+        "\"Learn from the elders first\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 1:7"
+    },
+    {
+      "id": "jeremiah-easy-4",
+      "text": "What object did God show Jeremiah in his first vision?",
+      "options": [
+        "A basket of fruit",
+        "An almond branch",
+        "A potter's vessel",
+        "A bronze wall"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 1:11"
+    },
+    {
+      "id": "jeremiah-easy-5",
+      "text": "According to Jeremiah 2, what two evils had God's people committed?",
+      "options": [
+        "Idolatry and murder",
+        "Lying and stealing",
+        "Forsaking God and making their own cisterns",
+        "Breaking the Sabbath and dishonoring parents"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 2:13"
+    },
+    {
+      "id": "jeremiah-easy-6",
+      "text": "What did God tell Jeremiah not to do in Jeremiah 16?",
+      "options": [
+        "Speak to the king",
+        "Leave Jerusalem",
+        "Marry and have children",
+        "Pray for the people"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 16:2"
+    },
+    {
+      "id": "jeremiah-easy-7",
+      "text": "What object lesson did God have Jeremiah perform with a potter?",
+      "options": [
+        "Watching a vessel being reshaped",
+        "Breaking a completed vessel",
+        "Buying an expensive vessel",
+        "Making his own vessel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 18:1-6"
+    },
+    {
+      "id": "jeremiah-easy-8",
+      "text": "What did Jeremiah tell the exiles in Babylon to do?",
+      "options": [
+        "Revolt against Babylon",
+        "Return to Jerusalem immediately",
+        "Build houses and plant gardens",
+        "Fast and pray until deliverance came"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 29:5"
+    },
+    {
+      "id": "jeremiah-easy-9",
+      "text": "How long did Jeremiah prophesy that the Babylonian exile would last?",
+      "options": [
+        "40 years",
+        "70 years",
+        "100 years",
+        "400 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 29:10"
+    },
+    {
+      "id": "jeremiah-easy-10",
+      "text": "What famous promise does God make in Jeremiah 29:11?",
+      "options": [
+        "To restore the kingdom to Israel",
+        "To defeat all their enemies",
+        "Plans for welfare and not for evil, to give a future and a hope",
+        "To send the Messiah within a generation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 29:11"
+    },
+    {
+      "id": "jeremiah-easy-11",
+      "text": "What new thing does God promise to do in Jeremiah 31?",
+      "options": [
+        "Create a new heaven and earth",
+        "Send a new prophet",
+        "Make a new covenant",
+        "Build a new temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 31:31-34"
+    },
+    {
+      "id": "jeremiah-easy-12",
+      "text": "What symbolic action did Jeremiah perform with a clay jar?",
+      "options": [
+        "Filled it with water",
+        "Broke it in front of the elders",
+        "Buried it by the Euphrates",
+        "Used it to collect tears"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 19:1-11"
+    },
+    {
+      "id": "jeremiah-easy-13",
+      "text": "What did Jeremiah wear around his neck as a visual aid to his prophecy?",
+      "options": [
+        "A golden chain",
+        "A wooden yoke",
+        "A silver collar",
+        "A crown of thorns"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 27:2"
+    },
+    {
+      "id": "jeremiah-easy-14",
+      "text": "What happened to Jeremiah during the siege of Jerusalem?",
+      "options": [
+        "He was killed by the Babylonians",
+        "He was imprisoned",
+        "He escaped to Egypt",
+        "He was taken to Babylon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 37:15-16"
+    },
+    {
+      "id": "jeremiah-easy-15",
+      "text": "What did Jeremiah purchase while Jerusalem was under siege?",
+      "options": [
+        "A field",
+        "A house",
+        "A vineyard",
+        "A flock of sheep"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 32:6-15"
+    },
+    {
+      "id": "jeremiah-easy-16",
+      "text": "What happened to Jeremiah's scroll after King Jehoiakim heard it read?",
+      "options": [
+        "He stored it in the temple",
+        "He sent it to Babylon",
+        "He cut it up and burned it",
+        "He gave it to the priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jeremiah 36:23"
+    },
+    {
+      "id": "jeremiah-easy-17",
+      "text": "Who was Jeremiah's scribe who wrote down his prophecies?",
+      "options": [
+        "Baruch",
+        "Seraiah",
+        "Gedaliah",
+        "Ebed-Melech"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 36:4"
+    },
+    {
+      "id": "jeremiah-easy-18",
+      "text": "What foreign king did Jeremiah say God called \"my servant\"?",
+      "options": [
+        "Pharaoh of Egypt",
+        "Nebuchadnezzar of Babylon",
+        "Cyrus of Persia",
+        "Ahaz of Syria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 25:9, 27:6"
+    },
+    {
+      "id": "jeremiah-easy-19",
+      "text": "Where was Jeremiah taken after Jerusalem fell to Babylon?",
+      "options": [
+        "Babylon",
+        "Egypt",
+        "Assyria",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 43:5-7"
+    },
+    {
+      "id": "jeremiah-easy-20",
+      "text": "What famous lament did Jeremiah make about the day of his birth?",
+      "options": [
+        "Blessed be the day I was born",
+        "Cursed be the day I was born",
+        "May my birth be forgotten",
+        "If only I had died at birth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jeremiah 20:14"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-geography-011",
+      "text": "What geographical contradiction exists between Judges 1:16 and 1 Samuel 15:6 regarding the location of the Kenites?",
+      "options": [
+        "They are placed in different geographical regions - with Judah versus with Amalek",
+        "Both passages place them in identical locations",
+        "One says they lived in cities, the other in tents",
+        "The Kenites are said to be in two different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Judges 1:16; 1 Samuel 15:6"
+    },
+    {
+      "id": "cont-geography-012",
+      "text": "What contradiction appears between Genesis 12:6 and Deuteronomy 11:30 regarding the location of the oak of Moreh?",
+      "options": [
+        "Different geographical references are given - Shechem versus 'beyond the Jordan'",
+        "Both passages describe the exact same location",
+        "One says it's an oak tree, the other says it's a cedar",
+        "The tree is said to be in two different countries"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 12:6; Deuteronomy 11:30"
+    },
+    {
+      "id": "cont-geography-013",
+      "text": "What geographical inconsistency exists between Numbers 21:4 and Deuteronomy 2:8 regarding the route around Edom?",
+      "options": [
+        "Numbers says they went around Edom, while Deuteronomy suggests they passed through Edomite territory",
+        "Both accounts describe identical routes with no differences",
+        "One says they went north, the other says they went south",
+        "The distance traveled is described differently in miles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 21:4; Deuteronomy 2:8"
+    },
+    {
+      "id": "cont-geography-014",
+      "text": "What contradiction exists between 2 Samuel 5:6-9 and 1 Chronicles 11:4-6 regarding the capture of Jerusalem?",
+      "options": [
+        "Different details about the geography and method of capture are provided",
+        "Both accounts describe identical geographical details",
+        "One says Jerusalem was captured, the other says it was given peacefully",
+        "The city is placed in different countries in each account"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 5:6-9; 1 Chronicles 11:4-6"
+    },
+    {
+      "id": "cont-geography-015",
+      "text": "What geographical problem exists between John 3:23 and the actual location of Aenon near Salim?",
+      "options": [
+        "The location 'because there was much water there' conflicts with the arid nature of proposed sites",
+        "The description perfectly matches all proposed geographical locations",
+        "Aenon is said to be near Jerusalem when it should be near Salim",
+        "The text places it on the Mediterranean coast"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "John 3:23"
+    },
+    {
+      "id": "cont-geography-016",
+      "text": "What contradiction appears between Judges 4:11 and Joshua 19:33 regarding the location of the oak in Zaanannim?",
+      "options": [
+        "Different tribal territories are associated with the same geographical landmark",
+        "Both passages assign it to the same tribal territory",
+        "One calls it an oak, the other calls it a cedar",
+        "The tree is said to be in two different valleys"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Judges 4:11; Joshua 19:33"
+    },
+    {
+      "id": "cont-geography-017",
+      "text": "What geographical inconsistency exists between 1 Kings 4:24 and the actual extent of Solomon's dominion?",
+      "options": [
+        "The described territory 'from Tiphsah to Gaza' is far larger than historically possible",
+        "The geographical boundaries exactly match archaeological evidence",
+        "The text describes only a small city-state, not a large kingdom",
+        "Gaza is placed on the wrong side of the Jordan River"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 4:24"
+    },
+    {
+      "id": "cont-geography-018",
+      "text": "What contradiction exists between Matthew 2:23 and Old Testament prophecies regarding Nazareth?",
+      "options": [
+        "Nazareth is not mentioned in the Old Testament, making the prophecy reference problematic",
+        "Multiple Old Testament passages clearly mention Nazareth by name",
+        "The prophecy is found in Daniel but not cited correctly",
+        "Nazareth is described as being in Egypt rather than Galilee"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 2:23"
+    },
+    {
+      "id": "cont-geography-019",
+      "text": "What geographical contradiction appears between Exodus 13:17-18 and Numbers 33:6-8 regarding the route out of Egypt?",
+      "options": [
+        "Different geographical paths and stopping points are described for the same journey",
+        "Both passages describe identical routes with matching stopping points",
+        "One describes a land route, the other a sea route",
+        "The destination is different in each account"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 13:17-18; Numbers 33:6-8"
+    },
+    {
+      "id": "cont-geography-020",
+      "text": "What geographical inconsistency exists between 2 Kings 14:25 and Amos 6:14 regarding Israel's northern and southern borders?",
+      "options": [
+        "Different northern and southern boundary points are specified for the same territorial extent",
+        "Both passages describe identical geographical boundaries",
+        "One describes eastern borders, the other western borders",
+        "The borders are said to change between summer and winter"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 14:25; Amos 6:14"
+    }
+  ]
+}

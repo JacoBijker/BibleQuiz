@@ -1,0 +1,266 @@
+{
+  "bookId": "1john",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1john-easy-1",
+      "text": "Who is the author of 1 John?",
+      "options": [
+        "Peter",
+        "Paul",
+        "John",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 1:1-4"
+    },
+    {
+      "id": "1john-easy-2",
+      "text": "What does John say God is in 1 John 1:5?",
+      "options": [
+        "Love",
+        "Light",
+        "Spirit",
+        "Truth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 1:5"
+    },
+    {
+      "id": "1john-easy-3",
+      "text": "According to 1 John, what happens if we confess our sins?",
+      "options": [
+        "We must do penance",
+        "We must pay restitution",
+        "God is faithful and just to forgive us",
+        "We must be baptized again"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 1:9"
+    },
+    {
+      "id": "1john-easy-4",
+      "text": "Who does John call our Advocate with the Father?",
+      "options": [
+        "The Holy Spirit",
+        "Angels",
+        "Saints",
+        "Jesus Christ"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 John 2:1"
+    },
+    {
+      "id": "1john-easy-5",
+      "text": "What does John say is a sign that we know God?",
+      "options": [
+        "We speak in tongues",
+        "We keep His commandments",
+        "We have wealth and prosperity",
+        "We have special knowledge"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 2:3"
+    },
+    {
+      "id": "1john-easy-6",
+      "text": "What are the three things that John says are 'of the world' in 1 John 2:16?",
+      "options": [
+        "Money, power, and fame",
+        "Lust of the flesh, lust of the eyes, and pride of life",
+        "Eating, drinking, and being merry",
+        "Gold, silver, and precious stones"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 2:16"
+    },
+    {
+      "id": "1john-easy-7",
+      "text": "What does John say we are called in 1 John 3:1?",
+      "options": [
+        "Servants of God",
+        "Children of God",
+        "Friends of Jesus",
+        "Disciples of Christ"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 3:1"
+    },
+    {
+      "id": "1john-easy-8",
+      "text": "According to 1 John 3:8, why did the Son of God appear?",
+      "options": [
+        "To teach us wisdom",
+        "To show us God's love",
+        "To destroy the works of the devil",
+        "To establish His kingdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 3:8"
+    },
+    {
+      "id": "1john-easy-9",
+      "text": "What does John say we should do for our brothers in need?",
+      "options": [
+        "Pray for them",
+        "Love them in word and talk only",
+        "Love in deed and in truth",
+        "Give them spiritual advice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 3:17-18"
+    },
+    {
+      "id": "1john-easy-10",
+      "text": "According to 1 John 4:1, what should we test?",
+      "options": [
+        "Our own hearts",
+        "The spirits",
+        "Our faith",
+        "Other believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 4:1"
+    },
+    {
+      "id": "1john-easy-11",
+      "text": "What does John say God is in 1 John 4:8?",
+      "options": [
+        "Light",
+        "Spirit",
+        "Love",
+        "Truth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 4:8"
+    },
+    {
+      "id": "1john-easy-12",
+      "text": "How has God shown His love to us according to 1 John 4:9?",
+      "options": [
+        "By creating the world for us",
+        "By giving us His commandments",
+        "By sending His only Son into the world",
+        "By answering our prayers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 4:9"
+    },
+    {
+      "id": "1john-easy-13",
+      "text": "According to 1 John 4:18, what does perfect love cast out?",
+      "options": [
+        "Hatred",
+        "Sin",
+        "Fear",
+        "Doubt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 4:18"
+    },
+    {
+      "id": "1john-easy-14",
+      "text": "What is the commandment John emphasizes that we have received from God?",
+      "options": [
+        "Worship God only",
+        "Keep the Sabbath",
+        "Honor your parents",
+        "Love one another"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 John 4:21"
+    },
+    {
+      "id": "1john-easy-15",
+      "text": "What does John say overcomes the world in 1 John 5:4?",
+      "options": [
+        "Love",
+        "Hope",
+        "Faith",
+        "Obedience"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 5:4"
+    },
+    {
+      "id": "1john-easy-16",
+      "text": "What does John say God has given us according to 1 John 5:11?",
+      "options": [
+        "Wisdom",
+        "Eternal life",
+        "Prosperity",
+        "Peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 5:11"
+    },
+    {
+      "id": "1john-easy-17",
+      "text": "Where does John say eternal life is found?",
+      "options": [
+        "In good works",
+        "In the church",
+        "In God's Son",
+        "In the commandments"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 5:11-12"
+    },
+    {
+      "id": "1john-easy-18",
+      "text": "What reason does John give for writing his letter in 1 John 5:13?",
+      "options": [
+        "So they would love one another",
+        "So they would know they have eternal life",
+        "So they would avoid false teachers",
+        "So they would follow the commandments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 John 5:13"
+    },
+    {
+      "id": "1john-easy-19",
+      "text": "What does John say the whole world lies in, according to 1 John 5:19?",
+      "options": [
+        "The power of the evil one",
+        "Darkness",
+        "Sin",
+        "Ignorance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 John 5:19"
+    },
+    {
+      "id": "1john-easy-20",
+      "text": "What is John's final exhortation in the letter?",
+      "options": [
+        "Keep yourselves in God's love",
+        "Abide in the light",
+        "Keep yourselves from idols",
+        "Love one another fervently"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 John 5:21"
+    }
+  ]
+}

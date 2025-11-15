@@ -1,0 +1,54 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Quick Play</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Quick Play Options</ion-card-title>
+    </ion-card-header>
+    
+    <ion-card-content>
+      <ion-list>
+        <ion-item>
+          <ion-label>Category</ion-label>
+          <ion-select [(ngModel)]="selectedCategory">
+            @for (category of categories; track category.value) {
+              <ion-select-option [value]="category.value">{{ category.label }}</ion-select-option>
+            }
+          </ion-select>
+        </ion-item>
+        
+        <ion-item>
+          <ion-label>Difficulty</ion-label>
+          <ion-select [(ngModel)]="selectedDifficulty">
+            @for (difficulty of difficulties; track difficulty.value) {
+              <ion-select-option [value]="difficulty.value">{{ difficulty.label }}</ion-select-option>
+            }
+          </ion-select>
+        </ion-item>
+        
+        <ion-item>
+          <ion-label>Number of Questions</ion-label>
+          <ion-select [(ngModel)]="numberOfQuestions">
+            @for (option of questionOptions; track option.value) {
+              <ion-select-option [value]="option.value">{{ option.label }}</ion-select-option>
+            }
+          </ion-select>
+        </ion-item>
+      </ion-list>
+      
+      <div class="start-button-container">
+        <ion-button expand="block" (click)="startQuickPlay()">
+          <ion-icon name="flash-outline" slot="start"></ion-icon>
+          Start Quiz
+        </ion-button>
+      </div>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

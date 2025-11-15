@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-laws-h-031",
+      "text": "How does the biblical requirement for territorial jurisdiction in legal matters (Deuteronomy 17:8-13, requiring cases to be brought 'to the place the Lord will choose') create tension with the universal application of biblical law as described in the Great Commission?",
+      "options": [
+        "The territorial system was meant to be temporary until Christ's universal kingdom, but this creates interpretive challenges about legal continuity",
+        "Both systems operate simultaneously without contradiction - territorial for civil matters, universal for spiritual matters",
+        "The territorial requirement was only for ritual cases, while moral laws were always universal",
+        "Modern scholarship shows these passages refer to different historical periods and legal systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 17:8-13; Matthew 28:19-20"
+    },
+    {
+      "id": "cont-laws-h-032",
+      "text": "What contradiction emerges when comparing Mesopotamian legal principles of international relations with biblical legal requirements for treating foreigners, particularly regarding the tension between Deuteronomy's exclusive covenant community and the inclusion of 'God-fearers' in Acts?",
+      "options": [
+        "The biblical legal framework evolved from exclusive nationalism to inclusive universalism, creating hermeneutical challenges",
+        "There is no contradiction - foreigners were always welcome if they converted fully to Judaism",
+        "The laws applied differently to different types of foreigners (sojourners vs. enemies)",
+        "These represent different dispensations with distinct legal requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 7:1-6; Acts 10:1-48; Ruth 1:16-17"
+    },
+    {
+      "id": "cont-laws-h-033",
+      "text": "How does the biblical legal requirement for military organization based on tribal divisions (Numbers 1-2) conflict with New Testament teachings on non-violence and the rejection of earthly warfare (Matthew 5:39, 2 Corinthians 10:4)?",
+      "options": [
+        "The Old Testament military laws were contextual for conquest, while New Testament non-violence represents the ultimate ethical ideal, creating interpretive tension",
+        "There is no conflict - the Old Testament describes historical events, not prescriptive laws",
+        "Both teachings coexist as different aspects of God's character (justice and mercy)",
+        "Military organization was for defense only, not aggression, which aligns with New Testament principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 1:1-54; Matthew 5:38-39; 2 Corinthians 10:3-4"
+    },
+    {
+      "id": "cont-laws-h-034",
+      "text": "What tension exists between ancient Near Eastern legal requirements for economic regulation (including debt forgiveness cycles) and the biblical legal framework that demands both Jubilee year economic reset (Leviticus 25) and continuous charitable giving (Deuteronomy 15:11)?",
+      "options": [
+        "The cyclical economic reset assumes systemic inequality will return, contradicting the ideal of continuous charity eliminating poverty",
+        "Both laws work together perfectly - continuous charity prevents the need for economic reset",
+        "The Jubilee was never actually practiced, so there's no real contradiction",
+        "These laws applied to different economic sectors and social classes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 25:8-55; Deuteronomy 15:7-11"
+    },
+    {
+      "id": "cont-laws-h-035",
+      "text": "How do biblical legal educational requirements that emphasize oral tradition and paternal teaching (Deuteronomy 6:4-9) create tension with the establishment of formal religious educational institutions and the Levitical teaching monopoly described in other passages?",
+      "options": [
+        "The tension reflects different periods: early familial education vs. later institutional centralization, creating questions about educational authority",
+        "Both systems operated simultaneously without conflict - families for basic education, Levites for advanced teaching",
+        "The Levitical system was only for ritual matters, not general education",
+        "Fathers taught sons while Levites taught the community - different audiences, no contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 6:4-9; 2 Chronicles 17:7-9; Nehemiah 8:1-8"
+    },
+    {
+      "id": "cont-laws-h-036",
+      "text": "What contradiction emerges between biblical legal requirements for religious integration in civil law (theocratic governance) and the artistic regulation that simultaneously demands creative freedom in craftsmanship while prohibiting graven images?",
+      "options": [
+        "The legal system requires religious conformity while artistic freedom demands creative expression, creating an irresolvable tension about cultural production",
+        "The prohibition only applied to idols for worship, not decorative or functional art",
+        "Artistic freedom was only restricted for religious objects, not secular craftsmanship",
+        "The tension is resolved by understanding 'graven images' as specifically referring to rival deities"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:4; Exodus 31:1-11; 1 Kings 7:13-47"
+    },
+    {
+      "id": "cont-laws-h-037",
+      "text": "How does the biblical legal framework for technological development that encourages innovation and skill (Exodus 31:1-6) create tension with environmental management laws that restrict resource use and mandate sabbath rest for the land?",
+      "options": [
+        "Technological progress naturally conflicts with environmental sustainability, and biblical law contains this same tension without resolution",
+        "The laws work in harmony - technology should serve environmental stewardship",
+        "Environmental laws only applied to agriculture, not technological development",
+        "The sabbath rest was only temporary until the land was restored"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 31:1-6; Leviticus 25:1-7; Deuteronomy 8:7-10"
+    },
+    {
+      "id": "cont-laws-h-038",
+      "text": "What tension exists between biblical legal requirements for environmental management that emphasize creation care and stewardship versus urban planning laws that prioritize human habitation and expansion, particularly regarding the Levitical cities and their pasturelands?",
+      "options": [
+        "The legal framework contains competing priorities between environmental preservation and human development needs, reflecting broader ecological tensions",
+        "The laws perfectly balance human needs with environmental care through careful planning",
+        "Urban planning laws only applied during the conquest period",
+        "Levitical cities were specifically designed to model environmental stewardship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 35:1-8; Genesis 1:28; Deuteronomy 8:7-10"
+    },
+    {
+      "id": "cont-laws-h-039",
+      "text": "How do biblical legal transportation regulations that mandate hospitality and free passage conflict with urban planning requirements for security and controlled access, as seen in the tension between cities of refuge (open access) and fortified cities (restricted access)?",
+      "options": [
+        "The legal system contains contradictory requirements for both openness and security, reflecting competing values of mercy and justice",
+        "Cities of refuge were special cases that didn't affect general urban planning principles",
+        "Fortified cities were only for military purposes, not civilian habitation",
+        "The laws operated at different governmental levels without conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 35:6-34; Deuteronomy 3:5; Nehemiah 2:8"
+    },
+    {
+      "id": "cont-laws-h-040",
+      "text": "What contradiction emerges between biblical legal communication systems that require truth-telling and transparent governance with legal systems that also protect through strategic silence and controlled information, as seen in espionage narratives like Rahab's deception?",
+      "options": [
+        "The legal framework simultaneously demands absolute truth while approving strategic deception, creating ethical contradictions about information management",
+        "Truth-telling applies to normal circumstances, while deception is justified in warfare",
+        "Rahab's actions were described, not approved - the text maintains ethical consistency",
+        "Different legal standards applied to Israelites versus non-Israelites"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:16; Joshua 2:1-24; 1 Samuel 21:1-9"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "acts",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "acts-medium-1",
+      "text": "What did Jesus say the disciples would be after receiving the Holy Spirit?",
+      "options": [
+        "Kings and priests",
+        "Sons and daughters of God",
+        "Witnesses in Jerusalem, Judea, Samaria, and the ends of the earth",
+        "The salt and light of the world"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 1:8"
+    },
+    {
+      "id": "acts-medium-2",
+      "text": "What were the two qualifications for the person who would replace Judas?",
+      "options": [
+        "Had to be a Levite and know the Law",
+        "Had to be with Jesus from John's baptism and a witness of the resurrection",
+        "Had to be chosen by Jesus and perform miracles",
+        "Had to be a relative of one of the apostles and able to read and write"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 1:21-22"
+    },
+    {
+      "id": "acts-medium-3",
+      "text": "What prophet did Peter quote in his sermon at Pentecost?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Joel",
+        "Ezekiel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 2:16-21"
+    },
+    {
+      "id": "acts-medium-4",
+      "text": "What did the early believers devote themselves to according to Acts 2?",
+      "options": [
+        "Fasting, prayers, and evangelism",
+        "The apostles' teaching, fellowship, breaking of bread, and prayers",
+        "Scripture study, good works, and tithing",
+        "Worship, service, and missions"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 2:42"
+    },
+    {
+      "id": "acts-medium-5",
+      "text": "At what gate of the temple was the lame man that Peter healed sitting?",
+      "options": [
+        "Beautiful Gate",
+        "Golden Gate",
+        "Nicanor Gate",
+        "Water Gate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Acts 3:2"
+    },
+    {
+      "id": "acts-medium-6",
+      "text": "What did Peter say silver and gold could not do?",
+      "options": [
+        "Buy salvation",
+        "Replace faith",
+        "Heal the lame man",
+        "Purchase the Holy Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 3:6"
+    },
+    {
+      "id": "acts-medium-7",
+      "text": "What did the religious leaders forbid the apostles to do after healing the lame man?",
+      "options": [
+        "Enter the temple",
+        "Heal on the Sabbath",
+        "Speak or teach in the name of Jesus",
+        "Collect money"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 4:18"
+    },
+    {
+      "id": "acts-medium-8",
+      "text": "Who was described as a Levite from Cyprus who sold a field and brought the money to the apostles?",
+      "options": [
+        "Ananias",
+        "Barnabas",
+        "Stephen",
+        "Philip"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 4:36-37"
+    },
+    {
+      "id": "acts-medium-9",
+      "text": "What was the response when the apostles were arrested and brought before the Sanhedrin the second time?",
+      "options": [
+        "\"We need to be more careful in our preaching\"",
+        "\"We must obey God rather than human beings\"",
+        "\"We will stop preaching as you command\"",
+        "\"We will appeal to Caesar\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 5:29"
+    },
+    {
+      "id": "acts-medium-10",
+      "text": "Who advised the Sanhedrin to leave the apostles alone, saying if their work was of human origin it would fail?",
+      "options": [
+        "Nicodemus",
+        "Joseph of Arimathea",
+        "Gamaliel",
+        "Caiaphas"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 5:34-39"
+    },
+    {
+      "id": "acts-medium-11",
+      "text": "What accusation was made against Stephen that led to his arrest?",
+      "options": [
+        "Blasphemy against Moses and God",
+        "Claiming to be the Messiah",
+        "Breaking the Sabbath",
+        "Threatening to destroy the temple"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Acts 6:11"
+    },
+    {
+      "id": "acts-medium-12",
+      "text": "What did Stephen see as he was being stoned?",
+      "options": [
+        "An army of angels",
+        "Moses and Elijah",
+        "The glory of God and Jesus standing at the right hand of God",
+        "The heavens opening with a bright light"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 7:55-56"
+    },
+    {
+      "id": "acts-medium-13",
+      "text": "What happened to the Ethiopian eunuch after Philip baptized him?",
+      "options": [
+        "He stayed with Philip",
+        "The Spirit took Philip away and the eunuch didn't see him again",
+        "He followed Philip to Samaria",
+        "He died and was resurrected"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 8:39"
+    },
+    {
+      "id": "acts-medium-14",
+      "text": "Who did God send to restore Saul's sight after his conversion?",
+      "options": [
+        "Peter",
+        "John",
+        "Ananias",
+        "Barnabas"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 9:10-18"
+    },
+    {
+      "id": "acts-medium-15",
+      "text": "What woman did Peter raise from the dead in Joppa?",
+      "options": [
+        "Sapphira",
+        "Lydia",
+        "Tabitha (Dorcas)",
+        "Priscilla"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 9:36-41"
+    },
+    {
+      "id": "acts-medium-16",
+      "text": "What was Cornelius' occupation?",
+      "options": [
+        "Tax collector",
+        "Fisherman",
+        "Centurion",
+        "Merchant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Acts 10:1"
+    },
+    {
+      "id": "acts-medium-17",
+      "text": "What vision did Peter see that prepared him to go to Cornelius' house?",
+      "options": [
+        "A bright light from heaven",
+        "A sheet with unclean animals being lowered",
+        "A Roman soldier praying",
+        "An angel with a sword"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 10:9-16"
+    },
+    {
+      "id": "acts-medium-18",
+      "text": "Who was the king that had James (John's brother) put to death with the sword?",
+      "options": [
+        "Herod Agrippa I",
+        "Herod Antipas",
+        "Herod the Great",
+        "Archelaus"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Acts 12:1-2"
+    },
+    {
+      "id": "acts-medium-19",
+      "text": "What happened to Herod after he accepted praise as a god?",
+      "options": [
+        "He repented and worshipped God",
+        "He was struck down by an angel and eaten by worms",
+        "He ordered the execution of Peter",
+        "He built a temple to honor God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 12:21-23"
+    },
+    {
+      "id": "acts-medium-20",
+      "text": "What was Lydia's occupation?",
+      "options": [
+        "Tentmaker",
+        "Seller of purple cloth",
+        "Fishmonger",
+        "Innkeeper"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Acts 16:14"
+    }
+  ]
+}

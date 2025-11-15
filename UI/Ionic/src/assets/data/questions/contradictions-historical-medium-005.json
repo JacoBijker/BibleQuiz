@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-hist-041",
+      "text": "What contradiction exists regarding chronological systems between regnal year dating in Kings/Chronicles and absolute dating methods for ancient Near Eastern events?",
+      "options": [
+        "Regnal years often overlap due to co-regencies, making biblical chronology appear longer than archaeological evidence suggests",
+        "Ancient Near Eastern records consistently confirm biblical regnal year calculations without discrepancy", 
+        "Biblical chronology is always shorter than archaeological dating due to incomplete records",
+        "Regnal year systems and absolute dating methods use identical calculation methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 15:1-2; 2 Chronicles 13:1-2; Assyrian eponym lists"
+    },
+    {
+      "id": "cont-hist-042",
+      "text": "How do geographic descriptions in biblical texts contradict archaeological evidence regarding ancient territorial boundaries?",
+      "options": [
+        "Biblical boundaries often represent idealized or theological concepts rather than historical realities",
+        "Archaeological evidence perfectly matches all biblical territorial descriptions",
+        "Biblical texts contain no geographic information that can be verified archaeologically", 
+        "Ancient boundaries were always precisely marked and consistently maintained"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 13-21; Judges 1:21-36; Archaeological surveys of ancient Palestine"
+    },
+    {
+      "id": "cont-hist-043",
+      "text": "What contradiction appears in genealogical records between their complete preservation claims and selective historical recording practices?",
+      "options": [
+        "Genealogies show evidence of telescoping and selective preservation rather than comprehensive record-keeping",
+        "All biblical genealogies represent complete and unbroken historical records",
+        "Genealogical gaps are always explicitly marked in biblical texts",
+        "Ancient record-keeping was identical to modern historical documentation methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium", 
+      "reference": "1 Chronicles 1-9; Ezra 2:59-63; Matthew 1:1-17"
+    },
+    {
+      "id": "cont-hist-044",
+      "text": "How do economic transaction descriptions contradict practical limitations of barter versus monetary systems in ancient Israel?",
+      "options": [
+        "Some biblical transactions assume monetary systems that may not have existed uniformly throughout Israel's history",
+        "Ancient Israel consistently used only barter systems without any monetary development",
+        "All biblical economic descriptions perfectly match archaeological evidence of trade systems",
+        "Economic systems remained completely unchanged throughout biblical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:14-29; Nehemiah 5:1-13; Archaeological evidence of ancient currencies"
+    },
+    {
+      "id": "cont-hist-045",
+      "text": "What contradiction exists regarding social mobility between fixed class structure implications and fluid social movement examples?",
+      "options": [
+        "Biblical narratives show individuals crossing social boundaries while other texts imply more rigid class systems",
+        "Ancient Israel maintained completely fixed social classes with no mobility possible",
+        "All biblical characters remained in their original social positions throughout their lives",
+        "Social mobility was unlimited and unrestricted in ancient Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 16:1-13; Ruth 4:13-22; Ecclesiastes 10:6-7"
+    },
+    {
+      "id": "cont-hist-046",
+      "text": "How does criminal justice emphasis contradict between restitution-focused laws and punishment-centered narratives?",
+      "options": [
+        "Legal codes emphasize restoration and restitution while historical narratives often focus on retributive punishment",
+        "All biblical justice systems consistently emphasize only punishment without restoration",
+        "Restitution and punishment are never mentioned together in biblical contexts",
+        "Ancient justice systems made no distinction between restoration and retribution"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 22:1-15; Numbers 35:16-21; 1 Kings 21:1-16"
+    },
+    {
+      "id": "cont-hist-047",
+      "text": "What contradiction appears in international law concepts between treaty-based relationships and conquest-based territorial claims?",
+      "options": [
+        "Some texts emphasize diplomatic treaties while others justify territorial expansion through divine conquest mandates",
+        "Ancient Israel never engaged in any diplomatic relationships with neighboring nations",
+        "All territorial changes occurred exclusively through peaceful treaty negotiations",
+        "International relationships were always resolved through military conquest only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 5:12; Joshua 9:3-27; Deuteronomy 7:1-6"
+    },
+    {
+      "id": "cont-hist-048",
+      "text": "How do cultural practice descriptions contradict between innovation acceptance and tradition maintenance emphasis?",
+      "options": [
+        "Biblical texts show tension between adopting beneficial innovations and maintaining traditional practices",
+        "Ancient Israel completely rejected all cultural innovations from neighboring peoples",
+        "Traditional practices were always immediately abandoned when innovations appeared",
+        "Cultural change occurred without any tension or resistance in biblical times"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 10:1-13; 2 Kings 16:10-18; Jeremiah 10:1-5"
+    },
+    {
+      "id": "cont-hist-049",
+      "text": "What contradiction exists regarding religious authority between institutional priestly leadership and charismatic prophetic authority?",
+      "options": [
+        "Institutional religious leaders sometimes conflict with charismatic prophets who claim direct divine authority",
+        "Priestly and prophetic authorities always worked in perfect harmony throughout Israel's history",
+        "Religious authority was always concentrated in a single institutional structure",
+        "Charismatic religious leadership never challenged established institutional authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 18:17-40; Jeremiah 20:1-6; Amos 7:10-17"
+    },
+    {
+      "id": "cont-hist-050",
+      "text": "How does historical interpretation contradict between providential divine causation and natural cause-and-effect explanations?",
+      "options": [
+        "Some texts attribute events to direct divine intervention while others describe natural political and social causes",
+        "All historical events are explained exclusively through supernatural divine intervention",
+        "Biblical texts never mention divine involvement in historical processes",
+        "Natural causation and divine action are always presented as mutually exclusive explanations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 18:13-19:37; Isaiah 10:5-15; Habakkuk 1:5-11"
+    }
+  ]
+}

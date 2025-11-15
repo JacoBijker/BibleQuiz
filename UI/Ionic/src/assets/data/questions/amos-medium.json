@@ -1,0 +1,266 @@
+{
+  "bookId": "amos",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "amos-medium-1",
+      "text": "From which town did Amos come?",
+      "options": [
+        "Bethlehem",
+        "Tekoa",
+        "Jerusalem",
+        "Samaria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 1:1"
+    },
+    {
+      "id": "amos-medium-2",
+      "text": "Which nation does Amos first pronounce judgment on?",
+      "options": [
+        "Judah",
+        "Israel",
+        "Damascus (Syria)",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Amos 1:3-5"
+    },
+    {
+      "id": "amos-medium-3",
+      "text": "What specific sin does Amos accuse Damascus of?",
+      "options": [
+        "Idol worship",
+        "Threshing Gilead with iron sledges",
+        "Child sacrifice",
+        "Breaking treaties"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 1:3"
+    },
+    {
+      "id": "amos-medium-4",
+      "text": "What sin does Amos accuse Gaza of?",
+      "options": [
+        "Idol worship",
+        "Taking whole communities into exile",
+        "Child sacrifice",
+        "Breaking treaties"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 1:6"
+    },
+    {
+      "id": "amos-medium-5",
+      "text": "What sin does Amos accuse Tyre of?",
+      "options": [
+        "Idol worship",
+        "Taking whole communities into exile",
+        "Breaking a treaty of brotherhood",
+        "Child sacrifice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Amos 1:9"
+    },
+    {
+      "id": "amos-medium-6",
+      "text": "What sin does Amos accuse Edom of?",
+      "options": [
+        "Pursuing his brother with a sword",
+        "Taking whole communities into exile",
+        "Breaking treaties",
+        "Child sacrifice"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Amos 1:11"
+    },
+    {
+      "id": "amos-medium-7",
+      "text": "What sin does Amos accuse Ammon of?",
+      "options": [
+        "Idol worship",
+        "Ripping open pregnant women in Gilead",
+        "Breaking treaties",
+        "Child sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 1:13"
+    },
+    {
+      "id": "amos-medium-8",
+      "text": "What sin does Amos accuse Moab of?",
+      "options": [
+        "Idol worship",
+        "Taking whole communities into exile",
+        "Breaking treaties",
+        "Burning the bones of Edom's king to lime"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Amos 2:1"
+    },
+    {
+      "id": "amos-medium-9",
+      "text": "What sin does Amos accuse Judah of?",
+      "options": [
+        "Idol worship",
+        "Rejecting the law of the LORD",
+        "Breaking treaties",
+        "Child sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 2:4"
+    },
+    {
+      "id": "amos-medium-10",
+      "text": "What did Amos say Israel did to the Nazirites?",
+      "options": [
+        "Made them cut their hair",
+        "Made them drink wine",
+        "Made them eat unclean food",
+        "Made them leave the land"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 2:12"
+    },
+    {
+      "id": "amos-medium-11",
+      "text": "What did Amos say Israel told the prophets?",
+      "options": [
+        "Prophesy lies to us",
+        "Leave our land",
+        "Do not prophesy",
+        "Speak only good things"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Amos 2:12"
+    },
+    {
+      "id": "amos-medium-12",
+      "text": "What does Amos say about two people walking together?",
+      "options": [
+        "They must agree to meet",
+        "They will strengthen each other",
+        "They will help each other",
+        "They will encourage each other"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Amos 3:3"
+    },
+    {
+      "id": "amos-medium-13",
+      "text": "What does Amos say about a lion roaring in the forest?",
+      "options": [
+        "It has no prey",
+        "It is looking for food",
+        "It has caught prey",
+        "It is warning other animals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Amos 3:4"
+    },
+    {
+      "id": "amos-medium-14",
+      "text": "What city does Amos tell the women of Samaria they are like?",
+      "options": [
+        "Sodom",
+        "Bashan",
+        "Gomorrah",
+        "Nineveh"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 4:1"
+    },
+    {
+      "id": "amos-medium-15",
+      "text": "What phrase does Amos repeat after describing various judgments in chapter 4?",
+      "options": [
+        "\"Yet you have not returned to me\"",
+        "\"Yet you did not listen\"",
+        "\"Yet you did not repent\"",
+        "\"Yet you did not fear me\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Amos 4:6-11"
+    },
+    {
+      "id": "amos-medium-16",
+      "text": "What does Amos tell Israel to seek in order to live?",
+      "options": [
+        "The king",
+        "The LORD",
+        "The temple",
+        "The priests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Amos 5:6"
+    },
+    {
+      "id": "amos-medium-17",
+      "text": "What does Amos say the prudent will do in the evil times?",
+      "options": [
+        "They will fight",
+        "They will flee",
+        "They will be silent",
+        "They will pray"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Amos 5:13"
+    },
+    {
+      "id": "amos-medium-18",
+      "text": "What does Amos call the day of the LORD for those who desire it?",
+      "options": [
+        "A day of joy",
+        "A day of light",
+        "A day of darkness",
+        "A day of victory"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Amos 5:18"
+    },
+    {
+      "id": "amos-medium-19",
+      "text": "What event in Israel's history does Amos mention in chapter 5?",
+      "options": [
+        "The Exodus",
+        "The wilderness wanderings",
+        "The conquest of Canaan",
+        "The building of the temple"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Amos 5:25-27"
+    },
+    {
+      "id": "amos-medium-20",
+      "text": "What insect does God show Amos in his first vision?",
+      "options": [
+        "Locusts",
+        "Bees",
+        "Flies",
+        "Ants"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Amos 7:1"
+    }
+  ]
+}

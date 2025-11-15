@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-hard-051",
+      "text": "How does the tension between ancient slavery theology and New Testament freedom theology reflect manuscript transmission variations in Pauline epistles regarding household codes?",
+      "options": [
+        "Western manuscripts show more egalitarian interpolations while Byzantine texts preserve hierarchical structures, indicating scribal theological bias",
+        "All manuscript traditions uniformly preserve slavery endorsement, proving early Christian acceptance of the institution",
+        "Papyrus fragments demonstrate complete rejection of slavery from Christianity's earliest period",
+        "Textual variants show no systematic pattern related to social issues, indicating purely accidental transmission differences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:5-9; Colossians 3:22-4:1; Philemon 8-21"
+    },
+    {
+      "id": "cont-old-vs-new-hard-052",
+      "text": "What manuscript evidence exists for the evolution of temple taxation theology into New Testament stewardship theology in early Christian communities?",
+      "options": [
+        "Didache and early patristic sources show gradual transformation from mandatory temple tax to voluntary Christian giving",
+        "No manuscript evidence exists for any change in taxation theology between Judaism and Christianity",
+        "All early manuscripts show immediate and complete rejection of any financial obligations in Christian communities",
+        "Manuscript variations are purely linguistic with no theological implications for stewardship practices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 17:24-27; 1 Corinthians 16:1-4; 2 Corinthians 8-9"
+    },
+    {
+      "id": "cont-old-vs-new-hard-053",
+      "text": "How do Qumran theological parallels illuminate the tension between ancient judicial theology and New Testament mercy theology in early Christian legal thinking?",
+      "options": [
+        "1QS and CD texts show sectarian Jewish precedent for mercy-based community discipline that influenced early Christian practices",
+        "Qumran texts demonstrate complete separation between Jewish legal thinking and Christian theological development",
+        "No connection exists between Dead Sea Scroll legal concepts and New Testament theological innovations",
+        "All Qumran legal texts are post-Christian forgeries created to harmonize Jewish and Christian legal thinking"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 18:15-20; 1 Corinthians 5:1-13; 2 Corinthians 2:5-11"
+    },
+    {
+      "id": "cont-old-vs-new-hard-054",
+      "text": "What role do Septuagint translation choices play in the perceived contradiction between Levitical inheritance theology and New Testament adoption theology?",
+      "options": [
+        "LXX uses Greek legal terminology that bridges Hebrew inheritance concepts with Hellenistic adoption practices, influencing Paul's theological vocabulary",
+        "Septuagint translations are completely unrelated to New Testament theological development of adoption imagery",
+        "Hebrew inheritance concepts are perfectly preserved in Greek translation with no interpretive influence",
+        "All adoption theology in the New Testament derives from Roman law with no connection to Jewish inheritance traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 27:1-11; Romans 8:14-17; Galatians 4:1-7"
+    },
+    {
+      "id": "cont-old-vs-new-hard-055",
+      "text": "How does the documentary hypothesis affect understanding of contradictions between ancient polygamy theology and New Testament marriage theology?",
+      "options": [
+        "Different pentateuchal sources (J,E,D,P) show varying attitudes toward polygamy, with P source most critical, preparing for NT monogamy emphasis",
+        "Documentary hypothesis is irrelevant to marriage theology since all sources uniformly endorse polygamy",
+        "New Testament marriage theology develops independently of any Old Testament theological foundation",
+        "All biblical sources, regardless of hypothetical dating, show identical marriage theological perspectives"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:24; 1 Kings 11:1-13; 1 Corinthians 7:1-16"
+    },
+    {
+      "id": "cont-old-vs-new-hard-056",
+      "text": "What manuscript variants exist in the transmission of temple divorce theology versus New Testament relationship theology passages?",
+      "options": [
+        "Some manuscripts of Matthew 19:9 include 'except for adultery' clause while others omit it, reflecting different theological traditions about divorce",
+        "All manuscripts uniformly preserve identical divorce teachings with no textual variations",
+        "Divorce theology shows no development or variation between Old Testament and New Testament periods",
+        "Textual variants in divorce passages are purely accidental with no theological significance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 24:1-4; Matthew 5:31-32; Mark 10:2-12"
+    },
+    {
+      "id": "cont-old-vs-new-hard-057",
+      "text": "How do ancient Near Eastern authority theology patterns compare to New Testament service theology in terms of literary genre influence?",
+      "options": [
+        "ANE royal ideology texts use servant imagery paradoxically, providing literary precedent for NT leadership-as-service theological innovation",
+        "Ancient Near Eastern authority structures have no connection to New Testament theological development",
+        "All authority theology in both testaments derives from identical divine command patterns",
+        "Literary genre analysis is irrelevant to theological content in ancient texts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 8:10-18; Matthew 20:25-28; Philippians 2:5-11"
+    },
+    {
+      "id": "cont-old-vs-new-hard-058",
+      "text": "What role does Second Temple period Jewish theological development play in the contradiction between Levitical leadership theology and New Testament shepherd theology?",
+      "options": [
+        "Intertestamental Jewish literature shows development of shepherd imagery for religious leadership, bridging OT priestly and NT pastoral concepts",
+        "No theological development occurred between the testaments regarding leadership concepts",
+        "Second Temple period is irrelevant to understanding biblical theological development",
+        "All leadership theology remains static throughout biblical and post-biblical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 34:1-31; John 10:11-18; 1 Peter 5:1-4"
+    },
+    {
+      "id": "cont-old-vs-new-hard-059",
+      "text": "How do patristic interpretations of ancient community discipline theology versus New Testament restoration theology reveal early Christian theological tensions?",
+      "options": [
+        "Early church fathers show inconsistent application of NT restoration principles, sometimes reverting to OT exclusion practices, revealing ongoing theological tension",
+        "Patristic writers uniformly and consistently applied New Testament restoration theology without any Old Testament influence",
+        "Early Christian theology shows no connection to Old Testament community discipline practices",
+        "All patristic interpretations are identical with no variation in theological application"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 15:30-31; Matthew 18:15-17; Galatians 6:1-2"
+    },
+    {
+      "id": "cont-old-vs-new-hard-060",
+      "text": "What textual critical evidence exists for the development from temple exclusion theology to New Testament inclusion theology in early Christian manuscript traditions?",
+      "options": [
+        "Early Christian texts show progressive inclusion of Gentiles in worship, with manuscript variants reflecting different stages of this theological development",
+        "No textual evidence exists for any development in inclusion theology between Jewish and Christian traditions",
+        "All Christian manuscripts from the earliest period show complete uniformity regarding inclusion practices",
+        "Temple exclusion practices continue unchanged in all early Christian manuscript traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 23:1-8; Acts 8:26-40; Ephesians 2:11-22"
+    }
+  ]
+}

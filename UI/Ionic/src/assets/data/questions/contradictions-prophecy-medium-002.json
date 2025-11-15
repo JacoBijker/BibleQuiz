@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-proph-011",
+      "text": "What contradiction exists regarding Hosea's prophecy about the northern kingdom's return in Hosea 11:10-11 compared to its historical fulfillment?",
+      "options": [
+        "Hosea predicted an immediate return from Egypt and Assyria, but the northern kingdom was never restored as a political entity",
+        "The prophecy was fulfilled exactly as written when Assyria released the captives",
+        "Hosea only spoke about spiritual, not political restoration",
+        "The return mentioned refers to the southern kingdom, not the northern tribes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hosea 11:10-11; 2 Kings 17:6-23"
+    },
+    {
+      "id": "cont-proph-012", 
+      "text": "How does Amos's prophecy of Israel's restoration in Amos 9:11-15 create tension between immediate and eschatological fulfillment expectations?",
+      "options": [
+        "Amos promised permanent restoration with no future exile, but Israel was exiled again multiple times",
+        "The prophecy was completely fulfilled in the post-exilic period",
+        "Amos only spoke about spiritual restoration, not political",
+        "The restoration refers only to the southern kingdom of Judah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium", 
+      "reference": "Amos 9:11-15; Ezra-Nehemiah; Matthew 24:2"
+    },
+    {
+      "id": "cont-proph-013",
+      "text": "What interpretive challenge arises from Obadiah's prophecy against Edom regarding the completeness and timing of their destruction?",
+      "options": [
+        "Obadiah predicted Edom's total and permanent destruction, but Edomites continued to exist for centuries after the prophecy",
+        "Edom was destroyed exactly when Obadiah predicted",
+        "The prophecy was only about spiritual, not physical destruction",
+        "Obadiah's prophecy applied to a different nation, not historical Edom"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Obadiah 1:8-10, 18; 1 Maccabees 5:65; Josephus Antiquities 13.9.1"
+    },
+    {
+      "id": "cont-proph-014",
+      "text": "How does Jonah's prophecy about Nineveh in Jonah 3:4 create tension between prophetic certainty and conditional fulfillment?",
+      "options": [
+        "Jonah proclaimed Nineveh would be destroyed in 40 days without conditions, but God spared it due to repentance, contradicting prophetic determinism",
+        "Nineveh was destroyed exactly 40 days after Jonah's preaching",
+        "Jonah's message was clearly conditional from the beginning",
+        "The destruction was only delayed, not cancelled"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jonah 3:4, 10; Jeremiah 18:7-8"
+    },
+    {
+      "id": "cont-proph-015",
+      "text": "What timing contradiction exists between Nahum's prophecy about Assyria's destruction and the historical sequence of events?",
+      "options": [
+        "Nahum wrote about Nineveh's destruction as future judgment, but historical evidence suggests he wrote after Assyria had already begun its decline",
+        "Nahum's timing was perfectly accurate with historical records",
+        "The prophecy refers to a spiritual destruction, not political",
+        "Nahum was describing past events, not making predictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Nahum 1:1-3:19; Historical records of Assyrian decline 650-612 BC"
+    },
+    {
+      "id": "cont-proph-016",
+      "text": "How does Habakkuk's vision about the Babylonians in Habakkuk 1:6-11 versus 2:6-20 present contradictory assessments of their role in God's plan?",
+      "options": [
+        "Habakkuk first presents Babylonians as God's chosen instrument of justice, then later as objects of divine judgment for the same actions",
+        "The two passages refer to different periods in Babylonian history",
+        "Habakkuk maintains a consistent view of Babylon throughout",
+        "The contradiction is resolved by seeing both as different aspects of God's justice"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Habakkuk 1:6-11; 2:6-20"
+    },
+    {
+      "id": "cont-proph-017",
+      "text": "What contradiction exists in Zephaniah's prophecy regarding the identity and fate of the 'remnant' in Zephaniah 3:12-13?",
+      "options": [
+        "Zephaniah describes the remnant as both ethnically Israelite and spiritually defined, creating tension between exclusive and inclusive interpretations",
+        "Zephaniah consistently defines the remnant in purely ethnic terms",
+        "The remnant is clearly defined as only Gentile converts",
+        "Zephaniah makes no distinction between different types of remnant"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Zephaniah 3:12-13; Romans 9:6-8; Galatians 3:26-29"
+    },
+    {
+      "id": "cont-proph-018",
+      "text": "How does Haggai's prophecy about the temple's future glory in Haggai 2:6-9 contradict the historical reality of the Second Temple period?",
+      "options": [
+        "Haggai promised the Second Temple would exceed Solomon's temple in glory and that all nations would bring wealth to it, but historically it was inferior and often controlled by foreign powers",
+        "The Second Temple was exactly as glorious as Haggai predicted",
+        "Haggai was only speaking about spiritual glory, not physical magnificence",
+        "The prophecy was fulfilled in the temple renovations under Herod"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Haggai 2:6-9; Ezra 3:12; John 2:20"
+    },
+    {
+      "id": "cont-proph-019",
+      "text": "What interpretive tension exists in Moses' prophecy about 'a prophet like me' in Deuteronomy 18:15-18 regarding its fulfillment pattern?",
+      "options": [
+        "Moses spoke of 'a prophet' (singular) who would be like him, but the passage also suggests a succession of prophets, creating ambiguity about whether one ultimate prophet or many successive prophets was intended",
+        "The prophecy clearly refers only to Joshua as Moses' immediate successor",
+        "Moses was obviously referring only to the Messiah",
+        "The prophecy was fulfilled by the entire prophetic office in Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 18:15-18; Acts 3:22-23; John 1:21"
+    },
+    {
+      "id": "cont-proph-020",
+      "text": "How does the prophecy about David's throne in 2 Samuel 7:12-16 create tension between dynastic continuity and historical interruptions?",
+      "options": [
+        "God promised David's dynasty would never end and his throne would be established forever, but the Davidic monarchy was interrupted by exile and never restored as a political entity",
+        "The Davidic throne continued uninterrupted throughout Israel's history",
+        "The prophecy only referred to Solomon's immediate reign",
+        "The exile was not a real interruption since the genealogy continued"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 7:12-16; 2 Kings 25:27-30; Luke 1:32-33"
+    }
+  ]
+}

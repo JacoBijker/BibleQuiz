@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-creation",
+  "difficulty": "mixed", 
+  "questions": [
+    {
+      "id": "cont-creation-001",
+      "text": "What contradiction exists between Genesis 1:26 and the broader theological concept of monotheism regarding the phrase 'Let us make man in our image'?",
+      "options": [
+        "The plural language suggests multiple divine beings involved in creation, contradicting strict monotheism",
+        "The phrase refers to God consulting with angels, maintaining monotheistic theology",
+        "This is a royal plural showing God's majesty, not actual plurality",
+        "The Hebrew grammar requires singular interpretation despite plural pronouns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 1:26; Deuteronomy 6:4"
+    },
+    {
+      "id": "cont-creation-002", 
+      "text": "How do Genesis 1:27 and Genesis 2:18-22 present contradictory accounts of human creation regarding gender?",
+      "options": [
+        "Genesis 1 says male and female were created simultaneously, while Genesis 2 shows Adam created alone first",
+        "Both accounts describe sequential creation with Adam first, then Eve",
+        "Genesis 1 refers only to male creation, with female creation described in Genesis 2",
+        "The accounts describe different stages of the same simultaneous creation event"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium", 
+      "reference": "Genesis 1:27; Genesis 2:18-22"
+    },
+    {
+      "id": "cont-creation-003",
+      "text": "What theological contradiction emerges from the placement of the Tree of Knowledge in Eden regarding human moral development?",
+      "options": [
+        "Humans were created morally aware but forbidden knowledge suggests they lacked moral understanding",
+        "The tree tested existing moral knowledge rather than providing it",
+        "Moral awareness came only after eating, making the prohibition meaningless beforehand",
+        "The tree provided practical rather than moral knowledge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Genesis 2:16-17; Genesis 3:5-7"
+    },
+    {
+      "id": "cont-creation-004",
+      "text": "How do the Tree of Life and God's immortality plan create a contradiction in Genesis?",
+      "options": [
+        "God intended humans to be immortal but placed a test that would cause death",
+        "The Tree of Life was meant for later consumption after proving obedience",
+        "Humans were created mortal with potential immortality through the tree",
+        "The tree was symbolic rather than providing actual immortality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:9; Genesis 3:22-24"
+    },
+    {
+      "id": "cont-creation-005",
+      "text": "What geographical impossibility appears in the description of Eden's rivers in Genesis 2:10-14?",
+      "options": [
+        "Four rivers flowing from one source cannot include both Tigris/Euphrates and Nile systems",
+        "The rivers represent spiritual rather than physical waterways",
+        "Ancient geography differed significantly from modern river systems",
+        "The rivers refer to underground water systems connecting distant regions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:10-14"
+    },
+    {
+      "id": "cont-creation-006",
+      "text": "How does Adam's task of naming animals contradict the implied timeline and cognitive requirements?",
+      "options": [
+        "Adam would need extensive zoological knowledge and time impossible within one day",
+        "Only domestic animals were named, making the task manageable",
+        "Divine inspiration provided instant knowledge of all animal characteristics",
+        "The naming occurred over an extended but unspecified period"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:19-20"
+    },
+    {
+      "id": "cont-creation-007",
+      "text": "What contradiction exists in testing animals as potential helpers before creating Eve?",
+      "options": [
+        "God already knew no animal would be suitable, making the test unnecessary for an omniscient being",
+        "The test was for Adam's education rather than God's discovery",
+        "God wanted Adam to appreciate human uniqueness through comparison",
+        "The process was gradual to build suspense in the narrative"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:18-20"
+    },
+    {
+      "id": "cont-creation-008",
+      "text": "How does the anthropomorphic description of God walking in Eden contradict divine transcendence?",
+      "options": [
+        "A transcendent, omnipresent God walking in a specific location implies physical limitations",
+        "God appeared in physical form temporarily for fellowship with humans",
+        "The walking refers to God's spiritual presence becoming manifest",
+        "Ancient Near Eastern cosmology expected gods to have physical presence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:8"
+    },
+    {
+      "id": "cont-creation-009",
+      "text": "What contradiction appears in God's response to human disobedience regarding hiding behavior?",
+      "options": [
+        "An omniscient God asking 'Where are you?' suggests lack of knowledge about human location",
+        "The question was rhetorical to encourage human confession",
+        "God temporarily limited divine knowledge to preserve human free will",
+        "The Hebrew text implies calling out rather than questioning location"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:9"
+    },
+    {
+      "id": "cont-creation-010",
+      "text": "How does God's provision of clothing create a theological contradiction regarding the curse?",
+      "options": [
+        "Providing protection and care immediately after pronouncing judgment contradicts the severity of punishment",
+        "The clothing was part of the curse, making life more difficult",
+        "Divine mercy appropriately balanced divine justice in the response",
+        "Practical necessities required immediate attention despite judgment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:17-21"
+    }
+  ]
+}

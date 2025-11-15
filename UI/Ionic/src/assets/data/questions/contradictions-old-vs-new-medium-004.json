@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-031",
+      "text": "What theological tension exists between the Old Testament emphasis on genealogical bloodline and the New Testament teaching on spiritual sonship?",
+      "options": [
+        "OT emphasizes physical descent from Abraham while NT emphasizes faith-based spiritual adoption into God's family",
+        "Both testaments equally emphasize biological and spiritual inheritance",
+        "The NT completely rejects all genealogical considerations from the OT",
+        "Physical descent remains the primary criterion for covenant membership in both testaments"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 9:6-8; Galatians 3:26-29; Matthew 3:9"
+    },
+    {
+      "id": "cont-old-vs-new-032",
+      "text": "How do Old Testament cultural accommodation practices contrast with New Testament instructions regarding contextual adaptation?",
+      "options": [
+        "OT shows God accommodating cultural practices (polygamy, slavery) while NT calls for transformation of cultural norms",
+        "Both testaments maintain identical approaches to cultural accommodation",
+        "The NT is more accommodating to cultural practices than the OT",
+        "Neither testament addresses cultural adaptation directly"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 16:1-4; 1 Corinthians 7:20-24; Ephesians 5:22-6:9"
+    },
+    {
+      "id": "cont-old-vs-new-033",
+      "text": "What apparent contradiction exists between Old Testament economic ethics regarding wealth accumulation and New Testament teaching on redistribution?",
+      "options": [
+        "OT allows and blesses material prosperity while NT emphasizes radical economic sharing and wealth redistribution",
+        "Both testaments equally condemn all forms of wealth accumulation",
+        "Both testaments equally endorse unlimited wealth accumulation",
+        "Economic teachings are identical between the testaments"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 8:18; Psalm 112:3; Acts 2:44-47; Luke 14:33"
+    },
+    {
+      "id": "cont-old-vs-new-034",
+      "text": "How do Old Testament marriage concepts allowing polygamy contrast with New Testament monogamy standards?",
+      "options": [
+        "OT accommodates polygamy for patriarchs and kings while NT clearly establishes monogamy as the Christian standard",
+        "Both testaments equally endorse polygamous marriages",
+        "The NT explicitly permits polygamy for church leaders",
+        "Marriage standards are never addressed in either testament"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 29:15-30; 1 Kings 11:1-3; 1 Timothy 3:2; Matthew 19:3-9"
+    },
+    {
+      "id": "cont-old-vs-new-035",
+      "text": "What tension exists between Old Testament theocratic government relations and New Testament submission teaching?",
+      "options": [
+        "OT establishes direct divine rule through judges and kings while NT teaches submission to secular government authorities",
+        "Both testaments equally reject all forms of human government",
+        "Both testaments establish identical church-state relationships",
+        "Neither testament addresses government relations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 8:4-7; Judges 21:25; Romans 13:1-7; 1 Peter 2:13-17"
+    },
+    {
+      "id": "cont-old-vs-new-036",
+      "text": "How does Old Testament holy war participation contrast with New Testament peace emphasis in conflict resolution?",
+      "options": [
+        "OT commands military campaigns to establish God's kingdom while NT emphasizes peacemaking and non-retaliation",
+        "Both testaments equally promote military solutions to conflicts",
+        "The NT endorses more warfare than the OT",
+        "Neither testament addresses conflict resolution methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joshua 6:17-21; 1 Samuel 15:3; Matthew 5:39; Romans 12:17-21"
+    },
+    {
+      "id": "cont-old-vs-new-037",
+      "text": "What apparent contradiction exists between Old Testament oath-making importance and Jesus' prohibition of oath-taking?",
+      "options": [
+        "OT emphasizes the binding nature and importance of vows while Jesus teaches against taking oaths altogether",
+        "Both testaments equally condemn all forms of promises",
+        "Both testaments equally require oath-taking in all circumstances",
+        "Oath-taking is never mentioned in either testament"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 30:1-2; Deuteronomy 23:21-23; Matthew 5:33-37; James 5:12"
+    },
+    {
+      "id": "cont-old-vs-new-038",
+      "text": "How do Old Testament ritual observance requirements contrast with New Testament Christian freedom regarding festivals?",
+      "options": [
+        "OT mandates specific festival celebration with detailed requirements while NT declares freedom from obligatory ritual observance",
+        "Both testaments require identical festival observances",
+        "The NT requires more festivals than the OT",
+        "Neither testament mentions religious festivals"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 23:1-44; Deuteronomy 16:16; Colossians 2:16-17; Romans 14:5-6"
+    },
+    {
+      "id": "cont-old-vs-new-039",
+      "text": "What tension exists between Old Testament clean/unclean purity codes and New Testament declaration that all things are clean?",
+      "options": [
+        "OT establishes detailed purity classifications for foods and practices while NT declares all foods and people clean through Christ",
+        "Both testaments maintain identical purity requirements",
+        "The NT has stricter purity codes than the OT",
+        "Purity concepts are never addressed in either testament"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:1-47; Acts 10:9-16; Mark 7:18-19; Romans 14:14"
+    },
+    {
+      "id": "cont-old-vs-new-040",
+      "text": "How do Old Testament tribal inheritance laws contrast with New Testament spiritual inheritance concepts?",
+      "options": [
+        "OT establishes land-based tribal inheritance through bloodline while NT teaches spiritual inheritance through faith in Christ",
+        "Both testaments focus exclusively on material inheritance",
+        "Both testaments focus exclusively on spiritual inheritance",
+        "Inheritance concepts are never mentioned in either testament"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 34:13-15; Joshua 13-21; Ephesians 1:11-14; 1 Peter 1:3-4"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-gospels-chronology-hard-031",
+      "text": "What chronological problem emerges when comparing archaeological ceramic typology dating methods with the Gospel narratives' temporal frameworks?",
+      "options": [
+        "Archaeological ceramic dating suggests different chronological horizons than Gospel temporal references indicate",
+        "Ceramic evidence perfectly aligns with Gospel chronological claims",
+        "Archaeological dating is irrelevant to Gospel chronological analysis",
+        "Ceramic typology confirms Gospel chronological precision"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Archaeological ceramic typology; Gospel chronological references"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-032",
+      "text": "How do ancient numismatic evidence and coin dating create chronological difficulties for Gospel economic references?",
+      "options": [
+        "Coin evidence reveals economic anachronisms in Gospel temporal contexts",
+        "Numismatic evidence perfectly supports Gospel chronological accuracy",
+        "Ancient coins are irrelevant to Gospel chronological study",
+        "Economic references in Gospels avoid all chronological issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient numismatic evidence; Gospel economic chronological references"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-033",
+      "text": "What contradiction exists between paleographic manuscript dating methods and Gospel chronological composition claims?",
+      "options": [
+        "Paleographic dating suggests different composition dates than traditional Gospel chronological frameworks",
+        "Manuscript dating perfectly confirms Gospel chronological traditions",
+        "Paleographic evidence is unrelated to Gospel chronological analysis",
+        "All manuscript evidence supports identical Gospel dating"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Paleographic manuscript dating; Gospel chronological composition"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-034",
+      "text": "How do ancient epigraphic inscriptions create chronological problems for Gospel historical context claims?",
+      "options": [
+        "Epigraphic evidence reveals chronological inconsistencies with Gospel historical frameworks",
+        "Inscriptional evidence perfectly aligns with Gospel chronological accuracy",
+        "Ancient inscriptions are irrelevant to Gospel chronological study",
+        "Epigraphic dating confirms all Gospel chronological references"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient epigraphic dating; Gospel historical chronological context"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-035",
+      "text": "What chronological contradiction emerges from archaeological architectural phase analysis versus Gospel building references?",
+      "options": [
+        "Architectural phase dating creates temporal inconsistencies with Gospel building chronological references",
+        "Archaeological architecture perfectly confirms Gospel chronological building claims",
+        "Architectural evidence is unrelated to Gospel chronological analysis",
+        "Building references in Gospels avoid all chronological archaeological issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Archaeological architectural phases; Gospel building chronological references"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-036",
+      "text": "How do ancient trade route chronological patterns contradict Gospel geographical movement temporal frameworks?",
+      "options": [
+        "Trade route chronology reveals temporal movement inconsistencies in Gospel geographical references",
+        "Ancient trade patterns perfectly support Gospel chronological movement accuracy",
+        "Trade route evidence is irrelevant to Gospel chronological geography",
+        "Gospel movement references align perfectly with trade chronological patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient trade route chronology; Gospel geographical movement frameworks"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-037",
+      "text": "What chronological problem exists between historical climate data and Gospel environmental context temporal claims?",
+      "options": [
+        "Climate data reveals environmental chronological inconsistencies with Gospel temporal environmental references",
+        "Historical climate evidence perfectly confirms Gospel environmental chronological accuracy",
+        "Climate data is unrelated to Gospel chronological environmental analysis",
+        "Gospel environmental references avoid all chronological climate contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Historical climate data; Gospel environmental chronological context"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-038",
+      "text": "How do ancient demographic pattern studies create chronological difficulties for Gospel population references?",
+      "options": [
+        "Demographic patterns reveal population chronological inconsistencies in Gospel temporal frameworks",
+        "Ancient demographic evidence perfectly supports Gospel population chronological claims",
+        "Demographic studies are irrelevant to Gospel chronological population analysis",
+        "Gospel population references align perfectly with demographic chronological patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient demographic patterns; Gospel population chronological references"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-039",
+      "text": "What contradiction emerges between archaeological settlement pattern dating and Gospel habitation chronological descriptions?",
+      "options": [
+        "Settlement pattern dating creates habitation chronological inconsistencies with Gospel temporal frameworks",
+        "Archaeological settlement evidence perfectly confirms Gospel habitation chronological accuracy",
+        "Settlement patterns are unrelated to Gospel chronological habitation analysis",
+        "Gospel habitation references avoid all archaeological settlement chronological issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Archaeological settlement patterns; Gospel habitation chronological descriptions"
+    },
+    {
+      "id": "cont-gospels-chronology-hard-040",
+      "text": "How do ancient technological development timelines contradict Gospel cultural context chronological frameworks?",
+      "options": [
+        "Technological development chronology reveals cultural temporal inconsistencies in Gospel frameworks",
+        "Ancient technology timelines perfectly support Gospel cultural chronological accuracy",
+        "Technological development is irrelevant to Gospel chronological cultural analysis",
+        "Gospel cultural references align perfectly with technological development chronologies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient technological development; Gospel cultural chronological context"
+    }
+  ]
+}

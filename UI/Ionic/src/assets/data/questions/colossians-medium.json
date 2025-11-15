@@ -1,0 +1,266 @@
+{
+  "bookId": "colossians",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "col-medium-1",
+      "text": "In Colossians 1, what two things did Paul say he had heard about the Colossians?",
+      "options": [
+        "Their faith and hope",
+        "Their love and joy",
+        "Their faith in Christ Jesus and love for all the saints",
+        "Their knowledge and wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:4"
+    },
+    {
+      "id": "col-medium-2",
+      "text": "According to Colossians 1, what did the Colossians learn from Epaphras?",
+      "options": [
+        "The mystery of Christ",
+        "The grace of God in truth",
+        "The wisdom of the Spirit",
+        "The way of salvation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Colossians 1:6-7"
+    },
+    {
+      "id": "col-medium-3",
+      "text": "What did Paul pray the Colossians would be filled with?",
+      "options": [
+        "Faith, hope, and love",
+        "The Holy Spirit",
+        "The knowledge of God's will in all spiritual wisdom and understanding",
+        "Strength and power"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:9"
+    },
+    {
+      "id": "col-medium-4",
+      "text": "In Colossians 1, what did Paul say the Father has done for believers?",
+      "options": [
+        "Sealed them with the Holy Spirit",
+        "Given them eternal life",
+        "Qualified them to share in the inheritance of the saints in light",
+        "Made them children of God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:12"
+    },
+    {
+      "id": "col-medium-5",
+      "text": "From what did God deliver believers, according to Colossians 1?",
+      "options": [
+        "The power of darkness",
+        "The curse of the law",
+        "The corruption of the world",
+        "The fear of death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Colossians 1:13"
+    },
+    {
+      "id": "col-medium-6",
+      "text": "To what did God transfer believers, according to Colossians 1?",
+      "options": [
+        "The family of God",
+        "The kingdom of his beloved Son",
+        "The body of Christ",
+        "The fellowship of the Spirit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Colossians 1:13"
+    },
+    {
+      "id": "col-medium-7",
+      "text": "What do believers have in Christ, according to Colossians 1:14?",
+      "options": [
+        "Freedom and power",
+        "Wisdom and knowledge",
+        "Redemption, the forgiveness of sins",
+        "Peace and joy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:14"
+    },
+    {
+      "id": "col-medium-8",
+      "text": "What relationship does Christ have to creation, according to Colossians 1?",
+      "options": [
+        "He is part of creation",
+        "He is the firstborn of all creation",
+        "He evolved from creation",
+        "He is separate from creation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Colossians 1:15"
+    },
+    {
+      "id": "col-medium-9",
+      "text": "What does Paul say about Christ's role in creation in Colossians 1?",
+      "options": [
+        "He assisted in creation",
+        "He supervised creation",
+        "By him all things were created",
+        "He maintains creation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:16"
+    },
+    {
+      "id": "col-medium-10",
+      "text": "What title does Paul give to Christ in relation to the church in Colossians 1?",
+      "options": [
+        "The cornerstone",
+        "The foundation",
+        "The head of the body",
+        "The shepherd"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:18"
+    },
+    {
+      "id": "col-medium-11",
+      "text": "What pleased the Father according to Colossians 1:19?",
+      "options": [
+        "For Christ to suffer",
+        "For all the fullness to dwell in Christ",
+        "For the church to grow",
+        "For the gospel to spread"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Colossians 1:19"
+    },
+    {
+      "id": "col-medium-12",
+      "text": "What was the Colossians' condition before they were reconciled to God?",
+      "options": [
+        "They were God's chosen people",
+        "They were seeking God",
+        "They were alienated and hostile in mind, doing evil deeds",
+        "They were religious but misguided"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:21"
+    },
+    {
+      "id": "col-medium-13",
+      "text": "On what condition does Paul say the Colossians will be presented holy and blameless?",
+      "options": [
+        "If they maintain their religious practices",
+        "If they continue in the faith, stable and steadfast",
+        "If they follow the Mosaic law",
+        "If they perform good works"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Colossians 1:22-23"
+    },
+    {
+      "id": "col-medium-14",
+      "text": "What does Paul say he does for the sake of Christ's body, the church?",
+      "options": [
+        "He completes what is lacking in Christ's afflictions",
+        "He baptizes new converts",
+        "He appoints church leaders",
+        "He collects offerings"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Colossians 1:24"
+    },
+    {
+      "id": "col-medium-15",
+      "text": "What does Paul identify as the mystery hidden for ages but now revealed?",
+      "options": [
+        "The return of Christ",
+        "The resurrection of the dead",
+        "Christ in you, the hope of glory",
+        "The unity of Jews and Gentiles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:26-27"
+    },
+    {
+      "id": "col-medium-16",
+      "text": "What is Paul's goal in proclaiming Christ according to Colossians 1:28?",
+      "options": [
+        "To convert many people",
+        "To establish churches",
+        "To present everyone mature in Christ",
+        "To defeat false teachers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 1:28"
+    },
+    {
+      "id": "col-medium-17",
+      "text": "What does Paul say he wants the Colossians to have in Colossians 2:2?",
+      "options": [
+        "Spiritual gifts",
+        "Religious knowledge",
+        "The full riches of complete understanding",
+        "More faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 2:2"
+    },
+    {
+      "id": "col-medium-18",
+      "text": "What does Paul say about those who were trying to deceive the Colossians?",
+      "options": [
+        "They were using smooth talk",
+        "They were false apostles",
+        "They were plausible arguments",
+        "They were demon-possessed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 2:4"
+    },
+    {
+      "id": "col-medium-19",
+      "text": "How does Paul describe his concern for the Colossians despite being absent?",
+      "options": [
+        "He is tormented about them",
+        "He is with them in spirit",
+        "He is anxious about them",
+        "He is praying for them continually"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Colossians 2:5"
+    },
+    {
+      "id": "col-medium-20",
+      "text": "What does Paul exhort the Colossians to do as they received Christ?",
+      "options": [
+        "Share the gospel",
+        "Perform good works",
+        "Walk in him",
+        "Attend church"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Colossians 2:6"
+    }
+  ]
+}

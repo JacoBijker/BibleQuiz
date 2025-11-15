@@ -1,0 +1,266 @@
+{
+  "bookId": "ezra",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "ezra-easy-1",
+      "text": "Which Persian king issued a decree allowing the Jews to return to Jerusalem?",
+      "options": [
+        "Nebuchadnezzar",
+        "Cyrus",
+        "Darius",
+        "Xerxes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 1:1-4"
+    },
+    {
+      "id": "ezra-easy-2",
+      "text": "What was the main purpose for the Jews' return to Jerusalem?",
+      "options": [
+        "To establish a military fortress",
+        "To rebuild the temple",
+        "To create an independent nation",
+        "To establish trade routes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 1:2-3"
+    },
+    {
+      "id": "ezra-easy-3",
+      "text": "Who led the first group of exiles back to Jerusalem?",
+      "options": [
+        "Ezra",
+        "Nehemiah",
+        "Zerubbabel",
+        "Haggai"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 2:1-2"
+    },
+    {
+      "id": "ezra-easy-4",
+      "text": "What was the first thing the returned exiles built?",
+      "options": [
+        "The city walls",
+        "The altar for burnt offerings",
+        "The king's palace",
+        "Their own homes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 3:2-3"
+    },
+    {
+      "id": "ezra-easy-5",
+      "text": "What feast did the returned exiles celebrate after building the altar?",
+      "options": [
+        "Passover",
+        "Tabernacles",
+        "Purim",
+        "Dedication"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 3:4"
+    },
+    {
+      "id": "ezra-easy-6",
+      "text": "How did the older people react when the foundation of the new temple was laid?",
+      "options": [
+        "They all rejoiced",
+        "They complained it was too small",
+        "Some wept because it was not as grand as Solomon's temple",
+        "They refused to participate"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 3:12-13"
+    },
+    {
+      "id": "ezra-easy-7",
+      "text": "Who opposed the rebuilding of the temple?",
+      "options": [
+        "The Babylonians",
+        "The Egyptians",
+        "The enemies of Judah and Benjamin (local peoples)",
+        "The Philistines"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 4:1-5"
+    },
+    {
+      "id": "ezra-easy-8",
+      "text": "What did the enemies of Judah do to stop the rebuilding of the temple?",
+      "options": [
+        "They attacked Jerusalem militarily",
+        "They wrote a letter to the king accusing the Jews",
+        "They poisoned the water supply",
+        "They blocked trade routes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 4:6-16"
+    },
+    {
+      "id": "ezra-easy-9",
+      "text": "Which prophets encouraged the people to resume building the temple?",
+      "options": [
+        "Isaiah and Jeremiah",
+        "Haggai and Zechariah",
+        "Joel and Amos",
+        "Ezekiel and Daniel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 5:1-2"
+    },
+    {
+      "id": "ezra-easy-10",
+      "text": "Which Persian king found Cyrus's original decree and ordered the temple work to continue?",
+      "options": [
+        "Artaxerxes",
+        "Xerxes",
+        "Darius",
+        "Ahasuerus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 6:1-12"
+    },
+    {
+      "id": "ezra-easy-11",
+      "text": "How many years did it take to complete the temple?",
+      "options": [
+        "About 4 years",
+        "7 years",
+        "20 years",
+        "46 years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 6:15"
+    },
+    {
+      "id": "ezra-easy-12",
+      "text": "What did the people celebrate after completing the temple?",
+      "options": [
+        "Purim",
+        "Passover",
+        "Tabernacles",
+        "Dedication"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 6:19-22"
+    },
+    {
+      "id": "ezra-easy-13",
+      "text": "Who was Ezra?",
+      "options": [
+        "A king",
+        "A priest and scribe",
+        "A prophet",
+        "A military leader"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 7:1-6"
+    },
+    {
+      "id": "ezra-easy-14",
+      "text": "What did Ezra come to Jerusalem to do?",
+      "options": [
+        "To build the city walls",
+        "To teach the Law of Moses",
+        "To establish a military",
+        "To crown a new king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 7:10"
+    },
+    {
+      "id": "ezra-easy-15",
+      "text": "Which king gave Ezra permission to go to Jerusalem?",
+      "options": [
+        "Cyrus",
+        "Darius",
+        "Artaxerxes",
+        "Xerxes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 7:11-13"
+    },
+    {
+      "id": "ezra-easy-16",
+      "text": "What did Ezra do before beginning his journey to Jerusalem?",
+      "options": [
+        "He declared a war",
+        "He proclaimed a fast",
+        "He built an altar",
+        "He consulted astrologers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 8:21"
+    },
+    {
+      "id": "ezra-easy-17",
+      "text": "What problem distressed Ezra when he arrived in Jerusalem?",
+      "options": [
+        "The temple was not being used",
+        "The people were starving",
+        "The Jews had intermarried with foreign peoples",
+        "The priests were corrupt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 9:1-3"
+    },
+    {
+      "id": "ezra-easy-18",
+      "text": "How did Ezra respond to the problem of intermarriage?",
+      "options": [
+        "He ignored it",
+        "He tore his clothes and prayed in confession",
+        "He killed the offenders",
+        "He returned to Persia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezra 9:3-15"
+    },
+    {
+      "id": "ezra-easy-19",
+      "text": "What solution did the people propose for the problem of intermarriage?",
+      "options": [
+        "To pray for forgiveness but take no action",
+        "To make sacrifices in the temple",
+        "To put away the foreign wives and children",
+        "To leave Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezra 10:1-5"
+    },
+    {
+      "id": "ezra-easy-20",
+      "text": "How long did it take to investigate and resolve all the cases of intermarriage?",
+      "options": [
+        "One day",
+        "One week",
+        "One month",
+        "Three months"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Ezra 10:16-17"
+    }
+  ]
+}

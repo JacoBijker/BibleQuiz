@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-creation",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-creation-011",
+      "text": "What theological tension exists between God 'walking in the garden in the cool of the day' (Genesis 3:8) and the doctrine of divine transcendence?",
+      "options": [
+        "The anthropomorphic description contradicts God's spiritual, omnipresent nature",
+        "God literally has a physical form that can walk in specific locations",
+        "The phrase is purely metaphorical with no theological implications", 
+        "God temporarily assumed physical form only for this interaction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:8; John 4:24; 1 Kings 8:27"
+    },
+    {
+      "id": "cont-creation-012", 
+      "text": "How does the introduction of fear and hiding behavior in Genesis 3:10 contradict the previously described relationship between God and humanity?",
+      "options": [
+        "It reveals a fundamental change from intimate fellowship to alienated relationship",
+        "Fear was always present but not mentioned earlier in the narrative",
+        "The hiding behavior demonstrates God's limited omniscience",
+        "Adam's response was irrational and inconsistent with God's character"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium", 
+      "reference": "Genesis 3:8-10; Genesis 1:31; 1 John 4:18"
+    },
+    {
+      "id": "cont-creation-013",
+      "text": "What contradiction appears between God providing clothing for Adam and Eve (Genesis 3:21) and the context of divine judgment?",
+      "options": [
+        "Divine care and provision appear alongside punishment and expulsion",
+        "God's actions are purely punitive with no compassionate elements",
+        "The clothing represents additional punishment rather than provision",
+        "This action negates the previous pronouncement of judgment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:16-24; Lamentations 3:22-23"
+    },
+    {
+      "id": "cont-creation-014",
+      "text": "How does the placement of cherubim to guard the way to the Tree of Life (Genesis 3:24) contradict the earlier accessibility of the garden?",
+      "options": [
+        "It transforms the garden from open access to forbidden territory",
+        "The cherubim were always present but invisible to human perception",
+        "This represents symbolic rather than literal geographical barriers",
+        "The Tree of Life was never actually accessible to humans"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:24; Genesis 2:9,16-17"
+    },
+    {
+      "id": "cont-creation-015",
+      "text": "What inconsistency exists between the agricultural curse in Genesis 3:17-19 and the previously described blessing of fruitful cultivation?",
+      "options": [
+        "Ground resistance contradicts the original design for productive agriculture",
+        "Agricultural difficulty was part of the original creation design",
+        "The curse only affects certain types of crops and farming",
+        "This represents temporary rather than permanent agricultural changes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 1:11-13,29-30; Genesis 2:5,15; Genesis 3:17-19"
+    },
+    {
+      "id": "cont-creation-016",
+      "text": "How does the introduction of pain in childbearing (Genesis 3:16) contradict the original blessing to 'be fruitful and multiply'?",
+      "options": [
+        "Pain transforms the blessed function of reproduction into a source of suffering",
+        "Pain in childbearing was always part of the natural biological process",
+        "The multiplication command was separate from the method of birth",
+        "This applies only to the first generation after the fall"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 1:28; Genesis 3:16; Isaiah 45:18"
+    },
+    {
+      "id": "cont-creation-017",
+      "text": "What contradiction exists between the death sentence 'you shall surely die' (Genesis 2:17) and Adam's continued life for 930 years?",
+      "options": [
+        "The immediate death threat was not executed as literally stated",
+        "Death referred only to spiritual separation, not physical mortality",
+        "The death sentence was conditional on continued disobedience",
+        "God's mercy overrode the necessity of immediate physical death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:17; Genesis 3:19; Genesis 5:5"
+    },
+    {
+      "id": "cont-creation-018",
+      "text": "How does Cain's protection mark (Genesis 4:15) contradict God's justice in light of Abel's murder?",
+      "options": [
+        "Divine protection for a murderer seems inconsistent with perfect justice",
+        "The mark represents punishment rather than protection",
+        "God's mercy appropriately overrides strict retributive justice",
+        "Cain's punishment was sufficient without requiring his death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:8-15; Exodus 21:12; Numbers 35:16-21"
+    },
+    {
+      "id": "cont-creation-019",
+      "text": "What population problem exists with Cain's fear of being killed (Genesis 4:14) and his subsequent marriage in the context of early human population?",
+      "options": [
+        "Sufficient population for multiple killers and marriageable women seems impossible from Adam's family alone",
+        "Pre-existing human populations outside of Eden provide the solution",
+        "Cain's fears were irrational given the actual population size",
+        "The narrative timeframe allows for sufficient population growth"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:14-17; Genesis 5:4"
+    },
+    {
+      "id": "cont-creation-020",
+      "text": "How does Cain's city building (Genesis 4:17) contradict the expected nomadic lifestyle after exile from agricultural Eden?",
+      "options": [
+        "Urban civilization development contradicts the cursed wandering existence",
+        "City building was necessary for protection from other wanderers",
+        "The city was temporary shelter rather than permanent settlement",
+        "Cain's punishment allowed for settled civilization despite the curse"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 4:12,16-17"
+    }
+  ]
+}

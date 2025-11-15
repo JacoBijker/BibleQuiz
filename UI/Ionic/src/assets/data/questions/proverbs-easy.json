@@ -1,0 +1,266 @@
+{
+  "bookId": "proverbs",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "proverbs-easy-1",
+      "text": "Who is the primary author of Proverbs?",
+      "options": [
+        "David",
+        "Solomon",
+        "Moses",
+        "Isaiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 1:1"
+    },
+    {
+      "id": "proverbs-easy-2",
+      "text": "What is the beginning of wisdom according to Proverbs?",
+      "options": [
+        "Knowledge",
+        "Understanding",
+        "The fear of the Lord",
+        "Instruction"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Proverbs 1:7"
+    },
+    {
+      "id": "proverbs-easy-3",
+      "text": "According to Proverbs 3, what should you not withhold when it is in your power to act?",
+      "options": [
+        "Money",
+        "Good",
+        "Wisdom",
+        "Advice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 3:27"
+    },
+    {
+      "id": "proverbs-easy-4",
+      "text": "What does Proverbs say about those who speak rashly?",
+      "options": [
+        "They will be honored",
+        "They will be like the piercing of a sword",
+        "They will be wise",
+        "They will be blessed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 12:18"
+    },
+    {
+      "id": "proverbs-easy-5",
+      "text": "According to Proverbs, how should you respond to your enemy being hungry?",
+      "options": [
+        "Rejoice in their suffering",
+        "Ignore them",
+        "Give them food to eat",
+        "Report them to authorities"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Proverbs 25:21"
+    },
+    {
+      "id": "proverbs-easy-6",
+      "text": "What does Proverbs say precedes a fall?",
+      "options": [
+        "Wealth",
+        "Pride",
+        "Foolishness",
+        "Anger"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 16:18"
+    },
+    {
+      "id": "proverbs-easy-7",
+      "text": "According to Proverbs, what is better than great riches?",
+      "options": [
+        "A good name",
+        "Many children",
+        "Wisdom",
+        "Power"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Proverbs 22:1"
+    },
+    {
+      "id": "proverbs-easy-8",
+      "text": "In Proverbs, what is described as \"like vinegar to the teeth, and smoke to the eyes\"?",
+      "options": [
+        "A foolish son",
+        "Bad advice",
+        "A lazy messenger",
+        "A sluggard to those who send him"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Proverbs 10:26"
+    },
+    {
+      "id": "proverbs-easy-9",
+      "text": "According to Proverbs, what should you guard with all vigilance?",
+      "options": [
+        "Your wealth",
+        "Your heart",
+        "Your home",
+        "Your family"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 4:23"
+    },
+    {
+      "id": "proverbs-easy-10",
+      "text": "What does Proverbs say a soft answer turns away?",
+      "options": [
+        "Fear",
+        "Wrath",
+        "Sorrow",
+        "Enemies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 15:1"
+    },
+    {
+      "id": "proverbs-easy-11",
+      "text": "In Proverbs, what is said to be \"a tree of life\"?",
+      "options": [
+        "Righteousness",
+        "Wisdom",
+        "The fear of the Lord",
+        "A gentle tongue"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 3:18"
+    },
+    {
+      "id": "proverbs-easy-12",
+      "text": "According to Proverbs, who \"hates reproof will die\"?",
+      "options": [
+        "The one who loves wisdom",
+        "The one who rejects discipline",
+        "The foolish",
+        "The one who fears the Lord"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 15:10"
+    },
+    {
+      "id": "proverbs-easy-13",
+      "text": "What does Proverbs say about the way that seems right to a person?",
+      "options": [
+        "It leads to wisdom",
+        "Its end is the way to life",
+        "Its end is the way to death",
+        "It should be followed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Proverbs 14:12"
+    },
+    {
+      "id": "proverbs-easy-14",
+      "text": "According to Proverbs, what does the Lord hate?",
+      "options": [
+        "A lying tongue",
+        "A proud look",
+        "Hands that shed innocent blood",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Proverbs 6:16-19"
+    },
+    {
+      "id": "proverbs-easy-15",
+      "text": "What does Proverbs say we should trust in rather than our own understanding?",
+      "options": [
+        "Other people",
+        "Wisdom",
+        "The Lord",
+        "Our parents"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Proverbs 3:5"
+    },
+    {
+      "id": "proverbs-easy-16",
+      "text": "According to Proverbs, what is better than sacrifice?",
+      "options": [
+        "Love",
+        "Obedience",
+        "Wisdom",
+        "Prayer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 21:3"
+    },
+    {
+      "id": "proverbs-easy-17",
+      "text": "What animal is described as being exceedingly wise despite being small?",
+      "options": [
+        "The ant",
+        "The coney (rock badger)",
+        "The lizard",
+        "The locust"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Proverbs 30:24-25"
+    },
+    {
+      "id": "proverbs-easy-18",
+      "text": "What does Proverbs say about a friend who loves at all times?",
+      "options": [
+        "They are rare",
+        "They are born for adversity",
+        "They are like family",
+        "They are to be treasured"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 17:17"
+    },
+    {
+      "id": "proverbs-easy-19",
+      "text": "According to Proverbs, what is the result of too much honey?",
+      "options": [
+        "Happiness",
+        "Sickness",
+        "Wealth",
+        "Wisdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Proverbs 25:27"
+    },
+    {
+      "id": "proverbs-easy-20",
+      "text": "What does Proverbs say about answering a fool?",
+      "options": [
+        "Always answer a fool",
+        "Never answer a fool",
+        "Answer and don't answer a fool",
+        "Ignore fools completely"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Proverbs 26:4-5"
+    }
+  ]
+}

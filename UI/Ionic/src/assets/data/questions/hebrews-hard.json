@@ -1,0 +1,266 @@
+{
+  "bookId": "hebrews",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "hebrews-hard-1",
+      "text": "What specific Psalm does Hebrews chapter 1 quote to show Christ's superiority to angels?",
+      "options": [
+        "Psalm 2",
+        "Psalm 22",
+        "Psalm 45",
+        "Psalm 110"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 1:5"
+    },
+    {
+      "id": "hebrews-hard-2",
+      "text": "According to Hebrews, what is the role of angels in relation to those who will inherit salvation?",
+      "options": [
+        "They are to be worshipped by believers",
+        "They are ministering spirits sent to serve believers",
+        "They are judges of believers' actions",
+        "They are guardians of the heavenly gates"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrews 1:14"
+    },
+    {
+      "id": "hebrews-hard-3",
+      "text": "In Hebrews chapter 3, to whom is Jesus found faithful as a son?",
+      "options": [
+        "Over God's house",
+        "Over the angels",
+        "Over the Law",
+        "Over the priesthood"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 3:6"
+    },
+    {
+      "id": "hebrews-hard-4",
+      "text": "What does Hebrews say the Israelites could not enter because of unbelief?",
+      "options": [
+        "The tabernacle",
+        "The Holy of Holies",
+        "God's rest",
+        "The promised land"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 3:19"
+    },
+    {
+      "id": "hebrews-hard-5",
+      "text": "According to Hebrews 4, when did God rest from His works?",
+      "options": [
+        "After creation",
+        "After the exodus",
+        "After the incarnation",
+        "After the resurrection"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 4:4"
+    },
+    {
+      "id": "hebrews-hard-6",
+      "text": "What specific Psalm does Hebrews quote when speaking about God's rest?",
+      "options": [
+        "Psalm 23",
+        "Psalm 90",
+        "Psalm 95",
+        "Psalm 119"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 4:7"
+    },
+    {
+      "id": "hebrews-hard-7",
+      "text": "According to Hebrews 5, what did Jesus learn through what He suffered?",
+      "options": [
+        "Knowledge of sin",
+        "Wisdom of God",
+        "Obedience",
+        "Human weakness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 5:8"
+    },
+    {
+      "id": "hebrews-hard-8",
+      "text": "What does Hebrews call the elementary doctrines of Christ?",
+      "options": [
+        "The fundamentals of faith",
+        "Elementary principles",
+        "The foundation of truth",
+        "The basic principles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrews 6:1"
+    },
+    {
+      "id": "hebrews-hard-9",
+      "text": "What specific examples of elementary teachings does Hebrews list?",
+      "options": [
+        "Faith, hope, and love",
+        "Repentance, faith, baptisms, laying on of hands, resurrection, and eternal judgment",
+        "The Ten Commandments",
+        "Prayer, fasting, and almsgiving"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrews 6:1-2"
+    },
+    {
+      "id": "hebrews-hard-10",
+      "text": "What specific agricultural metaphor does Hebrews use to describe those who fall away?",
+      "options": [
+        "Soil that produces thorns and thistles",
+        "Trees without fruit",
+        "Branches cut off from the vine",
+        "Seeds among the rocks"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 6:7-8"
+    },
+    {
+      "id": "hebrews-hard-11",
+      "text": "According to Hebrews, what two unchangeable things give believers strong encouragement?",
+      "options": [
+        "God's word and His oath",
+        "Christ's death and resurrection",
+        "The law and the prophets",
+        "The Old and New Covenants"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 6:17-18"
+    },
+    {
+      "id": "hebrews-hard-12",
+      "text": "What does Hebrews say about Melchizedek's genealogy?",
+      "options": [
+        "He was a direct descendant of Noah",
+        "He was from the tribe of Judah",
+        "He was without father, mother, or genealogy",
+        "He was from the tribe of Levi"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 7:3"
+    },
+    {
+      "id": "hebrews-hard-13",
+      "text": "What fraction of the spoils did Abraham give to Melchizedek?",
+      "options": [
+        "One-third",
+        "One-tenth",
+        "One-half",
+        "All of them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrews 7:4"
+    },
+    {
+      "id": "hebrews-hard-14",
+      "text": "What was the earthly tribe of Jesus, according to Hebrews?",
+      "options": [
+        "Levi",
+        "Benjamin",
+        "Judah",
+        "Ephraim"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 7:14"
+    },
+    {
+      "id": "hebrews-hard-15",
+      "text": "What does Hebrews say Moses was instructed to do when building the tabernacle?",
+      "options": [
+        "Make it portable for wilderness travel",
+        "Make it according to the pattern shown on the mountain",
+        "Make it large enough for all Israelites",
+        "Make it primarily from gold"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrews 8:5"
+    },
+    {
+      "id": "hebrews-hard-16",
+      "text": "According to Hebrews, what prophet foretold the new covenant?",
+      "options": [
+        "Isaiah",
+        "Ezekiel",
+        "Jeremiah",
+        "Daniel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 8:8-12"
+    },
+    {
+      "id": "hebrews-hard-17",
+      "text": "What items does Hebrews mention were contained in the Ark of the Covenant?",
+      "options": [
+        "The stone tablets, Aaron's rod, and a jar of manna",
+        "Only the stone tablets of the covenant",
+        "The priestly garments and the sacred anointing oil",
+        "The Book of the Law and the genealogical records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 9:4"
+    },
+    {
+      "id": "hebrews-hard-18",
+      "text": "According to Hebrews, how often did the high priest enter the Most Holy Place?",
+      "options": [
+        "Daily",
+        "Weekly",
+        "Monthly",
+        "Once a year"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Hebrews 9:7"
+    },
+    {
+      "id": "hebrews-hard-19",
+      "text": "What animals' blood does Hebrews mention was used to ratify the first covenant?",
+      "options": [
+        "Lambs and doves",
+        "Calves and goats",
+        "Bulls and rams",
+        "Pigeons and turtledoves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrews 9:19"
+    },
+    {
+      "id": "hebrews-hard-20",
+      "text": "In Hebrews 12, who is called the mediator of a new covenant?",
+      "options": [
+        "Moses",
+        "Aaron",
+        "Jesus",
+        "Melchizedek"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hebrews 12:24"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "zephaniah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "zephaniah-hard-1",
+      "text": "During whose reign did Zephaniah prophesy?",
+      "options": [
+        "Hezekiah",
+        "Manasseh",
+        "Josiah",
+        "Jehoiakim"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:1"
+    },
+    {
+      "id": "zephaniah-hard-2",
+      "text": "What false god does Zephaniah specifically mention that the priests served?",
+      "options": [
+        "Molech",
+        "Baal",
+        "Chemosh",
+        "Dagon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:4"
+    },
+    {
+      "id": "zephaniah-hard-3",
+      "text": "What specific oath does Zephaniah condemn people for making?",
+      "options": [
+        "By the LORD and by Milcom",
+        "By the queen of heaven",
+        "By the life of Pharaoh",
+        "By the temple of the LORD"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:5"
+    },
+    {
+      "id": "zephaniah-hard-4",
+      "text": "In Zephaniah's prophecy, who does God say He has prepared as guests at His sacrifice?",
+      "options": [
+        "The prophets",
+        "The nations",
+        "Those He has invited",
+        "The priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:7"
+    },
+    {
+      "id": "zephaniah-hard-5",
+      "text": "What specific superstitious practice at thresholds does Zephaniah condemn?",
+      "options": [
+        "Bowing to the doorposts",
+        "Jumping over the threshold",
+        "Placing idols by the threshold",
+        "Marking the threshold with blood"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:9"
+    },
+    {
+      "id": "zephaniah-hard-6",
+      "text": "What will happen to the wealth of Jerusalem's inhabitants according to Zephaniah?",
+      "options": [
+        "It will be given to the poor",
+        "It will be plundered",
+        "It will become a plunder",
+        "It will be burned with fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:13"
+    },
+    {
+      "id": "zephaniah-hard-7",
+      "text": "What does Zephaniah say the mighty man will do on the day of the LORD?",
+      "options": [
+        "Cry out bitterly",
+        "Fight valiantly",
+        "Hide in fear",
+        "Lead the people to safety"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:14"
+    },
+    {
+      "id": "zephaniah-hard-8",
+      "text": "Against what types of fortified cities does Zephaniah pronounce judgment?",
+      "options": [
+        "Island cities",
+        "Mountain cities",
+        "Cities with high towers and battlements",
+        "Coastal cities"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:16"
+    },
+    {
+      "id": "zephaniah-hard-9",
+      "text": "What will happen to people's blood and flesh according to Zephaniah's prophecy?",
+      "options": [
+        "They will be consumed by fire",
+        "They will be poured out like dust and dung",
+        "They will be eaten by wild animals",
+        "They will be scattered by the wind"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 1:17"
+    },
+    {
+      "id": "zephaniah-hard-10",
+      "text": "What specific characteristic does Zephaniah urge the humble of the land to seek?",
+      "options": [
+        "Faith",
+        "Righteousness",
+        "Love",
+        "Humility"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 2:3"
+    },
+    {
+      "id": "zephaniah-hard-11",
+      "text": "At what time of day does Zephaniah say Gaza will be forsaken?",
+      "options": [
+        "At noon",
+        "At midnight",
+        "At daybreak",
+        "At evening"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zephaniah 2:4"
+    },
+    {
+      "id": "zephaniah-hard-12",
+      "text": "What will the remnant of Judah do in the houses of Ashkelon?",
+      "options": [
+        "Destroy them",
+        "Rebuild them",
+        "Lie down in them",
+        "Sell them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 2:7"
+    },
+    {
+      "id": "zephaniah-hard-13",
+      "text": "To what historical event does Zephaniah compare the fate of Moab and Ammon?",
+      "options": [
+        "The flood of Noah",
+        "The destruction of Sodom and Gomorrah",
+        "The Exodus from Egypt",
+        "The fall of Babylon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 2:9"
+    },
+    {
+      "id": "zephaniah-hard-14",
+      "text": "What does Zephaniah say will be exposed in the ruins of Nineveh?",
+      "options": [
+        "Hidden treasures",
+        "Secret passages",
+        "Cedar work",
+        "Ancient artifacts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 2:14"
+    },
+    {
+      "id": "zephaniah-hard-15",
+      "text": "What gesture will passersby make when they see the ruins of Nineveh?",
+      "options": [
+        "They will weep",
+        "They will hiss and wave their hands",
+        "They will bow in reverence",
+        "They will turn away in fear"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 2:15"
+    },
+    {
+      "id": "zephaniah-hard-16",
+      "text": "How does Zephaniah describe the prophets of Jerusalem?",
+      "options": [
+        "Faithful interpreters of the law",
+        "Wanton and treacherous",
+        "Silent in the face of sin",
+        "Forceful in their condemnation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 3:4"
+    },
+    {
+      "id": "zephaniah-hard-17",
+      "text": "What did Jerusalem fail to do despite God's judgment on other nations?",
+      "options": [
+        "Offer sacrifices",
+        "Fear God",
+        "Receive instruction",
+        "Rebuild the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Zephaniah 3:7"
+    },
+    {
+      "id": "zephaniah-hard-18",
+      "text": "What will God change for the peoples according to Zephaniah?",
+      "options": [
+        "Their hearts",
+        "Their language to a pure speech",
+        "Their minds",
+        "Their customs"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 3:9"
+    },
+    {
+      "id": "zephaniah-hard-19",
+      "text": "What does Zephaniah say the remnant of Israel will not do?",
+      "options": [
+        "Speak lies",
+        "Remember their suffering",
+        "Fear their enemies",
+        "Return to idolatry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zephaniah 3:13"
+    },
+    {
+      "id": "zephaniah-hard-20",
+      "text": "What emotional expression does Zephaniah attribute to God in His relationship with His people?",
+      "options": [
+        "He will calm them with His presence",
+        "He will delight in them with loud singing",
+        "He will protect them with jealous love",
+        "He will comfort them with gentle words"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Zephaniah 3:17"
+    }
+  ]
+}

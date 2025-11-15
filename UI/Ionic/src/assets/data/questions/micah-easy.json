@@ -1,0 +1,266 @@
+{
+  "bookId": "micah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "micah-easy-1",
+      "text": "Who was Micah?",
+      "options": [
+        "A king of Israel",
+        "A prophet",
+        "A priest",
+        "A judge"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 1:1"
+    },
+    {
+      "id": "micah-easy-2",
+      "text": "From which town was Micah?",
+      "options": [
+        "Jerusalem",
+        "Bethlehem",
+        "Moresheth",
+        "Samaria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 1:1"
+    },
+    {
+      "id": "micah-easy-3",
+      "text": "During whose reigns did Micah prophesy?",
+      "options": [
+        "David and Solomon",
+        "Jotham, Ahaz, and Hezekiah",
+        "Josiah and Jehoiakim",
+        "Ahab and Jezebel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 1:1"
+    },
+    {
+      "id": "micah-easy-4",
+      "text": "Which two kingdoms did Micah prophesy about?",
+      "options": [
+        "Egypt and Babylon",
+        "Assyria and Persia",
+        "Samaria and Jerusalem",
+        "Edom and Moab"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 1:1"
+    },
+    {
+      "id": "micah-easy-5",
+      "text": "What did Micah say the Lord would be a witness against?",
+      "options": [
+        "The kings of Israel",
+        "The priests and prophets",
+        "The people and the land",
+        "The nations and peoples"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Micah 1:2"
+    },
+    {
+      "id": "micah-easy-6",
+      "text": "What did Micah say caused Jacob's transgression?",
+      "options": [
+        "Samaria",
+        "Jerusalem",
+        "Foreign alliances",
+        "Idol worship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Micah 1:5"
+    },
+    {
+      "id": "micah-easy-7",
+      "text": "What did Micah say he would do because of the coming judgment?",
+      "options": [
+        "Flee to Egypt",
+        "Wail and lament",
+        "Hide in the wilderness",
+        "Pray day and night"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 1:8"
+    },
+    {
+      "id": "micah-easy-8",
+      "text": "What does Micah say will happen to those who plan iniquity on their beds?",
+      "options": [
+        "They will be blessed",
+        "They will prosper",
+        "God will plan disaster against them",
+        "They will be forgiven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 2:1-3"
+    },
+    {
+      "id": "micah-easy-9",
+      "text": "Who does Micah rebuke for abusing their power?",
+      "options": [
+        "The common people",
+        "The heads of Jacob and rulers of Israel",
+        "The surrounding nations",
+        "The priests only"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 3:1, 9"
+    },
+    {
+      "id": "micah-easy-10",
+      "text": "What do the corrupt rulers and prophets ask for?",
+      "options": [
+        "More power",
+        "More territory",
+        "Money",
+        "Peace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 3:11"
+    },
+    {
+      "id": "micah-easy-11",
+      "text": "According to Micah, what will happen to Jerusalem?",
+      "options": [
+        "It will be exalted above all nations",
+        "It will be rebuilt with gold",
+        "It will be plowed like a field",
+        "It will be abandoned forever"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 3:12"
+    },
+    {
+      "id": "micah-easy-12",
+      "text": "What does Micah prophesy will happen in the last days?",
+      "options": [
+        "The temple will be destroyed",
+        "The mountain of the Lord's house will be established",
+        "Israel will conquer all nations",
+        "A new king will arise"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 4:1"
+    },
+    {
+      "id": "micah-easy-13",
+      "text": "What will people do with their weapons in the future kingdom?",
+      "options": [
+        "Store them for future wars",
+        "Sell them for profit",
+        "Beat them into plowshares and pruning hooks",
+        "Offer them as sacrifices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 4:3"
+    },
+    {
+      "id": "micah-easy-14",
+      "text": "From which town did Micah prophesy the Messiah would come?",
+      "options": [
+        "Jerusalem",
+        "Nazareth",
+        "Bethlehem",
+        "Jericho"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 5:2"
+    },
+    {
+      "id": "micah-easy-15",
+      "text": "What does the Lord require of His people according to Micah 6:8?",
+      "options": [
+        "To build a great temple",
+        "To do justice, love mercy, and walk humbly with God",
+        "To conquer their enemies",
+        "To offer thousands of sacrifices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 6:8"
+    },
+    {
+      "id": "micah-easy-16",
+      "text": "What does Micah say about trust in Micah 7:5?",
+      "options": [
+        "Trust in the Lord with all your heart",
+        "Trust your neighbors completely",
+        "Do not trust a neighbor or friend",
+        "Trust only in the king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 7:5"
+    },
+    {
+      "id": "micah-easy-17",
+      "text": "In Micah 7, who does the prophet say he will look to for salvation?",
+      "options": [
+        "The king",
+        "The people",
+        "The God of his salvation",
+        "The prophets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 7:7"
+    },
+    {
+      "id": "micah-easy-18",
+      "text": "What does Micah say God will do with the sins of His people?",
+      "options": [
+        "Count them against them forever",
+        "Cast them into the depths of the sea",
+        "Require payment for each one",
+        "Keep a record for judgment day"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 7:19"
+    },
+    {
+      "id": "micah-easy-19",
+      "text": "According to Micah, who delights in mercy?",
+      "options": [
+        "The prophets",
+        "The priests",
+        "God",
+        "The king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Micah 7:18"
+    },
+    {
+      "id": "micah-easy-20",
+      "text": "What does Micah say God will have on His people?",
+      "options": [
+        "Judgment",
+        "Compassion",
+        "Wrath",
+        "Indifference"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Micah 7:19"
+    }
+  ]
+}

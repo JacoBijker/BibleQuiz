@@ -1,0 +1,266 @@
+{
+  "bookId": "luke",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "luke-medium-1",
+      "text": "What was Zechariah doing when the angel appeared to him?",
+      "options": [
+        "Praying at home",
+        "Teaching in the synagogue",
+        "Burning incense in the temple",
+        "Blessing the people"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 1:8-11"
+    },
+    {
+      "id": "luke-medium-2",
+      "text": "What was the name of John the Baptist's mother?",
+      "options": [
+        "Mary",
+        "Elizabeth",
+        "Anna",
+        "Salome"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Luke 1:5-13"
+    },
+    {
+      "id": "luke-medium-3",
+      "text": "What song did Mary sing after visiting Elizabeth?",
+      "options": [
+        "Nunc Dimittis",
+        "Benedictus",
+        "Gloria",
+        "Magnificat"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Luke 1:46-55"
+    },
+    {
+      "id": "luke-medium-4",
+      "text": "Who was the governor of Syria when the census was taken at Jesus' birth?",
+      "options": [
+        "Pontius Pilate",
+        "Herod",
+        "Quirinius",
+        "Felix"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 2:2"
+    },
+    {
+      "id": "luke-medium-5",
+      "text": "Who recognized the baby Jesus at the temple and said he had now seen salvation?",
+      "options": [
+        "Anna",
+        "Simeon",
+        "Zechariah",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Luke 2:25-32"
+    },
+    {
+      "id": "luke-medium-6",
+      "text": "How old was Jesus when he began his ministry according to Luke?",
+      "options": [
+        "About 25",
+        "About 30",
+        "About 33",
+        "About 40"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Luke 3:23"
+    },
+    {
+      "id": "luke-medium-7",
+      "text": "In what town did Jesus read from Isaiah in the synagogue?",
+      "options": [
+        "Bethlehem",
+        "Capernaum",
+        "Nazareth",
+        "Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 4:16-21"
+    },
+    {
+      "id": "luke-medium-8",
+      "text": "What did Jesus say the people of Nazareth would say to him?",
+      "options": [
+        "\"Is this not Joseph's son?\"",
+        "\"Physician, heal yourself!\"",
+        "\"No prophet is accepted in his hometown\"",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Luke 4:22-24"
+    },
+    {
+      "id": "luke-medium-9",
+      "text": "What was Simon Peter doing when Jesus called him to follow?",
+      "options": [
+        "Mending nets",
+        "Fishing",
+        "Washing nets",
+        "Eating"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 5:1-11"
+    },
+    {
+      "id": "luke-medium-10",
+      "text": "What did Jesus say to the paralyzed man before healing him?",
+      "options": [
+        "\"Your faith has made you well\"",
+        "\"Do you want to be healed?\"",
+        "\"Man, your sins are forgiven you\"",
+        "\"Rise, take up your bed and walk\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 5:20"
+    },
+    {
+      "id": "luke-medium-11",
+      "text": "On which mountain did Jesus pray all night before choosing his twelve apostles?",
+      "options": [
+        "Mount Sinai",
+        "Mount of Olives",
+        "Not specified",
+        "Mount Hermon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 6:12-13"
+    },
+    {
+      "id": "luke-medium-12",
+      "text": "Whose son did Jesus raise from the dead at Nain?",
+      "options": [
+        "A widow's son",
+        "A centurion's son",
+        "A ruler's son",
+        "A Pharisee's son"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Luke 7:11-15"
+    },
+    {
+      "id": "luke-medium-13",
+      "text": "What did the sinful woman use to wipe Jesus' feet in Simon the Pharisee's house?",
+      "options": [
+        "A towel",
+        "Her robe",
+        "Her hair",
+        "Expensive cloth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 7:36-38"
+    },
+    {
+      "id": "luke-medium-14",
+      "text": "In Jesus' parable, what fell among thorns?",
+      "options": [
+        "Sheep",
+        "Children",
+        "Seed",
+        "Pearls"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 8:7"
+    },
+    {
+      "id": "luke-medium-15",
+      "text": "How many demons had gone out of Mary Magdalene?",
+      "options": [
+        "1",
+        "3",
+        "7",
+        "Legion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 8:2"
+    },
+    {
+      "id": "luke-medium-16",
+      "text": "What did Jesus give the disciples when he sent them out to proclaim the kingdom?",
+      "options": [
+        "Money",
+        "Extra clothes",
+        "Power and authority over demons",
+        "Written instructions"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 9:1-2"
+    },
+    {
+      "id": "luke-medium-17",
+      "text": "How many loaves and fish did Jesus use to feed the 5,000?",
+      "options": [
+        "5 loaves and 2 fish",
+        "7 loaves and a few fish",
+        "12 loaves and 12 fish",
+        "2 loaves and 5 fish"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Luke 9:13-17"
+    },
+    {
+      "id": "luke-medium-18",
+      "text": "Who appeared with Jesus during the Transfiguration?",
+      "options": [
+        "Elijah and Enoch",
+        "Moses and Elijah",
+        "Abraham and Isaac",
+        "David and Solomon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Luke 9:30"
+    },
+    {
+      "id": "luke-medium-19",
+      "text": "Which two disciples did Jesus send to prepare the Passover?",
+      "options": [
+        "Peter and John",
+        "James and John",
+        "Peter and James",
+        "Andrew and Philip"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Luke 22:8"
+    },
+    {
+      "id": "luke-medium-20",
+      "text": "What did Jesus say would cry out if his disciples kept silent?",
+      "options": [
+        "The angels",
+        "The children",
+        "The stones",
+        "The trees"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Luke 19:40"
+    }
+  ]
+}

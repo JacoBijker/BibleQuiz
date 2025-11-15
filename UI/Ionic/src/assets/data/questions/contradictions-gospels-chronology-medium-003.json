@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-gospels-chronology-021",
+      "text": "What chronological contradiction exists regarding when Jesus' family came to seek Him during His ministry?",
+      "options": [
+        "Mark places this early in ministry while Luke places it after choosing the Twelve",
+        "Matthew records multiple family visits while Mark records only one",
+        "Luke omits the family visit entirely while other Gospels emphasize it",
+        "All Gospels agree on the timing of Jesus' family seeking Him"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 3:31-35; Luke 8:19-21; Matthew 12:46-50"
+    },
+    {
+      "id": "cont-gospels-chronology-022",
+      "text": "How do the Gospels differ regarding the chronological relationship between Jesus' encounters with Pharisees versus Sadducees?",
+      "options": [
+        "Matthew emphasizes early Pharisee conflicts while Mark shows later Sadducee opposition",
+        "Luke presents simultaneous opposition while John shows sequential encounters",
+        "Mark shows Pharisees opposing throughout while Matthew limits Sadducee encounters to Jerusalem",
+        "All Gospels present identical timing of religious leader opposition"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 16:1-12; Mark 8:11-21; Luke 11:53-54; John 8:13"
+    },
+    {
+      "id": "cont-gospels-chronology-023",
+      "text": "What timing issue exists regarding Jesus' periods of withdrawal from public ministry?",
+      "options": [
+        "Matthew shows strategic withdrawals while Mark presents reactive retreats",
+        "Luke emphasizes prayer retreats while John focuses on safety withdrawals",
+        "Mark places withdrawals after miracle reports while Matthew places them before conflicts",
+        "John records no withdrawals while Synoptics emphasize them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 14:13; Mark 1:45; Luke 5:16; John 6:15"
+    },
+    {
+      "id": "cont-gospels-chronology-024",
+      "text": "How do the Gospels contradict each other regarding the timing of Jesus' visits to Gentile territories?",
+      "options": [
+        "Matthew places Gentile ministry early while Mark places it in the middle period",
+        "Mark shows gradual expansion while Matthew shows concentrated Gentile focus",
+        "Luke minimizes Gentile contact while John emphasizes Samaritan encounters",
+        "All Gospels agree that Gentile ministry occurred only near the end"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Matthew 15:21-28; Mark 7:24-30; Luke 7:1-10; John 4:4-42"
+    },
+    {
+      "id": "cont-gospels-chronology-025",
+      "text": "What chronological contradiction exists regarding Jesus' attendance at various Jewish festivals?",
+      "options": [
+        "John records multiple Passovers while Synoptics imply only one ministry year",
+        "Luke emphasizes Pentecost observance while other Gospels focus on Passover",
+        "Matthew records Sabbath controversies throughout while Mark limits them to one period",
+        "Mark shows consistent festival attendance while John shows irregular participation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 2:13; 6:4; 11:55; Mark 14:1; Luke 22:1"
+    },
+    {
+      "id": "cont-gospels-chronology-026",
+      "text": "How do the Gospels differ regarding the chronological development of the disciples' understanding of Jesus' identity?",
+      "options": [
+        "Matthew shows gradual revelation while John presents immediate recognition",
+        "Mark emphasizes slow understanding while Luke shows quick comprehension",
+        "John records early 'Son of God' confessions while Synoptics build to Peter's confession",
+        "All Gospels show identical progression of disciple understanding"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "John 1:49; Matthew 16:16; Mark 8:29; Luke 9:20"
+    },
+    {
+      "id": "cont-gospels-chronology-027",
+      "text": "What timing contradiction exists regarding when Jesus demonstrated His authority over nature and demons?",
+      "options": [
+        "Mark places nature miracles early while Matthew places demon exorcisms first",
+        "Luke shows simultaneous demonstrations while John separates them chronologically",
+        "Matthew groups authority demonstrations while Mark distributes them throughout ministry",
+        "John emphasizes nature miracles while Synoptics focus on demon authority"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 8:23-27; Mark 4:35-41; Luke 8:22-25; John 6:16-21"
+    },
+    {
+      "id": "cont-gospels-chronology-028",
+      "text": "How do the Gospels contradict regarding the timing of when organized opposition to Jesus became deadly?",
+      "options": [
+        "Mark shows early death threats while Matthew presents gradual escalation",
+        "John places death plots early in ministry while Synoptics show them only near the end",
+        "Luke emphasizes Jerusalem opposition while Mark shows Galilean threats",
+        "Matthew shows consistent opposition while other Gospels show periodic conflicts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "John 5:18; 7:1; Mark 3:6; Matthew 26:4; Luke 19:47"
+    },
+    {
+      "id": "cont-gospels-chronology-029",
+      "text": "What chronological issue exists regarding when Jesus' popularity with crowds reached its peak?",
+      "options": [
+        "Matthew places peak popularity early while Mark shows it building gradually",
+        "John shows declining crowds while Synoptics show increasing enthusiasm",
+        "Mark places crowd enthusiasm after feeding miracles while Luke places it before conflicts",
+        "Luke shows sustained popularity while other Gospels show fluctuating crowd response"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 6:30-44; Luke 5:1-3; Matthew 4:23-25; John 6:66"
+    },
+    {
+      "id": "cont-gospels-chronology-030",
+      "text": "How do the Gospels differ regarding the chronological relationship between Jesus' teaching development from simple to complex messages?",
+      "options": [
+        "Matthew shows consistent complexity while Mark shows progression from simple to complex",
+        "Luke presents sophisticated theology early while John builds complexity gradually",
+        "Mark emphasizes parables early while Matthew places complex discourse throughout",
+        "John records complex 'I AM' sayings early while Synoptics build to theological claims"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "John 6:35; 8:12; Matthew 13:1-52; Mark 4:1-34; Luke 10:21-24"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "jude",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "jude-easy-1",
+      "text": "How does Jude identify himself at the beginning of his letter?",
+      "options": [
+        "Brother of James and servant of Jesus Christ",
+        "Apostle of Jesus Christ",
+        "Elder of the church in Jerusalem",
+        "A fellow prisoner with Paul"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jude 1:1"
+    },
+    {
+      "id": "jude-easy-2",
+      "text": "To whom is the letter of Jude addressed?",
+      "options": [
+        "The church in Rome",
+        "Those who are called, beloved in God the Father and kept for Jesus Christ",
+        "The twelve tribes in the Dispersion",
+        "The seven churches in Asia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jude 1:1"
+    },
+    {
+      "id": "jude-easy-3",
+      "text": "What does Jude say he was eager to write about before changing his mind?",
+      "options": [
+        "The second coming of Christ",
+        "The ministry of Paul",
+        "Our common salvation",
+        "The destruction of Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:3"
+    },
+    {
+      "id": "jude-easy-4",
+      "text": "What does Jude urge believers to contend for?",
+      "options": [
+        "Their personal rights",
+        "Political freedom",
+        "The faith that was once for all delivered to the saints",
+        "Better treatment of Christians"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:3"
+    },
+    {
+      "id": "jude-easy-5",
+      "text": "What type of people does Jude warn have crept into the church?",
+      "options": [
+        "Tax collectors",
+        "Ungodly people who pervert the grace of God",
+        "Roman spies",
+        "Pharisees and Sadducees"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jude 1:4"
+    },
+    {
+      "id": "jude-easy-6",
+      "text": "Which Old Testament event does Jude reference as an example of God's judgment?",
+      "options": [
+        "The Tower of Babel",
+        "The Flood of Noah",
+        "The Exodus from Egypt",
+        "The destruction of Sodom and Gomorrah"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Jude 1:7"
+    },
+    {
+      "id": "jude-easy-7",
+      "text": "Which archangel does Jude mention in his letter?",
+      "options": [
+        "Gabriel",
+        "Raphael",
+        "Michael",
+        "Uriel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:9"
+    },
+    {
+      "id": "jude-easy-8",
+      "text": "What was Michael the archangel disputing about with the devil, according to Jude?",
+      "options": [
+        "The body of Moses",
+        "The soul of Abraham",
+        "The temple in Jerusalem",
+        "The nation of Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jude 1:9"
+    },
+    {
+      "id": "jude-easy-9",
+      "text": "What Old Testament figure does Jude mention as the \"seventh from Adam\"?",
+      "options": [
+        "Noah",
+        "Abraham",
+        "Enoch",
+        "Seth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:14"
+    },
+    {
+      "id": "jude-easy-10",
+      "text": "What did Enoch prophesy about, according to Jude?",
+      "options": [
+        "The coming flood",
+        "The birth of Jesus",
+        "The coming of the Lord with his holy ones",
+        "The destruction of Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:14-15"
+    },
+    {
+      "id": "jude-easy-11",
+      "text": "What does Jude say the ungodly people are who have crept into the church?",
+      "options": [
+        "Grumblers and malcontents",
+        "Thieves and murderers",
+        "Pharisees and Sadducees",
+        "Tax collectors and sinners"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jude 1:16"
+    },
+    {
+      "id": "jude-easy-12",
+      "text": "What does Jude tell believers to do for themselves?",
+      "options": [
+        "Build themselves up in politics",
+        "Build themselves up in their most holy faith",
+        "Prepare for persecution",
+        "Store up treasures on earth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jude 1:20"
+    },
+    {
+      "id": "jude-easy-13",
+      "text": "In what does Jude instruct believers to pray?",
+      "options": [
+        "In the temple",
+        "In the synagogue",
+        "In the Holy Spirit",
+        "In private"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:20"
+    },
+    {
+      "id": "jude-easy-14",
+      "text": "What does Jude instruct believers to keep themselves in?",
+      "options": [
+        "The love of God",
+        "The synagogue",
+        "Fellowship with other believers",
+        "Jerusalem"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jude 1:21"
+    },
+    {
+      "id": "jude-easy-15",
+      "text": "What are believers waiting for, according to Jude?",
+      "options": [
+        "The destruction of Jerusalem",
+        "The return of the apostles",
+        "The mercy of our Lord Jesus Christ that leads to eternal life",
+        "The end of persecution"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:21"
+    },
+    {
+      "id": "jude-easy-16",
+      "text": "How does Jude instruct believers to treat those who doubt?",
+      "options": [
+        "Condemn them",
+        "Have mercy on them",
+        "Avoid them",
+        "Report them to the apostles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jude 1:22"
+    },
+    {
+      "id": "jude-easy-17",
+      "text": "What does Jude say about saving others?",
+      "options": [
+        "Save others by showing mercy",
+        "Save others by snatching them out of the fire",
+        "Save others by condemning them",
+        "Save others by avoiding them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Jude 1:23"
+    },
+    {
+      "id": "jude-easy-18",
+      "text": "What does Jude say God is able to do for believers?",
+      "options": [
+        "Make them wealthy",
+        "Make them healthy",
+        "Keep them from stumbling",
+        "Make them famous"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:24"
+    },
+    {
+      "id": "jude-easy-19",
+      "text": "How will believers be presented before God's presence, according to Jude?",
+      "options": [
+        "With great power",
+        "With great wealth",
+        "With great blamelessness and joy",
+        "With great knowledge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:24"
+    },
+    {
+      "id": "jude-easy-20",
+      "text": "To whom does Jude attribute glory, majesty, dominion, and authority?",
+      "options": [
+        "To the apostles",
+        "To the church elders",
+        "To the only God, our Savior, through Jesus Christ our Lord",
+        "To the prophets of old"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Jude 1:25"
+    }
+  ]
+}

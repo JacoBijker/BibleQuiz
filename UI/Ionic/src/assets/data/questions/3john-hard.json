@@ -1,0 +1,266 @@
+{
+  "bookId": "3john",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "3john-hard-1",
+      "text": "What precise term does the author use to identify himself in the Greek text of 3 John?",
+      "options": [
+        "Apostolos (apostle)",
+        "Presbuteros (elder)",
+        "Episkopos (overseer)",
+        "Diakonos (servant)"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "3 John 1:1"
+    },
+    {
+      "id": "3john-hard-2",
+      "text": "What specific Greek term is used to describe how the Elder loves Gaius in 3 John 1:1?",
+      "options": [
+        "Phileo (brotherly affection)",
+        "Storge (family love)",
+        "Eros (romantic love)",
+        "Agapao (sacrificial love)"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "3 John 1:1"
+    },
+    {
+      "id": "3john-hard-3",
+      "text": "What exact three things does the Elder wish for Gaius in his greeting?",
+      "options": [
+        "Grace, mercy, and peace",
+        "Faith, hope, and love",
+        "Good health, prosperity in all things, and spiritual well-being",
+        "Wisdom, strength, and courage"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:2"
+    },
+    {
+      "id": "3john-hard-4",
+      "text": "What precise wording does the Elder use to describe his joy in 3 John 1:4?",
+      "options": [
+        "I have no greater blessing",
+        "I have no greater joy",
+        "I have no greater satisfaction",
+        "I have no greater comfort"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "3 John 1:4"
+    },
+    {
+      "id": "3john-hard-5",
+      "text": "In 3 John 1:5, what specific Greek word is used to describe Gaius' actions toward the brothers?",
+      "options": [
+        "Diakonia (service)",
+        "Koinonia (fellowship)",
+        "Piston (faithful)",
+        "Agape (love)"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:5"
+    },
+    {
+      "id": "3john-hard-6",
+      "text": "What exact phrase does the Elder use to describe how Gaius should send the brothers on their way?",
+      "options": [
+        "With generous provisions",
+        "With your blessing",
+        "In a manner worthy of God",
+        "With all that they need"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:6"
+    },
+    {
+      "id": "3john-hard-7",
+      "text": "In 3 John 1:7, what specific phrase is used to describe why the missionaries went out?",
+      "options": [
+        "For the gospel's sake",
+        "For the kingdom of God",
+        "For the Name",
+        "For the truth of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:7"
+    },
+    {
+      "id": "3john-hard-8",
+      "text": "According to 3 John 1:7, who specifically did the traveling brothers not accept anything from?",
+      "options": [
+        "The Gentiles",
+        "The pagans",
+        "The unbelievers",
+        "The world"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "3 John 1:7"
+    },
+    {
+      "id": "3john-hard-9",
+      "text": "What specific term does the Elder use in 3 John 1:8 to describe what believers become when they support missionaries?",
+      "options": [
+        "Co-laborers",
+        "Fellow workers",
+        "Partners",
+        "Helpers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "3 John 1:8"
+    },
+    {
+      "id": "3john-hard-10",
+      "text": "What specific character flaw of Diotrephes does the Elder identify in 3 John 1:9?",
+      "options": [
+        "He loves money",
+        "He loves power",
+        "He loves to be first",
+        "He loves praise from others"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:9"
+    },
+    {
+      "id": "3john-hard-11",
+      "text": "What specific accusation does the Elder make about Diotrephes' speech in 3 John 1:10?",
+      "options": [
+        "He speaks arrogantly",
+        "He speaks untruthfully",
+        "He speaks unjustly",
+        "He speaks maliciously with wicked words"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "3 John 1:10"
+    },
+    {
+      "id": "3john-hard-12",
+      "text": "What three specific actions does the Elder attribute to Diotrephes in 3 John 1:10?",
+      "options": [
+        "He gossips, slanders, and lies",
+        "He refuses to welcome the brothers, stops those who want to, and puts them out of the church",
+        "He teaches falsely, leads people astray, and demands loyalty",
+        "He steals funds, abuses power, and threatens members"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "3 John 1:10"
+    },
+    {
+      "id": "3john-hard-13",
+      "text": "What specific contrast does the Elder make in 3 John 1:11?",
+      "options": [
+        "Between faith and works",
+        "Between appearance and reality",
+        "Between imitation of good and imitation of evil",
+        "Between knowledge and wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:11"
+    },
+    {
+      "id": "3john-hard-14",
+      "text": "What specific theological claim does the Elder make about those who do evil in 3 John 1:11?",
+      "options": [
+        "They have fallen from grace",
+        "They will face judgment",
+        "They have not seen God",
+        "They are children of the devil"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:11"
+    },
+    {
+      "id": "3john-hard-15",
+      "text": "What three specific sources of testimony about Demetrius does the Elder cite in 3 John 1:12?",
+      "options": [
+        "The church, the apostles, and the Spirit",
+        "His works, his words, and his character",
+        "Everyone, the truth itself, and the Elder's own testimony",
+        "The Scriptures, tradition, and personal experience"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:12"
+    },
+    {
+      "id": "3john-hard-16",
+      "text": "What specific writing materials does the Elder mention not wanting to use in 3 John 1:13?",
+      "options": [
+        "Parchment and quill",
+        "Papyrus and reed",
+        "Ink and pen",
+        "Tablet and stylus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:13"
+    },
+    {
+      "id": "3john-hard-17",
+      "text": "What specific timeframe does the Elder give for seeing Gaius in 3 John 1:14?",
+      "options": [
+        "By the next feast day",
+        "Before winter",
+        "Soon",
+        "Within the year"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:14"
+    },
+    {
+      "id": "3john-hard-18",
+      "text": "What specific blessing does the Elder pronounce on Gaius in 3 John 1:15?",
+      "options": [
+        "Grace be with you",
+        "Peace be to you",
+        "The Lord be with you",
+        "May you prosper in all things"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "3 John 1:15"
+    },
+    {
+      "id": "3john-hard-19",
+      "text": "What specific instruction does the Elder give about greeting in 3 John 1:15?",
+      "options": [
+        "Greet one another with a holy kiss",
+        "Greet all the saints",
+        "Greet the friends by name",
+        "Greet the elders with respect"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John 1:15"
+    },
+    {
+      "id": "3john-hard-20",
+      "text": "According to the traditional verse numbering, how many verses are in 3 John?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "3 John"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "ezra",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "ezra-hard-1",
+      "text": "How many gold dishes did Cyrus return to the Jews?",
+      "options": [
+        "30",
+        "410",
+        "1,000",
+        "2,499"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 1:9"
+    },
+    {
+      "id": "ezra-hard-2",
+      "text": "How many silver dishes did Cyrus return to the Jews?",
+      "options": [
+        "30",
+        "410",
+        "1,000",
+        "2,499"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezra 1:10"
+    },
+    {
+      "id": "ezra-hard-3",
+      "text": "Who was in charge of the temple vessels that Cyrus returned?",
+      "options": [
+        "Zerubbabel",
+        "Jeshua",
+        "Sheshbazzar",
+        "Mithredath"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 1:8,11"
+    },
+    {
+      "id": "ezra-hard-4",
+      "text": "How many temple singers returned from exile?",
+      "options": [
+        "128",
+        "200",
+        "245",
+        "328"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezra 2:65"
+    },
+    {
+      "id": "ezra-hard-5",
+      "text": "How many horses did the returning exiles have?",
+      "options": [
+        "236",
+        "435",
+        "736",
+        "1,236"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 2:66"
+    },
+    {
+      "id": "ezra-hard-6",
+      "text": "How many mules did the returning exiles have?",
+      "options": [
+        "245",
+        "435",
+        "736",
+        "6,720"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 2:66"
+    },
+    {
+      "id": "ezra-hard-7",
+      "text": "How many camels did the returning exiles have?",
+      "options": [
+        "245",
+        "435",
+        "736",
+        "6,720"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezra 2:67"
+    },
+    {
+      "id": "ezra-hard-8",
+      "text": "How many donkeys did the returning exiles have?",
+      "options": [
+        "245",
+        "435",
+        "736",
+        "6,720"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezra 2:67"
+    },
+    {
+      "id": "ezra-hard-9",
+      "text": "What was the total weight of the gold drachmas donated for rebuilding the temple?",
+      "options": [
+        "41,000",
+        "61,000",
+        "81,000",
+        "100,000"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 2:69"
+    },
+    {
+      "id": "ezra-hard-10",
+      "text": "In what month did the returned exiles first gather in Jerusalem?",
+      "options": [
+        "First month (Nisan)",
+        "Third month (Sivan)",
+        "Seventh month (Tishri)",
+        "Ninth month (Kislev)"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 3:1"
+    },
+    {
+      "id": "ezra-hard-11",
+      "text": "Who was the father of Jeshua, the high priest who returned with Zerubbabel?",
+      "options": [
+        "Seraiah",
+        "Jozadak",
+        "Azariah",
+        "Hilkiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezra 3:2"
+    },
+    {
+      "id": "ezra-hard-12",
+      "text": "What was the name of the king to whom the enemies of Judah wrote during the reign of Artaxerxes?",
+      "options": [
+        "Ahasuerus",
+        "Artaxerxes",
+        "Both Ahasuerus and Artaxerxes",
+        "Neither Ahasuerus nor Artaxerxes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 4:6-7"
+    },
+    {
+      "id": "ezra-hard-13",
+      "text": "In what language was the letter to Artaxerxes written?",
+      "options": [
+        "Hebrew",
+        "Persian",
+        "Aramaic",
+        "Greek"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 4:7"
+    },
+    {
+      "id": "ezra-hard-14",
+      "text": "In which year of King Darius was the temple completed?",
+      "options": [
+        "Second year",
+        "Fourth year",
+        "Sixth year",
+        "Ninth year"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 6:15"
+    },
+    {
+      "id": "ezra-hard-15",
+      "text": "On what day of which month was the temple completed?",
+      "options": [
+        "First day of the first month",
+        "Third day of the twelfth month",
+        "Tenth day of the seventh month",
+        "Third day of the month Adar"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ezra 6:15"
+    },
+    {
+      "id": "ezra-hard-16",
+      "text": "How many descendants of Adonikam returned with Ezra?",
+      "options": [
+        "60",
+        "160",
+        "660",
+        "760"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 8:13"
+    },
+    {
+      "id": "ezra-hard-17",
+      "text": "For how many days did Ezra and his companions camp by the river Ahava?",
+      "options": [
+        "3 days",
+        "7 days",
+        "10 days",
+        "12 days"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezra 8:15"
+    },
+    {
+      "id": "ezra-hard-18",
+      "text": "What was the name of the river where Ezra proclaimed a fast before journeying to Jerusalem?",
+      "options": [
+        "Euphrates",
+        "Jordan",
+        "Ahava",
+        "Tigris"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ezra 8:21"
+    },
+    {
+      "id": "ezra-hard-19",
+      "text": "How many male sheep were offered as burnt offerings after arriving safely in Jerusalem?",
+      "options": [
+        "12",
+        "77",
+        "96",
+        "144"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezra 8:35"
+    },
+    {
+      "id": "ezra-hard-20",
+      "text": "On what day of which month did Ezra and the other men assemble in Jerusalem to address the intermarriage problem?",
+      "options": [
+        "First day of the first month",
+        "Twentieth day of the ninth month",
+        "Fifteenth day of the seventh month",
+        "Tenth day of the tenth month"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ezra 10:9"
+    }
+  ]
+}

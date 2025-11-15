@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-numbers-031",
+      "text": "What numerical contradiction exists regarding urban population capacity in ancient cities versus biblical population claims?",
+      "options": [
+        "Ancient Jerusalem could only house 20,000-30,000 people but biblical texts suggest much larger populations during festivals",
+        "Biblical cities were actually larger than archaeological evidence suggests",
+        "Population figures were symbolic rather than literal throughout scripture",
+        "Ancient cities had multi-story buildings that housed more people than estimated"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Nehemiah 7:4; 2 Chronicles 30:13; Luke 2:1-5"
+    },
+    {
+      "id": "cont-numbers-032",
+      "text": "What numerical issue arises when comparing genealogical generations to chronological time periods?",
+      "options": [
+        "Biblical genealogies often skip generations, making year calculations unreliable for determining historical dates",
+        "Ancient people lived exactly as long as stated in biblical accounts",
+        "Genealogies were meant to be symbolic family trees rather than chronological records",
+        "All biblical generations lasted exactly 40 years each"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:1-17; Luke 3:23-38; Genesis 5:1-32"
+    },
+    {
+      "id": "cont-numbers-033",
+      "text": "What mathematical problem exists with the sabbatical year system regarding land rest and economic sustainability?",
+      "options": [
+        "Letting all land rest every seventh year would cause famine, requiring supernatural provision that isn't always documented",
+        "Ancient agricultural techniques made sabbatical years unnecessary",
+        "The sabbatical year only applied to ceremonial crops",
+        "Neighboring nations always provided food during sabbatical years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 25:1-7; Deuteronomy 15:1-6; Nehemiah 10:31"
+    },
+    {
+      "id": "cont-numbers-034",
+      "text": "What numerical contradiction appears in calculations of priestly portions versus community size ratios?",
+      "options": [
+        "The specified priestly portions would require impossibly large agricultural surpluses from the remaining tribes",
+        "Priests received exactly what was proportionally fair based on population",
+        "Priestly portions were supplemented by international trade",
+        "The calculations perfectly matched ancient economic systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 18:8-32; Deuteronomy 18:1-8; Nehemiah 12:44-47"
+    },
+    {
+      "id": "cont-numbers-035",
+      "text": "What mathematical issue exists with festival sacrifice requirements versus animal availability and population proportions?",
+      "options": [
+        "The number of animals required for major festivals would exceed the livestock capacity of ancient Israel",
+        "Ancient Israel had unlimited livestock through divine blessing",
+        "Festival sacrifices were purely symbolic and used wooden replicas",
+        "Only priests and Levites brought animals for sacrifice"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 29:12-39; 1 Kings 8:63; 2 Chronicles 7:5"
+    },
+    {
+      "id": "cont-numbers-036",
+      "text": "What numerical contradiction exists regarding royal harem maintenance costs versus kingdom resources?",
+      "options": [
+        "Solomon's 700 wives and 300 concubines would require enormous resources that strain credibility of kingdom wealth",
+        "Ancient kingdoms easily supported large royal households",
+        "The numbers represent political alliances rather than actual marriages",
+        "Royal harems were self-supporting through trade and agriculture"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 11:3; 2 Chronicles 9:13-28; Song of Songs 6:8"
+    },
+    {
+      "id": "cont-numbers-037",
+      "text": "What mathematical problem appears in building project workforce calculations versus available population?",
+      "options": [
+        "Solomon's construction projects required more workers than the total population could reasonably provide",
+        "Ancient Israel had a perfect labor distribution system",
+        "Foreign workers made up the majority of construction crews",
+        "Building projects were completed using supernatural assistance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 5:13-16; 2 Chronicles 2:17-18; 1 Kings 9:20-21"
+    },
+    {
+      "id": "cont-numbers-038",
+      "text": "What numerical issue exists when comparing military campaign distances to travel time calculations?",
+      "options": [
+        "Biblical accounts of rapid military movements over vast distances exceed realistic ancient travel capabilities",
+        "Ancient armies could travel much faster than modern estimates suggest",
+        "All military campaigns used supernatural transportation",
+        "Distance measurements in ancient times were completely different"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 8:3-14; 1 Kings 22:29-36; 2 Kings 18:13-19:37"
+    },
+    {
+      "id": "cont-numbers-039",
+      "text": "What mathematical contradiction appears in economic tribute amounts versus regional wealth capacity?",
+      "options": [
+        "The tribute payments demanded from various nations exceed their documented economic capacity and natural resources",
+        "Ancient tribute systems were perfectly calibrated to regional wealth",
+        "Tribute was paid in labor rather than goods",
+        "All tributary nations were exceptionally wealthy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:21; 2 Chronicles 9:14; 2 Kings 17:3-4"
+    },
+    {
+      "id": "cont-numbers-040",
+      "text": "What numerical problem exists with religious offering requirements versus community economic ability?",
+      "options": [
+        "The cumulative religious obligations (tithes, offerings, festival requirements) would exceed 30% of income, creating economic hardship",
+        "Ancient communities were wealthy enough to support all religious requirements easily",
+        "Religious offerings were voluntary and never created economic burden",
+        "Communities received supernatural prosperity that made all obligations affordable"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 27:30-33; Deuteronomy 14:22-29; Malachi 3:8-10"
+    }
+  ]
+}

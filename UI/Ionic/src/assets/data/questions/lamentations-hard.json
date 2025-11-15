@@ -1,0 +1,266 @@
+{
+  "bookId": "lamentations",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "lamentations-hard-1",
+      "text": "In the Hebrew text, what name is given to the book of Lamentations?",
+      "options": [
+        "Sefer Kinot",
+        "Eikhah",
+        "Megillat Eikhah",
+        "Tisha B'Av"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hebrew title of Lamentations"
+    },
+    {
+      "id": "lamentations-hard-2",
+      "text": "How is the third chapter of Lamentations structured differently from chapters 1, 2, and 4?",
+      "options": [
+        "It has no acrostic pattern",
+        "It uses three verses per Hebrew letter",
+        "It reverses the order of the Hebrew alphabet",
+        "It has no first-person narrative"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Structure of Lamentations 3"
+    },
+    {
+      "id": "lamentations-hard-3",
+      "text": "What is unique about the acrostic pattern in chapter 5 of Lamentations?",
+      "options": [
+        "It uses a double acrostic",
+        "It follows a reversed alphabetical order",
+        "It has 22 verses but doesn't use the acrostic pattern",
+        "It combines Hebrew and Aramaic alphabets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Structure of Lamentations 5"
+    },
+    {
+      "id": "lamentations-hard-4",
+      "text": "According to Lamentations 1:7, when did Jerusalem remember all her precious things?",
+      "options": [
+        "When the temple was rebuilt",
+        "In the days of her affliction and wandering",
+        "When the king was taken captive",
+        "During the reign of Solomon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 1:7"
+    },
+    {
+      "id": "lamentations-hard-5",
+      "text": "In Lamentations 1:14, what metaphor is used to describe the Lord's dealing with the narrator's transgressions?",
+      "options": [
+        "A vineyard laid waste",
+        "A yoke bound by His hands",
+        "A fire consuming the city",
+        "A net trapping the people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 1:14"
+    },
+    {
+      "id": "lamentations-hard-6",
+      "text": "According to Lamentations 2:8, what did the Lord stretch out over Jerusalem?",
+      "options": [
+        "His hand of judgment",
+        "A measuring line",
+        "His protective wings",
+        "A cloud of darkness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 2:8"
+    },
+    {
+      "id": "lamentations-hard-7",
+      "text": "In Lamentations 2:13, to what does the author compare the destruction of Jerusalem?",
+      "options": [
+        "A broken vessel",
+        "A ship wrecked at sea",
+        "A breach as vast as the sea",
+        "A tree uprooted by the wind"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Lamentations 2:13"
+    },
+    {
+      "id": "lamentations-hard-8",
+      "text": "What specific animals are mentioned in Lamentations 4:3?",
+      "options": [
+        "Lions and bears",
+        "Jackals and ostriches",
+        "Eagles and serpents",
+        "Foxes and owls"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 4:3"
+    },
+    {
+      "id": "lamentations-hard-9",
+      "text": "According to Lamentations 3:12, what does God make the author?",
+      "options": [
+        "A laughingstock to all peoples",
+        "A mark for His arrow",
+        "A reed shaken by the wind",
+        "A stone of stumbling"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 3:12"
+    },
+    {
+      "id": "lamentations-hard-10",
+      "text": "In Lamentations 3:18, what does the author say has perished?",
+      "options": [
+        "His strength and hope in the LORD",
+        "The glory of Jerusalem",
+        "His youth and vigor",
+        "The line of David"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Lamentations 3:18"
+    },
+    {
+      "id": "lamentations-hard-11",
+      "text": "What does the author say about the Lord's lovingkindnesses in Lamentations 3:22?",
+      "options": [
+        "They are difficult to find",
+        "They never cease",
+        "They return after repentance",
+        "They are only for the righteous"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 3:22"
+    },
+    {
+      "id": "lamentations-hard-12",
+      "text": "According to Lamentations 3:40-41, what should the people do?",
+      "options": [
+        "Flee to the mountains",
+        "Test and examine their ways and return to the LORD",
+        "Offer more sacrifices",
+        "Build the walls stronger"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 3:40-41"
+    },
+    {
+      "id": "lamentations-hard-13",
+      "text": "What metaphor is used in Lamentations 3:53 to describe the author's situation?",
+      "options": [
+        "Being thrown into a pit",
+        "Being scorched by fire",
+        "Being scattered like sheep",
+        "Being crushed under a millstone"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Lamentations 3:53"
+    },
+    {
+      "id": "lamentations-hard-14",
+      "text": "According to Lamentations 4:7, what were the nobles of Jerusalem once like?",
+      "options": [
+        "Brighter than gold",
+        "Purer than snow, whiter than milk",
+        "Stronger than lions",
+        "More numerous than stars"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 4:7"
+    },
+    {
+      "id": "lamentations-hard-15",
+      "text": "In Lamentations 4:20, who is described as 'the breath of our nostrils, the LORD's anointed'?",
+      "options": [
+        "The high priest",
+        "The prophet",
+        "The king",
+        "The temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Lamentations 4:20"
+    },
+    {
+      "id": "lamentations-hard-16",
+      "text": "According to Lamentations 5:13, what were young men forced to do?",
+      "options": [
+        "Carry millstones",
+        "Fight in the army",
+        "Work in the fields",
+        "Serve as slaves"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Lamentations 5:13"
+    },
+    {
+      "id": "lamentations-hard-17",
+      "text": "What has happened to the joy of the heart according to Lamentations 5:15?",
+      "options": [
+        "It has been replaced by mourning",
+        "It has ceased",
+        "Our dancing has turned to mourning",
+        "It has been given to our enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Lamentations 5:15"
+    },
+    {
+      "id": "lamentations-hard-18",
+      "text": "What phrase in Lamentations 5:16 indicates the loss of national sovereignty?",
+      "options": [
+        "\"Our inheritance has been turned over to strangers\"",
+        "\"The crown has fallen from our head\"",
+        "\"Our fathers have sinned, and are no more\"",
+        "\"Slaves rule over us\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 5:16"
+    },
+    {
+      "id": "lamentations-hard-19",
+      "text": "What unusual detail about Jerusalem's fall is mentioned in Lamentations 4:12?",
+      "options": [
+        "The temple treasures were hidden",
+        "The kings of the earth did not believe enemies could enter Jerusalem",
+        "The priests fought alongside soldiers",
+        "The women led the defense"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 4:12"
+    },
+    {
+      "id": "lamentations-hard-20",
+      "text": "In Lamentations 2:9, what has happened to Jerusalem's gates?",
+      "options": [
+        "They were burned with fire",
+        "They sank into the ground",
+        "They were carried to Babylon",
+        "They were hidden by the people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Lamentations 2:9"
+    }
+  ]
+}

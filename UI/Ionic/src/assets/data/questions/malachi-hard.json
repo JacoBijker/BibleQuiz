@@ -1,0 +1,266 @@
+{
+  "bookId": "malachi",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "malachi-hard-1",
+      "text": "What specific term does God use to describe what will happen to Edom's territory?",
+      "options": [
+        "Desolation",
+        "Wasteland",
+        "Wilderness for jackals",
+        "Land of salt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 1:3"
+    },
+    {
+      "id": "malachi-hard-2",
+      "text": "What exact phrase does God use to describe how His name will be regarded among the nations?",
+      "options": [
+        "My name will be exalted among the nations",
+        "My name will be feared among the nations",
+        "My name will be great among the nations",
+        "My name will be honored among the nations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 1:11"
+    },
+    {
+      "id": "malachi-hard-3",
+      "text": "What specific items does God mention will be offered to His name among the nations?",
+      "options": [
+        "Burnt offerings and peace offerings",
+        "Incense and a pure offering",
+        "Grain offerings and drink offerings",
+        "Sin offerings and trespass offerings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 1:11"
+    },
+    {
+      "id": "malachi-hard-4",
+      "text": "What was wrong with the animals the priests were offering?",
+      "options": [
+        "They were unclean animals",
+        "They were stolen",
+        "They were lame and sick",
+        "They were too young"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 1:8, 13"
+    },
+    {
+      "id": "malachi-hard-5",
+      "text": "What specific phrase does God use to describe the deceitful sacrificer?",
+      "options": [
+        "A wicked servant",
+        "A faithless priest",
+        "A cursed deceiver",
+        "A dishonest worshiper"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 1:14"
+    },
+    {
+      "id": "malachi-hard-6",
+      "text": "What specific body part does God threaten to spread dung on?",
+      "options": [
+        "Hands",
+        "Faces",
+        "Heads",
+        "Feet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 2:3"
+    },
+    {
+      "id": "malachi-hard-7",
+      "text": "What did God say Levi did when he heard God's voice?",
+      "options": [
+        "Trembled with reverence",
+        "Rejoiced with gladness",
+        "Stood in awe",
+        "Fell on his face"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Malachi 2:5"
+    },
+    {
+      "id": "malachi-hard-8",
+      "text": "What did God say about the law of truth and Levi?",
+      "options": [
+        "It was given to him",
+        "He meditated on it",
+        "It was in his mouth",
+        "He taught it faithfully"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 2:6"
+    },
+    {
+      "id": "malachi-hard-9",
+      "text": "What did God say was not found on Levi's lips?",
+      "options": [
+        "Falsehood",
+        "Deceit",
+        "Iniquity",
+        "Blasphemy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 2:6"
+    },
+    {
+      "id": "malachi-hard-10",
+      "text": "How did Levi walk with God according to Malachi?",
+      "options": [
+        "In humility and faithfulness",
+        "In peace and equity",
+        "In truth and righteousness",
+        "In holiness and purity"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 2:6"
+    },
+    {
+      "id": "malachi-hard-11",
+      "text": "What specific role did God say a priest should fulfill?",
+      "options": [
+        "Sacrificer of offerings",
+        "Intercessor for the people",
+        "Messenger of the LORD of hosts",
+        "Judge of the law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 2:7"
+    },
+    {
+      "id": "malachi-hard-12",
+      "text": "What specific phrase describes how the priests had corrupted the covenant of Levi?",
+      "options": [
+        "They had profaned the holy things",
+        "They had departed from the way",
+        "They had broken the statutes",
+        "They had violated the commandments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 2:8"
+    },
+    {
+      "id": "malachi-hard-13",
+      "text": "What had the priests caused many to do through their instruction?",
+      "options": [
+        "Turn away from God",
+        "Stumble at the law",
+        "Offer wrong sacrifices",
+        "Violate the Sabbath"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 2:8"
+    },
+    {
+      "id": "malachi-hard-14",
+      "text": "What consequence did God say the priests would face for their partiality?",
+      "options": [
+        "Removal from office",
+        "Being made contemptible and base before all the people",
+        "Death by plague",
+        "Exile from the land"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 2:9"
+    },
+    {
+      "id": "malachi-hard-15",
+      "text": "What specific relationship does God emphasize when condemning divorce?",
+      "options": [
+        "Friend of youth",
+        "Companion of youth",
+        "Wife of youth",
+        "Covenant of youth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 2:14-15"
+    },
+    {
+      "id": "malachi-hard-16",
+      "text": "What does God say a man covers with violence when he divorces?",
+      "options": [
+        "His heart",
+        "His soul",
+        "His garment",
+        "His household"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 2:16"
+    },
+    {
+      "id": "malachi-hard-17",
+      "text": "What specific metals does God say He will refine the Levites like?",
+      "options": [
+        "Gold and copper",
+        "Silver and gold",
+        "Bronze and iron",
+        "Silver and bronze"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 3:3"
+    },
+    {
+      "id": "malachi-hard-18",
+      "text": "What exact phrase does God use to tell the people to test Him regarding tithes?",
+      "options": [
+        "\"Prove me now in this\"",
+        "\"Test me in this matter\"",
+        "\"Try me now in this\"",
+        "\"Examine me now in this\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 3:10"
+    },
+    {
+      "id": "malachi-hard-19",
+      "text": "What farming problem did God promise to address when they paid tithes?",
+      "options": [
+        "Lack of rain",
+        "Poor soil",
+        "The devourer",
+        "Crop diseases"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Malachi 3:11"
+    },
+    {
+      "id": "malachi-hard-20",
+      "text": "According to Malachi 4:2, what will those who fear God's name do when the sun of righteousness rises?",
+      "options": [
+        "Shine like stars",
+        "Go out leaping like calves from the stall",
+        "Worship in holiness",
+        "Rule with justice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Malachi 4:2"
+    }
+  ]
+}

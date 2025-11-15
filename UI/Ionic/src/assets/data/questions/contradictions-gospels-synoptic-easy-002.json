@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "easy", 
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-011",
+      "text": "What contradiction exists between the different Gospel accounts regarding the parables Jesus told at the same time?",
+      "options": [
+        "The Gospels record Jesus telling completely different parables during the same teaching session",
+        "All Gospels record exactly the same parables in the same order",
+        "The differences are only in translation, not content",
+        "Only one Gospel records Jesus teaching in parables"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 13:1-52; Mark 4:1-34; Luke 8:4-18"
+    },
+    {
+      "id": "cont-gospels-synoptic-012", 
+      "text": "How do the Gospels contradict each other regarding the crowd sizes at Jesus' feeding miracles?",
+      "options": [
+        "Matthew and Mark give different numbers for the same feeding event",
+        "All Gospels give identical crowd size estimates",
+        "Only John mentions crowd sizes",
+        "The Gospels never specify crowd numbers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "Matthew 14:21, 15:38; Mark 6:44, 8:9"
+    },
+    {
+      "id": "cont-gospels-synoptic-013",
+      "text": "What geographical contradiction appears between the Gospel accounts of where certain events took place?",
+      "options": [
+        "The same healing or teaching event is placed in different cities by different Gospels",
+        "All Gospels agree perfectly on every location mentioned",
+        "Only Luke provides geographical details",
+        "The Gospels avoid mentioning specific locations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:5-13; Luke 7:1-10; Mark 1:21-28; Luke 4:31-37"
+    },
+    {
+      "id": "cont-gospels-synoptic-014",
+      "text": "How do the Gospel accounts contradict each other regarding the timing of certain events in Jesus' ministry?",
+      "options": [
+        "Events are placed at different points in Jesus' ministry timeline by different Gospels",
+        "All Gospels follow an identical chronological sequence",
+        "Only Matthew provides timing information",
+        "The Gospels never mention when events occurred"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 9:18-26; Mark 5:21-43; Luke 8:40-56"
+    },
+    {
+      "id": "cont-gospels-synoptic-015",
+      "text": "What contradiction exists between Gospel accounts of people's reactions to Jesus' teachings?",
+      "options": [
+        "The same teaching event shows different crowd reactions in different Gospels",
+        "All Gospels show identical reactions from the same audiences",
+        "Only Mark records audience reactions",
+        "The Gospels never mention how people responded"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 7:28-29; Mark 1:22; Luke 4:32"
+    },
+    {
+      "id": "cont-gospels-synoptic-016",
+      "text": "How do the Gospels contradict each other regarding the travel routes Jesus took?",
+      "options": [
+        "Different Gospels describe Jesus taking different paths to reach the same destination",
+        "All Gospels describe identical travel itineraries",
+        "Only Luke mentions Jesus' travel routes",
+        "The Gospels never specify how Jesus traveled"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 19:1; Mark 10:1; Luke 9:51"
+    },
+    {
+      "id": "cont-gospels-synoptic-017",
+      "text": "What contradiction appears between Gospel accounts regarding the specific details of Jesus' miracles?",
+      "options": [
+        "The same miracle is described with different specific details in different Gospels",
+        "All miracle accounts contain identical details across all Gospels",
+        "Only John records specific miracle details",
+        "The Gospels avoid describing miracle specifics"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:1-4; Mark 1:40-45; Luke 5:12-16"
+    },
+    {
+      "id": "cont-gospels-synoptic-018",
+      "text": "How do the Gospel accounts contradict each other regarding the dialogue recorded during the same events?",
+      "options": [
+        "Different Gospels record different words spoken by the same people in the same situations",
+        "All Gospels record word-for-word identical dialogue",
+        "Only Matthew records spoken dialogue",
+        "The Gospels never quote direct speech"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 16:15-16; Mark 8:29; Luke 9:20"
+    },
+    {
+      "id": "cont-gospels-synoptic-019",
+      "text": "What contradiction exists between Gospel accounts regarding the number of people involved in certain events?",
+      "options": [
+        "Different Gospels give different numbers of people present or involved in the same event",
+        "All Gospels provide identical counts for every event",
+        "Only Luke provides numerical details",
+        "The Gospels never mention how many people were present"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 20:29-34; Mark 10:46-52; Luke 18:35-43"
+    },
+    {
+      "id": "cont-gospels-synoptic-020",
+      "text": "How do the Gospels contradict each other regarding environmental or weather details during the same events?",
+      "options": [
+        "Different Gospels describe different environmental conditions for the same events",
+        "All Gospels mention identical weather and environmental details",
+        "Only Mark mentions environmental conditions",
+        "The Gospels never describe weather or environmental factors"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:23-27; Mark 4:35-41; Luke 8:22-25"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "job",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "job-medium-1",
+      "text": "How many oxen did Job own before his calamities?",
+      "options": [
+        "500 yoke",
+        "1,000 yoke",
+        "5,000 yoke",
+        "10,000 yoke"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Job 1:3"
+    },
+    {
+      "id": "job-medium-2",
+      "text": "How many camels did Job own before his calamities?",
+      "options": [
+        "500",
+        "1,000",
+        "3,000",
+        "6,000"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Job 1:3"
+    },
+    {
+      "id": "job-medium-3",
+      "text": "How many sheep did Job own before his calamities?",
+      "options": [
+        "3,000",
+        "5,000",
+        "7,000",
+        "10,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Job 1:3"
+    },
+    {
+      "id": "job-medium-4",
+      "text": "How many donkeys did Job own before his calamities?",
+      "options": [
+        "300",
+        "500",
+        "700",
+        "900"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 1:3"
+    },
+    {
+      "id": "job-medium-5",
+      "text": "Which of Job's possessions were first destroyed?",
+      "options": [
+        "His camels",
+        "His sheep",
+        "His oxen and donkeys",
+        "His children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Job 1:14-15"
+    },
+    {
+      "id": "job-medium-6",
+      "text": "Who attacked and took Job's oxen and donkeys?",
+      "options": [
+        "The Chaldeans",
+        "The Sabeans",
+        "Lightning",
+        "The Midianites"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 1:14-15"
+    },
+    {
+      "id": "job-medium-7",
+      "text": "What destroyed Job's sheep and servants?",
+      "options": [
+        "The Sabeans",
+        "The Chaldeans",
+        "A mighty wind",
+        "Fire from heaven"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Job 1:16"
+    },
+    {
+      "id": "job-medium-8",
+      "text": "Who stole Job's camels?",
+      "options": [
+        "The Chaldeans",
+        "The Sabeans",
+        "The Midianites",
+        "The Philistines"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Job 1:17"
+    },
+    {
+      "id": "job-medium-9",
+      "text": "What killed Job's children?",
+      "options": [
+        "Fire",
+        "A mighty wind",
+        "Disease",
+        "An enemy attack"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 1:18-19"
+    },
+    {
+      "id": "job-medium-10",
+      "text": "Where were Job's children when they died?",
+      "options": [
+        "In their own homes",
+        "In the fields",
+        "At the oldest brother's house",
+        "At the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Job 1:18-19"
+    },
+    {
+      "id": "job-medium-11",
+      "text": "What limitation did God place on Satan's first attack on Job?",
+      "options": [
+        "Do not harm his children",
+        "Do not harm his wealth",
+        "Do not touch Job himself",
+        "Do not take his life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Job 1:12"
+    },
+    {
+      "id": "job-medium-12",
+      "text": "What limitation did God place on Satan's second attack on Job?",
+      "options": [
+        "Do not harm his children",
+        "Do not harm his wealth",
+        "Do not touch his mind",
+        "Do not take his life"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Job 2:6"
+    },
+    {
+      "id": "job-medium-13",
+      "text": "Where was Eliphaz from?",
+      "options": [
+        "Teman",
+        "Shuhite",
+        "Naamathite",
+        "Buzite"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Job 2:11"
+    },
+    {
+      "id": "job-medium-14",
+      "text": "Where was Bildad from?",
+      "options": [
+        "Teman",
+        "Shuhite",
+        "Naamathite",
+        "Buzite"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 2:11"
+    },
+    {
+      "id": "job-medium-15",
+      "text": "Where was Zophar from?",
+      "options": [
+        "Teman",
+        "Shuhite",
+        "Naamathite",
+        "Buzite"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Job 2:11"
+    },
+    {
+      "id": "job-medium-16",
+      "text": "Which friend came to speak to Job after the initial three friends?",
+      "options": [
+        "Eliphaz",
+        "Bildad",
+        "Zophar",
+        "Elihu"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Job 32:2"
+    },
+    {
+      "id": "job-medium-17",
+      "text": "Why was Elihu angry with Job?",
+      "options": [
+        "Because Job had cursed the day of his birth",
+        "Because Job justified himself rather than God",
+        "Because Job accused him of misunderstanding",
+        "Because Job refused to listen to him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 32:2"
+    },
+    {
+      "id": "job-medium-18",
+      "text": "Why did Elihu wait to speak to Job?",
+      "options": [
+        "He was afraid of Job's response",
+        "He needed time to prepare his arguments",
+        "He was younger than the others",
+        "He was waiting for God's permission"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Job 32:4-6"
+    },
+    {
+      "id": "job-medium-19",
+      "text": "What are the names of Job's three daughters born after his restoration?",
+      "options": [
+        "Selah, Tabitha, and Ruth",
+        "Jemimah, Keziah, and Keren-Happuch",
+        "Adah, Zillah, and Naamah",
+        "Rachel, Leah, and Dinah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 42:14"
+    },
+    {
+      "id": "job-medium-20",
+      "text": "What was unique about Job's relationship with his daughters?",
+      "options": [
+        "He made them priestesses",
+        "He gave them an inheritance along with their brothers",
+        "He arranged their marriages to kings",
+        "He built separate palaces for each"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Job 42:15"
+    }
+  ]
+}

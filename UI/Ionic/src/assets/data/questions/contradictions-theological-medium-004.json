@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-theological-031",
+      "text": "What theological tension exists between church government structures described in the New Testament?",
+      "options": [
+        "Hierarchical episcopal authority versus congregational self-governance",
+        "Both systems are clearly mandated throughout scripture",
+        "Only presbyterian polity is biblically supported",
+        "Church structure is irrelevant to biblical teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Timothy 3:1-7; Acts 6:1-6; 1 Corinthians 14:26; Ephesians 4:11-12"
+    },
+    {
+      "id": "cont-theological-032",
+      "text": "How do different passages present conflicting views on sacrament efficacy?",
+      "options": [
+        "Instrumental grace versus purely symbolic memorial function",
+        "All sacraments clearly convey grace automatically",
+        "Sacraments are consistently presented as symbols only",
+        "The Bible doesn't address sacramental theology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 11:27-30; Romans 6:3-4; John 6:53-56; Acts 8:14-17"
+    },
+    {
+      "id": "cont-theological-033",
+      "text": "What contradiction exists regarding the nature of biblical inspiration?",
+      "options": [
+        "Verbal plenary inspiration versus conceptual accuracy emphasis",
+        "Scripture consistently claims word-for-word dictation",
+        "The Bible never addresses its own inspiration",
+        "All passages support conceptual inspiration only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Timothy 3:16; 2 Peter 1:20-21; 1 Corinthians 2:13; Galatians 1:11-12"
+    },
+    {
+      "id": "cont-theological-034",
+      "text": "How do biblical passages present conflicting approaches to theological development?",
+      "options": [
+        "Static doctrinal preservation versus progressive understanding",
+        "All theology must remain completely unchanged",
+        "Scripture endorses continuous doctrinal evolution",
+        "Theological development is never addressed biblically"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jude 1:3; John 16:12-13; Ephesians 4:13-15; 1 Corinthians 13:9-12"
+    },
+    {
+      "id": "cont-theological-035",
+      "text": "What tension exists between biblical teachings on cultural contextualization?",
+      "options": [
+        "Gospel adaptation to culture versus preservation of original forms",
+        "Scripture clearly mandates complete cultural adaptation",
+        "The Bible prohibits any cultural accommodation",
+        "Cultural issues are never addressed in scripture"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 9:19-23; Galatians 2:11-14; Acts 15:6-29; 1 Corinthians 11:2-16"
+    },
+    {
+      "id": "cont-theological-036",
+      "text": "How do different passages present conflicting views on social engagement?",
+      "options": [
+        "World separation versus cultural transformation mission",
+        "Christians are consistently called to complete withdrawal",
+        "Scripture uniformly mandates full cultural integration",
+        "Social engagement is never discussed biblically"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 17:14-18; Matthew 5:13-16; 2 Corinthians 6:14-18; 1 Peter 2:9-12"
+    },
+    {
+      "id": "cont-theological-037",
+      "text": "What contradiction exists regarding eschatological timing expectations?",
+      "options": [
+        "Imminent return teaching versus delayed parousia preparation",
+        "All passages clearly teach immediate return",
+        "Scripture consistently postpones Christ's return indefinitely",
+        "Eschatological timing is never mentioned"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 24:34; 2 Peter 3:3-9; 1 Thessalonians 4:17; 2 Timothy 3:1-5"
+    },
+    {
+      "id": "cont-theological-038",
+      "text": "How do biblical descriptions of God present theological tension regarding divine accommodation?",
+      "options": [
+        "Anthropomorphic language versus transcendent literal description",
+        "God is consistently described in purely human terms",
+        "Scripture never uses human analogies for God",
+        "Divine description is uniformly abstract"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 3:8; Psalm 91:4; Isaiah 55:8-9; John 4:24"
+    },
+    {
+      "id": "cont-theological-039",
+      "text": "What tension exists between approaches to theological paradox in scripture?",
+      "options": [
+        "Embracing mystery versus demanding rational resolution",
+        "All theological concepts are completely comprehensible",
+        "Scripture rejects all paradoxical thinking",
+        "Biblical theology avoids complex concepts entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 55:8-9; 1 Corinthians 1:25; Romans 11:33-36; Deuteronomy 29:29"
+    },
+    {
+      "id": "cont-theological-040",
+      "text": "How do different passages present conflicting views on religious experience validation?",
+      "options": [
+        "Subjective spiritual encounter versus objective scriptural standards",
+        "All religious experiences are automatically valid",
+        "Scripture rejects all subjective spiritual experiences",
+        "Religious experience is never addressed biblically"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 John 4:1-3; 1 Corinthians 14:32; Galatians 1:8; 2 Corinthians 12:1-4"
+    }
+  ]
+}

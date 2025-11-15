@@ -1,0 +1,215 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+@import "theme/star-styles.scss";
+
+/**
+ * Bible Quiz App Global Styles
+ * -----------------------------------------------------
+ */
+
+/* App-wide styling */
+:root {
+  --app-font-family-sans: var(--bible-quiz-sans-font);
+  --app-font-family-serif: var(--bible-quiz-serif-font);
+  --app-max-width: 1200px;
+}
+
+/* Typography */
+body {
+  font-family: var(--app-font-family-sans);
+}
+
+h1,
+h2,
+h3,
+.serif-font {
+  font-family: var(--app-font-family-serif);
+}
+
+ion-title {
+  font-family: var(--app-font-family-serif);
+}
+
+/* Background styling */
+ion-content {
+  --background: linear-gradient(135deg, #ffffff, var(--bible-quiz-parchment) 100%);
+}
+
+/* Header styling */
+ion-header ion-toolbar {
+  --background: var(--ion-color-primary);
+  --color: white;
+}
+
+/* Card styling */
+ion-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Button styling */
+ion-button {
+  --border-radius: 8px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom buttons with gradients */
+.gradient-button {
+  margin: 8px 0;
+  height: 54px;
+}
+
+.campaign-button {
+  --background: linear-gradient(135deg, var(--ion-color-primary), #4c7054);
+}
+
+.quick-play-button {
+  --background: linear-gradient(135deg, var(--ion-color-secondary), #ffe44d);
+  --color: #000;
+}
+
+.settings-button {
+  --background: linear-gradient(135deg, var(--ion-color-tertiary), #f8ebe1);
+  --color: #000;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--ion-color-primary);
+}
+
+.app-tagline {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: var(--ion-color-medium);
+  font-style: italic;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Bible-themed elements */
+.parchment-bg {
+  background-image: url('assets/textures/parchment-bg.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.gold-text {
+  color: var(--bible-quiz-gold);
+}
+
+.scripture-quote {
+  font-family: var(--app-font-family-serif);
+  font-style: italic;
+  padding: 16px;
+  border-left: 4px solid var(--ion-color-primary);
+  background-color: rgba(244, 225, 210, 0.3);
+  margin: 16px 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/**
+ * For more info, please see:
+ * https://ionicframework.com/docs/theming/dark-mode
+ */
+
+/* Dark mode imports have been removed to use light theme exclusively */
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+/* @import '@ionic/angular/css/palettes/dark.system.css'; */
+
+/**
+ * Toast styles
+ */
+.quiz-toast {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.1rem;
+  --border-radius: 15px;
+  --box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  font-family: var(--app-font-family-serif);
+  --start: 16px;
+  --end: 16px;
+  --padding-start: 16px;
+  --padding-end: 16px;
+}
+
+.custom-toast {
+  --backdrop-opacity: 0.6;
+}
+
+/* Custom toast classes for correct/incorrect answers */
+.toast-correct {
+  --background: var(--quiz-correct-bg) !important;
+  --color: var(--quiz-correct-text) !important;
+  --border-color: var(--quiz-correct-color) !important;
+  --border-style: solid !important;
+  --border-width: 2px !important;
+}
+
+.toast-incorrect {
+  --background: var(--quiz-incorrect-bg) !important;
+  --color: var(--quiz-incorrect-text) !important;
+  --border-color: var(--quiz-incorrect-color) !important;
+  --border-style: solid !important;
+  --border-width: 2px !important;
+}
+
+.quiz-fix-footer {
+  transform: translateY(-58px);
+}
+
+/* Style icon colors in toasts */
+.toast-correct ion-icon {
+  color: var(--quiz-correct-color) !important;
+  font-size: 20px !important;
+}
+
+.toast-incorrect ion-icon {
+  color: var(--quiz-incorrect-color) !important;
+  font-size: 20px !important;
+}

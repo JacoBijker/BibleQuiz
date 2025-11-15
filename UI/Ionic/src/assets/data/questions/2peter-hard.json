@@ -1,0 +1,266 @@
+{
+  "bookId": "2peter",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2peter-hard-1",
+      "text": "What specific name does Peter use for himself at the beginning of 2 Peter?",
+      "options": [
+        "Cephas",
+        "Simon",
+        "Simeon Peter",
+        "The Rock"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:1"
+    },
+    {
+      "id": "2peter-hard-2",
+      "text": "What specific theological concept does Peter emphasize in his greeting?",
+      "options": [
+        "Faith",
+        "Hope",
+        "Love",
+        "Knowledge"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:2-3"
+    },
+    {
+      "id": "2peter-hard-3",
+      "text": "What is the exact sequence of virtues Peter encourages believers to add to their faith?",
+      "options": [
+        "Knowledge, virtue, self-control, steadfastness, godliness, brotherly affection, love",
+        "Virtue, knowledge, self-control, steadfastness, godliness, brotherly affection, love",
+        "Love, joy, peace, patience, kindness, goodness, faithfulness",
+        "Humility, knowledge, hope, love, patience, godliness, kindness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:5-7"
+    },
+    {
+      "id": "2peter-hard-4",
+      "text": "What specific word does Peter use to describe his imminent death?",
+      "options": [
+        "Departure",
+        "Sleep",
+        "The removal of my tent",
+        "Going to the Father"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:14"
+    },
+    {
+      "id": "2peter-hard-5",
+      "text": "According to Peter, who told him that his death would come soon?",
+      "options": [
+        "An angel",
+        "Jesus Christ",
+        "The Holy Spirit",
+        "The other apostles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:14"
+    },
+    {
+      "id": "2peter-hard-6",
+      "text": "What exact title did the Father give to Jesus at the transfiguration according to Peter?",
+      "options": [
+        "The Son of God",
+        "The Messiah",
+        "The Lord Jesus Christ",
+        "My beloved Son"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:17"
+    },
+    {
+      "id": "2peter-hard-7",
+      "text": "What specific heavenly origin does Peter attribute to the voice at the transfiguration?",
+      "options": [
+        "From the excellent glory",
+        "From the highest heaven",
+        "From the throne of God",
+        "From the cloud"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:17"
+    },
+    {
+      "id": "2peter-hard-8",
+      "text": "Until what time does Peter say we should pay attention to the prophetic word?",
+      "options": [
+        "Until the second coming",
+        "Until the day dawns and the morning star rises in your hearts",
+        "Until the end of the age",
+        "Until the new heavens and new earth appear"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:19"
+    },
+    {
+      "id": "2peter-hard-9",
+      "text": "What does Peter specifically say did NOT produce prophecy?",
+      "options": [
+        "Human dreams",
+        "Human will",
+        "Human knowledge",
+        "Human experience"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 1:21"
+    },
+    {
+      "id": "2peter-hard-10",
+      "text": "According to Peter, what specific sin will the false teachers commit regarding Jesus?",
+      "options": [
+        "Denying His existence",
+        "Denying His miracles",
+        "Denying the Master who bought them",
+        "Denying His teachings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:1"
+    },
+    {
+      "id": "2peter-hard-11",
+      "text": "To what specific place does Peter say God committed the sinful angels?",
+      "options": [
+        "Hell",
+        "The abyss",
+        "Tartarus",
+        "The bottomless pit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:4"
+    },
+    {
+      "id": "2peter-hard-12",
+      "text": "According to Peter, in what specific condition are the fallen angels being kept?",
+      "options": [
+        "In eternal fire",
+        "In chains of gloomy darkness",
+        "In bottomless torment",
+        "In waterless places"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:4"
+    },
+    {
+      "id": "2peter-hard-13",
+      "text": "How many people does Peter say were saved in Noah's ark?",
+      "options": [
+        "Seven",
+        "Eight",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:5"
+    },
+    {
+      "id": "2peter-hard-14",
+      "text": "What specific sin of Sodom and Gomorrah does Peter highlight?",
+      "options": [
+        "Idolatry",
+        "Murder",
+        "Sensual conduct in lawlessness",
+        "Greed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:7"
+    },
+    {
+      "id": "2peter-hard-15",
+      "text": "What specific aspect of Lot's character does Peter emphasize?",
+      "options": [
+        "His hospitality",
+        "His righteousness",
+        "His faith",
+        "His courage"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:7-8"
+    },
+    {
+      "id": "2peter-hard-16",
+      "text": "What specific sin does Peter say characterizes the false teachers' behavior toward authority?",
+      "options": [
+        "They despise authority",
+        "They mock authority",
+        "They ignore authority",
+        "They misrepresent authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:10"
+    },
+    {
+      "id": "2peter-hard-17",
+      "text": "According to Peter, what do angels NOT do when bringing accusations?",
+      "options": [
+        "They do not speak loudly",
+        "They do not use pronouncements of judgment",
+        "They do not appear visibly",
+        "They do not use human languages"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:11"
+    },
+    {
+      "id": "2peter-hard-18",
+      "text": "What specific son of Beor does Peter mention?",
+      "options": [
+        "Bela",
+        "Balaam",
+        "Barak",
+        "Baasha"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Peter 2:15"
+    },
+    {
+      "id": "2peter-hard-19",
+      "text": "What time period does Peter say a day is like to the Lord?",
+      "options": [
+        "Like a week",
+        "Like a month",
+        "Like a thousand years",
+        "Like a moment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Peter 3:8"
+    },
+    {
+      "id": "2peter-hard-20",
+      "text": "Whose writings does Peter specifically mention as containing some things hard to understand?",
+      "options": [
+        "Isaiah",
+        "Moses",
+        "David",
+        "Paul"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Peter 3:15-16"
+    }
+  ]
+}

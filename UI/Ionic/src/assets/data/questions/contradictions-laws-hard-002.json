@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-laws-011",
+      "text": "How do Mesopotamian legal documentation practices in cuneiform archives compare with biblical legal preservation methods, and what textual transmission issues arise?",
+      "options": [
+        "Cuneiform legal archives show systematic institutional preservation while biblical laws show oral-to-written transmission gaps with variant textual traditions",
+        "Both systems used identical documentation methods with no significant transmission differences",
+        "Biblical legal preservation was more systematic than Mesopotamian archives",
+        "The comparison is invalid as they used completely different legal concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 31:24-26; Exodus 24:7; comparison with Mesopotamian legal archives",
+      "explanation": "Archaeological evidence shows Mesopotamian legal codes were systematically preserved in institutional archives, while biblical legal material shows signs of oral tradition transmission before written codification, creating textual variants and transmission complexities that reflect different preservation methodologies."
+    },
+    {
+      "id": "cont-laws-012",
+      "text": "What contradiction emerges between ancient legal oral tradition practices and biblical legal written formulation regarding authenticity and authority?",
+      "options": [
+        "Oral legal traditions maintained flexibility and contextual adaptation while written biblical law claims unchanging divine authority, creating tension between adaptability and immutability",
+        "Both oral and written legal systems had identical authority structures",
+        "Biblical law was always written and never had oral transmission",
+        "Ancient legal oral traditions had no systematic preservation methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 6:6-9; Jeremiah 31:33; comparison with ancient oral legal traditions",
+      "explanation": "Ancient Near Eastern legal traditions often relied on oral transmission allowing for contextual adaptation, while biblical law presents itself as divinely revealed written code requiring exact preservation, creating interpretive tensions between legal flexibility and textual authority."
+    },
+    {
+      "id": "cont-laws-013",
+      "text": "How do Egyptian legal administrative systems compare with biblical legal implementation, and what organizational contradictions arise?",
+      "options": [
+        "Egyptian legal administration relied on centralized bureaucratic hierarchy while biblical law assumes decentralized community implementation, creating scalability and enforcement contradictions",
+        "Both systems used identical administrative structures",
+        "Biblical legal implementation was more bureaucratically developed than Egyptian systems",
+        "No meaningful comparison can be made between the two legal systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 18:13-26; Deuteronomy 16:18-20; comparison with Egyptian administrative papyri",
+      "explanation": "Archaeological evidence shows Egyptian legal systems operated through sophisticated centralized administration, while biblical law envisions community-based implementation through local judges, creating practical tensions about legal authority, consistency, and enforcement mechanisms."
+    },
+    {
+      "id": "cont-laws-014",
+      "text": "What contradiction exists between ancient legal education systems and biblical legal transmission regarding specialized knowledge requirements?",
+      "options": [
+        "Ancient legal systems required specialized scribal training and professional legal classes while biblical law assumes universal community access and understanding, creating accessibility contradictions",
+        "Both systems required identical levels of legal education",
+        "Biblical law was more educationally demanding than ancient legal systems",
+        "No educational requirements existed in either system"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 6:4-9; 31:10-13; comparison with ancient scribal schools",
+      "explanation": "Archaeological evidence shows ancient legal systems required extensive scribal training and professional legal expertise, while biblical law presents itself as accessible to the entire community through regular public reading, creating tensions between legal complexity and democratic accessibility."
+    },
+    {
+      "id": "cont-laws-015",
+      "text": "How do Mesopotamian legal interpretation methods compare with biblical legal hermeneutics, and what methodological contradictions emerge?",
+      "options": [
+        "Mesopotamian legal interpretation relied on precedent and judicial discretion while biblical law claims divine textual authority requiring exact interpretation, creating hermeneutical contradictions between flexibility and literalism",
+        "Both systems used identical interpretation methods",
+        "Biblical hermeneutics was identical to Mesopotamian legal interpretation",
+        "Neither system had developed interpretation methodologies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 4:2; 12:32; comparison with Mesopotamian legal commentaries",
+      "explanation": "Mesopotamian legal texts show interpretive flexibility through judicial precedent and contextual application, while biblical law presents commands against addition or subtraction from divine statutes, creating tension between legal interpretation as human judicial activity versus divine textual preservation."
+    },
+    {
+      "id": "cont-laws-016",
+      "text": "What contradiction arises between ancient legal adaptation mechanisms and biblical legal contextual application regarding cultural change?",
+      "options": [
+        "Ancient legal systems incorporated explicit adaptation mechanisms for cultural change while biblical law claims eternal unchanging validity, creating contradictions between legal evolution and divine immutability",
+        "Both systems had identical adaptation mechanisms",
+        "Biblical law had more sophisticated adaptation methods than ancient systems",
+        "No adaptation mechanisms existed in either legal tradition"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Malachi 3:6; Hebrews 13:8 vs. contextual applications in Nehemiah 8-10",
+      "explanation": "Ancient legal systems often included provisions for modification based on changing circumstances, while biblical law claims divine origin with eternal validity, yet shows practical adaptations in post-exilic contexts, creating theological tensions between immutability and practical necessity."
+    },
+    {
+      "id": "cont-laws-017",
+      "text": "How do comparative legal cultural functions compare with biblical legal theological purpose regarding social organization?",
+      "options": [
+        "Comparative ancient laws served primarily social organizational functions while biblical law claims divine theological purpose, creating contradictions between pragmatic social control and religious devotion",
+        "All ancient legal systems had identical theological purposes",
+        "Biblical law had no social organizational function",
+        "Ancient legal systems had no cultural functions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 19:5-6; Leviticus 20:26; comparison with ancient law codes",
+      "explanation": "Archaeological analysis shows most ancient legal systems primarily served social organization and political control, while biblical law presents itself as divine revelation for creating holy community, creating tension between law as social utility versus religious calling."
+    },
+    {
+      "id": "cont-laws-018",
+      "text": "What contradiction exists between ancient legal social stratification and biblical legal equality implications regarding class distinctions?",
+      "options": [
+        "Ancient legal systems institutionalized class-based differential treatment while biblical law claims equality before God yet maintains practical social hierarchies, creating contradictions between theological equality and social reality",
+        "Both systems had identical class structures",
+        "Biblical law completely eliminated all social stratification",
+        "Ancient legal systems had no class distinctions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 19:15; Deuteronomy 1:17 vs. slavery laws in Exodus 21:1-11",
+      "explanation": "Ancient law codes explicitly differentiated penalties based on social class, while biblical law proclaims judicial equality yet maintains institutions like slavery and gender hierarchies, creating tension between theological principles and practical social organization."
+    },
+    {
+      "id": "cont-laws-019",
+      "text": "How do Mesopotamian legal economic systems compare with biblical legal economic justice regarding wealth distribution?",
+      "options": [
+        "Mesopotamian legal systems protected property rights and economic hierarchy while biblical law mandates wealth redistribution and economic equality, creating contradictions between capitalist and socialist economic principles",
+        "Both systems had identical economic arrangements",
+        "Biblical law was more protective of property rights than Mesopotamian systems",
+        "Neither system addressed economic issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 25:8-55; Deuteronomy 15:1-18; comparison with Mesopotamian property laws",
+      "explanation": "Mesopotamian law codes focused on protecting property rights and commercial transactions, while biblical law includes jubilee and sabbatical provisions requiring debt forgiveness and land redistribution, representing fundamentally different economic philosophies about wealth accumulation and social justice."
+    },
+    {
+      "id": "cont-laws-020",
+      "text": "What contradiction emerges between ancient legal gender organization and biblical legal gender equality regarding women's legal status?",
+      "options": [
+        "Ancient legal systems treated women as property with limited rights while biblical law shows tension between patriarchal structure and statements of gender equality, creating contradictions within biblical gender theology",
+        "Both systems granted identical legal rights to women",
+        "Biblical law was more restrictive toward women than ancient legal systems",
+        "Neither system addressed gender legal issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:27; Galatians 3:28 vs. Numbers 30:1-16; 1 Corinthians 14:34-35",
+      "explanation": "Ancient Near Eastern law codes typically treated women as legal dependents of male relatives, while biblical texts show tension between creation equality statements and practical patriarchal legal arrangements, reflecting unresolved contradictions in biblical gender theology and legal application."
+    }
+  ]
+}

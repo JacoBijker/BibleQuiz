@@ -1,0 +1,266 @@
+{
+  "bookId": "philemon",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "philemon-hard-1",
+      "text": "What specific titles does Paul use for himself in the opening of Philemon?",
+      "options": [
+        "Apostle and servant",
+        "Prisoner of Christ Jesus and brother",
+        "Servant and apostle",
+        "Prisoner of Christ Jesus (only)"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Philemon 1"
+    },
+    {
+      "id": "philemon-hard-2",
+      "text": "What is the exact relationship Paul describes between Philemon and himself?",
+      "options": [
+        "Dear friend and co-worker",
+        "Brother and fellow soldier",
+        "Dear friend and fellow worker",
+        "Brother and co-laborer"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 1"
+    },
+    {
+      "id": "philemon-hard-3",
+      "text": "What specific blessing does Paul wish for Philemon in his greeting?",
+      "options": [
+        "Peace and love",
+        "Grace and peace",
+        "Health and prosperity",
+        "Faith and love"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 3"
+    },
+    {
+      "id": "philemon-hard-4",
+      "text": "In verse 4, how often does Paul say he remembers Philemon in his prayers?",
+      "options": [
+        "Daily",
+        "Always",
+        "Constantly",
+        "Frequently"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 4"
+    },
+    {
+      "id": "philemon-hard-5",
+      "text": "In verse 5, what specific aspects of Philemon's character does Paul mention hearing about?",
+      "options": [
+        "His generosity and hospitality",
+        "His faith and love toward the Lord Jesus and all the saints",
+        "His preaching and teaching",
+        "His patience and endurance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 5"
+    },
+    {
+      "id": "philemon-hard-6",
+      "text": "In verse 6, what does Paul pray will become effective through knowledge?",
+      "options": [
+        "Philemon's witness to unbelievers",
+        "Philemon's sharing of his faith",
+        "Philemon's understanding of Scripture",
+        "Philemon's leadership in the church"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 6"
+    },
+    {
+      "id": "philemon-hard-7",
+      "text": "In verse 7, what emotions does Paul say he has because of Philemon's love?",
+      "options": [
+        "Peace and contentment",
+        "Hope and assurance",
+        "Great joy and encouragement",
+        "Gratitude and thankfulness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 7"
+    },
+    {
+      "id": "philemon-hard-8",
+      "text": "In verse 8, what does Paul say he has in Christ that he chooses not to use?",
+      "options": [
+        "Authority",
+        "Boldness",
+        "Wisdom",
+        "Power"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 8"
+    },
+    {
+      "id": "philemon-hard-9",
+      "text": "In verse 9, how does Paul describe himself besides being a prisoner of Christ Jesus?",
+      "options": [
+        "A servant of God",
+        "An apostle of Christ",
+        "An old man",
+        "A follower of Jesus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 9"
+    },
+    {
+      "id": "philemon-hard-10",
+      "text": "In the Greek, what is the meaning of the name 'Onesimus'?",
+      "options": [
+        "Beloved",
+        "Blessed",
+        "Useful",
+        "Faithful"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 11"
+    },
+    {
+      "id": "philemon-hard-11",
+      "text": "In verse 11, what wordplay does Paul use regarding Onesimus?",
+      "options": [
+        "He was useless but now is useful",
+        "He was lost but now is found",
+        "He was a slave but now is free",
+        "He was your enemy but now is your friend"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Philemon 11"
+    },
+    {
+      "id": "philemon-hard-12",
+      "text": "In verse 12, what metaphorical language does Paul use to describe sending Onesimus back?",
+      "options": [
+        "Sending his brother",
+        "Sending his child",
+        "Sending his very heart",
+        "Sending his friend"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 12"
+    },
+    {
+      "id": "philemon-hard-13",
+      "text": "In verse 13, what specific service does Paul say Onesimus could have provided?",
+      "options": [
+        "Teaching the gospel",
+        "Writing letters",
+        "Helping Paul in his imprisonment",
+        "Providing financial support"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 13"
+    },
+    {
+      "id": "philemon-hard-14",
+      "text": "In verse 16, how does Paul describe Onesimus' new relationship to Philemon?",
+      "options": [
+        "No longer a slave but better than a slave, a beloved brother",
+        "No longer a slave but a fellow worker",
+        "No longer a slave but a free man",
+        "No longer a slave but an equal"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Philemon 16"
+    },
+    {
+      "id": "philemon-hard-15",
+      "text": "In verse 17, what specific request does Paul make of Philemon?",
+      "options": [
+        "Consider Onesimus as a brother",
+        "Welcome Onesimus as you would welcome me",
+        "Forgive Onesimus for his wrongs",
+        "Free Onesimus from slavery"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 17"
+    },
+    {
+      "id": "philemon-hard-16",
+      "text": "In verse 19, how does Paul emphasize his promise to repay?",
+      "options": [
+        "By calling on witnesses",
+        "By writing it with his own hand",
+        "By making an oath",
+        "By offering collateral"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 19"
+    },
+    {
+      "id": "philemon-hard-17",
+      "text": "In verse 20, what does Paul request from Philemon in the Lord?",
+      "options": [
+        "Financial support",
+        "Prayer",
+        "Some benefit",
+        "A visit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 20"
+    },
+    {
+      "id": "philemon-hard-18",
+      "text": "In verse 20, what does Paul ask Philemon to do for his heart?",
+      "options": [
+        "Strengthen it",
+        "Refresh it in Christ",
+        "Encourage it",
+        "Open it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 20"
+    },
+    {
+      "id": "philemon-hard-19",
+      "text": "In verse 22, what reason does Paul give for his expected release?",
+      "options": [
+        "His Roman citizenship",
+        "The influence of friends in high places",
+        "The prayers of Philemon and others",
+        "The weakness of the case against him"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Philemon 22"
+    },
+    {
+      "id": "philemon-hard-20",
+      "text": "In the final greeting, which of these people is NOT mentioned as sending greetings?",
+      "options": [
+        "Mark",
+        "Timothy",
+        "Luke",
+        "Demas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Philemon 23-24"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.page-title {
+  text-align: center;
+  color: var(--ion-color-primary);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.testament-segment {
+  margin-bottom: 1.5rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  overflow: hidden;
+  --background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  
+  ion-segment-button {
+    --color: var(--ion-color-primary);
+    --color-checked: white;
+    --background-checked: var(--ion-color-primary);
+    font-family: var(--app-font-family-sans);
+    --indicator-color: transparent;
+  }
+}
+
+.book-grid {
+  margin-top: 1rem;
+}
+
+ion-card {
+  margin: 8px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.9);
+  
+  ion-card-header {
+    padding-bottom: 8px;
+  }
+  
+  ion-card-title {
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--ion-color-primary);
+  }
+}
+
+.clickable {
+  cursor: pointer;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.completed ion-card-title {
+  color: var(--bible-quiz-gold);
+}
+
+.locked {
+  opacity: 0.7;
+  filter: grayscale(40%);
+  
+  ion-card-title {
+    color: var(--ion-color-medium);
+  }
+}
+
+.lock-icon {
+  display: block;
+  margin: 0.5rem auto 0;
+  font-size: 24px;
+  color: var(--ion-color-medium);
+}
+
+.scripture-quote {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+  color: var(--ion-color-dark);
+  background-color: rgba(244, 225, 210, 0.4);
+  border-radius: 8px;
+  padding: 12px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid var(--ion-color-primary);
+}

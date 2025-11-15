@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-moral-021",
+      "text": "What contradiction exists between biblical teachings on defensive violence and non-resistance when comparing Nehemiah's armed guards with Jesus' Sermon on the Mount?",
+      "options": [
+        "Nehemiah 4:13-18 endorses defensive weapons while Matthew 5:39 commands turning the other cheek, creating tension between self-defense and pacifism",
+        "Both passages consistently teach that violence is never justified under any circumstances",
+        "The passages refer to different contexts with no theological contradiction",
+        "Jesus' teaching only applies to personal relationships, not community defense"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Nehemiah 4:13-18; Matthew 5:39; Luke 6:29"
+    },
+    {
+      "id": "cont-moral-022",
+      "text": "How do biblical approaches to judicial severity versus rehabilitative compassion create moral tension between Old Testament justice and New Testament restoration?",
+      "options": [
+        "Deuteronomy 19:21's 'eye for eye' principle conflicts with Galatians 6:1's gentle restoration approach to wrongdoers",
+        "Both testaments consistently emphasize punishment over restoration",
+        "The passages address different types of offenses with no contradiction",
+        "Old Testament mercy always superseded strict justice requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 19:21; Galatians 6:1; Matthew 18:15-17"
+    },
+    {
+      "id": "cont-moral-023",
+      "text": "What moral contradiction appears between ethnic preservation and multicultural integration when comparing Ezra's divorce mandate with Paul's inclusive community vision?",
+      "options": [
+        "Ezra 10:10-11 commands divorcing foreign wives while Ephesians 2:14 breaks down ethnic barriers, creating tension over cultural purity versus inclusion",
+        "Both passages consistently promote ethnic separation",
+        "The contexts are entirely different with no moral implications",
+        "Paul's teaching only applied to Gentile converts, not Jewish believers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 10:10-11; Ephesians 2:14; Galatians 3:28"
+    },
+    {
+      "id": "cont-moral-024",
+      "text": "How do traditional values versus progressive adaptation create biblical tension when comparing Deuteronomy's gender roles with Jesus' treatment of women?",
+      "options": [
+        "Deuteronomy 22:5 prohibits cross-dressing while Jesus included women as disciples and witnesses, challenging traditional gender boundaries",
+        "Both consistently maintain strict traditional gender roles",
+        "The passages address different aspects of gender with no contradiction",
+        "Jesus never challenged any Old Testament gender expectations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 22:5; Luke 8:1-3; John 20:16-18"
+    },
+    {
+      "id": "cont-moral-025",
+      "text": "What contradiction exists between institutional loyalty and prophetic criticism when comparing respect for religious authority with Jesus' temple confrontation?",
+      "options": [
+        "Hebrews 13:17 commands obeying religious leaders while Matthew 21:12-13 shows Jesus violently confronting temple authorities",
+        "Both passages consistently support religious institutional authority",
+        "The passages refer to different types of religious leadership",
+        "Jesus was not actually criticizing legitimate religious authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:17; Matthew 21:12-13; Mark 11:15-18"
+    },
+    {
+      "id": "cont-moral-026",
+      "text": "How do personal holiness and social engagement create moral tension between separation from the world and mission to the world?",
+      "options": [
+        "2 Corinthians 6:17's command to 'come out and be separate' conflicts with John 17:18's mission to be 'sent into the world'",
+        "Both passages consistently emphasize separation from worldly concerns",
+        "The passages address different aspects of Christian life with no tension",
+        "Social engagement always takes priority over personal holiness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 6:17; John 17:18; 1 Corinthians 9:19-23"
+    },
+    {
+      "id": "cont-moral-027",
+      "text": "What moral contradiction appears between theological orthodoxy and practical love when comparing doctrinal purity with acceptance of diverse believers?",
+      "options": [
+        "2 John 1:10's prohibition against greeting false teachers conflicts with 1 Corinthians 13:7's love that 'believes all things'",
+        "Both passages consistently prioritize doctrinal accuracy over relationships",
+        "The passages address different types of relationships with no contradiction",
+        "Love always supersedes doctrinal concerns in New Testament teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 John 1:10; 1 Corinthians 13:7; Romans 14:1-4"
+    },
+    {
+      "id": "cont-moral-028",
+      "text": "How do scriptural authority and contemporary insight create tension between biblical sufficiency and ongoing revelation?",
+      "options": [
+        "2 Timothy 3:16's teaching about Scripture's sufficiency tensions with John 16:13's promise of the Spirit guiding into 'all truth'",
+        "Both passages consistently limit divine revelation to written Scripture",
+        "The passages refer to different types of truth with no contradiction",
+        "Contemporary insights always supersede scriptural authority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Timothy 3:16; John 16:13; 1 Corinthians 2:10-13"
+    },
+    {
+      "id": "cont-moral-029",
+      "text": "What contradiction exists between divine sovereignty and human freedom when comparing predestination with genuine moral responsibility?",
+      "options": [
+        "Ephesians 1:4's teaching about being 'chosen before the foundation of the world' conflicts with Joshua 24:15's command to 'choose whom you will serve'",
+        "Both passages consistently emphasize divine control over human decisions",
+        "The passages address different aspects of salvation with no contradiction",
+        "Human freedom always operates independently of divine sovereignty"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ephesians 1:4; Joshua 24:15; Philippians 2:12-13"
+    },
+    {
+      "id": "cont-moral-030",
+      "text": "How do evangelistic zeal and respectful dialogue create moral tension between truth proclamation and cultural sensitivity?",
+      "options": [
+        "Acts 4:12's exclusive salvation claim ('no other name') conflicts with 1 Peter 3:15's gentle, respectful approach to sharing faith",
+        "Both passages consistently emphasize aggressive evangelistic methods",
+        "The passages address different evangelistic contexts with no tension",
+        "Cultural sensitivity always supersedes truth claims in biblical teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Acts 4:12; 1 Peter 3:15; 1 Corinthians 9:19-23"
+    }
+  ]
+}

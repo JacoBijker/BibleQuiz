@@ -1,0 +1,266 @@
+{
+  "bookId": "2john",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2john-medium-1",
+      "text": "How does the author identify himself in 2 John?",
+      "options": [
+        "John, an apostle of Jesus Christ",
+        "John, a servant of God",
+        "The Elder",
+        "The Beloved"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:1"
+    },
+    {
+      "id": "2john-medium-2",
+      "text": "What reason does the Elder give for loving the elect lady and her children?",
+      "options": [
+        "Because of their hospitality",
+        "Because of their faithful service",
+        "Because of the truth that abides in us",
+        "Because of their generous giving"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:2"
+    },
+    {
+      "id": "2john-medium-3",
+      "text": "From whom does the Elder say grace, mercy, and peace will be with us?",
+      "options": [
+        "From God the Father only",
+        "From Jesus Christ only",
+        "From God the Father and from Jesus Christ, the Son of the Father",
+        "From the Holy Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:3"
+    },
+    {
+      "id": "2john-medium-4",
+      "text": "What qualities does the Elder associate with grace, mercy, and peace in 2 John 1:3?",
+      "options": [
+        "Faith and hope",
+        "Truth and love",
+        "Wisdom and knowledge",
+        "Patience and kindness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 John 1:3"
+    },
+    {
+      "id": "2john-medium-5",
+      "text": "What does the Elder say he rejoiced greatly to find about some of the elect lady's children?",
+      "options": [
+        "That they were prospering",
+        "That they were growing in faith",
+        "That they were walking in truth",
+        "That they were spreading the gospel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:4"
+    },
+    {
+      "id": "2john-medium-6",
+      "text": "What does the Elder say the elect lady's children were doing in accordance with?",
+      "options": [
+        "The apostles' teaching",
+        "The Jewish law",
+        "The commandment received from the Father",
+        "The example of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:4"
+    },
+    {
+      "id": "2john-medium-7",
+      "text": "How does the Elder describe the commandment he writes about in 2 John 1:5?",
+      "options": [
+        "A new commandment",
+        "Not a new commandment but one they had from the beginning",
+        "A difficult commandment",
+        "The greatest commandment"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 John 1:5"
+    },
+    {
+      "id": "2john-medium-8",
+      "text": "What does the Elder say love is, according to 2 John 1:6?",
+      "options": [
+        "Showing compassion to those in need",
+        "Forgiving those who sin against us",
+        "Walking according to God's commandments",
+        "Speaking kindly to one another"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:6"
+    },
+    {
+      "id": "2john-medium-9",
+      "text": "What specific false teaching does the Elder warn about in 2 John?",
+      "options": [
+        "That the resurrection had already occurred",
+        "That Christians should follow Jewish dietary laws",
+        "That Jesus Christ did not come in the flesh",
+        "That salvation comes through works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:7"
+    },
+    {
+      "id": "2john-medium-10",
+      "text": "What term does the Elder use to describe those who do not confess Jesus Christ coming in the flesh?",
+      "options": [
+        "False prophets",
+        "Heretics",
+        "Deceivers and antichrists",
+        "Children of Satan"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:7"
+    },
+    {
+      "id": "2john-medium-11",
+      "text": "What does the Elder warn the recipients to watch out for?",
+      "options": [
+        "Losing their first love",
+        "False teachers entering their community",
+        "Losing what they have worked for",
+        "Growing cold in their faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:8"
+    },
+    {
+      "id": "2john-medium-12",
+      "text": "What does the Elder say about those who run ahead and do not abide in the teaching of Christ?",
+      "options": [
+        "They are immature but still saved",
+        "They need to be corrected gently",
+        "They do not have God",
+        "They will face church discipline"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:9"
+    },
+    {
+      "id": "2john-medium-13",
+      "text": "What does the Elder instruct believers to do if someone comes to them and does not bring the teaching of Christ?",
+      "options": [
+        "Engage them in discussion to correct them",
+        "Pray for their salvation",
+        "Do not receive them into your house or greet them",
+        "Report them to church leaders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:10"
+    },
+    {
+      "id": "2john-medium-14",
+      "text": "What reason does the Elder give for not receiving false teachers?",
+      "options": [
+        "To protect the church from division",
+        "Because greeting them shares in their wicked works",
+        "To maintain the church's reputation",
+        "Because it shows disloyalty to the apostles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 John 1:11"
+    },
+    {
+      "id": "2john-medium-15",
+      "text": "What does the Elder say about his method of communication in 2 John 1:12?",
+      "options": [
+        "He prefers written letters to avoid misunderstandings",
+        "He has much to write but does not wish to use paper and ink",
+        "He finds written communication more effective",
+        "He wants a permanent record of his teachings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 John 1:12"
+    },
+    {
+      "id": "2john-medium-16",
+      "text": "What does the Elder hope for instead of writing more in his letter?",
+      "options": [
+        "To send another apostle to visit",
+        "To receive a letter from them",
+        "To come and speak face to face",
+        "To meet at the next Jewish festival"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:12"
+    },
+    {
+      "id": "2john-medium-17",
+      "text": "What will be the result of the Elder speaking face to face with the recipients?",
+      "options": [
+        "Their knowledge will increase",
+        "Their faith will be strengthened",
+        "Their joy will be complete",
+        "Their love will abound"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:12"
+    },
+    {
+      "id": "2john-medium-18",
+      "text": "Who sends greetings to the recipient at the end of 2 John?",
+      "options": [
+        "The church in Ephesus",
+        "The children of the elect lady's sister",
+        "The fellow elders",
+        "The apostle Paul"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 John 1:13"
+    },
+    {
+      "id": "2john-medium-19",
+      "text": "What relationship does the Elder have with the truth according to 2 John 1:1-2?",
+      "options": [
+        "He discovered it through study",
+        "He received it directly from Christ",
+        "He loves in the truth, and the truth abides in believers",
+        "He learned it from the other apostles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:1-2"
+    },
+    {
+      "id": "2john-medium-20",
+      "text": "What warning sign does the Elder give to identify deceivers?",
+      "options": [
+        "They speak with flattering words",
+        "They ask for money",
+        "They do not confess Jesus Christ coming in the flesh",
+        "They contradict the apostles' teaching"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 John 1:7"
+    }
+  ]
+}

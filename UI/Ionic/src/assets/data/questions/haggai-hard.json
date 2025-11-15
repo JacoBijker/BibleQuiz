@@ -1,0 +1,266 @@
+{
+  "bookId": "haggai",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "haggai-hard-1",
+      "text": "What was Zerubbabel's father's name?",
+      "options": [
+        "Jehoiachin",
+        "Shealtiel",
+        "Josiah",
+        "Pedaiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-hard-2",
+      "text": "What was Joshua the high priest's father's name?",
+      "options": [
+        "Jehozadak",
+        "Seraiah",
+        "Hilkiah",
+        "Azariah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Haggai 1:1"
+    },
+    {
+      "id": "haggai-hard-3",
+      "text": "What exact phrase did God use to describe the people's attitude about rebuilding?",
+      "options": [
+        "\"The time is not right\"",
+        "\"We are too poor to build\"",
+        "\"The time has not yet come for rebuilding\"",
+        "\"Let us wait for a sign\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 1:2"
+    },
+    {
+      "id": "haggai-hard-4",
+      "text": "What specific metaphor did God use to describe their economic situation?",
+      "options": [
+        "\"You have sown much and harvested little\"",
+        "\"Your barns have holes in them\"",
+        "\"Your money is like water in a broken cistern\"",
+        "\"Your fields yield stones instead of grain\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Haggai 1:6"
+    },
+    {
+      "id": "haggai-hard-5",
+      "text": "Complete this phrase from Haggai: \"You eat, but you never have _____.\"",
+      "options": [
+        "Satisfaction",
+        "Enough",
+        "Good health",
+        "Prosperity"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Haggai 1:6"
+    },
+    {
+      "id": "haggai-hard-6",
+      "text": "Complete this phrase from Haggai: \"You drink, but you never have _____.\"",
+      "options": [
+        "Your fill",
+        "Joy",
+        "Contentment",
+        "Peace"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Haggai 1:6"
+    },
+    {
+      "id": "haggai-hard-7",
+      "text": "Complete this phrase from Haggai: \"You clothe yourselves, but no one is _____.\"",
+      "options": [
+        "Satisfied",
+        "Comfortable",
+        "Warm",
+        "Protected"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 1:6"
+    },
+    {
+      "id": "haggai-hard-8",
+      "text": "Complete this phrase from Haggai: \"He who earns wages does so to put them into _____.\"",
+      "options": [
+        "A bag with holes",
+        "Other people's hands",
+        "Foreign treasuries",
+        "The temple treasury"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Haggai 1:6"
+    },
+    {
+      "id": "haggai-hard-9",
+      "text": "What specific items did God command the people to bring from the mountain?",
+      "options": [
+        "Gold and silver",
+        "Stone and mortar",
+        "Cedar logs",
+        "Wood"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Haggai 1:8"
+    },
+    {
+      "id": "haggai-hard-10",
+      "text": "According to Haggai, what did each person do instead of rebuilding the temple?",
+      "options": [
+        "Went to the marketplace",
+        "Ran to his own house",
+        "Worked in his field",
+        "Complained to the leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Haggai 1:9"
+    },
+    {
+      "id": "haggai-hard-11",
+      "text": "What exact phrase describes how God caused the drought?",
+      "options": [
+        "\"I shut up the heavens\"",
+        "\"I commanded the clouds\"",
+        "\"I called for a drought\"",
+        "\"I withheld the rains\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 1:11"
+    },
+    {
+      "id": "haggai-hard-12",
+      "text": "What things did God specifically call the drought upon?",
+      "options": [
+        "People, animals, and crops",
+        "Land, mountains, and rivers",
+        "Land, grain, new wine, oil, whatever the ground brings forth",
+        "Fields, vineyards, and olive groves"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 1:11"
+    },
+    {
+      "id": "haggai-hard-13",
+      "text": "What did God do to the people's spirit according to Haggai 1:14?",
+      "options": [
+        "Filled it with wisdom",
+        "Purified it with fire",
+        "Stirred it up",
+        "Made it humble"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 1:14"
+    },
+    {
+      "id": "haggai-hard-14",
+      "text": "How did God address Zerubbabel and Joshua in the second prophecy?",
+      "options": [
+        "\"My servants\"",
+        "\"Leaders of Judah\"",
+        "\"Men of God\"",
+        "\"Now be strong\""
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Haggai 2:4"
+    },
+    {
+      "id": "haggai-hard-15",
+      "text": "What does God say will happen \"once more, in a little while\"?",
+      "options": [
+        "He will send rain",
+        "He will shake the heavens and earth",
+        "He will return the exiles",
+        "He will defeat their enemies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Haggai 2:6"
+    },
+    {
+      "id": "haggai-hard-16",
+      "text": "What specific phrase does God use to describe the desirable things that will come to the temple?",
+      "options": [
+        "\"The wealth of nations\"",
+        "\"The treasures of kings\"",
+        "\"The desire of all nations\"",
+        "\"The riches of the earth\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 2:7"
+    },
+    {
+      "id": "haggai-hard-17",
+      "text": "What does God claim belongs to Him in Haggai 2:8?",
+      "options": [
+        "The heavens and the earth",
+        "The silver and the gold",
+        "The hearts of all people",
+        "The temple and its treasures"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Haggai 2:8"
+    },
+    {
+      "id": "haggai-hard-18",
+      "text": "On what day of what month did Haggai receive the word about the priests and cleanness?",
+      "options": [
+        "The twenty-fourth day of the sixth month",
+        "The twenty-first day of the seventh month",
+        "The twenty-fourth day of the ninth month",
+        "The first day of the sixth month"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Haggai 2:10"
+    },
+    {
+      "id": "haggai-hard-19",
+      "text": "What specific words did God use to describe the work of the people's hands before they rebuilt the temple?",
+      "options": [
+        "Unclean",
+        "Impure and defiled",
+        "Worthless",
+        "Cursed"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Haggai 2:14"
+    },
+    {
+      "id": "haggai-hard-20",
+      "text": "What specifically will be overthrown according to the final prophecy?",
+      "options": [
+        "The thrones of kingdoms",
+        "The walls of cities",
+        "The pride of nations",
+        "The armies of enemies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Haggai 2:22"
+    }
+  ]
+}

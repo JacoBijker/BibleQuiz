@@ -1,0 +1,286 @@
+{
+  "bookId": "luke",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "luke-theologian-1",
+      "text": "What theological theme is prominent in Mary's Magnificat?",
+      "options": [
+        "Forgiveness of sins",
+        "God's reversal of social status and exaltation of the humble",
+        "The divinity of Christ",
+        "Baptism by the Holy Spirit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 1:46-55",
+      "explanation": "Mary's Magnificat (song of praise) centers on the theological theme of divine reversal, where God upends human social hierarchies. With phrases like 'he has brought down the powerful from their thrones, and lifted up the lowly' and 'filled the hungry with good things, and sent the rich away empty,' Mary celebrates God's pattern of exalting the humble and humbling the proud. This theme becomes programmatic for Luke's Gospel, which consistently emphasizes Jesus' concern for the marginalized. The Magnificat echoes Hannah's prayer (1 Samuel 2:1-10) and reflects the Jewish tradition of God as defender of the poor, establishing this social reversal as central to understanding Jesus' mission in Luke."
+    },
+    {
+      "id": "luke-theologian-2",
+      "text": "What unique theological emphasis do Zechariah's prophecy (Benedictus) and Simeon's prayer (Nunc Dimittis) share?",
+      "options": [
+        "Salvation for Gentiles and Israel",
+        "Judgment of the wicked",
+        "Destruction of the temple",
+        "Virgin birth of the Messiah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Luke 1:68-79, 2:29-32",
+      "explanation": "Both Zechariah's Benedictus and Simeon's Nunc Dimittis share the remarkable theological insight that the coming salvation will embrace both Israel and the Gentiles. Zechariah speaks of God remembering 'his holy covenant' with Israel but also of 'the tender mercy of our God' bringing light 'to those who sit in darkness.' Simeon explicitly states that Jesus will be 'a light for revelation to the Gentiles and for glory to your people Israel.' This universal scope of salvation is a distinctive Lukan emphasis, anticipating the church's mission to all nations in Acts (also written by Luke). These prophecies establish early in the narrative that Jesus' mission transcends ethnic boundaries—a radical concept in first-century Judaism."
+    },
+    {
+      "id": "luke-theologian-3",
+      "text": "How does Luke's genealogy of Jesus differ theologically from Matthew's?",
+      "options": [
+        "Luke traces Jesus through Mary rather than Joseph",
+        "Luke traces Jesus back to Adam to show Jesus as savior of all humanity",
+        "Luke emphasizes Jesus' Davidic lineage more clearly",
+        "Luke includes more women in the genealogy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 3:23-38",
+      "explanation": "While Matthew's genealogy begins with Abraham (the father of the Jewish people) and moves forward to Jesus, Luke's genealogy begins with Jesus and traces backward all the way to Adam, whom Luke calls 'the son of God.' This distinctive approach has profound theological significance: it presents Jesus not merely as the Jewish Messiah (though Luke affirms this) but as the savior of all humanity. By connecting Jesus to Adam rather than stopping at Abraham, Luke emphasizes Jesus' relevance to the entire human family. This universal perspective aligns with Luke's overall theological emphasis on Jesus' mission extending beyond ethnic Israel to embrace all peoples, anticipating the global Christian mission depicted in Acts."
+    },
+    {
+      "id": "luke-theologian-4",
+      "text": "What theological point is Luke making by placing Jesus' rejection at Nazareth at the beginning of his ministry?",
+      "options": [
+        "To emphasize Jesus' divine foreknowledge",
+        "To establish Jesus as a controversial figure",
+        "To foreshadow his rejection by Israel and his ministry to Gentiles",
+        "To prove Jesus was from Nazareth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Luke 4:16-30",
+      "explanation": "Luke strategically places Jesus' rejection at Nazareth at the beginning of his ministry (unlike Mark and Matthew who place it later) as a programmatic scene that foreshadows major themes of his Gospel and Acts. When Jesus mentions God's favor to Gentiles like the widow of Zarephath and Naaman the Syrian, the synagogue audience becomes furious. This early rejection by his hometown anticipates Israel's broader rejection of Jesus and the subsequent extension of the gospel to Gentiles—a major theme Luke develops fully in Acts. By positioning this event early, Luke provides a theological framework for understanding Jesus' ministry and its controversial reception, while also introducing the theme of salvation extending beyond Israel to all peoples."
+    },
+    {
+      "id": "luke-theologian-5",
+      "text": "What theological theme is emphasized in Luke's version of the Beatitudes that differs from Matthew's?",
+      "options": [
+        "Spiritual rewards in heaven",
+        "Present physical conditions contrasted with future reversal",
+        "Need for righteous living",
+        "Persecution for faith"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 6:20-26",
+      "explanation": "Luke's version of the Beatitudes differs significantly from Matthew's in its emphasis on actual physical conditions rather than spiritual states. While Matthew says 'Blessed are the poor in spirit,' Luke simply states 'Blessed are you who are poor.' Luke also adds corresponding woes ('But woe to you who are rich') that Matthew lacks. This emphasis on concrete social and economic conditions rather than spiritual attitudes aligns with Luke's persistent concern for the materially disadvantaged. Luke's Beatitudes focus on the reversal of present physical circumstances ('you who are hungry now will be filled'), highlighting God's special concern for the literally poor, hungry, and oppressed—a theme that runs throughout his Gospel in passages like the Magnificat and Jesus' inaugural sermon."
+    },
+    {
+      "id": "luke-theologian-6",
+      "text": "What theological concept does the parable of the Good Samaritan primarily illustrate?",
+      "options": [
+        "Salvation by faith alone",
+        "The insufficiency of ritual purity",
+        "Practical neighbor love that transcends ethnic boundaries",
+        "The coming kingdom of God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Luke 10:25-37",
+      "explanation": "The parable of the Good Samaritan, unique to Luke, powerfully illustrates that genuine neighbor love transcends ethnic, religious, and social boundaries. Jesus tells this story in response to the question 'Who is my neighbor?' challenging the lawyer's attempt to limit his obligations. By making a Samaritan (despised by Jews) the hero who helps a Jewish victim when religious leaders (priest and Levite) fail to do so, Jesus radically redefines 'neighbor' beyond ethnic or religious identity. The parable critiques religious practices that neglect practical compassion, illustrating Luke's emphasis on active love rather than mere ritual observance. This boundary-crossing love anticipates the inclusive community Luke describes in Acts, where distinctions between Jew and Gentile are overcome."
+    },
+    {
+      "id": "luke-theologian-7",
+      "text": "What theological perspective on prayer is unique to Luke's Gospel?",
+      "options": [
+        "Prayer should be brief and direct",
+        "Prayer should be persistent and expected to be answered",
+        "Prayer should only be done in private",
+        "Prayer requires fasting to be effective"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 11:5-13, 18:1-8",
+      "explanation": "Luke uniquely emphasizes persistence in prayer and the expectation of divine response through parables found only in his Gospel. The parable of the friend at midnight (11:5-8) and the persistent widow (18:1-8) both teach that prayer should be persistent rather than a single request. Luke explicitly states the purpose of the widow parable: 'to show that they should always pray and not give up.' This emphasis is complemented by Jesus' teaching that God is more willing to give good gifts than human parents (11:11-13), encouraging confident expectation of answer. Luke also portrays Jesus himself modeling prayer at key moments (baptism, choosing disciples, transfiguration), reinforcing prayer's centrality in spiritual life. This distinctive Lukan emphasis connects prayer with perseverance in faith."
+    },
+    {
+      "id": "luke-theologian-8",
+      "text": "What is the theological significance of the parable of the rich man and Lazarus?",
+      "options": [
+        "It proves the existence of purgatory",
+        "It demonstrates that wealth is inherently evil",
+        "It shows that present social conditions will be reversed in the afterlife",
+        "It teaches that Scripture is sufficient for faith without miracles"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Luke 16:19-31",
+      "explanation": "The parable of the rich man and Lazarus, unique to Luke, culminates with the striking statement that those who do not listen to 'Moses and the prophets' (Scripture) would not be convinced even if someone rose from the dead. This affirms the sufficiency of Scripture for faith and moral guidance. While the parable does depict a reversal of fortunes in the afterlife (consistent with Luke's theme of reversal), its climactic point concerns revelation and response rather than economic justice. The rich man's request for a spectacular sign (Lazarus returning from the dead) is refused because existing revelation is adequate. This theological perspective anticipates why many would reject Jesus despite his resurrection, emphasizing that spiritual blindness stems not from lack of evidence but from unwillingness to respond to God's word."
+    },
+    {
+      "id": "luke-theologian-9",
+      "text": "What theological theme is most emphasized in the parable of the prodigal son?",
+      "options": [
+        "God's judgment of sin",
+        "God's abundant forgiveness and celebration of repentance",
+        "The importance of familial relationships",
+        "The danger of wasteful living"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 15:11-32",
+      "explanation": "The parable of the prodigal son (unique to Luke) primarily emphasizes God's extravagant forgiveness and joyful celebration when sinners repent. The father's extraordinary response—running to meet his son (culturally undignified for an elder), immediately restoring his status (robe, ring, sandals), and hosting a lavish celebration—portrays divine grace that exceeds all expectations. The parable appears in a series with the lost sheep and lost coin, all making the same theological point: 'there is joy in the presence of God's angels over one sinner who repents.' This portrayal of God's abundant mercy countered religious leaders' criticism of Jesus for welcoming sinners. The elder brother's resentment represents those who fail to understand the magnitude of divine grace and the appropriate response to a repentant sinner's return."
+    },
+    {
+      "id": "luke-theologian-10",
+      "text": "What does the parable of the Pharisee and the tax collector teach about justification?",
+      "options": [
+        "Justification comes through religious ritual",
+        "Justification comes through keeping the law",
+        "Justification comes through humble repentance rather than self-righteousness",
+        "Justification is only available to those who have sinned greatly"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Luke 18:9-14",
+      "explanation": "This parable, unique to Luke, provides one of the clearest New Testament teachings on justification. Jesus contrasts two men: a Pharisee who recites his religious achievements and a tax collector who simply pleads for mercy as a sinner. Jesus declares that the tax collector 'went home justified before God' while the Pharisee did not. This establishes that justification (being declared righteous before God) comes through humble acknowledgment of sin and need for mercy rather than through religious performance or self-righteousness. Luke introduces the parable as addressed to 'some who were confident of their own righteousness and looked down on everyone else,' highlighting its theological target. This teaching aligns with Pauline theology of justification by faith rather than works, showing this wasn't a later development but present in Jesus' teaching."
+    },
+    {
+      "id": "luke-theologian-11",
+      "text": "What unique theological emphasis does Luke give to the Holy Spirit compared to other Gospels?",
+      "options": [
+        "The Spirit's role in conversion",
+        "The Spirit's presence in Jesus' ministry from beginning to end",
+        "The Spirit's work in creation",
+        "The Spirit's relationship to the Father"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 1:35, 3:22, 4:1, 4:14, 10:21",
+      "explanation": "Luke uniquely emphasizes the Holy Spirit's presence throughout Jesus' entire ministry, from conception to ascension. Luke's narrative begins with the Spirit's role in Jesus' conception (1:35), continues with the Spirit descending on Jesus at baptism (3:22), then explicitly shows Jesus being 'full of the Holy Spirit' (4:1) and 'in the power of the Spirit' (4:14) as he begins ministry. Luke alone records Jesus rejoicing 'in the Holy Spirit' (10:21) during ministry. This comprehensive pneumatology extends to Acts (Luke's second volume) where the same Spirit empowers the church. Unlike Matthew and Mark who mention the Spirit more selectively, Luke presents a continuous Spirit-empowered ministry, establishing theological continuity between Jesus' work and the early church's mission, both operating through the same divine power source."
+    },
+    {
+      "id": "luke-theologian-12",
+      "text": "What aspect of the kingdom of God does Luke particularly emphasize?",
+      "options": [
+        "Its future apocalyptic coming",
+        "Its present reality in Jesus' ministry",
+        "Its Jewish nationalistic character",
+        "Its military dominance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 11:20, 17:20-21",
+      "explanation": "Luke distinctively emphasizes the present, realized aspect of God's kingdom in Jesus' ministry. While not denying its future consummation, Luke records Jesus declaring, 'The kingdom of God is among you' (17:20-21) and 'If I drive out demons by the finger of God, then the kingdom of God has come upon you' (11:20). This portrays the kingdom as already breaking into history through Jesus' ministry rather than exclusively future. Luke's emphasis differs from Matthew's more Jewish presentation and John's more individualized approach. For Luke, Jesus' healings, exorcisms, and teachings are manifestations of God's kingdom already at work. This present kingdom is accessible to all (including Gentiles and social outcasts), subverting expectations of a nationalist Jewish kingdom. This theological perspective grounds Luke's ethics in a present kingdom reality rather than merely anticipating a future one."
+    },
+    {
+      "id": "luke-theologian-13",
+      "text": "How does Luke's portrayal of the Last Supper differ theologically from other Gospels?",
+      "options": [
+        "Luke omits the institution of communion",
+        "Luke includes two cups of wine, emphasizing the new covenant",
+        "Luke portrays it as a traditional Passover meal only",
+        "Luke says Jesus didn't participate in the meal"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 22:14-20",
+      "explanation": "Luke's Last Supper account distinctively includes two cups of wine—one at the beginning of the meal and one after it—creating a more liturgical structure. This unique arrangement highlights the theological significance of the new covenant established through Jesus' blood. Luke places special emphasis on the covenant aspect with Jesus saying, 'This cup is the new covenant in my blood' (22:20). Additionally, only Luke records Jesus' statement of abstinence ('I will not drink again of the fruit of the vine until the kingdom of God comes') before the meal rather than after it, and includes the instruction to 'do this in remembrance of me.' These distinctions reflect Luke's careful arrangement of tradition to emphasize the meal's theological significance as establishing a new covenant relationship between God and his people through Christ's sacrificial death."
+    },
+    {
+      "id": "luke-theologian-14",
+      "text": "What theological significance does the story of Zacchaeus have in Luke's narrative?",
+      "options": [
+        "It shows wealth is always a barrier to salvation",
+        "It demonstrates Jesus' concern for tax collectors as social outcasts",
+        "It illustrates that salvation includes social restoration and economic justice",
+        "It proves that short people can also be saved"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Luke 19:1-10",
+      "explanation": "The Zacchaeus narrative, found only in Luke, illustrates Luke's theological emphasis that salvation produces tangible social and economic transformation. When Zacchaeus encounters Jesus, his response includes both spiritual conversion and concrete economic justice: 'Look, Lord! Here and now I give half of my possessions to the poor, and if I have cheated anybody out of anything, I will pay back four times the amount.' Jesus confirms this as evidence of genuine salvation: 'Today salvation has come to this house.' This account exemplifies Luke's consistent theme that authentic faith affects one's relationship with possessions and disadvantaged people. While the story does show Jesus' concern for social outcasts (tax collectors), its primary theological significance is demonstrating that true salvation transforms not just internal beliefs but also economic behavior and social relationships. This aligns with Luke's emphasis on salvation as holistic transformation."
+    },
+    {
+      "id": "luke-theologian-15",
+      "text": "How does Luke's account of Jesus' resurrection appearances differ theologically from other Gospels?",
+      "options": [
+        "Luke emphasizes the physical nature of Jesus' resurrected body",
+        "Luke focuses on appearances to women only",
+        "Luke denies that Jesus actually appeared physically",
+        "Luke restricts appearances to Galilee only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Luke 24:36-43",
+      "explanation": "Luke uniquely emphasizes the physical, corporeal nature of Jesus' resurrection body. While all Gospels affirm Jesus' bodily resurrection, Luke provides the most explicit evidence against a purely spiritual interpretation: Jesus invites disciples to 'touch me and see; a ghost does not have flesh and bones, as you see I have' (24:39) and eats a piece of broiled fish to demonstrate his physicality (24:42-43). This theological emphasis counters early docetic tendencies that denied Christ's true humanity or suggested a spiritual-only resurrection. Additionally, Luke restricts resurrection appearances to Jerusalem (unlike Matthew and John who include Galilee appearances), creating narrative continuity with Acts which begins in Jerusalem. Luke's theological perspective presents resurrection as a tangible, physical reality rather than merely a spiritual vision or apparition, establishing the basis for the church's resurrection hope."
+    },
+    {
+      "id": "luke-theologian-16",
+      "text": "What theological emphasis appears in Luke's account of the Emmaus road?",
+      "options": [
+        "The importance of baptism",
+        "The necessity of the Messiah's suffering and Scripture's fulfillment",
+        "The superiority of the New Testament over the Old",
+        "The abandonment of Jewish identity"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 24:25-27, 44-47",
+      "explanation": "Luke's Emmaus road account, unique to his Gospel, emphasizes the theological necessity of the Messiah's suffering and how all Scripture (the Law, Prophets, and Psalms) points to Christ. Jesus rebukes the disciples for failing to understand that the Messiah 'had to suffer these things' (24:26), highlighting divine necessity. Then 'beginning with Moses and all the Prophets, he explained to them what was said in all the Scriptures concerning himself' (24:27). Later, Jesus tells all disciples that 'everything must be fulfilled that is written about me' (24:44). This establishes a hermeneutical framework where the entire Old Testament finds fulfillment in Christ, particularly through his suffering, death and resurrection. This christocentric reading of Scripture becomes foundational for early Christian interpretation and preaching as seen in Acts. Luke thus presents a unified biblical theology where Christ's suffering and glory represent the culmination of God's redemptive plan revealed progressively in Scripture."
+    },
+    {
+      "id": "luke-theologian-17",
+      "text": "What theological theme is central to the presentation of John the Baptist in Luke?",
+      "options": [
+        "John as the reincarnation of Elijah",
+        "John as the last of the old covenant prophets preparing for the new covenant",
+        "John as Jesus' equal ministry partner",
+        "John as a political revolutionary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 1:16-17, 3:3-6, 7:24-30",
+      "explanation": "Luke uniquely presents John the Baptist as the culminating prophet of the old covenant era who prepares for the new covenant in Christ. This transitional theological role is established through several distinctives in Luke's account: the extended birth narrative paralleling Jesus' birth; the angel's declaration that John would go before the Lord 'in the spirit and power of Elijah' to prepare people (1:16-17); John's ministry fulfilling Isaiah's prophecy about preparing 'the way for the Lord' (3:4-6); and Jesus' declaration that 'among those born of women there is no one greater than John' yet 'the one who is least in the kingdom of God is greater than he' (7:28). This final statement explicitly positions John at the pinnacle of the old covenant era while clarifying that the new covenant inaugurated by Jesus surpasses it. Luke thus establishes continuity between the covenants while affirming the superiority of the new covenant age."
+    },
+    {
+      "id": "luke-theologian-18",
+      "text": "How does the account of Jesus' baptism in Luke differ theologically from other Gospels?",
+      "options": [
+        "Luke omits the baptism entirely",
+        "Luke places the Spirit's descent after Jesus was praying",
+        "Luke says Jesus baptized others first",
+        "Luke says John refused to baptize Jesus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 3:21-22",
+      "explanation": "Luke's account of Jesus' baptism uniquely connects the descent of the Holy Spirit with Jesus' prayer: 'When all the people were being baptized, Jesus was baptized too. And as he was praying, heaven was opened and the Holy Spirit descended on him' (3:21-22). This distinctive element highlights Luke's theological emphasis on prayer as the context for divine revelation and spiritual empowerment—a theme that recurs throughout Luke-Acts. While all Synoptic Gospels record the Spirit's descent at Jesus' baptism, only Luke explicitly notes Jesus was praying when it occurred. This connection establishes a pattern followed in Acts, where prayer often precedes significant spiritual experiences and empowerment. Luke also generalizes the baptism ('when all the people were being baptized'), minimizing John's role and placing Jesus among the people, consistent with Luke's emphasis on Jesus' solidarity with humanity."
+    },
+    {
+      "id": "luke-theologian-19",
+      "text": "What theological perspective on wealth is most emphasized in Luke's Gospel?",
+      "options": [
+        "Wealth is a sign of God's blessing",
+        "Wealth is inherently evil and must be renounced",
+        "Wealth creates responsibility to care for the poor and can be a barrier to discipleship",
+        "Wealth is irrelevant to spiritual matters"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Luke 6:24, 12:13-21, 16:1-13, 19:1-10",
+      "explanation": "Luke presents a nuanced theological perspective on wealth that emphasizes both its potential as a barrier to discipleship and the responsibility it creates toward the poor. Unlike some interpretations that view Luke as promoting absolute renunciation of wealth (option B), his Gospel shows diverse responses: the rich young ruler is told to sell everything (18:22), while Zacchaeus gives half his possessions to the poor and makes restitution (19:8) yet remains wealthy. Luke's distinctive contributions include the parable of the rich fool (12:13-21), unique woes against the rich (6:24), and the rich man and Lazarus parable (16:19-31). These don't condemn wealth itself but warn against its accumulation without concern for others. Luke's theological perspective is that wealth creates moral responsibility and can become an idol competing with God for allegiance (16:13), yet faithful stewardship of wealth (16:1-13) and generous sharing with the poor manifest authentic discipleship."
+    },
+    {
+      "id": "luke-theologian-20",
+      "text": "What theological understanding of Jesus' death is emphasized in Luke's crucifixion account?",
+      "options": [
+        "Substitutionary atonement",
+        "Jesus as innocent victim and righteous martyr",
+        "Jesus as military messiah",
+        "Jesus as failed prophet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Luke 23:4, 14-15, 22, 41, 47",
+      "explanation": "Luke's crucifixion narrative distinctively emphasizes Jesus as an innocent victim and righteous martyr through repeated declarations of his innocence. Luke records four separate pronouncements of Jesus' innocence: three by Pilate (23:4, 14-15, 22), one by the penitent criminal ('This man has done nothing wrong,' 23:41), and the centurion's declaration ('Surely this was a righteous man,' 23:47)—notably different from Mark/Matthew's 'Son of God' declaration. While Luke doesn't deny substitutionary atonement (present in the Last Supper account), his passion narrative focuses more on Jesus' innocence and righteous suffering. This portrayal connects to Lukan themes of Jesus as the Suffering Servant and presents Jesus' death in continuity with the faithful martyrs of Jewish tradition. Luke also uniquely depicts Jesus as forgiving his executioners (23:34) and promising paradise to the penitent criminal (23:43), emphasizing redemptive elements of his death beyond atonement theory."
+    }
+  ]
+}

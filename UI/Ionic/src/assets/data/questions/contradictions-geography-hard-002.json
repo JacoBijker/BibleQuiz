@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-geog-h-011",
+      "text": "What complex issue arises when comparing Mesopotamian river system knowledge with biblical hydrological descriptions of the Tigris and Euphrates in Genesis?",
+      "options": [
+        "Ancient Mesopotamian irrigation records show the Euphrates flowing through different channels than Genesis describes, suggesting geographical changes or textual transmission errors",
+        "The Tigris and Euphrates have always maintained identical courses throughout history",
+        "Biblical descriptions perfectly match all known ancient Mesopotamian geographical records",
+        "River systems in ancient times were completely different from modern geography"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:10-14; Mesopotamian cuneiform records"
+    },
+    {
+      "id": "cont-geog-h-012",
+      "text": "How do ancient mountain range identification systems create contradictions with biblical elevation descriptions in the Psalms?",
+      "options": [
+        "Archaeological evidence suggests some mountains described as 'highest' in Psalms were actually lower peaks, reflecting limited geographical knowledge of biblical authors",
+        "All biblical mountain references are completely accurate to modern measurements",
+        "Ancient peoples had perfect knowledge of all mountain elevations",
+        "Psalmic language only uses symbolic rather than geographical descriptions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Psalm 121:1; Psalm 125:2; Ancient Near Eastern geographical surveys"
+    },
+    {
+      "id": "cont-geog-h-013",
+      "text": "What contradiction emerges between Egyptian desert geographical knowledge and biblical wilderness accuracy in Exodus accounts?",
+      "options": [
+        "Egyptian papyrus maps show water sources and travel routes in the Sinai that contradict biblical descriptions of a waterless wilderness, suggesting either geographical changes or literary hyperbole",
+        "Egyptian records confirm every detail of biblical wilderness descriptions",
+        "The Sinai Peninsula has never contained water sources",
+        "Biblical wilderness accounts are purely symbolic with no geographical basis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 15:22-27; Egyptian geographical papyri; Sinai archaeological surveys"
+    },
+    {
+      "id": "cont-geog-h-014",
+      "text": "How do ancient coastal geographical mapping traditions contradict biblical maritime descriptions in Acts?",
+      "options": [
+        "Roman maritime charts show different port locations and sailing routes than those described in Paul's journeys, indicating either geographical changes or imprecise biblical navigation knowledge",
+        "All ancient maps perfectly align with biblical maritime descriptions",
+        "Mediterranean coastlines have remained completely unchanged since biblical times",
+        "Biblical maritime accounts contain no specific geographical information"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 27:1-28:16; Roman maritime geographical records"
+    },
+    {
+      "id": "cont-geog-h-015",
+      "text": "What geographical contradiction exists between Mesopotamian urban planning knowledge and biblical city location accuracy?",
+      "options": [
+        "Mesopotamian city plans and administrative records place certain biblical cities in different locations or show them as non-existent during purported biblical periods",
+        "All biblical cities perfectly match Mesopotamian urban planning records",
+        "Mesopotamian records are completely unreliable for geographical verification",
+        "Biblical cities were all built after Mesopotamian record-keeping ended"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 10:10-12; Mesopotamian administrative archives"
+    },
+    {
+      "id": "cont-geog-h-016",
+      "text": "How do ancient road geographical systems create contradictions with biblical travel route accuracy?",
+      "options": [
+        "Archaeological evidence of ancient road networks shows some biblical travel routes would have been impossible or impractical, suggesting either geographical ignorance or anachronistic route descriptions",
+        "All biblical travel routes exactly match known ancient road systems",
+        "Ancient peoples traveled without any established road networks",
+        "Biblical travel accounts are purely spiritual metaphors"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 20:17-21; 1 Kings 10:29; Ancient road archaeological evidence"
+    },
+    {
+      "id": "cont-geog-h-017",
+      "text": "What contradiction arises between Egyptian trade geographical networks and biblical commercial route descriptions?",
+      "options": [
+        "Egyptian trade records show established commercial routes that contradict biblical descriptions of isolated or inaccessible regions, suggesting limited geographical knowledge of international trade networks",
+        "Egyptian trade routes perfectly confirm all biblical commercial descriptions",
+        "Ancient Egypt had no established trade networks",
+        "Biblical texts contain no references to commercial geography"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 10:28-29; Egyptian trade papyri; Archaeological trade route evidence"
+    },
+    {
+      "id": "cont-geog-h-018",
+      "text": "How do ancient climate geographical patterns contradict biblical environmental accuracy in historical narratives?",
+      "options": [
+        "Paleoclimatic data suggests some biblical periods described as having certain climatic conditions actually had different weather patterns, indicating either climatic misunderstanding or anachronistic descriptions",
+        "Biblical climate descriptions perfectly match all paleoclimatic evidence",
+        "Ancient climate patterns are impossible to reconstruct scientifically",
+        "Biblical texts contain no references to climate or weather patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 8:22; 1 Kings 17:1; Paleoclimatic reconstruction data"
+    },
+    {
+      "id": "cont-geog-h-019",
+      "text": "What geographical contradiction exists between Mesopotamian agricultural zones and biblical farming location accuracy?",
+      "options": [
+        "Mesopotamian agricultural texts describe soil types and farming zones that contradict biblical descriptions of certain regions as fertile or barren, suggesting limited agricultural geographical knowledge",
+        "All biblical agricultural descriptions match Mesopotamian farming records exactly",
+        "Mesopotamian agricultural knowledge was completely inaccurate",
+        "Biblical texts make no references to agricultural geography"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 26:12; Deuteronomy 8:7-9; Mesopotamian agricultural texts"
+    },
+    {
+      "id": "cont-geog-h-020",
+      "text": "How do ancient mineral geographical deposits contradict biblical resource location accuracy in Solomon's accounts?",
+      "options": [
+        "Geological surveys and ancient mining records show precious metals and minerals in different locations than biblical accounts suggest, indicating either geographical misunderstanding or symbolic rather than literal descriptions",
+        "All biblical mineral location descriptions match modern geological surveys exactly",
+        "Ancient peoples had no knowledge of mineral deposits",
+        "Biblical resource descriptions are purely symbolic with no geographical basis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 9:28; 1 Kings 10:11; Archaeological mining evidence"
+    }
+  ]
+}

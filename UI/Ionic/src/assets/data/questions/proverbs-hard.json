@@ -1,0 +1,266 @@
+{
+  "bookId": "proverbs",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "proverbs-hard-1",
+      "text": "In Proverbs 31, from which king did King Lemuel receive his proverbs?",
+      "options": [
+        "King David",
+        "King Solomon",
+        "His mother",
+        "King Hezekiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Proverbs 31:1"
+    },
+    {
+      "id": "proverbs-hard-2",
+      "text": "According to Proverbs 25:1, whose men copied Solomon's proverbs?",
+      "options": [
+        "David's men",
+        "Hezekiah's men",
+        "Josiah's men",
+        "Rehoboam's men"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Proverbs 25:1"
+    },
+    {
+      "id": "proverbs-hard-3",
+      "text": "What does Agur call himself in Proverbs 30?",
+      "options": [
+        "The wisest of men",
+        "God's servant",
+        "More stupid than any man",
+        "A messenger of wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Proverbs 30:2"
+    },
+    {
+      "id": "proverbs-hard-4",
+      "text": "In Proverbs 30, what four things does Agur say are never satisfied?",
+      "options": [
+        "Sheol, the barren womb, land, and fire",
+        "The eye, the ear, the mouth, and the hand",
+        "The rich, the poor, the wise, and the fool",
+        "The young, the old, the strong, and the weak"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 30:15-16"
+    },
+    {
+      "id": "proverbs-hard-5",
+      "text": "In Proverbs 30, what is the name of the 'son of Jakeh'?",
+      "options": [
+        "Lemuel",
+        "Agur",
+        "Ithiel",
+        "Ucal"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Proverbs 30:1"
+    },
+    {
+      "id": "proverbs-hard-6",
+      "text": "According to Proverbs 23, how many sayings of the wise are mentioned?",
+      "options": [
+        "Twenty",
+        "Thirty",
+        "Forty",
+        "Fifty"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Proverbs 22:20"
+    },
+    {
+      "id": "proverbs-hard-7",
+      "text": "In Proverbs 7, what time of day does the young man encounter the seductress?",
+      "options": [
+        "Morning",
+        "Noon",
+        "Evening",
+        "Twilight and dark of night"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Proverbs 7:9"
+    },
+    {
+      "id": "proverbs-hard-8",
+      "text": "In Proverbs 30, what does Agur ask God not to give him before he dies?",
+      "options": [
+        "Poverty and riches",
+        "Wisdom and folly",
+        "Love and hatred",
+        "Honor and disgrace"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 30:7-9"
+    },
+    {
+      "id": "proverbs-hard-9",
+      "text": "According to Proverbs 30, what are the four things that are small but exceedingly wise?",
+      "options": [
+        "Ants, badgers, locusts, and lizards",
+        "Ants, rabbits, locusts, and lizards",
+        "Ants, badgers, locusts, and spiders",
+        "Ants, coneys, locusts, and lizards"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Proverbs 30:24-28"
+    },
+    {
+      "id": "proverbs-hard-10",
+      "text": "In Proverbs 31, what does the virtuous woman do with the fruit of her hands?",
+      "options": [
+        "She sells it",
+        "She plants it",
+        "She eats it",
+        "She preserves it"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 31:16-24"
+    },
+    {
+      "id": "proverbs-hard-11",
+      "text": "According to Proverbs 26, what happens when you answer a fool according to his folly?",
+      "options": [
+        "You become like him",
+        "He becomes wise in his own eyes",
+        "He stops his foolishness",
+        "He leaves you alone"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 26:4"
+    },
+    {
+      "id": "proverbs-hard-12",
+      "text": "According to Proverbs 26, what happens when you don't answer a fool according to his folly?",
+      "options": [
+        "He continues in his folly",
+        "He becomes angry",
+        "He becomes wise in his own eyes",
+        "He learns from his mistakes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Proverbs 26:5"
+    },
+    {
+      "id": "proverbs-hard-13",
+      "text": "In Proverbs 23, what animal is wine compared to when it 'bites'?",
+      "options": [
+        "Lion",
+        "Serpent",
+        "Wolf",
+        "Bear"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Proverbs 23:32"
+    },
+    {
+      "id": "proverbs-hard-14",
+      "text": "In Proverbs 6, what insect is the sluggard told to consider?",
+      "options": [
+        "Bee",
+        "Ant",
+        "Locust",
+        "Spider"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Proverbs 6:6"
+    },
+    {
+      "id": "proverbs-hard-15",
+      "text": "According to Proverbs 30, which four things are too wonderful for Agur?",
+      "options": [
+        "The way of an eagle, a serpent, a ship, and a man with a maiden",
+        "The way of an eagle, a lion, a ship, and a man with a maiden",
+        "The way of an eagle, a serpent, a ship, and a king with his people",
+        "The way of an eagle, a lion, a ship, and a king with his people"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Proverbs 30:18-19"
+    },
+    {
+      "id": "proverbs-hard-16",
+      "text": "In Proverbs 31, what does the virtuous woman make for herself?",
+      "options": [
+        "Jewelry",
+        "Fine linen and purple garments",
+        "Tapestries",
+        "Bedding"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Proverbs 31:22"
+    },
+    {
+      "id": "proverbs-hard-17",
+      "text": "According to Proverbs 9, what are the seven pillars that Wisdom has hewn?",
+      "options": [
+        "They are literal architectural pillars",
+        "They represent the seven days of creation",
+        "They symbolize the seven aspects of wisdom",
+        "The text doesn't explain what they represent"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Proverbs 9:1"
+    },
+    {
+      "id": "proverbs-hard-18",
+      "text": "According to Proverbs 11, what is a false balance to the Lord?",
+      "options": [
+        "A delight",
+        "An abomination",
+        "A challenge",
+        "A reminder"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Proverbs 11:1"
+    },
+    {
+      "id": "proverbs-hard-19",
+      "text": "In Proverbs 27, what does a person who blesses their neighbor with a loud voice early in the morning bring upon themselves?",
+      "options": [
+        "Blessings",
+        "Friendship",
+        "A curse",
+        "Respect"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Proverbs 27:14"
+    },
+    {
+      "id": "proverbs-hard-20",
+      "text": "In Proverbs 11, what is the one who lacks sense said to give?",
+      "options": [
+        "His money",
+        "His time",
+        "A pledge",
+        "His wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Proverbs 11:15"
+    }
+  ]
+}

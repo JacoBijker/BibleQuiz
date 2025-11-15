@@ -1,0 +1,266 @@
+{
+  "bookId": "1kings",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "1kings-medium-1",
+      "text": "Who tried to make himself king instead of Solomon?",
+      "options": [
+        "Absalom",
+        "Adonijah",
+        "Rehoboam",
+        "Jonathan"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 1:5"
+    },
+    {
+      "id": "1kings-medium-2",
+      "text": "Who anointed Solomon as king?",
+      "options": [
+        "David",
+        "Nathan",
+        "Zadok",
+        "Abiathar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 1:39"
+    },
+    {
+      "id": "1kings-medium-3",
+      "text": "What position did Benaiah receive after Solomon became king?",
+      "options": [
+        "Chief priest",
+        "Commander of the army",
+        "Chief tax collector",
+        "Royal advisor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 2:35"
+    },
+    {
+      "id": "1kings-medium-4",
+      "text": "Which priest did Solomon remove from office for supporting Adonijah?",
+      "options": [
+        "Zadok",
+        "Abiathar",
+        "Jehoiada",
+        "Azariah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 2:26-27"
+    },
+    {
+      "id": "1kings-medium-5",
+      "text": "How many years did it take to build Solomon's temple?",
+      "options": [
+        "3 years",
+        "7 years",
+        "12 years",
+        "20 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 6:38"
+    },
+    {
+      "id": "1kings-medium-6",
+      "text": "How long did it take Solomon to build his own palace?",
+      "options": [
+        "7 years",
+        "9 years",
+        "13 years",
+        "20 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 7:1"
+    },
+    {
+      "id": "1kings-medium-7",
+      "text": "Who was the craftsman from Tyre who made the bronze works for Solomon's temple?",
+      "options": [
+        "Bezalel",
+        "Oholiab",
+        "Hiram",
+        "Adoniram"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 7:13-14"
+    },
+    {
+      "id": "1kings-medium-8",
+      "text": "What was the name of the king of Tyre who helped Solomon build the temple?",
+      "options": [
+        "Hiram",
+        "Ethbaal",
+        "Nebuchadnezzar",
+        "Ahab"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 5:1"
+    },
+    {
+      "id": "1kings-medium-9",
+      "text": "What did Solomon give Hiram king of Tyre in exchange for cedar and cypress logs?",
+      "options": [
+        "Gold and silver",
+        "Wheat and olive oil",
+        "Servants",
+        "Military protection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 5:10-11"
+    },
+    {
+      "id": "1kings-medium-10",
+      "text": "What was placed inside the Ark of the Covenant in Solomon's temple?",
+      "options": [
+        "The staff of Aaron, manna, and the tablets",
+        "Only the two stone tablets",
+        "The Torah scroll",
+        "Gold and silver offerings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 8:9"
+    },
+    {
+      "id": "1kings-medium-11",
+      "text": "What filled the temple when the priests placed the Ark in the Most Holy Place?",
+      "options": [
+        "The sound of trumpets",
+        "A bright light",
+        "A cloud",
+        "Fire from heaven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 8:10-11"
+    },
+    {
+      "id": "1kings-medium-12",
+      "text": "What was the name of Jeroboam's father?",
+      "options": [
+        "Nebat",
+        "Nadab",
+        "Zeruiah",
+        "Jehu"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 11:26"
+    },
+    {
+      "id": "1kings-medium-13",
+      "text": "Which prophet told Jeroboam he would rule over ten tribes?",
+      "options": [
+        "Elijah",
+        "Nathan",
+        "Ahijah",
+        "Shemaiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 11:29-31"
+    },
+    {
+      "id": "1kings-medium-14",
+      "text": "How did Ahijah symbolize the division of the kingdom when speaking to Jeroboam?",
+      "options": [
+        "By breaking a pot",
+        "By tearing a new garment into 12 pieces",
+        "By drawing a map",
+        "By separating piles of stones"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 11:29-31"
+    },
+    {
+      "id": "1kings-medium-15",
+      "text": "What advice did Rehoboam's young advisers give him when the people asked for lighter burdens?",
+      "options": [
+        "To agree to their demands",
+        "To consult with more experienced advisers",
+        "To make their burden even heavier",
+        "To arrest their leaders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 12:10-11"
+    },
+    {
+      "id": "1kings-medium-16",
+      "text": "What happened to the prophet who denounced Jeroboam's altar but then disobeyed God?",
+      "options": [
+        "He was imprisoned",
+        "He was killed by a lion",
+        "He became leprous",
+        "He was banished"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 13:20-24"
+    },
+    {
+      "id": "1kings-medium-17",
+      "text": "Who fed Elijah during the drought when he was by the brook Cherith?",
+      "options": [
+        "Angels",
+        "Local villagers",
+        "Ravens",
+        "A widow"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 17:4-6"
+    },
+    {
+      "id": "1kings-medium-18",
+      "text": "In which city did Elijah stay with a widow during the drought?",
+      "options": [
+        "Beersheba",
+        "Zarephath",
+        "Tishbe",
+        "Samaria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 17:9"
+    },
+    {
+      "id": "1kings-medium-19",
+      "text": "What miracle did Elijah perform for the widow of Zarephath?",
+      "options": [
+        "He healed her leprosy",
+        "He made her jar of flour and jug of oil not run out",
+        "He gave her great wealth",
+        "He built her a new home"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Kings 17:14-16"
+    },
+    {
+      "id": "1kings-medium-20",
+      "text": "Which king of Judah removed the high places and destroyed idols?",
+      "options": [
+        "Rehoboam",
+        "Abijam",
+        "Asa",
+        "None of them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "1 Kings 15:11-13"
+    }
+  ]
+}

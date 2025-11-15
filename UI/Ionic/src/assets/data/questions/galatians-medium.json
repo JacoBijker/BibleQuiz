@@ -1,0 +1,266 @@
+{
+  "bookId": "galatians",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "gal-medium-1",
+      "text": "In Galatians 1, how does Paul describe the gospel he preached?",
+      "options": [
+        "A message from the apostles",
+        "Not from man, but through revelation of Jesus Christ",
+        "What he learned in Jerusalem",
+        "Based on Jewish traditions"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 1:11-12"
+    },
+    {
+      "id": "gal-medium-2",
+      "text": "According to Galatians 1, how long did Paul wait after his conversion before going to Jerusalem?",
+      "options": [
+        "Immediately",
+        "Six months",
+        "One year",
+        "Three years"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Galatians 1:18"
+    },
+    {
+      "id": "gal-medium-3",
+      "text": "In Galatians 1, which apostle did Paul say he met in Jerusalem besides Peter?",
+      "options": [
+        "John",
+        "James, the Lord's brother",
+        "Matthew",
+        "Andrew"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 1:19"
+    },
+    {
+      "id": "gal-medium-4",
+      "text": "According to Galatians 2, how many years after his first visit did Paul return to Jerusalem with Barnabas?",
+      "options": [
+        "Seven years",
+        "Ten years",
+        "Fourteen years",
+        "Twenty years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 2:1"
+    },
+    {
+      "id": "gal-medium-5",
+      "text": "In Galatians 2, who did Paul take with him to Jerusalem besides Barnabas?",
+      "options": [
+        "Timothy",
+        "Silas",
+        "Titus",
+        "Luke"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 2:1"
+    },
+    {
+      "id": "gal-medium-6",
+      "text": "According to Galatians 2, what three apostles were considered pillars of the church?",
+      "options": [
+        "Peter, James, and John",
+        "Peter, John, and Andrew",
+        "James, John, and Matthew",
+        "Peter, James, and Bartholomew"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Galatians 2:9"
+    },
+    {
+      "id": "gal-medium-7",
+      "text": "In Galatians 2, what was Peter doing that Paul opposed?",
+      "options": [
+        "Teaching false doctrine",
+        "Separating himself from Gentiles when certain Jews came",
+        "Requiring circumcision",
+        "Rejecting Paul's apostleship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 2:11-12"
+    },
+    {
+      "id": "gal-medium-8",
+      "text": "According to Galatians 2, who joined Peter in his hypocrisy?",
+      "options": [
+        "James",
+        "John",
+        "Barnabas",
+        "Titus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 2:13"
+    },
+    {
+      "id": "gal-medium-9",
+      "text": "In Galatians 3, Paul asks who has bewitched the Galatians to turn from what truth?",
+      "options": [
+        "Observing the Sabbath",
+        "Circumcision",
+        "Jesus Christ crucified",
+        "Jewish festivals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 3:1"
+    },
+    {
+      "id": "gal-medium-10",
+      "text": "According to Galatians 3, those who rely on works of the law are under what?",
+      "options": [
+        "God's blessing",
+        "A curse",
+        "The covenant",
+        "Grace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 3:10"
+    },
+    {
+      "id": "gal-medium-11",
+      "text": "In Galatians 3, Paul says that the law, which came 430 years later, does not do what to the covenant?",
+      "options": [
+        "Fulfill it",
+        "Complete it",
+        "Annul it",
+        "Explain it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 3:17"
+    },
+    {
+      "id": "gal-medium-12",
+      "text": "According to Galatians 3, why was the law given?",
+      "options": [
+        "To justify people",
+        "To replace the covenant",
+        "Because of transgressions",
+        "To save people from sin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 3:19"
+    },
+    {
+      "id": "gal-medium-13",
+      "text": "In Galatians 4, to what does Paul compare the condition of people before Christ?",
+      "options": [
+        "Lost sheep",
+        "Children under guardians",
+        "Wandering pilgrims",
+        "Blind men"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 4:1-3"
+    },
+    {
+      "id": "gal-medium-14",
+      "text": "According to Galatians 4, what did God send into our hearts because we are sons?",
+      "options": [
+        "Love",
+        "Joy",
+        "Peace",
+        "The Spirit of his Son"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Galatians 4:6"
+    },
+    {
+      "id": "gal-medium-15",
+      "text": "In Galatians 4, what physical condition was Paul in when he first preached to the Galatians?",
+      "options": [
+        "He was blind",
+        "He had a physical infirmity",
+        "He was in chains",
+        "He was severely beaten"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 4:13-14"
+    },
+    {
+      "id": "gal-medium-16",
+      "text": "According to Galatians 5, if you let yourself be circumcised, what happens?",
+      "options": [
+        "You join the Jewish covenant",
+        "You become more holy",
+        "Christ will be of no value to you",
+        "You honor your ancestors"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 5:2"
+    },
+    {
+      "id": "gal-medium-17",
+      "text": "In Galatians 5, what does Paul say is the only thing that counts?",
+      "options": [
+        "Circumcision",
+        "Uncircumcision",
+        "Faith expressing itself through love",
+        "Keeping the law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Galatians 5:6"
+    },
+    {
+      "id": "gal-medium-18",
+      "text": "According to Galatians 5, what happens when you walk by the Spirit?",
+      "options": [
+        "You will not gratify the desires of the flesh",
+        "You will perform miracles",
+        "You will speak in tongues",
+        "You will have perfect knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Galatians 5:16"
+    },
+    {
+      "id": "gal-medium-19",
+      "text": "In Galatians 5, what does Paul say about those who belong to Christ?",
+      "options": [
+        "They have crucified the flesh with its passions and desires",
+        "They have special knowledge",
+        "They will be wealthy",
+        "They will never face persecution"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Galatians 5:24"
+    },
+    {
+      "id": "gal-medium-20",
+      "text": "According to Galatians 6, what does Paul say will happen if you sow to please the Spirit?",
+      "options": [
+        "You will reap prosperity",
+        "You will reap eternal life",
+        "You will reap peace",
+        "You will reap salvation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Galatians 6:8"
+    }
+  ]
+}

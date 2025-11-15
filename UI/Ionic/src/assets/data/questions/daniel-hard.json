@@ -1,0 +1,266 @@
+{
+  "bookId": "daniel",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "daniel-hard-1",
+      "text": "What was the exact height of Nebuchadnezzar's golden image?",
+      "options": [
+        "Thirty cubits",
+        "Forty cubits",
+        "Fifty cubits",
+        "Sixty cubits"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Daniel 3:1"
+    },
+    {
+      "id": "daniel-hard-2",
+      "text": "What was the width of Nebuchadnezzar's golden image?",
+      "options": [
+        "Three cubits",
+        "Six cubits",
+        "Nine cubits",
+        "Twelve cubits"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 3:1"
+    },
+    {
+      "id": "daniel-hard-3",
+      "text": "What specifically did Daniel's three friends say to Nebuchadnezzar when refusing to worship the image?",
+      "options": [
+        "\"We will never bow to your gods\"",
+        "\"Our God is able to deliver us, but if not, we will still not serve your gods\"",
+        "\"Your gods are nothing but gold and silver\"",
+        "\"We serve the Most High God alone\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 3:16-18"
+    },
+    {
+      "id": "daniel-hard-4",
+      "text": "What type of tree did Nebuchadnezzar see in his dream before his madness?",
+      "options": [
+        "Cedar",
+        "Oak",
+        "Palm",
+        "Not specified"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Daniel 4:10-11"
+    },
+    {
+      "id": "daniel-hard-5",
+      "text": "Who did the watcher in Nebuchadnezzar's dream declare the decree was by?",
+      "options": [
+        "The decree of the Most High",
+        "The decree of the watchers",
+        "Both the watchers and the Most High",
+        "The decree of heaven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Daniel 4:17"
+    },
+    {
+      "id": "daniel-hard-6",
+      "text": "In what specific language were the words written on the wall at Belshazzar's feast?",
+      "options": [
+        "Hebrew",
+        "Aramaic",
+        "Chaldean",
+        "Not specified"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Daniel 5:5-8"
+    },
+    {
+      "id": "daniel-hard-7",
+      "text": "What direction did Daniel's windows face when he prayed?",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "Toward Jerusalem"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Daniel 6:10"
+    },
+    {
+      "id": "daniel-hard-8",
+      "text": "What did King Darius say to Daniel before he was thrown into the lions' den?",
+      "options": [
+        "\"Farewell, my friend\"",
+        "\"Your God, whom you serve continually, will deliver you\"",
+        "\"May justice be done\"",
+        "\"I have been forced to do this\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 6:16"
+    },
+    {
+      "id": "daniel-hard-9",
+      "text": "In Daniel's vision, what did the Ancient of Days wear?",
+      "options": [
+        "A golden crown",
+        "Clothing white as snow",
+        "A purple robe",
+        "A breastplate of judgment"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 7:9"
+    },
+    {
+      "id": "daniel-hard-10",
+      "text": "What was the hair of the Ancient of Days like?",
+      "options": [
+        "Like pure gold",
+        "Pure wool",
+        "Like the stars of heaven",
+        "Flames of fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 7:9"
+    },
+    {
+      "id": "daniel-hard-11",
+      "text": "How many horns were on the ram in Daniel's vision?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 8:3"
+    },
+    {
+      "id": "daniel-hard-12",
+      "text": "What specific characteristic did Daniel note about the ram's horns?",
+      "options": [
+        "One was longer than the other, and the longer came up last",
+        "They were both the same size",
+        "They spiraled like a corkscrew",
+        "One pointed east and one pointed west"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 8:3"
+    },
+    {
+      "id": "daniel-hard-13",
+      "text": "According to the vision in Daniel 8, how long would it take for the sanctuary to be cleansed?",
+      "options": [
+        "70 years",
+        "1,290 days",
+        "2,300 evenings and mornings",
+        "7 weeks and 62 weeks"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Daniel 8:14"
+    },
+    {
+      "id": "daniel-hard-14",
+      "text": "What specific scripture was Daniel studying when he understood the seventy years of captivity?",
+      "options": [
+        "The Law of Moses",
+        "The books of Jeremiah",
+        "The prophecies of Isaiah",
+        "The psalms of David"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 9:2"
+    },
+    {
+      "id": "daniel-hard-15",
+      "text": "In Daniel's vision of the seventy weeks, how long would it be from the command to restore Jerusalem until the Messiah?",
+      "options": [
+        "7 weeks",
+        "62 weeks",
+        "70 weeks",
+        "7 weeks and 62 weeks"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Daniel 9:25"
+    },
+    {
+      "id": "daniel-hard-16",
+      "text": "What was the appearance of the man Daniel saw in his vision by the Tigris River?",
+      "options": [
+        "Clothed in linen with a belt of gold",
+        "With wings like an eagle",
+        "Holding a scroll and a sword",
+        "Riding on a white horse"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 10:5-6"
+    },
+    {
+      "id": "daniel-hard-17",
+      "text": "What happened to the men who were with Daniel when he saw the vision by the Tigris?",
+      "options": [
+        "They saw the vision with him",
+        "They also fell into a deep sleep",
+        "They fled in terror",
+        "A great terror fell on them, though they did not see the vision"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Daniel 10:7"
+    },
+    {
+      "id": "daniel-hard-18",
+      "text": "According to Daniel 11, what direction would the king of the South push against the king of the North?",
+      "options": [
+        "At the beginning of their conflict",
+        "At the time of the end",
+        "After forming an alliance",
+        "After three years of peace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 11:40"
+    },
+    {
+      "id": "daniel-hard-19",
+      "text": "What specific timeframe is mentioned in Daniel 12:11?",
+      "options": [
+        "1,260 days",
+        "1,290 days",
+        "1,335 days",
+        "2,300 days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Daniel 12:11"
+    },
+    {
+      "id": "daniel-hard-20",
+      "text": "What blessing is promised to those who wait and reach 1,335 days?",
+      "options": [
+        "They will see the Messiah",
+        "They will rule with the saints",
+        "They will be blessed (specific blessing not stated)",
+        "They will understand all mysteries"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Daniel 12:12"
+    }
+  ]
+}

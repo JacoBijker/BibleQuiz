@@ -1,0 +1,266 @@
+{
+  "bookId": "2kings",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "2kings-easy-1",
+      "text": "How was Elijah taken to heaven?",
+      "options": [
+        "In a chariot of fire",
+        "On the wings of angels",
+        "During a whirlwind",
+        "In his sleep"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 2:11"
+    },
+    {
+      "id": "2kings-easy-2",
+      "text": "Who succeeded Elijah as prophet?",
+      "options": [
+        "Gehazi",
+        "Elisha",
+        "Jehu",
+        "Micaiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 2:15"
+    },
+    {
+      "id": "2kings-easy-3",
+      "text": "What did Elisha do to the bad water at Jericho?",
+      "options": [
+        "He boiled it",
+        "He filtered it through cloth",
+        "He healed it with salt",
+        "He prayed for rain to dilute it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 2:19-22"
+    },
+    {
+      "id": "2kings-easy-4",
+      "text": "What happened to the boys who mocked Elisha's baldness?",
+      "options": [
+        "They were struck with leprosy",
+        "They were attacked by bears",
+        "They were struck blind",
+        "Their hair fell out"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 2:23-24"
+    },
+    {
+      "id": "2kings-easy-5",
+      "text": "How did Elisha help a widow pay her debts?",
+      "options": [
+        "He gave her money from the temple treasury",
+        "He multiplied her oil",
+        "He forgave her debts himself",
+        "He found her a job"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 4:1-7"
+    },
+    {
+      "id": "2kings-easy-6",
+      "text": "Which enemy commander came to Elisha to be healed of leprosy?",
+      "options": [
+        "Hazael",
+        "Naaman",
+        "Ben-Hadad",
+        "Rezin"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 5:1-14"
+    },
+    {
+      "id": "2kings-easy-7",
+      "text": "What did Naaman have to do to be healed of his leprosy?",
+      "options": [
+        "Offer expensive sacrifices",
+        "Wash in the Jordan River seven times",
+        "Take special herbs for a month",
+        "Give money to the poor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 5:10-14"
+    },
+    {
+      "id": "2kings-easy-8",
+      "text": "What happened to Elisha's servant Gehazi after he lied to get gifts from Naaman?",
+      "options": [
+        "He was imprisoned",
+        "He was struck with leprosy",
+        "He was banished",
+        "He died"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 5:20-27"
+    },
+    {
+      "id": "2kings-easy-9",
+      "text": "How did Elisha help a man who lost an iron axhead in the water?",
+      "options": [
+        "He dove in and found it",
+        "He made it float",
+        "He gave him money to buy a new one",
+        "He made a new one out of wood"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 6:1-7"
+    },
+    {
+      "id": "2kings-easy-10",
+      "text": "What did Elisha ask God to do to the Aramean army that came to capture him?",
+      "options": [
+        "Strike them dead",
+        "Send angels to fight them",
+        "Strike them with blindness",
+        "Send wild animals against them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 6:18"
+    },
+    {
+      "id": "2kings-easy-11",
+      "text": "Which king of Israel destroyed all the Baal worshipers?",
+      "options": [
+        "Ahab",
+        "Joram",
+        "Jehu",
+        "Jehoahaz"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 10:18-28"
+    },
+    {
+      "id": "2kings-easy-12",
+      "text": "Who was the only survivor of the royal family of Judah after Athaliah's massacre?",
+      "options": [
+        "Joash",
+        "Ahaziah",
+        "Amaziah",
+        "Uzziah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 11:1-3"
+    },
+    {
+      "id": "2kings-easy-13",
+      "text": "Which prophet told King Hezekiah he would recover from his illness?",
+      "options": [
+        "Elijah",
+        "Elisha",
+        "Isaiah",
+        "Jeremiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 20:1-11"
+    },
+    {
+      "id": "2kings-easy-14",
+      "text": "What sign was given to Hezekiah to confirm his healing?",
+      "options": [
+        "A rainbow appeared",
+        "Fire came down from heaven",
+        "The shadow on the stairway moved backward",
+        "The sun stood still"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 20:8-11"
+    },
+    {
+      "id": "2kings-easy-15",
+      "text": "Which nation destroyed the northern kingdom of Israel?",
+      "options": [
+        "Babylon",
+        "Egypt",
+        "Assyria",
+        "Persia"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 17:5-6"
+    },
+    {
+      "id": "2kings-easy-16",
+      "text": "Which nation destroyed Jerusalem and the southern kingdom of Judah?",
+      "options": [
+        "Babylon",
+        "Egypt",
+        "Assyria",
+        "Persia"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 25:1-21"
+    },
+    {
+      "id": "2kings-easy-17",
+      "text": "What king of Judah destroyed the bronze serpent that Moses had made?",
+      "options": [
+        "Josiah",
+        "Hezekiah",
+        "Manasseh",
+        "Ahaz"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 18:4"
+    },
+    {
+      "id": "2kings-easy-18",
+      "text": "What king found the Book of the Law in the temple and instituted reforms?",
+      "options": [
+        "Hezekiah",
+        "Josiah",
+        "Joash",
+        "Manasseh"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Kings 22:8-13"
+    },
+    {
+      "id": "2kings-easy-19",
+      "text": "How old was Josiah when he became king?",
+      "options": [
+        "8 years old",
+        "12 years old",
+        "16 years old",
+        "20 years old"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 22:1"
+    },
+    {
+      "id": "2kings-easy-20",
+      "text": "What miracle did Elisha perform for the Shunammite woman's son?",
+      "options": [
+        "Healed him of leprosy",
+        "Made him walk again",
+        "Raised him from the dead",
+        "Healed his blindness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Kings 4:32-37"
+    }
+  ]
+}

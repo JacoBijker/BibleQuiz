@@ -1,0 +1,266 @@
+{
+  "bookId": "2corinthians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2cor-hard-1",
+      "text": "In 2 Corinthians 1, what did Paul say he and his companions experienced that was so severe they \"despaired of life itself\"?",
+      "options": [
+        "Shipwreck",
+        "Persecution",
+        "Severe illness",
+        "He doesn't specify"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 1:8-9"
+    },
+    {
+      "id": "2cor-hard-2",
+      "text": "According to 2 Corinthians 1, why did Paul change his travel plans to Corinth?",
+      "options": [
+        "Because of illness",
+        "To spare them another painful visit",
+        "Due to persecution",
+        "God told him to wait"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 1:23"
+    },
+    {
+      "id": "2cor-hard-3",
+      "text": "In 2 Corinthians 2, what was Paul's reaction upon not finding Titus in Troas?",
+      "options": [
+        "He stayed to evangelize",
+        "He prayed for guidance",
+        "He had no rest in his spirit and went to Macedonia",
+        "He sent Timothy instead"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 2:12-13"
+    },
+    {
+      "id": "2cor-hard-4",
+      "text": "In 2 Corinthians 3, what does Paul say happens to those who turn to the Lord regarding Moses' veil?",
+      "options": [
+        "They can see clearly",
+        "The veil is removed",
+        "They understand the law",
+        "They receive the Spirit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 3:16"
+    },
+    {
+      "id": "2cor-hard-5",
+      "text": "According to 2 Corinthians 3, what happens to believers as they behold the glory of the Lord?",
+      "options": [
+        "They are justified",
+        "They are sanctified",
+        "They are transformed into the same image",
+        "They receive spiritual gifts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 3:18"
+    },
+    {
+      "id": "2cor-hard-6",
+      "text": "In 2 Corinthians 4, what does Paul say is veiled to those who are perishing?",
+      "options": [
+        "The law",
+        "The gospel",
+        "The Spirit",
+        "The cross"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 4:3"
+    },
+    {
+      "id": "2cor-hard-7",
+      "text": "In 2 Corinthians 4, Paul says \"we are perplexed, but not...\"",
+      "options": [
+        "Discouraged",
+        "Driven to despair",
+        "Defeated",
+        "Destroyed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 4:8"
+    },
+    {
+      "id": "2cor-hard-8",
+      "text": "According to 2 Corinthians 5, what will happen when our earthly tent is destroyed?",
+      "options": [
+        "We will be judged",
+        "We will sleep until the resurrection",
+        "We have a building from God, eternal in the heavens",
+        "We will become like the angels"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 5:1"
+    },
+    {
+      "id": "2cor-hard-9",
+      "text": "In 2 Corinthians 5, Paul says \"we would rather be away from the body and...\"",
+      "options": [
+        "With the saints",
+        "In paradise",
+        "At home with the Lord",
+        "In glory"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 5:8"
+    },
+    {
+      "id": "2cor-hard-10",
+      "text": "According to 2 Corinthians 6, with what specific group does Paul warn believers not to be unequally yoked?",
+      "options": [
+        "Pagans",
+        "Unbelievers",
+        "False teachers",
+        "Idolaters"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 6:14"
+    },
+    {
+      "id": "2cor-hard-11",
+      "text": "In 2 Corinthians 7, Paul mentions being comforted by the coming of whom?",
+      "options": [
+        "Timothy",
+        "Titus",
+        "Apollos",
+        "Silas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 7:6"
+    },
+    {
+      "id": "2cor-hard-12",
+      "text": "According to 2 Corinthians 8, what church regions were involved in the collection for Jerusalem?",
+      "options": [
+        "Judea and Samaria",
+        "Macedonia and Achaia",
+        "Galatia and Asia",
+        "Syria and Cilicia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 8:1, 9:2"
+    },
+    {
+      "id": "2cor-hard-13",
+      "text": "In 2 Corinthians 8, who is described as \"famous among all the churches for his preaching of the gospel\"?",
+      "options": [
+        "Titus",
+        "Timothy",
+        "An unnamed brother",
+        "Apollos"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 8:18"
+    },
+    {
+      "id": "2cor-hard-14",
+      "text": "According to 2 Corinthians 9, what Scripture does Paul quote to support generous giving?",
+      "options": [
+        "\"It is more blessed to give than to receive\"",
+        "\"God loves a cheerful giver\"",
+        "\"He who sows sparingly will also reap sparingly\"",
+        "\"He has distributed freely, he has given to the poor\""
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 9:9"
+    },
+    {
+      "id": "2cor-hard-15",
+      "text": "In 2 Corinthians 10, what accusation against Paul does he address when he says \"his letters are weighty and strong, but...\"?",
+      "options": [
+        "His letters are too complicated",
+        "His speech is of no account and his bodily presence is weak",
+        "He doesn't practice what he preaches",
+        "He demands too much from his churches"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 10:10"
+    },
+    {
+      "id": "2cor-hard-16",
+      "text": "In 2 Corinthians 11, Paul states he was in danger from what specific group of people that most wouldn't expect?",
+      "options": [
+        "Romans",
+        "Gentiles",
+        "False brothers",
+        "His own countrymen"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 11:26"
+    },
+    {
+      "id": "2cor-hard-17",
+      "text": "According to 2 Corinthians 11, how did Paul escape from Damascus?",
+      "options": [
+        "Through the main gate at night",
+        "Disguised as a soldier",
+        "In a basket through a window in the wall",
+        "With help from Roman officials"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 11:32-33"
+    },
+    {
+      "id": "2cor-hard-18",
+      "text": "In 2 Corinthians 12, Paul refers to himself as \"a man in Christ\" who experienced what 14 years ago?",
+      "options": [
+        "A vision of the risen Christ",
+        "Caught up to the third heaven",
+        "A miraculous healing",
+        "The gift of tongues"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 12:2"
+    },
+    {
+      "id": "2cor-hard-19",
+      "text": "In 2 Corinthians 12, what did Paul say was the purpose of his \"thorn in the flesh\"?",
+      "options": [
+        "To test his faith",
+        "To keep him humble",
+        "To prevent him from becoming conceited",
+        "To demonstrate God's healing power"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 12:7"
+    },
+    {
+      "id": "2cor-hard-20",
+      "text": "According to 2 Corinthians 13, how many times had Paul visited or planned to visit Corinth?",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "Four times"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Corinthians 13:1"
+    }
+  ]
+}

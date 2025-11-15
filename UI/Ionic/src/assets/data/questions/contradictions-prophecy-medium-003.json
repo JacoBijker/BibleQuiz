@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-prophecy-021",
+      "text": "What contradiction exists between the Old Testament land promises and their fulfillment regarding the scope of territorial inheritance?",
+      "options": [
+        "Promises described universal territory 'from river to river' while historical Israel controlled only small portions",
+        "All land promises were fulfilled exactly during Solomon's reign",
+        "The promises only applied to spiritual, not physical territory",
+        "Archaeological evidence confirms complete territorial control"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 15:18; Deuteronomy 11:24; 1 Kings 4:21; Psalm 72:8"
+    },
+    {
+      "id": "cont-prophecy-022",
+      "text": "How does Jeremiah's new covenant prophecy create interpretive tension with Hebrews' application?",
+      "options": [
+        "Jeremiah emphasized ethnic Israel while Hebrews applies it to the church",
+        "Both texts describe identical covenant participants",
+        "Jeremiah's prophecy was already fulfilled in the exile return",
+        "Hebrews quotes a different prophet entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 31:31-34; Hebrews 8:8-12"
+    },
+    {
+      "id": "cont-prophecy-023",
+      "text": "What temporal contradiction exists between Joel's Spirit outpouring prophecy and Peter's Pentecost interpretation?",
+      "options": [
+        "Joel described end-times cosmic signs while Peter applied it to a peaceful day",
+        "Peter perfectly matched Joel's description including all cosmic events",
+        "Joel only meant spiritual metaphors",
+        "The prophecy had no eschatological elements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joel 2:28-32; Acts 2:16-21"
+    },
+    {
+      "id": "cont-prophecy-024",
+      "text": "How do Old Testament resurrection expectations contradict with New Testament timing?",
+      "options": [
+        "Old Testament expected national restoration while New Testament emphasizes individual resurrection",
+        "Both describe identical resurrection events",
+        "Old Testament contains no resurrection prophecies",
+        "New Testament abandons resurrection hope entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 37:1-14; Daniel 12:2; 1 Corinthians 15:20-26"
+    },
+    {
+      "id": "cont-prophecy-025",
+      "text": "What contradiction exists between prophetic kingdom establishment expectations and Jesus' ministry?",
+      "options": [
+        "Prophets emphasized political overthrow while Jesus taught spiritual transformation",
+        "Jesus fulfilled all political prophecies during his lifetime",
+        "Prophets only meant spiritual kingdoms",
+        "No political elements exist in messianic prophecies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 9:6-7; Luke 17:20-21; Acts 1:6-8"
+    },
+    {
+      "id": "cont-prophecy-026",
+      "text": "How do prophetic expectations of Gentile inclusion contradict with actual New Testament developments?",
+      "options": [
+        "Prophets expected gradual inclusion while Acts shows sudden, controversial acceptance",
+        "Prophets excluded Gentiles entirely",
+        "The inclusion process matched prophetic expectations exactly",
+        "New Testament shows no Gentile inclusion"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 49:6; Acts 10:1-48; Acts 15:1-29"
+    },
+    {
+      "id": "cont-prophecy-027",
+      "text": "What contradiction exists between Israel's restoration prophecies and historical reality?",
+      "options": [
+        "Prophets described permanent restoration while history shows repeated exiles and dispersions",
+        "All restoration prophecies were fulfilled in the post-exile return",
+        "No restoration prophecies exist in Scripture",
+        "Israel has never experienced exile"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 23:7-8; Ezekiel 36:24-28; AD 70 destruction; modern diaspora"
+    },
+    {
+      "id": "cont-prophecy-028",
+      "text": "How does Zerubbabel's temple rebuilding prophecy contradict with historical fulfillment expectations?",
+      "options": [
+        "Prophecies suggested greater glory than Solomon's temple while historical reality was modest",
+        "Zerubbabel's temple exceeded Solomon's in every way",
+        "No prophecies addressed temple rebuilding",
+        "Zerubbabel never built a temple"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Haggai 2:6-9; Ezra 3:12-13"
+    },
+    {
+      "id": "cont-prophecy-029",
+      "text": "What temporal contradiction exists between Levitical priesthood prophecies and Christian priesthood doctrine?",
+      "options": [
+        "Old Testament expected perpetual Levitical service while New Testament declares it obsolete",
+        "Both describe identical priestly systems",
+        "Old Testament contains no perpetual priesthood promises",
+        "New Testament maintains Levitical priesthood requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 23:13; Hebrews 7:11-19"
+    },
+    {
+      "id": "cont-prophecy-030",
+      "text": "How do prophetic expectations of sacrifice cessation contradict with temple destruction timing?",
+      "options": [
+        "Sacrifices ended with AD 70 temple destruction, not messianic arrival as some prophecies suggested",
+        "Sacrifices continue in Christianity exactly as prophesied",
+        "No prophecies addressed sacrifice cessation",
+        "Temple destruction had no effect on sacrificial practices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 9:27; Hebrews 10:1-18; AD 70 temple destruction"
+    }
+  ]
+}

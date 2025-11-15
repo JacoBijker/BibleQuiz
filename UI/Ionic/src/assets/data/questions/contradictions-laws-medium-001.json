@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-laws-001",
+      "text": "What contradiction exists between the Sabbath as a creation ordinance versus a Mosaic institution?",
+      "options": [
+        "Genesis 2:2-3 presents Sabbath rest as established at creation, while Exodus 16:23-30 introduces it as a new concept to Israel",
+        "Both accounts consistently show the Sabbath was always known and observed",
+        "The creation account is purely symbolic while only Mosaic law is practical",
+        "There is no contradiction as both refer to different types of rest"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:2-3; Exodus 16:23-30; Deuteronomy 5:12-15"
+    },
+    {
+      "id": "cont-laws-002",
+      "text": "How do Noah's clean animal distinctions conflict with later Levitical specifications?",
+      "options": [
+        "Genesis 7:2-3 assumes Noah knew clean from unclean animals before Levitical law defined these categories",
+        "Noah's knowledge came from earlier revelation not recorded in Scripture",
+        "The flood account was written after Mosaic law to include these distinctions",
+        "Clean and unclean categories were universally understood in ancient times"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 7:2-3; Leviticus 11:1-47; Deuteronomy 14:3-21"
+    },
+    {
+      "id": "cont-laws-003",
+      "text": "What inconsistency appears between Abraham's tithing and Mosaic law requirements?",
+      "options": [
+        "Genesis 14:20 shows Abraham giving tithes spontaneously, while Leviticus 27:30-33 makes tithing a legal obligation",
+        "Abraham's tithe was identical to later Mosaic requirements",
+        "Melchizedek's priesthood had different tithing rules than Levitical law",
+        "Abraham only tithed from war spoils, not regular income"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 14:18-20; Leviticus 27:30-33; Numbers 18:21-24"
+    },
+    {
+      "id": "cont-laws-004",
+      "text": "How does circumcision timing create legal contradictions?",
+      "options": [
+        "Genesis 17:12 requires eighth-day circumcision for infants, while Acts 16:3 shows adult circumcision for converts",
+        "The eighth day was always flexible depending on circumstances",
+        "Adult circumcision was only for Gentile converts, not covenant children",
+        "Paul's circumcision of Timothy violated no previous law"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 17:10-14; Leviticus 12:3; Acts 16:1-3; Galatians 5:2-6"
+    },
+    {
+      "id": "cont-laws-005",
+      "text": "What contradiction exists in Passover elements between different biblical accounts?",
+      "options": [
+        "Exodus 12:8 requires unleavened bread and bitter herbs, while Luke 22:20 emphasizes wine as central to the meal",
+        "All Passover accounts include identical elements and emphasis",
+        "Wine was always part of Passover but not explicitly mentioned in Exodus",
+        "The Last Supper was not actually a Passover meal"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 12:1-14; Deuteronomy 16:1-8; Luke 22:7-20; 1 Corinthians 11:23-26"
+    },
+    {
+      "id": "cont-laws-006",
+      "text": "How do sacrifice location laws contradict between different periods?",
+      "options": [
+        "Deuteronomy 12:13-14 forbids sacrifice at high places, while 1 Kings 3:2-4 shows Solomon and others sacrificing there acceptably",
+        "High place sacrifices were always forbidden throughout Israel's history",
+        "Solomon's sacrifices were emergency exceptions to general rules",
+        "Different types of sacrifices had different location requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 12:5-14; 1 Kings 3:2-4; 1 Kings 22:43; 2 Chronicles 33:17"
+    },
+    {
+      "id": "cont-laws-007",
+      "text": "What contradiction exists regarding priestly qualifications?",
+      "options": [
+        "Leviticus 21:16-23 disqualifies priests with physical defects, while the principle of judging by heart rather than appearance conflicts with this",
+        "Physical qualifications were purely symbolic and not actually enforced",
+        "Priestly standards were different from general moral principles",
+        "Physical defects only prevented certain ceremonies, not all priestly duties"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 21:16-23; 1 Samuel 16:7; Acts 10:34-35; Galatians 3:28"
+    },
+    {
+      "id": "cont-laws-008",
+      "text": "How do festival timing calculations create contradictions?",
+      "options": [
+        "Exodus 12:2-6 uses lunar months for Passover timing, while solar calendar observations create conflicts with agricultural seasons mentioned in other laws",
+        "All biblical festivals consistently follow the same calendar system",
+        "Lunar and solar calendars were perfectly synchronized in ancient times",
+        "Festival timing was flexible and adjusted annually by priests"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 12:2-6; Leviticus 23:5-16; Deuteronomy 16:9-12; Joshua 5:10-12"
+    },
+    {
+      "id": "cont-laws-009",
+      "text": "What contradiction appears in purity ritual effectiveness?",
+      "options": [
+        "Leviticus 15:13-15 requires seven days plus offerings for cleansing, while Mark 5:25-34 shows immediate healing without ritual requirements",
+        "Ritual cleansing and divine healing operated by completely different principles",
+        "The woman with bleeding was exempt from purity laws due to her condition",
+        "Jesus' healings always included proper ritual cleansing afterward"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 15:13-15, 25-30; Mark 5:25-34; Luke 17:11-19"
+    },
+    {
+      "id": "cont-laws-010",
+      "text": "How do marriage laws create contradictions between different biblical requirements?",
+      "options": [
+        "Deuteronomy 25:5-10 requires levirate marriage to deceased brother's wife, while Leviticus 18:16 forbids marrying brother's wife",
+        "Levirate marriage only applied when brothers lived in the same household",
+        "The prohibition only applied to living brothers' wives",
+        "These laws applied to different tribes with different customs"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 25:5-10; Leviticus 18:16; 20:21; Ruth 3:12-13; Matthew 22:23-28"
+    }
+  ]
+}

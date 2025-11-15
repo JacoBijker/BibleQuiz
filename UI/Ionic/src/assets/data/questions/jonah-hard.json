@@ -1,0 +1,266 @@
+{
+  "bookId": "jonah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "jonah-hard-1",
+      "text": "What specific title does the text give to Jonah in the opening verse?",
+      "options": [
+        "The servant of God",
+        "The son of Amittai",
+        "The prophet",
+        "The Galilean"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 1:1"
+    },
+    {
+      "id": "jonah-hard-2",
+      "text": "What country was Jonah trying to flee to?",
+      "options": [
+        "Egypt",
+        "Tarshish",
+        "Edom",
+        "Cyprus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 1:3"
+    },
+    {
+      "id": "jonah-hard-3",
+      "text": "What specific action did the sailors take to determine who was responsible for the storm?",
+      "options": [
+        "They prayed to their gods for an answer",
+        "They interrogated each passenger",
+        "They cast lots",
+        "They consulted a seer"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jonah 1:7"
+    },
+    {
+      "id": "jonah-hard-4",
+      "text": "What did Jonah specifically tell the sailors about his identity?",
+      "options": [
+        "\"I am a Hebrew\"",
+        "\"I am a prophet\"",
+        "\"I am from Galilee\"",
+        "\"I am a fisherman\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jonah 1:9"
+    },
+    {
+      "id": "jonah-hard-5",
+      "text": "What specific request did Jonah make to the sailors?",
+      "options": [
+        "\"Pray to the LORD for me\"",
+        "\"Throw me into the sea\"",
+        "\"Take me back to Joppa\"",
+        "\"Hide me in the cargo hold\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 1:12"
+    },
+    {
+      "id": "jonah-hard-6",
+      "text": "What specific prayer did the sailors make before throwing Jonah overboard?",
+      "options": [
+        "\"LORD, give us a safe journey\"",
+        "\"LORD, don't hold us accountable for this man's death\"",
+        "\"LORD, forgive us for our sins\"",
+        "\"LORD, please let this man survive\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 1:14"
+    },
+    {
+      "id": "jonah-hard-7",
+      "text": "What specific word is used to describe the size of the fish that swallowed Jonah?",
+      "options": [
+        "Great",
+        "Enormous",
+        "Mighty",
+        "Massive"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jonah 1:17"
+    },
+    {
+      "id": "jonah-hard-8",
+      "text": "How long was Jonah in the belly of the fish?",
+      "options": [
+        "One day and one night",
+        "Two days and two nights",
+        "Three days and three nights",
+        "Seven days and seven nights"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jonah 1:17"
+    },
+    {
+      "id": "jonah-hard-9",
+      "text": "In his prayer, Jonah mentioned being cast into what specific location?",
+      "options": [
+        "The heart of the seas",
+        "The belly of Sheol",
+        "The depths of the waters",
+        "The pit of destruction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jonah 2:3"
+    },
+    {
+      "id": "jonah-hard-10",
+      "text": "What specific obstacle did Jonah mention was around his head in the depths?",
+      "options": [
+        "Seaweed",
+        "Coral",
+        "Nets",
+        "Chains"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jonah 2:5"
+    },
+    {
+      "id": "jonah-hard-11",
+      "text": "What phrase did Jonah use to describe those who worship idols?",
+      "options": [
+        "Those who are blind",
+        "Those who observe lying vanities",
+        "Those who follow false gods",
+        "Those who pursue emptiness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 2:8"
+    },
+    {
+      "id": "jonah-hard-12",
+      "text": "According to Jonah 3:3, what type of city was Nineveh?",
+      "options": [
+        "A wicked city",
+        "A large city",
+        "An exceedingly great city",
+        "A mighty fortress"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jonah 3:3"
+    },
+    {
+      "id": "jonah-hard-13",
+      "text": "What was the exact number of days Jonah proclaimed would pass before Nineveh's overthrow?",
+      "options": [
+        "3 days",
+        "7 days",
+        "30 days",
+        "40 days"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Jonah 3:4"
+    },
+    {
+      "id": "jonah-hard-14",
+      "text": "What specific instruction did the king give about the fast in Nineveh?",
+      "options": [
+        "Only adults should fast",
+        "Neither man nor beast should taste anything",
+        "Fast for forty days",
+        "Fast only during daylight hours"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 3:7"
+    },
+    {
+      "id": "jonah-hard-15",
+      "text": "What specific phrase did the king use to describe the manner in which people should cry out to God?",
+      "options": [
+        "With all their hearts",
+        "Day and night",
+        "Mightily",
+        "With tears and lamentations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jonah 3:8"
+    },
+    {
+      "id": "jonah-hard-16",
+      "text": "In Jonah 4:2, what specific attributes of God does Jonah list?",
+      "options": [
+        "Holy, just, and righteous",
+        "Gracious, merciful, slow to anger, and abundant in lovingkindness",
+        "Mighty, powerful, and sovereign",
+        "Creator, sustainer, and judge"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 4:2"
+    },
+    {
+      "id": "jonah-hard-17",
+      "text": "What specific plant did God prepare to provide shade for Jonah?",
+      "options": [
+        "A vine",
+        "A palm tree",
+        "A gourd",
+        "A castor oil plant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jonah 4:6"
+    },
+    {
+      "id": "jonah-hard-18",
+      "text": "When did God prepare the worm that attacked the plant?",
+      "options": [
+        "That same afternoon",
+        "When dawn came the next day",
+        "Three days later",
+        "During the night"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Jonah 4:7"
+    },
+    {
+      "id": "jonah-hard-19",
+      "text": "What was God's specific question to Jonah about the plant?",
+      "options": [
+        "\"Do you do well to be angry for the plant?\"",
+        "\"Did you make the plant grow?\"",
+        "\"Why do you care more for a plant than for people?\"",
+        "\"How long did you have the plant?\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jonah 4:9"
+    },
+    {
+      "id": "jonah-hard-20",
+      "text": "According to God's final statement, how many people were in Nineveh who couldn't discern between their right and left hands?",
+      "options": [
+        "Over 12,000",
+        "More than 60,000",
+        "More than 120,000",
+        "Over 200,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Jonah 4:11"
+    }
+  ]
+}

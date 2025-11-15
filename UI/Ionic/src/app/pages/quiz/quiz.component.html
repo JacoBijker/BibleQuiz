@@ -1,0 +1,103 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/quiz-setup/{{bookId}}"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ bookName }} Quiz ({{ difficulty | titlecase }})</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-progress-bar [value]="getProgress() / 100"></ion-progress-bar>
+  <div class="progress-text">Question {{ currentQuestionIndex + 1 }} of {{ questions.length }}</div>
+
+  <ion-card *ngIf="questions.length > 0 && !showResult">
+    <ion-card-header>
+      <ion-card-title>{{ questions[currentQuestionIndex].text }}</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="answer-buttons">
+        <ion-button *ngFor="let option of questions[currentQuestionIndex].options; let $index = index;" expand="block"
+          [disabled]="isAnswerSubmitted"
+          [class.correct-answer]="isAnswerSubmitted && $index === questions[currentQuestionIndex].correctAnswerIndex"
+          [class.selected-answer]="selectedAnswer === $index" (click)="selectedAnswer = $index; submitAnswer()">
+          {{ option }}
+        </ion-button>
+      </div>
+
+      <div class="feedback-container" *ngIf="isAnswerSubmitted">
+        <div *ngIf="!isCorrectAnswer" class="incorrect-answer">
+          <p>Incorrect! The correct answer is: {{
+            questions[currentQuestionIndex].options[questions[currentQuestionIndex].correctAnswerIndex] }}</p>
+
+          <div class="verse-reference" *ngIf="questions[currentQuestionIndex].reference">
+            <p>
+              <a [href]="'https://www.biblegateway.com/passage/?search=' + questions[currentQuestionIndex].reference"
+                target="_blank">
+                {{ questions[currentQuestionIndex].reference }}
+              </a>
+            </p>
+            <br>
+          </div>
+        </div>
+
+        <div *ngIf="questions[currentQuestionIndex].explanation" class="explanation">
+          <p>{{ questions[currentQuestionIndex].explanation }}</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="results-card" *ngIf="showResult">
+    <ion-card-header>
+      <ion-card-title>Quiz Results</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="score-container">
+        <h2>Your Score</h2>
+        <div class="score">{{ score }} / {{ questions.length }}</div>
+        <div class="percentage">{{ (score / questions.length) * 100 | number:'1.0-0' }}%</div>
+
+        <div class="star star-outline" 
+              [class.bronze-outline]="score > 0 && score < 12"
+              [class.silver-outline]="score >= 12 && score < 20" 
+              [class.gold-outline]="score == 20">
+          <div class="star filled" style="margin:9px" 
+              [class.bronze]="score > 0 && score < 12"
+              [class.silver]="score >= 12 && score < 20" 
+              [class.gold]="score == 20">
+          </div>
+        </div>
+
+        <div class="success-message" *ngIf="(score / questions.length) >= 0.7">
+          Great job!
+        </div>
+        <div class="try-again-message" *ngIf="(score / questions.length) < 0.7">
+          Keep practicing!
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <ion-button *ngIf="score < questions.length" expand="block" (click)="restartQuiz()">
+          <ion-icon name="refresh" slot="start"></ion-icon>
+          Try Again
+        </ion-button>
+
+        <ion-button expand="block" color="secondary" (click)="returnToMap()">
+          <ion-icon name="map" slot="start"></ion-icon>
+          Return to Campaign
+        </ion-button>
+      </div>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
+<ion-footer *ngIf="isAnswerSubmitted">
+  <ion-toolbar>
+    <ion-button class="ion-margin-horizontal" expand="block" (click)="nextQuestion()">
+      <span *ngIf="currentQuestionIndex < questions.length - 1">Next Question</span>
+      <span *ngIf="currentQuestionIndex >= questions.length - 1">See Results</span>
+    </ion-button>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,17 @@
+ion-list {
+  margin-bottom: 20px;
+}
+
+.danger-zone {
+  margin-top: 30px;
+  border-left: 4px solid var(--ion-color-danger);
+  
+  ion-card-title {
+    color: var(--ion-color-danger);
+  }
+  
+  p {
+    margin-bottom: 16px;
+    color: var(--ion-color-medium);
+  }
+}

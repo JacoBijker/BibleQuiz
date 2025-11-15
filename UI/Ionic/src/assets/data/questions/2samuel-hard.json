@@ -1,0 +1,266 @@
+{
+  "bookId": "2samuel",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2samuel-hard-1",
+      "text": "What was the name of the lament David composed for Saul and Jonathan?",
+      "options": [
+        "The Song of the Bow",
+        "The Lament of the King",
+        "The Dirge of Gilboa",
+        "The Song of the Fallen"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 1:17-18"
+    },
+    {
+      "id": "2samuel-hard-2",
+      "text": "In what book was David's lament for Saul and Jonathan recorded?",
+      "options": [
+        "The Book of Psalms",
+        "The Book of Jashar",
+        "The Chronicles of the Kings",
+        "The Book of the Law"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 1:18"
+    },
+    {
+      "id": "2samuel-hard-3",
+      "text": "Who was Zeruiah in relation to David?",
+      "options": [
+        "His wife",
+        "His sister",
+        "His mother",
+        "His daughter"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 2:18, 1 Chronicles 2:16"
+    },
+    {
+      "id": "2samuel-hard-4",
+      "text": "Who were the three sons of Zeruiah mentioned in 2 Samuel?",
+      "options": [
+        "Joab, Abishai, and Asahel",
+        "Joab, Benaiah, and Asahel",
+        "Abishai, Asahel, and Amasa",
+        "Joab, Abishai, and Ittai"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 2:18"
+    },
+    {
+      "id": "2samuel-hard-5",
+      "text": "How old was Ishbosheth when he became king over Israel?",
+      "options": [
+        "30 years old",
+        "40 years old",
+        "35 years old",
+        "25 years old"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 2:10"
+    },
+    {
+      "id": "2samuel-hard-6",
+      "text": "How long did Ishbosheth reign over Israel?",
+      "options": [
+        "1 year",
+        "2 years",
+        "7 years",
+        "5 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 2:10"
+    },
+    {
+      "id": "2samuel-hard-7",
+      "text": "What was the name of the pool in Gibeon where Abner and Joab's men fought?",
+      "options": [
+        "Pool of Siloam",
+        "Pool of Bethesda",
+        "Pool of Gibeon",
+        "Pool of Helkath Hazzurim"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Samuel 2:16"
+    },
+    {
+      "id": "2samuel-hard-8",
+      "text": "Who was the mother of Absalom?",
+      "options": [
+        "Bathsheba",
+        "Abigail",
+        "Maacah",
+        "Michal"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Samuel 3:3"
+    },
+    {
+      "id": "2samuel-hard-9",
+      "text": "How many sons were born to David in Hebron?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Samuel 3:2-5"
+    },
+    {
+      "id": "2samuel-hard-10",
+      "text": "What was the name of the place where David built an altar to stop the plague?",
+      "options": [
+        "The threshing floor of Araunah the Jebusite",
+        "Mount Moriah",
+        "The field of Machpelah",
+        "The heights of Gibeon"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 24:18-25"
+    },
+    {
+      "id": "2samuel-hard-11",
+      "text": "What was the name of David's warrior whose hand froze to his sword?",
+      "options": [
+        "Eleazar",
+        "Shammah",
+        "Abishai",
+        "Benaiah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:9-10"
+    },
+    {
+      "id": "2samuel-hard-12",
+      "text": "What did three of David's mighty men do to bring him water?",
+      "options": [
+        "They purified a local stream",
+        "They dug a new well",
+        "They broke through Philistine lines to get water from Bethlehem",
+        "They collected rainwater in a special vessel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:13-17"
+    },
+    {
+      "id": "2samuel-hard-13",
+      "text": "What did David do with the water his mighty men brought him from Bethlehem?",
+      "options": [
+        "He drank it gratefully",
+        "He shared it with his men",
+        "He poured it out as an offering to the Lord",
+        "He used it for ritual cleansing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:16-17"
+    },
+    {
+      "id": "2samuel-hard-14",
+      "text": "How many Philistines did Abishai kill with his spear?",
+      "options": [
+        "One hundred",
+        "Two hundred",
+        "Three hundred",
+        "Eight hundred"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:18"
+    },
+    {
+      "id": "2samuel-hard-15",
+      "text": "Who was the Egyptian that Benaiah killed?",
+      "options": [
+        "A normal soldier",
+        "A man of great height (or a giant)",
+        "A royal guard",
+        "A priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:21"
+    },
+    {
+      "id": "2samuel-hard-16",
+      "text": "How did Benaiah kill the Egyptian?",
+      "options": [
+        "With his own spear",
+        "With a sword",
+        "With a stone from a sling",
+        "With a club"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:21"
+    },
+    {
+      "id": "2samuel-hard-17",
+      "text": "What unusual feat did Benaiah perform in snowy weather?",
+      "options": [
+        "He killed a bear",
+        "He killed a lion in a pit",
+        "He crossed a frozen river",
+        "He survived an avalanche"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 23:20"
+    },
+    {
+      "id": "2samuel-hard-18",
+      "text": "Who was the wise woman that Joab sent to David to reconcile him with Absalom?",
+      "options": [
+        "A woman from Jerusalem",
+        "A woman from Tekoa",
+        "A woman from Bethlehem",
+        "A woman from Abel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 14:1-2"
+    },
+    {
+      "id": "2samuel-hard-19",
+      "text": "How many men did Absalom kill to get Joab's attention when Joab ignored him?",
+      "options": [
+        "None, he burned Joab's field",
+        "Ten of Joab's servants",
+        "Only Joab's chief servant",
+        "Two of Joab's guards"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Samuel 14:28-33"
+    },
+    {
+      "id": "2samuel-hard-20",
+      "text": "Who was David's counselor who joined Absalom's rebellion?",
+      "options": [
+        "Jonadab",
+        "Ahithophel",
+        "Hushai",
+        "Zadok"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Samuel 15:12, 31"
+    }
+  ]
+}

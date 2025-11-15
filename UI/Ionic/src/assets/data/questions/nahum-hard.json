@@ -1,0 +1,266 @@
+{
+  "bookId": "nahum",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "nahum-hard-1",
+      "text": "What specific term is used to describe the nature of Nahum's writing in the opening verse?",
+      "options": [
+        "Vision",
+        "Prophecy",
+        "Oracle (or burden)",
+        "Word"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 1:1"
+    },
+    {
+      "id": "nahum-hard-2",
+      "text": "What specific attribute of God is paired with 'avenging' in Nahum 1:2?",
+      "options": [
+        "Holy",
+        "Jealous",
+        "Righteous",
+        "Powerful"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nahum 1:2"
+    },
+    {
+      "id": "nahum-hard-3",
+      "text": "What natural features does Nahum specifically mention as drying up at God's rebuke?",
+      "options": [
+        "The Nile and the Euphrates",
+        "Bashan and Carmel",
+        "The mountains and the hills",
+        "The seas and the forests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nahum 1:4"
+    },
+    {
+      "id": "nahum-hard-4",
+      "text": "What specific meteorological image does Nahum use to describe God's way?",
+      "options": [
+        "Lightning and thunder",
+        "Whirlwind and storm",
+        "Rain and flood",
+        "Wind and drought"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nahum 1:3"
+    },
+    {
+      "id": "nahum-hard-5",
+      "text": "What phrase does Nahum use to describe the state of Nineveh's enemies after God's anger?",
+      "options": [
+        "Completely consumed",
+        "Driven like chaff",
+        "Cut off forever",
+        "Burned like stubble fully dried"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nahum 1:10"
+    },
+    {
+      "id": "nahum-hard-6",
+      "text": "What specific action does Nahum prophesy the Lord will take regarding Nineveh's gods?",
+      "options": [
+        "Burn their temples",
+        "Break their statues",
+        "Cut off carved image and molten image",
+        "Expose them as false"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 1:14"
+    },
+    {
+      "id": "nahum-hard-7",
+      "text": "What specific phrase is used to describe the good news brought by the messenger in Nahum 1:15?",
+      "options": [
+        "Salvation has come",
+        "Peace to all nations",
+        "Good tidings",
+        "The oppressor is fallen"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 1:15"
+    },
+    {
+      "id": "nahum-hard-8",
+      "text": "What specific command does Nahum give to Nineveh in preparation for siege?",
+      "options": [
+        "Strengthen the walls",
+        "Guard the road",
+        "Man the ramparts",
+        "Make your loins strong"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nahum 2:1"
+    },
+    {
+      "id": "nahum-hard-9",
+      "text": "What color does Nahum specifically mention the shields of the attackers are?",
+      "options": [
+        "Silver",
+        "Gold",
+        "Black",
+        "Red"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nahum 2:3"
+    },
+    {
+      "id": "nahum-hard-10",
+      "text": "What specific term does Nahum use for the queen or female figure of Nineveh?",
+      "options": [
+        "The princess",
+        "Huzzab",
+        "The mistress",
+        "The lady"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nahum 2:7"
+    },
+    {
+      "id": "nahum-hard-11",
+      "text": "What does Nahum say the hearts of the people of Nineveh do during the attack?",
+      "options": [
+        "Melt like wax",
+        "Fail them completely",
+        "Become hardened",
+        "Beat like drums"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nahum 2:10"
+    },
+    {
+      "id": "nahum-hard-12",
+      "text": "What specific question does Nahum ask about the lion's den?",
+      "options": [
+        "Where is the den of lions?",
+        "Where is the cave of the young lions?",
+        "Where is the dwelling of the lions?",
+        "Where are the lions now?"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nahum 2:11"
+    },
+    {
+      "id": "nahum-hard-13",
+      "text": "Who specifically does God say will hear the voice of Nineveh's messengers no more?",
+      "options": [
+        "The surrounding nations",
+        "The soldiers",
+        "The kings of the earth",
+        "The people of Judah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 2:13"
+    },
+    {
+      "id": "nahum-hard-14",
+      "text": "What specific weapons does Nahum mention in his description of the battle for Nineveh?",
+      "options": [
+        "Bow and arrow",
+        "Sword and shield",
+        "Whip and chariot",
+        "Sword and spear"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nahum 3:3"
+    },
+    {
+      "id": "nahum-hard-15",
+      "text": "What metaphor does Nahum use for the merchants of Nineveh?",
+      "options": [
+        "Clouds of dust",
+        "Swarms of flies",
+        "Locusts",
+        "Grains of sand"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 3:16"
+    },
+    {
+      "id": "nahum-hard-16",
+      "text": "What does Nahum say specifically about the location of No-amon (Thebes)?",
+      "options": [
+        "In the mountains",
+        "By the Nile, surrounded by waters",
+        "In the desert",
+        "On an island"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nahum 3:8"
+    },
+    {
+      "id": "nahum-hard-17",
+      "text": "What specific nations does Nahum mention as allies of No-amon?",
+      "options": [
+        "Egypt and Libya only",
+        "Put and Lubim",
+        "Ethiopia and Egypt",
+        "Cush and Egypt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 3:9"
+    },
+    {
+      "id": "nahum-hard-18",
+      "text": "What specific comparison does Nahum make about Nineveh's fortresses?",
+      "options": [
+        "Like sand castles",
+        "Like figs with the first-ripe fruits",
+        "Like weak reeds",
+        "Like crumbling stones"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nahum 3:12"
+    },
+    {
+      "id": "nahum-hard-19",
+      "text": "What does Nahum say the fire will consume in Nineveh?",
+      "options": [
+        "The palace",
+        "The fortress",
+        "The bars of your gates",
+        "The treasury"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 3:13"
+    },
+    {
+      "id": "nahum-hard-20",
+      "text": "What specific term does Nahum use for the Assyrian leaders who sleep during the crisis?",
+      "options": [
+        "Kings",
+        "Nobles",
+        "Shepherds",
+        "Mighty men"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nahum 3:18"
+    }
+  ]
+}

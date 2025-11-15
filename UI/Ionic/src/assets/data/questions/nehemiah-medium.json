@@ -1,0 +1,266 @@
+{
+  "bookId": "nehemiah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "nehemiah-medium-1",
+      "text": "What was the name of Nehemiah's brother who brought news about Jerusalem?",
+      "options": [
+        "Hananiah",
+        "Hanani",
+        "Hashabiah",
+        "Hoshaiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 1:2"
+    },
+    {
+      "id": "nehemiah-medium-2",
+      "text": "In what month did Nehemiah hear the news about Jerusalem?",
+      "options": [
+        "Nisan",
+        "Sivan",
+        "Chislev",
+        "Tishri"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 1:1"
+    },
+    {
+      "id": "nehemiah-medium-3",
+      "text": "In what year of King Artaxerxes did Nehemiah approach him about Jerusalem?",
+      "options": [
+        "Seventh year",
+        "Twelfth year",
+        "Twentieth year",
+        "Thirtieth year"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 2:1"
+    },
+    {
+      "id": "nehemiah-medium-4",
+      "text": "What specifically did Nehemiah request from King Artaxerxes besides permission to go?",
+      "options": [
+        "Money for materials",
+        "Letters for safe passage and timber",
+        "Soldiers for protection",
+        "Servants to help with the work"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 2:7-8"
+    },
+    {
+      "id": "nehemiah-medium-5",
+      "text": "Who was the keeper of the king's forest who was to provide timber?",
+      "options": [
+        "Sanballat",
+        "Asaph",
+        "Rehum",
+        "Geshem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 2:8"
+    },
+    {
+      "id": "nehemiah-medium-6",
+      "text": "How did Sanballat and Tobiah respond when they heard about Nehemiah's arrival?",
+      "options": [
+        "They welcomed him",
+        "They ignored him",
+        "They were deeply disturbed",
+        "They fled the region"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 2:10"
+    },
+    {
+      "id": "nehemiah-medium-7",
+      "text": "What gate did Nehemiah start with on his nighttime inspection?",
+      "options": [
+        "Sheep Gate",
+        "Fish Gate",
+        "Valley Gate",
+        "Water Gate"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 2:13"
+    },
+    {
+      "id": "nehemiah-medium-8",
+      "text": "What motivated the people to start rebuilding according to Nehemiah's account?",
+      "options": [
+        "Fear of their enemies",
+        "Desire for protection",
+        "Command from the Persian king",
+        "Nehemiah's description of God's hand upon him"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Nehemiah 2:18"
+    },
+    {
+      "id": "nehemiah-medium-9",
+      "text": "Who built the Fish Gate?",
+      "options": [
+        "The men of Jericho",
+        "The sons of Hassenaah",
+        "The priests",
+        "The Tekoites"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 3:3"
+    },
+    {
+      "id": "nehemiah-medium-10",
+      "text": "What was Sanballat's reaction when he heard the Jews were rebuilding the wall?",
+      "options": [
+        "He offered to help",
+        "He became angry and mocked them",
+        "He reported them to the Persian king",
+        "He attacked immediately"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 4:1-3"
+    },
+    {
+      "id": "nehemiah-medium-11",
+      "text": "What did Nehemiah do when he heard about the threats from their enemies?",
+      "options": [
+        "He suspended the work",
+        "He requested Persian troops",
+        "He prayed and posted guards",
+        "He negotiated with the enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 4:9"
+    },
+    {
+      "id": "nehemiah-medium-12",
+      "text": "What signal was arranged to gather the people if they were attacked?",
+      "options": [
+        "Fire on the wall",
+        "Three trumpet blasts",
+        "The sound of the trumpet",
+        "A flag raised high"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 4:18-20"
+    },
+    {
+      "id": "nehemiah-medium-13",
+      "text": "What was one complaint the poor had against their Jewish brothers?",
+      "options": [
+        "Not being allowed to work on the wall",
+        "Having to mortgage their fields to buy food",
+        "Being excluded from worship",
+        "Not receiving payment for their work"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 5:3"
+    },
+    {
+      "id": "nehemiah-medium-14",
+      "text": "What did Nehemiah require the nobles and officials to do regarding the poor?",
+      "options": [
+        "Give them food",
+        "Restore their property and stop charging interest",
+        "Exempt them from taxes",
+        "Provide them housing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 5:11-12"
+    },
+    {
+      "id": "nehemiah-medium-15",
+      "text": "How did Sanballat and Geshem try to harm Nehemiah after the wall was built?",
+      "options": [
+        "They tried to assassinate him",
+        "They tried to lure him to a meeting to harm him",
+        "They bribed his servants to poison him",
+        "They attacked the city with an army"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Nehemiah 6:1-4"
+    },
+    {
+      "id": "nehemiah-medium-16",
+      "text": "What did Shemaiah try to trick Nehemiah into doing?",
+      "options": [
+        "Signing a peace treaty",
+        "Leaving Jerusalem",
+        "Hiding in the temple to save his life",
+        "Sending troops to Samaria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 6:10-13"
+    },
+    {
+      "id": "nehemiah-medium-17",
+      "text": "Who did Nehemiah put in charge of Jerusalem after the wall was completed?",
+      "options": [
+        "Ezra and Eliashib",
+        "Sanballat and Tobiah",
+        "Hanani and Hananiah",
+        "Shemaiah and Jedaiah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 7:2"
+    },
+    {
+      "id": "nehemiah-medium-18",
+      "text": "What instructions did Nehemiah give about the gates of Jerusalem?",
+      "options": [
+        "They should be open all day",
+        "They should be guarded by Persian soldiers",
+        "They should not be opened until the sun was hot",
+        "They should be rebuilt with thicker wood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 7:3"
+    },
+    {
+      "id": "nehemiah-medium-19",
+      "text": "What did the people promise not to do on the Sabbath in their covenant?",
+      "options": [
+        "Travel outside the city",
+        "Cook food",
+        "Buy from peoples bringing merchandise",
+        "Worship at the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 10:31"
+    },
+    {
+      "id": "nehemiah-medium-20",
+      "text": "What happened to the priest who was allied with Tobiah?",
+      "options": [
+        "Nehemiah executed him",
+        "He was allowed to continue as priest",
+        "Nehemiah banished him",
+        "He was imprisoned"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Nehemiah 13:28"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-geo-001",
+      "text": "What contradiction exists between Genesis 2:10-14 and archaeological evidence regarding the location of the Garden of Eden?",
+      "options": [
+        "The four rivers described cannot all flow from one source in any known geographical location",
+        "The rivers are clearly identified and match modern geography perfectly",
+        "Only two rivers are mentioned, not four",
+        "The garden is said to be in Egypt, not Mesopotamia"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 2:10-14"
+    },
+    {
+      "id": "cont-geo-002", 
+      "text": "What geographical contradiction appears between Numbers 34:3-12 and Joshua 15:1-12 regarding the southern border of the Promised Land?",
+      "options": [
+        "Different landmarks and boundaries are specified for the same territory",
+        "Both passages describe identical borders with no discrepancies",
+        "Numbers describes the northern border while Joshua describes the southern",
+        "The borders are described in different languages"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 34:3-12; Joshua 15:1-12"
+    },
+    {
+      "id": "cont-geo-003",
+      "text": "What contradiction exists between 2 Kings 2:23-24 and the geographical location where Elisha was traveling?",
+      "options": [
+        "Elisha went 'up to Bethel' but Bethel is geographically lower than where he started",
+        "The text says he went down to Bethel when he should have gone up",
+        "Bethel is described as being in two different countries",
+        "The distance to Bethel is given as both 10 and 50 miles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 2:23-24"
+    },
+    {
+      "id": "cont-geo-004",
+      "text": "What geographical inconsistency appears between Matthew 4:8 and the actual topography of the region?",
+      "options": [
+        "No mountain exists from which 'all the kingdoms of the world' could be seen",
+        "The mountain described perfectly matches the geographical features",
+        "The text says it was a valley, not a mountain",
+        "The location is clearly identified as Mount Sinai"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 4:8"
+    },
+    {
+      "id": "cont-geo-005",
+      "text": "What contradiction exists between Mark 5:1 and Luke 8:26 regarding the location of the demon-possessed man?",
+      "options": [
+        "Mark says 'country of the Gerasenes' while Luke says 'country of the Gadarenes'",
+        "Both passages agree it was the country of the Gerasenes", 
+        "Both passages agree it was the country of the Gadarenes",
+        "One says it was on land, the other says it was on an island"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 5:1; Luke 8:26"
+    },
+    {
+      "id": "cont-geo-006",
+      "text": "What geographical problem exists with the account in Mark 7:31 of Jesus traveling from Tyre to the Sea of Galilee?",
+      "options": [
+        "The route 'through Sidon' would be going north when the destination is southeast",
+        "The route described is the most direct path available",
+        "Sidon is described as being south of Tyre when it's actually north",
+        "The Sea of Galilee is placed in the wrong country"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Mark 7:31"
+    },
+    {
+      "id": "cont-geo-007",
+      "text": "What contradiction exists between Deuteronomy 34:1-3 and the actual geographical visibility from Mount Nebo?",
+      "options": [
+        "Moses could not have seen 'all the land' including Dan and the Mediterranean Sea from Mount Nebo",
+        "The view from Mount Nebo perfectly matches the description",
+        "Mount Nebo is said to be in Egypt, not Moab",
+        "The text says Moses climbed down the mountain, not up it"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 34:1-3"
+    },
+    {
+      "id": "cont-geo-008",
+      "text": "What geographical inconsistency appears between Genesis 13:10-12 and the actual location of Sodom and Gomorrah?",
+      "options": [
+        "The Jordan valley is described as well-watered 'like the garden of the Lord' but the Dead Sea region is arid",
+        "The description perfectly matches the current geographical conditions",
+        "Sodom and Gomorrah are placed in different countries in different accounts",
+        "The cities are said to be in the mountains, not in a valley"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 13:10-12"
+    },
+    {
+      "id": "cont-geo-009",
+      "text": "What contradiction exists between 1 Kings 9:26 and 2 Chronicles 8:17 regarding the location of Ezion-geber?",
+      "options": [
+        "One places it 'beside Eloth on the shore of the Red Sea' while the other suggests a different location",
+        "Both passages give identical geographical descriptions",
+        "One says it's on the Mediterranean, the other on the Red Sea",
+        "One places it in Israel, the other in Egypt"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 9:26; 2 Chronicles 8:17"
+    },
+    {
+      "id": "cont-geo-010",
+      "text": "What geographical contradiction appears between Joshua 19:27 and the tribal boundary descriptions?",
+      "options": [
+        "The boundary descriptions create overlapping territories that cannot physically coexist", 
+        "All tribal boundaries fit together perfectly with no overlaps",
+        "The text describes only northern boundaries, not southern ones",
+        "All tribes are said to be located in the same city"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joshua 19:27"
+    }
+  ]
+}

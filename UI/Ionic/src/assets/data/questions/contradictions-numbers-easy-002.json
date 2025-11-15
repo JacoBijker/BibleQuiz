@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-numbers-011",
+      "text": "What numerical contradiction exists between different accounts of Israel's population counts?",
+      "options": [
+        "Numbers 1:46 records 603,550 men vs Numbers 26:51 recording 601,730 men after 40 years",
+        "Both censuses record identical numbers despite a 40-year gap",
+        "The second census shows a massive population increase",
+        "No population counts are given in Numbers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 1:46; Numbers 26:51"
+    },
+    {
+      "id": "cont-numbers-012",
+      "text": "What contradiction exists regarding the number of Levites in different biblical accounts?",
+      "options": [
+        "Numbers 3:39 counts 22,000 Levites vs 1 Chronicles 23:3 counting 38,000 Levites",
+        "All accounts agree on exactly 22,000 Levites",
+        "The Levites were never counted in any biblical account",
+        "Only female Levites were counted in Chronicles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 3:39; 1 Chronicles 23:3"
+    },
+    {
+      "id": "cont-numbers-013",
+      "text": "What inconsistency exists in the measurements of the temple's bronze sea?",
+      "options": [
+        "1 Kings 7:26 says it held 2,000 baths vs 2 Chronicles 4:5 saying 3,000 baths",
+        "Both accounts give identical measurements",
+        "Only one account provides measurements",
+        "The measurements are given in different units but are equivalent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 7:26; 2 Chronicles 4:5"
+    },
+    {
+      "id": "cont-numbers-014",
+      "text": "What numerical contradiction exists regarding cities conquered by Joshua?",
+      "options": [
+        "Joshua 12:24 lists 31 kings defeated vs varying numbers of cities actually described as conquered",
+        "All conquered cities are specifically named and counted consistently",
+        "No numbers are given for Joshua's conquests",
+        "The numbers match exactly between different accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joshua 12:24; Joshua 6-11"
+    },
+    {
+      "id": "cont-numbers-015",
+      "text": "What contradiction exists in the number of prisoners taken by different kings?",
+      "options": [
+        "2 Kings 24:14 says Nebuchadnezzar took 10,000 captives vs 2 Kings 24:16 saying 7,000 plus 1,000",
+        "All accounts agree on exactly 10,000 prisoners",
+        "No prisoner counts are given in the biblical accounts",
+        "The numbers refer to different deportation events"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 24:14; 2 Kings 24:16"
+    },
+    {
+      "id": "cont-numbers-016",
+      "text": "What numerical inconsistency exists regarding Solomon's wives and concubines?",
+      "options": [
+        "1 Kings 11:3 says 700 wives and 300 concubines vs other passages suggesting different numbers",
+        "All passages agree on exactly 700 wives and 300 concubines",
+        "Solomon's marital status is never quantified in Scripture",
+        "The numbers refer to different time periods in his reign"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 11:3; Song of Songs 6:8"
+    },
+    {
+      "id": "cont-numbers-017",
+      "text": "What contradiction exists in the amounts of gold and silver in Solomon's temple?",
+      "options": [
+        "1 Chronicles 22:14 mentions different amounts than 1 Chronicles 29:4-7 for temple materials",
+        "All accounts give identical precious metal amounts",
+        "No specific amounts are mentioned for temple construction",
+        "The amounts are given in different currencies but are equivalent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 22:14; 1 Chronicles 29:4-7"
+    },
+    {
+      "id": "cont-numbers-018",
+      "text": "What numerical contradiction exists regarding distances in biblical travel accounts?",
+      "options": [
+        "Acts 1:12 describes the Mount of Olives as a 'Sabbath day's journey' from Jerusalem, but other passages suggest different distances",
+        "All passages agree on exact distances between locations",
+        "No distance measurements are given in biblical travel accounts",
+        "Ancient distance measurements were standardized and consistent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Acts 1:12; Luke 24:13"
+    },
+    {
+      "id": "cont-numbers-019",
+      "text": "What inconsistency exists in the number of servants mentioned in different accounts?",
+      "options": [
+        "Ezra 2:65 lists 7,337 servants vs Nehemiah 7:67 listing 7,245 servants for the same group",
+        "Both accounts list exactly the same number of servants",
+        "No servant counts are provided in either account",
+        "The accounts refer to completely different groups of people"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 2:65; Nehemiah 7:67"
+    },
+    {
+      "id": "cont-numbers-020",
+      "text": "What numerical contradiction exists regarding harvest and famine durations?",
+      "options": [
+        "Genesis 41:30 predicts 7 years of famine vs 2 Samuel 21:1 mentioning a 3-year famine in David's time",
+        "All biblical famines lasted exactly 7 years",
+        "No famine durations are specified in Scripture",
+        "The famines occurred in different locations so duration differences are expected"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 41:30; 2 Samuel 21:1"
+    }
+  ]
+}

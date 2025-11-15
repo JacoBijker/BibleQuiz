@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-prophecy-hard-002",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-prophecy-hard-011",
+      "text": "How do modern archaeological prophetic contexts challenge biblical prophetic claims regarding ancient political environments?",
+      "options": [
+        "Archaeological evidence shows complex political realities that biblical prophecies often oversimplified or misunderstood",
+        "Archaeological findings perfectly confirm all biblical political prophecies without exception",
+        "Political contexts are irrelevant to understanding prophetic accuracy",
+        "Archaeological data is too fragmentary to evaluate prophetic political claims"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Daniel 2:31-45; Historical Analysis of Neo-Babylonian Period",
+      "explanation": "Archaeological evidence from the Neo-Babylonian and Persian periods reveals political complexities that biblical apocalyptic literature often presents in simplified, theological terms rather than precise historical detail."
+    },
+    {
+      "id": "cont-prophecy-hard-012",
+      "text": "What contradiction exists between historical economic prophetic contexts and biblical prophetic social critique effectiveness?",
+      "options": [
+        "Historical economic analysis reveals that prophetic social critiques often reflected specific local conditions rather than universal economic principles",
+        "Economic contexts perfectly validate all biblical prophetic social predictions",
+        "Economic analysis is irrelevant to prophetic interpretation",
+        "Biblical prophets had complete economic knowledge of future systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Amos 8:4-6; Isaiah 5:8; Archaeological Economic Data",
+      "explanation": "Studies of ancient Near Eastern economic systems show that prophetic social critiques were often responses to specific historical economic crises rather than predictions of universal economic principles."
+    },
+    {
+      "id": "cont-prophecy-hard-013",
+      "text": "How do archaeological cultural prophetic contexts contradict biblical claims of prophetic cultural transcendence?",
+      "options": [
+        "Archaeological evidence shows that prophetic visions often reflected contemporary cultural assumptions rather than transcending cultural limitations",
+        "Archaeological findings confirm complete cultural transcendence in all biblical prophecies",
+        "Cultural context analysis is unnecessary for prophetic evaluation",
+        "Biblical prophets operated completely outside cultural influence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 40-48; Zechariah 14:16-21; Ancient Temple Architecture",
+      "explanation": "Archaeological studies of ancient temple design and urban planning reveal that prophetic visions of future temples and cities often incorporated contemporary architectural and cultural elements rather than transcending cultural limitations."
+    },
+    {
+      "id": "cont-prophecy-hard-014",
+      "text": "What problem arises when comparing historical military prophetic contexts with biblical prophetic peace visions?",
+      "options": [
+        "Historical military analysis shows that prophetic peace visions often emerged from specific warfare contexts rather than providing realistic conflict resolution strategies",
+        "Military contexts perfectly validate all biblical peace prophecies",
+        "Military history is irrelevant to evaluating prophetic peace claims",
+        "Biblical peace prophecies accurately predicted modern warfare technology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 2:4; Micah 4:3; Ancient Near Eastern Warfare",
+      "explanation": "Studies of ancient warfare technology and strategy indicate that prophetic peace visions (swords to plowshares) reflected agricultural-era military technology and may not provide applicable solutions for modern technological warfare."
+    },
+    {
+      "id": "cont-prophecy-hard-015",
+      "text": "How do ancient demographic prophetic contexts challenge biblical prophetic population claims?",
+      "options": [
+        "Demographic studies reveal that prophetic population predictions often reflected ancient mathematical limitations rather than divine demographic knowledge",
+        "Demographic analysis perfectly confirms all biblical population prophecies",
+        "Population studies are irrelevant to prophetic accuracy evaluation",
+        "Biblical prophets had access to modern demographic methodology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 22:17; Jeremiah 33:22; Ancient Demographic Studies",
+      "explanation": "Analysis of ancient population estimation methods shows that prophetic demographic promises (descendants like stars/sand) used hyperbolic language typical of ancient Near Eastern promise formulae rather than precise mathematical predictions."
+    },
+    {
+      "id": "cont-prophecy-hard-016",
+      "text": "What contradiction exists between archaeological environmental prophetic contexts and biblical prophetic ecological visions?",
+      "options": [
+        "Environmental archaeology shows that prophetic ecological visions often reflected ancient agricultural assumptions rather than understanding modern environmental science",
+        "Environmental contexts perfectly validate all biblical ecological prophecies",
+        "Environmental analysis is unnecessary for prophetic interpretation",
+        "Biblical prophets possessed complete ecological knowledge of modern environmental issues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 35:1-7; Joel 3:18; Paleoclimatology Data",
+      "explanation": "Paleoclimatological studies reveal that prophetic ecological visions (desert blossoming, eternal springs) often reflected idealized ancient agricultural conditions rather than scientific understanding of climate systems and environmental sustainability."
+    },
+    {
+      "id": "cont-prophecy-hard-017",
+      "text": "How do historical technological prophetic contexts problematize biblical prophetic innovation claims?",
+      "options": [
+        "Technological history shows that prophetic innovation visions often extrapolated from contemporary technology rather than accurately predicting future technological development",
+        "Technological contexts perfectly confirm all biblical innovation prophecies",
+        "Technological analysis is irrelevant to prophetic evaluation",
+        "Biblical prophets accurately predicted modern technological advancement"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 40:31; Daniel 12:4; History of Technology",
+      "explanation": "Studies of ancient technological development show that prophetic visions of future innovation (eagles' wings, increased knowledge) used contemporary metaphors and may not accurately predict modern technological capabilities or their implications."
+    },
+    {
+      "id": "cont-prophecy-hard-018",
+      "text": "What issue emerges from comparing ancient artistic prophetic contexts with biblical prophetic aesthetic visions?",
+      "options": [
+        "Art historical analysis reveals that prophetic aesthetic visions often reflected contemporary artistic conventions rather than transcending cultural aesthetic limitations",
+        "Artistic contexts perfectly validate all biblical aesthetic prophecies",
+        "Artistic analysis is unnecessary for prophetic interpretation",
+        "Biblical aesthetic prophecies transcended all cultural artistic influence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 21:18-21; Ezekiel 28:13; Ancient Art History",
+      "explanation": "Analysis of ancient Near Eastern artistic traditions shows that prophetic visions of divine beauty (precious stones, gold streets) often employed contemporary luxury imagery rather than providing culturally transcendent aesthetic revelation."
+    },
+    {
+      "id": "cont-prophecy-hard-019",
+      "text": "How do historical educational prophetic contexts challenge biblical prophetic wisdom tradition claims?",
+      "options": [
+        "Educational history shows that prophetic wisdom traditions often reflected ancient pedagogical limitations rather than providing universal educational principles",
+        "Educational contexts perfectly confirm all biblical wisdom prophecies",
+        "Educational analysis is irrelevant to evaluating prophetic wisdom claims",
+        "Biblical prophetic wisdom transcended all historical educational limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 11:9; Daniel 12:4; Ancient Educational Systems",
+      "explanation": "Studies of ancient educational methods reveal that prophetic visions of universal knowledge often assumed ancient memorization-based learning rather than modern educational theory, limiting their applicability to contemporary educational challenges."
+    },
+    {
+      "id": "cont-prophecy-hard-020",
+      "text": "What problem exists between ancient medical prophetic contexts and biblical prophetic healing visions?",
+      "options": [
+        "Medical history shows that prophetic healing visions often reflected ancient medical understanding rather than providing scientifically accurate healing knowledge",
+        "Medical contexts perfectly validate all biblical healing prophecies",
+        "Medical analysis is irrelevant to prophetic healing evaluation",
+        "Biblical healing prophecies contained complete modern medical knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 35:5-6; Revelation 22:2; History of Medicine",
+      "explanation": "Analysis of ancient medical practices shows that prophetic healing visions (blind see, lame walk, healing leaves) often reflected ancient understanding of disability and healing rather than modern medical knowledge, raising questions about their literal fulfillment potential in contemporary medical contexts."
+    }
+  ]
+}

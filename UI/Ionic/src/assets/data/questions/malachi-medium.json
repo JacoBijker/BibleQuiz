@@ -1,0 +1,266 @@
+{
+  "bookId": "malachi",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "malachi-medium-1",
+      "text": "Which brother did God say He hated?",
+      "options": [
+        "Ishmael",
+        "Esau",
+        "Cain",
+        "Ham"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 1:3"
+    },
+    {
+      "id": "malachi-medium-2",
+      "text": "What nation descended from the brother God said He hated?",
+      "options": [
+        "Moab",
+        "Ammon",
+        "Edom",
+        "Philistia"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Malachi 1:4"
+    },
+    {
+      "id": "malachi-medium-3",
+      "text": "What did God say about His name among the nations?",
+      "options": [
+        "It would be feared",
+        "It would be great",
+        "It would be holy",
+        "It would be glorified"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 1:11"
+    },
+    {
+      "id": "malachi-medium-4",
+      "text": "What offering did the priests say was wearisome?",
+      "options": [
+        "The grain offering",
+        "The sin offering",
+        "The Lord's table",
+        "The burnt offering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Malachi 1:12-13"
+    },
+    {
+      "id": "malachi-medium-5",
+      "text": "What kind of person did God curse according to Malachi?",
+      "options": [
+        "One who breaks the Sabbath",
+        "One who deceives with their offerings",
+        "One who marries a foreign wife",
+        "One who neglects the poor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 1:14"
+    },
+    {
+      "id": "malachi-medium-6",
+      "text": "What would God do to the priests' blessings if they did not listen?",
+      "options": [
+        "Take them away",
+        "Turn them into curses",
+        "Give them to others",
+        "Delay them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 2:2"
+    },
+    {
+      "id": "malachi-medium-7",
+      "text": "What did God say He would spread on the priests' faces?",
+      "options": [
+        "Dust and ashes",
+        "Oil and water",
+        "Dung from their sacrifices",
+        "Mud from the temple floor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Malachi 2:3"
+    },
+    {
+      "id": "malachi-medium-8",
+      "text": "What characteristics did God say were part of His covenant with Levi?",
+      "options": [
+        "Life and prosperity",
+        "Life and peace",
+        "Truth and righteousness",
+        "Blessing and honor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 2:5"
+    },
+    {
+      "id": "malachi-medium-9",
+      "text": "What did God say about a priest's lips?",
+      "options": [
+        "They should be pure",
+        "They should guard knowledge",
+        "They should speak truth",
+        "They should offer praise"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 2:7"
+    },
+    {
+      "id": "malachi-medium-10",
+      "text": "How did the priests show partiality in their instruction according to Malachi?",
+      "options": [
+        "They favored the rich",
+        "They favored their relatives",
+        "They were easier on those who gave them gifts",
+        "They showed partiality in the law"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Malachi 2:9"
+    },
+    {
+      "id": "malachi-medium-11",
+      "text": "What did Malachi say Judah had profaned?",
+      "options": [
+        "The temple",
+        "The priesthood",
+        "The sanctuary",
+        "The LORD's holy institution"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Malachi 2:11"
+    },
+    {
+      "id": "malachi-medium-12",
+      "text": "What sin involving women did Malachi condemn?",
+      "options": [
+        "Not allowing them to worship",
+        "Marrying daughters of foreign gods",
+        "Not providing for widows",
+        "Forcing them to serve in the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 2:11"
+    },
+    {
+      "id": "malachi-medium-13",
+      "text": "What did God say He hated in Malachi 2:16?",
+      "options": [
+        "Idolatry",
+        "Divorce",
+        "False worship",
+        "Dishonesty"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 2:16"
+    },
+    {
+      "id": "malachi-medium-14",
+      "text": "What did God say He would be against those who defraud laborers of their wages?",
+      "options": [
+        "A swift witness",
+        "A righteous judge",
+        "A consuming fire",
+        "An avenging defender"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Malachi 3:5"
+    },
+    {
+      "id": "malachi-medium-15",
+      "text": "What groups of people did God specifically say He would judge?",
+      "options": [
+        "Kings, priests, and prophets",
+        "Sorcerers, adulterers, and false swearers",
+        "Rich, powerful, and influential",
+        "Israelites, foreigners, and sojourners"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 3:5"
+    },
+    {
+      "id": "malachi-medium-16",
+      "text": "What did God promise to do for those who brought the full tithe?",
+      "options": [
+        "Make them prosperous",
+        "Rebuke the devourer for their sakes",
+        "Forgive their sins",
+        "Make them priests"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 3:11"
+    },
+    {
+      "id": "malachi-medium-17",
+      "text": "What did the people say about serving God?",
+      "options": [
+        "It is joyful",
+        "It is rewarding",
+        "It is difficult",
+        "It is futile"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Malachi 3:14"
+    },
+    {
+      "id": "malachi-medium-18",
+      "text": "What did those who feared the LORD do according to Malachi 3:16?",
+      "options": [
+        "Offered special sacrifices",
+        "Prayed day and night",
+        "Spoke with one another",
+        "Repented in sackcloth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Malachi 3:16"
+    },
+    {
+      "id": "malachi-medium-19",
+      "text": "What would happen to the proud and wicked on the day of the LORD?",
+      "options": [
+        "They would be given a chance to repent",
+        "They would be like stubble that is burned up",
+        "They would be sent into exile",
+        "They would face judgment after death"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Malachi 4:1"
+    },
+    {
+      "id": "malachi-medium-20",
+      "text": "What would the sun of righteousness bring to those who fear God's name?",
+      "options": [
+        "Justice and peace",
+        "Wealth and prosperity",
+        "Healing in its wings",
+        "Victory over enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Malachi 4:2"
+    }
+  ]
+}

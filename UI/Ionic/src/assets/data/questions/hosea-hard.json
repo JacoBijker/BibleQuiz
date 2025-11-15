@@ -1,0 +1,266 @@
+{
+  "bookId": "hosea",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "hosea-hard-1",
+      "text": "What was the name of Hosea's wife?",
+      "options": [
+        "Gomer",
+        "Deborah",
+        "Rahab",
+        "Merab"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 1:3"
+    },
+    {
+      "id": "hosea-hard-2",
+      "text": "Who was the father of Hosea's wife?",
+      "options": [
+        "Beeri",
+        "Diblaim",
+        "Amittai",
+        "Jotham"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hosea 1:3"
+    },
+    {
+      "id": "hosea-hard-3",
+      "text": "What was the name of Hosea's daughter?",
+      "options": [
+        "Lo-Ruhamah",
+        "Jezreel",
+        "Lo-Ammi",
+        "Ruhamah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 1:6"
+    },
+    {
+      "id": "hosea-hard-4",
+      "text": "What does the name 'Lo-Ruhamah' mean?",
+      "options": [
+        "Not my people",
+        "God will scatter",
+        "Not loved",
+        "God will avenge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 1:6"
+    },
+    {
+      "id": "hosea-hard-5",
+      "text": "What was the name of Hosea's second son?",
+      "options": [
+        "Lo-Ruhamah",
+        "Jezreel",
+        "Lo-Ammi",
+        "Ammi"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 1:9"
+    },
+    {
+      "id": "hosea-hard-6",
+      "text": "How many lethech of barley did Hosea pay when he redeemed his wife?",
+      "options": [
+        "One lethech",
+        "One and a half lethech",
+        "Two lethech",
+        "Three lethech"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hosea 3:2"
+    },
+    {
+      "id": "hosea-hard-7",
+      "text": "What specific sins does Hosea list in chapter 4:2?",
+      "options": [
+        "Cursing, lying, murder, stealing, adultery, and bloodshed",
+        "Idolatry, sexual immorality, drunkenness",
+        "Oppression of the poor, bribery, false weights",
+        "Sabbath-breaking, child sacrifice, divination"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 4:2"
+    },
+    {
+      "id": "hosea-hard-8",
+      "text": "In Hosea 4:17, what tribe is mentioned as being 'joined to idols'?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Ephraim",
+        "Manasseh"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 4:17"
+    },
+    {
+      "id": "hosea-hard-9",
+      "text": "What specific festival does Hosea say the people will not be able to celebrate in exile?",
+      "options": [
+        "Passover",
+        "Day of Atonement",
+        "Feast of Tabernacles",
+        "Festival of the LORD"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Hosea 9:5"
+    },
+    {
+      "id": "hosea-hard-10",
+      "text": "What bird does Hosea compare Ephraim to in chapter 7?",
+      "options": [
+        "Eagle",
+        "Dove",
+        "Raven",
+        "Sparrow"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hosea 7:11"
+    },
+    {
+      "id": "hosea-hard-11",
+      "text": "What does Hosea say will grow in the places of idol worship?",
+      "options": [
+        "Thorns and thistles",
+        "Weeds",
+        "Nothing",
+        "Grass"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 10:8"
+    },
+    {
+      "id": "hosea-hard-12",
+      "text": "What does Hosea compare Israel's righteousness to in chapter 10?",
+      "options": [
+        "A morning cloud",
+        "A fading flower",
+        "Poisoned water",
+        "Withered grass"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 10:12-13"
+    },
+    {
+      "id": "hosea-hard-13",
+      "text": "According to Hosea 10, what foreign city would be destroyed that the people feared?",
+      "options": [
+        "Damascus",
+        "Nineveh",
+        "Beth Arbel",
+        "Babylon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 10:14"
+    },
+    {
+      "id": "hosea-hard-14",
+      "text": "In Hosea 12, which prophet does God say He used to bring Israel out of Egypt?",
+      "options": [
+        "Moses",
+        "Aaron",
+        "A prophet",
+        "Joshua"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 12:13"
+    },
+    {
+      "id": "hosea-hard-15",
+      "text": "What does Hosea say Ephraim feeds on in chapter 12?",
+      "options": [
+        "The wind",
+        "Lies",
+        "Dust",
+        "Chaff"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 12:1"
+    },
+    {
+      "id": "hosea-hard-16",
+      "text": "What foreign object does Hosea say has 'swallowed up' Israel in chapter 8?",
+      "options": [
+        "A golden calf",
+        "An Assyrian sword",
+        "A foreign god",
+        "A calf idol"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Hosea 8:5-6"
+    },
+    {
+      "id": "hosea-hard-17",
+      "text": "What specific location does Hosea mention where Israel rebelled 'in the days of Gibeah'?",
+      "options": [
+        "Shechem",
+        "Bethel",
+        "Gibeah",
+        "Gilgal"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 9:9, 10:9"
+    },
+    {
+      "id": "hosea-hard-18",
+      "text": "What plant does Hosea say Israel is like in chapter 10?",
+      "options": [
+        "A vine",
+        "A spreading vine",
+        "A fruitless tree",
+        "A withered plant"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Hosea 10:1"
+    },
+    {
+      "id": "hosea-hard-19",
+      "text": "What does Hosea say will happen to the high places of wickedness in Beth Aven?",
+      "options": [
+        "They will be destroyed",
+        "They will be abandoned",
+        "The altars will become heaps of stones",
+        "They will be used by foreigners"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 12:11"
+    },
+    {
+      "id": "hosea-hard-20",
+      "text": "According to Hosea 14, what will happen to those who return to God?",
+      "options": [
+        "They will be like the dew",
+        "They will be like a strong oak",
+        "They will flourish like grain and blossom like a vine",
+        "They will be like eagles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Hosea 14:7"
+    }
+  ]
+}

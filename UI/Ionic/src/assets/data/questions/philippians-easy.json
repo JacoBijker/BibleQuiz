@@ -1,0 +1,266 @@
+{
+  "bookId": "philippians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "phil-easy-1",
+      "text": "Who wrote the letter to the Philippians?",
+      "options": [
+        "Peter",
+        "John",
+        "Paul",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 1:1"
+    },
+    {
+      "id": "phil-easy-2",
+      "text": "Who was with Paul when he wrote Philippians?",
+      "options": [
+        "Barnabas",
+        "Silas",
+        "Luke",
+        "Timothy"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Philippians 1:1"
+    },
+    {
+      "id": "phil-easy-3",
+      "text": "What was Paul's situation when he wrote the letter to the Philippians?",
+      "options": [
+        "He was on a missionary journey",
+        "He was in prison",
+        "He was at home in Tarsus",
+        "He was in Jerusalem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philippians 1:12-14"
+    },
+    {
+      "id": "phil-easy-4",
+      "text": "What emotion did Paul frequently express throughout Philippians?",
+      "options": [
+        "Anger",
+        "Sorrow",
+        "Joy",
+        "Fear"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 1:4, 1:18, 2:17-18, 3:1, 4:4"
+    },
+    {
+      "id": "phil-easy-5",
+      "text": "What did Paul say was happening to the gospel because of his imprisonment?",
+      "options": [
+        "It was being hindered",
+        "It was being forgotten",
+        "It was advancing",
+        "It was being corrupted"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 1:12"
+    },
+    {
+      "id": "phil-easy-6",
+      "text": "What did Paul say was 'to live' and 'to die'?",
+      "options": [
+        "To live is faith, to die is reward",
+        "To live is service, to die is rest",
+        "To live is Christ, to die is gain",
+        "To live is temporary, to die is eternal"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 1:21"
+    },
+    {
+      "id": "phil-easy-7",
+      "text": "What attitude did Paul urge the Philippians to have that Christ also had?",
+      "options": [
+        "Courage",
+        "Faith",
+        "Humility",
+        "Wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 2:5-11"
+    },
+    {
+      "id": "phil-easy-8",
+      "text": "What did Christ do that demonstrated his humility?",
+      "options": [
+        "He washed the disciples' feet",
+        "He taught in parables",
+        "He emptied himself and took the form of a servant",
+        "He healed the sick"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 2:7-8"
+    },
+    {
+      "id": "phil-easy-9",
+      "text": "What did God do for Christ because of his obedience?",
+      "options": [
+        "Made him king of Israel",
+        "Highly exalted him",
+        "Gave him twelve disciples",
+        "Blessed his ministry"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philippians 2:9-11"
+    },
+    {
+      "id": "phil-easy-10",
+      "text": "Whom did Paul plan to send to the Philippians?",
+      "options": [
+        "Barnabas",
+        "Silas",
+        "Timothy",
+        "John Mark"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 2:19"
+    },
+    {
+      "id": "phil-easy-11",
+      "text": "Who had been very ill but recovered and visited Paul?",
+      "options": [
+        "Tychicus",
+        "Epaphroditus",
+        "Aristarchus",
+        "Onesimus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philippians 2:25-27"
+    },
+    {
+      "id": "phil-easy-12",
+      "text": "What religious background did Paul have before becoming a Christian?",
+      "options": [
+        "He was a pagan",
+        "He was a Pharisee",
+        "He was a Sadducee",
+        "He was a priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philippians 3:5"
+    },
+    {
+      "id": "phil-easy-13",
+      "text": "What did Paul consider his former religious achievements to be compared to knowing Christ?",
+      "options": [
+        "Valuable",
+        "Worthwhile",
+        "Loss",
+        "Important"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 3:7-8"
+    },
+    {
+      "id": "phil-easy-14",
+      "text": "What did Paul say he was doing regarding his Christian life?",
+      "options": [
+        "Relaxing and enjoying it",
+        "Pressing on toward the goal",
+        "Teaching others about it",
+        "Writing books about it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philippians 3:12-14"
+    },
+    {
+      "id": "phil-easy-15",
+      "text": "What did Paul say is our citizenship?",
+      "options": [
+        "Rome",
+        "Israel",
+        "Heaven",
+        "The Church"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 3:20"
+    },
+    {
+      "id": "phil-easy-16",
+      "text": "What women did Paul urge to agree with each other?",
+      "options": [
+        "Mary and Martha",
+        "Priscilla and Aquila",
+        "Euodia and Syntyche",
+        "Lydia and Phoebe"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 4:2"
+    },
+    {
+      "id": "phil-easy-17",
+      "text": "What did Paul say we should do instead of being anxious?",
+      "options": [
+        "Work harder",
+        "Pray with thanksgiving",
+        "Fast more",
+        "Give more money"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philippians 4:6"
+    },
+    {
+      "id": "phil-easy-18",
+      "text": "What did Paul say would guard our hearts and minds in Christ Jesus?",
+      "options": [
+        "Angels",
+        "The Holy Spirit",
+        "The peace of God",
+        "Scripture"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 4:7"
+    },
+    {
+      "id": "phil-easy-19",
+      "text": "What types of things did Paul tell the Philippians to think about?",
+      "options": [
+        "Things that are true, honorable, just, pure, lovely, commendable",
+        "Things that are wealthy, powerful, and prestigious",
+        "Things that are easy, comfortable, and pleasant",
+        "Things that are traditional, familiar, and ancient"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Philippians 4:8"
+    },
+    {
+      "id": "phil-easy-20",
+      "text": "What did Paul say he had learned to be in any situation?",
+      "options": [
+        "Hopeful",
+        "Prayerful",
+        "Content",
+        "Thankful"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philippians 4:11-12"
+    }
+  ]
+}

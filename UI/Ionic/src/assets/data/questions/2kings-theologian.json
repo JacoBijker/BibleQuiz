@@ -1,0 +1,286 @@
+{
+  "bookId": "2kings",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "2kings-theologian-1",
+      "text": "What theological message is conveyed by Elijah's ascension to heaven without dying?",
+      "options": [
+        "That the righteous need not fear death",
+        "That some individuals can achieve bodily immortality",
+        "That God has sovereign authority over life and death, and can translate His servants directly to heaven",
+        "That prophets have supernatural powers to control their destiny"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 2:11-12"
+      ,"explanation": "Elijah's ascension without dying is a unique event in Scripture, paralleling only Enoch (Genesis 5:24). This event demonstrates God's sovereign authority over life and death, showing that He is not bound by natural processes. It also foreshadows the hope of resurrection and the ultimate victory over death promised to believers (see 1 Corinthians 15:51-54). Elijah's translation to heaven is not about human achievement or prophetic power, but about God's ability to redeem and transform. It affirms that the righteous need not fear death, for God holds ultimate authority over it. This event also serves as a sign of Elijah's prophetic authority and God's ongoing work through His chosen servants, pointing forward to Christ's own ascension and the promise of eternal life."
+    },
+    {
+      "id": "2kings-theologian-2",
+      "text": "What does the 'double portion' that Elisha requested from Elijah symbolize?",
+      "options": [
+        "Twice the power of Elijah",
+        "The inheritance rights of a firstborn son, indicating legitimate succession",
+        "A doubling of his prophetic ministry duration",
+        "Greater spiritual insight than Elijah possessed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 2:9"
+      ,"explanation": "Elisha's request for a 'double portion' is not a request for twice the power, but for the inheritance rights of a firstborn son (Deuteronomy 21:17). In ancient Israel, the firstborn received a double share, symbolizing legitimate succession. Elisha's request affirms the biblical principle that spiritual leadership is not about personal ambition or power, but about God's calling and legitimate succession. Elijah's response—'if you see me when I am taken from you, it will be yours'—shows that the transfer of prophetic authority is determined by God, not by human manipulation. This passage also points to the continuity of God's work through successive generations, and the importance of faithful succession in spiritual leadership."
+    },
+    {
+      "id": "2kings-theologian-3",
+      "text": "What theological significance can be drawn from the healing of Naaman?",
+      "options": [
+        "God's power is limited to Israel's geographical boundaries",
+        "Divine healing is directly proportional to one's social status",
+        "God's grace extends beyond Israel to all nations, foreshadowing the universal scope of salvation",
+        "Physical cleansing is more important than spiritual transformation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 5:1-19"
+      ,"explanation": "Naaman's healing is theologically significant because it demonstrates that God's grace and power are not limited to Israel, but extend to all nations. Naaman, a foreigner and enemy commander, is healed when he humbles himself and obeys God's prophet. This foreshadows the universal scope of salvation, later fulfilled in Christ (Luke 4:27). The story also challenges exclusivist attitudes, showing that faith and obedience, not ethnicity or status, are what matter to God. Naaman's confession—'Now I know that there is no God in all the world except in Israel'—testifies to God's desire to reveal Himself to all peoples. This account affirms the Bible's message that God's redemptive plan is for all nations, not just one group."
+    },
+    {
+      "id": "2kings-theologian-4",
+      "text": "What theological principle is illustrated by Gehazi's punishment with leprosy?",
+      "options": [
+        "The inevitability of suffering for all humans",
+        "That divine judgment is arbitrary and unpredictable",
+        "The danger of attempting to profit from God's free grace and the consequences of dishonesty in spiritual service",
+        "That prophets have the power to curse those who displease them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 5:20-27"
+      ,"explanation": "Gehazi's punishment with leprosy illustrates the danger of attempting to profit from God's free grace and the consequences of dishonesty in spiritual service. Elisha refuses Naaman's gifts to show that God's healing cannot be bought or sold. Gehazi's greed and deception bring judgment, demonstrating that those who serve God must do so with integrity and selflessness. This story warns against the commercialization of spiritual gifts and the temptation to use ministry for personal gain. It also affirms that God's grace is freely given, and that attempts to manipulate or profit from it are contrary to His character. The narrative upholds the principle that spiritual leaders are held to a high standard of honesty and humility."
+    },
+    {
+      "id": "2kings-theologian-5",
+      "text": "What theological understanding is conveyed through the vision of horses and chariots of fire surrounding Elisha?",
+      "options": [
+        "That spiritual realities are more powerful than physical forces",
+        "That God's unseen protective presence surrounds His servants even when they appear vulnerable",
+        "That angels have physical forms when they manifest on earth",
+        "That prophets have the ability to manipulate spiritual forces"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 6:15-17"
+      ,"explanation": "The vision of horses and chariots of fire surrounding Elisha reveals that God's unseen protective presence surrounds His servants, even when they appear vulnerable. This event teaches that spiritual realities are more powerful than physical forces, and that believers can trust in God's protection even when circumstances seem dire. Elisha's prayer for his servant's eyes to be opened underscores the importance of spiritual perception and faith. The narrative encourages believers to look beyond visible threats and trust in God's sovereign care. It also affirms the reality of the spiritual realm and God's active involvement in the lives of His people."
+    },
+    {
+      "id": "2kings-theologian-6",
+      "text": "What theological theme is embodied in the miracle of the floating axhead?",
+      "options": [
+        "God's concern with the seemingly insignificant details of human life",
+        "The supernatural powers available to all believers",
+        "The superiority of Israel's God over other deities",
+        "The symbolic restoration of what was lost in Eden"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "2 Kings 6:1-7"
+      ,"explanation": "The miracle of the floating axhead demonstrates that God cares about the seemingly insignificant details of human life. The loss of the borrowed axhead was a serious problem for the prophets, yet God intervenes to restore it. This story affirms that nothing is too small for God's concern, and that He is both transcendent and immanent—sovereign over all creation, yet intimately involved in the lives of His people. The narrative also illustrates the principle that God's power is not limited to grand miracles, but is present in everyday needs. It encourages believers to bring all concerns, great and small, to God in prayer."
+    },
+    {
+      "id": "2kings-theologian-7",
+      "text": "What does Elisha's treatment of the captured Aramean army demonstrate about divine justice?",
+      "options": [
+        "That enemies should always be destroyed",
+        "That mercy can sometimes achieve what violence cannot, reflecting God's redemptive purpose",
+        "That strategic military advantage should be maintained at all costs",
+        "That God's servants should always avoid bloodshed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 6:21-23"
+      ,"explanation": "Elisha's treatment of the captured Aramean army demonstrates that mercy can sometimes achieve what violence cannot, reflecting God's redemptive purpose. Instead of executing the captives, Elisha instructs the king to feed them and send them home, resulting in peace. This act of mercy reflects God's character and foreshadows Jesus' teaching to love one's enemies (Matthew 5:44). The story challenges the assumption that justice always requires retribution, and shows that God's ways often subvert human expectations. It affirms that divine justice includes mercy, and that God's redemptive purposes are advanced through acts of compassion and forgiveness."
+    },
+    {
+      "id": "2kings-theologian-8",
+      "text": "What theological principle is illustrated by the story of the four lepers who discovered the abandoned Aramean camp?",
+      "options": [
+        "God often uses the marginalized and outcasts to accomplish His purposes",
+        "Courage is more important than faith",
+        "Desperate situations require desperate measures",
+        "Self-preservation should be one's highest priority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "2 Kings 7:3-16"
+      ,"explanation": "The story of the four lepers who discovered the abandoned Aramean camp illustrates that God often uses the marginalized and outcasts to accomplish His purposes. The lepers, considered unclean and excluded from society, become the bearers of good news and instruments of deliverance for the entire city. This narrative affirms the biblical theme that God chooses the weak and despised to shame the strong (1 Corinthians 1:27-29). It also challenges social prejudices and calls believers to recognize the value and potential of every person, regardless of status. The story demonstrates that God's grace is not limited by human boundaries or expectations."
+    },
+    {
+      "id": "2kings-theologian-9",
+      "text": "What theological significance can be found in Jehu's destruction of Baal worship in Israel?",
+      "options": [
+        "The importance of religious uniformity in society",
+        "That violence is justified when removing false religion",
+        "God's judgment against idolatry and fulfillment of prophecy, though Jehu's methods and motives were questionable",
+        "That political leaders should determine religious practices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 10:18-31"
+      ,"explanation": "Jehu's destruction of Baal worship in Israel fulfills God's judgment against idolatry and the prophetic word spoken through Elijah. However, the narrative also notes that Jehu did not turn away from the sins of Jeroboam, and his motives and methods were questionable. This story illustrates that God can use flawed individuals to accomplish His purposes, but also holds them accountable for their actions. The account warns against zeal without discernment and the danger of pursuing religious reform for personal or political gain. It affirms that true worship requires both right action and right motive, and that God's judgment is just and impartial."
+    },
+    {
+      "id": "2kings-theologian-10",
+      "text": "What theological message is conveyed through the resurrection of the man who touched Elisha's bones?",
+      "options": [
+        "That relics possess miraculous powers",
+        "That God's power transcends death and that His work through His prophets continues beyond their lifetime",
+        "That burial places should be venerated",
+        "That Elisha was more powerful in death than in life"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 13:20-21"
+      ,"explanation": "The resurrection of the man who touched Elisha's bones demonstrates that God's power transcends death and that His work through His prophets continues beyond their lifetime. The miracle is not about the power of relics, but about God's sovereign ability to give life. It affirms the biblical hope of resurrection and the continuity of God's redemptive work. The story also serves as a sign of Elisha's prophetic authority and God's ongoing presence with His people. It encourages believers to trust in God's power over death and to recognize that His purposes are not limited by human mortality."
+    },
+    {
+      "id": "2kings-theologian-11",
+      "text": "What theological understanding about divine sovereignty is conveyed through Hezekiah's prayer and the defeat of the Assyrian army?",
+      "options": [
+        "That prayer always results in military victory",
+        "That God intervenes in history to defend His name and His covenant people against blasphemous challengers",
+        "That righteous kings will always triumph over their enemies",
+        "That angels routinely intervene in human conflicts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 19:14-37"
+      ,"explanation": "Hezekiah's prayer and the defeat of the Assyrian army reveal that God intervenes in history to defend His name and His covenant people against blasphemous challengers. The narrative emphasizes God's sovereignty and faithfulness to His promises. Hezekiah's reliance on prayer and God's deliverance demonstrate that victory comes not from human strength, but from divine intervention. The story affirms that God is actively involved in the affairs of nations and that His purposes will prevail. It also encourages believers to trust in God's power and to seek Him in times of crisis."
+    },
+    {
+      "id": "2kings-theologian-12",
+      "text": "What theological understanding of divine judgment is demonstrated in the fall of Samaria and the exile of the northern kingdom?",
+      "options": [
+        "That God punishes without warning",
+        "That judgment comes arbitrarily after a set time period",
+        "That persistent covenant unfaithfulness and idolatry ultimately result in judgment, despite repeated warnings through prophets",
+        "That military defeat is always a sign of God's displeasure"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 17:7-23"
+      ,"explanation": "The fall of Samaria and the exile of the northern kingdom demonstrate that persistent covenant unfaithfulness and idolatry ultimately result in judgment, despite repeated warnings through prophets. God is patient and merciful, but His justice requires that sin be addressed. The narrative affirms the biblical principle that judgment is not arbitrary, but the consequence of rejecting God's covenant. It also serves as a warning to future generations about the seriousness of idolatry and the importance of faithfulness. The story upholds the integrity of God's character—He is both merciful and just."
+    },
+    {
+      "id": "2kings-theologian-13",
+      "text": "What theological principle is illustrated in the story of King Josiah's reforms?",
+      "options": [
+        "That political power should be used to enforce religious compliance",
+        "That external religious reform is sufficient for spiritual renewal",
+        "That rediscovery and obedience to God's Word leads to spiritual reformation, even if ultimate judgment is delayed rather than averted",
+        "That destruction of idols guarantees national blessing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 22:1-23:30"
+      ,"explanation": "King Josiah's reforms illustrate that rediscovery and obedience to God's Word leads to spiritual reformation, even if ultimate judgment is delayed rather than averted. The narrative shows that external religious reform is not sufficient; true renewal requires heartfelt obedience to God's commands. Josiah's response to the Book of the Law demonstrates humility and repentance, qualities that God honors. The story affirms the transformative power of Scripture and the importance of aligning one's life with God's revealed will. It also warns that national or communal reform does not guarantee the removal of all consequences, but it does bring blessing and renewal."
+    },
+    {
+      "id": "2kings-theologian-14",
+      "text": "What theological significance can be drawn from God extending Hezekiah's life by fifteen years?",
+      "options": [
+        "That God is bound to answer prayer exactly as requested",
+        "That divine decrees are changeable based on human requests",
+        "That God sovereignly responds to sincere prayer while maintaining His purposes, demonstrating both divine mercy and human responsibility",
+        "That righteous kings deserve longer lives than others"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 20:1-11"
+      ,"explanation": "God's extension of Hezekiah's life by fifteen years demonstrates that God sovereignly responds to sincere prayer while maintaining His purposes. The narrative shows that divine decrees are not mechanical or impersonal, but reflect a dynamic relationship between God and His people. Hezekiah's prayer is answered, but the extension of his life also brings new challenges. The story affirms both divine mercy and human responsibility, and encourages believers to seek God earnestly in prayer. It also illustrates that God's answers may include both blessing and testing, and that His purposes are ultimately for the good of His people."
+    },
+    {
+      "id": "2kings-theologian-15",
+      "text": "What theological message is conveyed through the account of the syncretistic worship developed by the foreigners settled in Samaria?",
+      "options": [
+        "That all religious expressions are equally valid approaches to God",
+        "That geographical location determines which god should be worshipped",
+        "That true worship of Yahweh cannot be combined with other religious practices but requires exclusive devotion",
+        "That religious instruction alone is sufficient to produce true faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 17:24-41"
+      ,"explanation": "The account of syncretistic worship in Samaria demonstrates that true worship of Yahweh cannot be combined with other religious practices but requires exclusive devotion. The narrative warns against the dangers of mixing faith in God with elements of other religions, a recurring problem in Israel's history. It affirms the biblical principle that God is jealous for His people's exclusive loyalty (Exodus 20:3-5). The story also shows that religious instruction alone is not sufficient to produce true faith; genuine worship requires a transformed heart. This passage calls believers to examine their own practices and to pursue wholehearted devotion to God."
+    },
+    {
+      "id": "2kings-theologian-16",
+      "text": "What theological understanding about prophetic ministry is illustrated by Elisha's final prophecy to King Joash?",
+      "options": [
+        "That prophets can determine political outcomes",
+        "That symbolic actions can convey spiritual truths and that half-hearted commitment limits divine blessing",
+        "That kings should always follow prophetic guidance exactly",
+        "That prophets have the ability to control military success"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 13:14-19"
+      ,"explanation": "Elisha's final prophecy to King Joash illustrates that symbolic actions can convey spiritual truths and that half-hearted commitment limits divine blessing. Joash's lack of zeal in striking the ground with arrows results in limited victory, demonstrating that God's blessings are often proportional to the faith and commitment of His people. The story affirms the importance of wholehearted devotion and responsiveness to God's word. It also highlights the role of prophetic symbolism in communicating spiritual realities. The narrative encourages believers to pursue God with passion and to respond fully to His guidance."
+    },
+    {
+      "id": "2kings-theologian-17",
+      "text": "What theological significance can be found in King Manasseh's repentance and partial restoration, as referenced in 2 Chronicles?",
+      "options": [
+        "That God's judgment can be completely averted through repentance",
+        "That personal repentance guarantees national deliverance",
+        "That even the most wicked individuals can experience God's forgiveness, though the consequences of sin may endure",
+        "That repentance is only meaningful if it occurs early in life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 21:1-18, 2 Chronicles 33:10-20"
+      ,"explanation": "King Manasseh's repentance and partial restoration demonstrate that even the most wicked individuals can experience God's forgiveness, though the consequences of sin may endure. Manasseh's story is remarkable for the depth of his evil and the reality of his repentance. While God forgives him, the nation still suffers the effects of his earlier actions. This narrative affirms the biblical principle that God's grace is available to all who repent, but also that sin has lasting consequences. It encourages hope for redemption, even for those who seem farthest from God, and warns against presuming upon grace."
+    },
+    {
+      "id": "2kings-theologian-18",
+      "text": "What does the fall of Jerusalem to Babylon reveal about the Davidic covenant?",
+      "options": [
+        "That God's promises to David were conditional and temporary",
+        "That the covenant was permanently nullified due to disobedience",
+        "That the covenant would be fulfilled in unexpected ways through future restoration, pointing to messianic fulfillment",
+        "That human kings were never part of God's plan for Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 25:1-21"
+      ,"explanation": "The fall of Jerusalem to Babylon reveals that the Davidic covenant would be fulfilled in unexpected ways through future restoration, pointing to messianic fulfillment. The apparent end of the Davidic line is not the end of God's promises; rather, it sets the stage for the coming of the Messiah, who would establish an everlasting kingdom (see Jeremiah 33:14-17, Luke 1:32-33). The narrative affirms that God's promises are not nullified by human failure, but are ultimately fulfilled in Christ. It encourages believers to trust in God's faithfulness, even when circumstances seem hopeless."
+    },
+    {
+      "id": "2kings-theologian-19",
+      "text": "What theological message is conveyed by the release of King Jehoiachin from prison in Babylon?",
+      "options": [
+        "That captivity was never God's intention for His people",
+        "That political allies are essential for divine blessing",
+        "That divine mercy continues even in exile, providing a glimpse of hope for future restoration",
+        "That God rewards patient endurance with physical comfort"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Kings 25:27-30"
+      ,"explanation": "The release of King Jehoiachin from prison in Babylon conveys that divine mercy continues even in exile, providing a glimpse of hope for future restoration. This event, though seemingly minor, is a sign that God's promises to David are not forgotten. It foreshadows the eventual return from exile and the restoration of God's people. The narrative affirms that God's grace is present even in times of judgment and that hope remains for those who trust in Him. It encourages believers to look for signs of God's faithfulness, even in difficult circumstances."
+    },
+    {
+      "id": "2kings-theologian-20",
+      "text": "What theological principle regarding leadership succession is illustrated in the transition from Elijah to Elisha?",
+      "options": [
+        "That spiritual authority is transferred through human appointment",
+        "That divine calling and empowerment are essential for spiritual leadership, not merely human designation",
+        "That younger leaders always surpass their predecessors",
+        "That prophetic succession should follow familial lines"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Kings 2:1-15"
+      ,"explanation": "The transition from Elijah to Elisha illustrates that divine calling and empowerment are essential for spiritual leadership, not merely human designation. Elijah's mantle is passed to Elisha as a sign of God's choice and the Spirit's empowerment. The narrative affirms that spiritual authority comes from God, not from human appointment or succession. It also highlights the importance of mentoring and preparation in leadership transitions. The story encourages believers to seek God's calling and empowerment for service, and to recognize that true leadership is a matter of divine initiative and grace."
+    }
+  ]
+}

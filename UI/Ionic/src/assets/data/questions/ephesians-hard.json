@@ -1,0 +1,266 @@
+{
+  "bookId": "ephesians",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "eph-hard-1",
+      "text": "In Ephesians 1, what specific blessing does Paul say we have received 'according to the riches of his grace'?",
+      "options": [
+        "Adoption as sons",
+        "Redemption through his blood, the forgiveness of our trespasses",
+        "The mystery of his will",
+        "The sealing of the Holy Spirit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 1:7"
+    },
+    {
+      "id": "eph-hard-2",
+      "text": "According to Ephesians 1, when were believers predestined for adoption?",
+      "options": [
+        "Before the foundation of the world",
+        "After the fall of Adam",
+        "In the fullness of time",
+        "When Christ came to earth"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ephesians 1:4-5"
+    },
+    {
+      "id": "eph-hard-3",
+      "text": "In Ephesians 1, what specific future event is mentioned as the time when our inheritance will be fully realized?",
+      "options": [
+        "The Second Coming",
+        "The judgment day",
+        "The redemption of our bodies",
+        "The redemption of God's possession"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ephesians 1:14"
+    },
+    {
+      "id": "eph-hard-4",
+      "text": "In Ephesians 2, what does Paul say we are being built into?",
+      "options": [
+        "A temple in the Lord",
+        "A dwelling place for God by the Spirit",
+        "The body of Christ",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ephesians 2:21-22"
+    },
+    {
+      "id": "eph-hard-5",
+      "text": "According to Ephesians 2, what has Christ done with the dividing wall of hostility?",
+      "options": [
+        "Lowered it",
+        "Broken it down",
+        "Rebuilt it",
+        "Strengthened it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 2:14"
+    },
+    {
+      "id": "eph-hard-6",
+      "text": "In Ephesians 3, to whom does Paul say this grace was given?",
+      "options": [
+        "To all believers",
+        "To the least of all the saints",
+        "To the apostles and prophets",
+        "To those who were far off"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 3:8"
+    },
+    {
+      "id": "eph-hard-7",
+      "text": "According to Ephesians 3, what does Paul want the Ephesians to comprehend with all the saints?",
+      "options": [
+        "The doctrines of grace",
+        "The mystery of Christ",
+        "The breadth, length, height, and depth of Christ's love",
+        "The wisdom of God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ephesians 3:18"
+    },
+    {
+      "id": "eph-hard-8",
+      "text": "In Ephesians 4, what does Paul say mature believers will no longer be?",
+      "options": [
+        "Conformed to this world",
+        "Children, tossed to and fro by the waves",
+        "Ignorant of spiritual gifts",
+        "Concerned with worldly things"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 4:14"
+    },
+    {
+      "id": "eph-hard-9",
+      "text": "According to Ephesians 4, what specific truth does Paul say grows the body of Christ?",
+      "options": [
+        "Speaking the truth in love",
+        "Unity of the Spirit",
+        "Knowledge of the Son of God",
+        "The measure of Christ's gift"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ephesians 4:15-16"
+    },
+    {
+      "id": "eph-hard-10",
+      "text": "In Ephesians 4, what reason does Paul give for why we should not let the sun go down on our anger?",
+      "options": [
+        "It will disrupt your sleep",
+        "It gives opportunity to the devil",
+        "It disrupts church unity",
+        "It harms your witness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 4:26-27"
+    },
+    {
+      "id": "eph-hard-11",
+      "text": "According to Ephesians 5, what are the three specific ways believers express being filled with the Spirit?",
+      "options": [
+        "Praying, fasting, and giving",
+        "Addressing one another in psalms, hymns, and spiritual songs",
+        "Speaking, singing, and giving thanks",
+        "Loving, serving, and submitting"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ephesians 5:19-20"
+    },
+    {
+      "id": "eph-hard-12",
+      "text": "In Ephesians 5, to what Old Testament passage does Paul allude when discussing marriage?",
+      "options": [
+        "Genesis 1:27",
+        "Genesis 2:24",
+        "Proverbs 31",
+        "Song of Solomon 8:6-7"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 5:31"
+    },
+    {
+      "id": "eph-hard-13",
+      "text": "According to Ephesians 5, what specific instruction does Paul give to husbands about how to love their wives?",
+      "options": [
+        "Provide for them materially",
+        "Lead them spiritually",
+        "Nourish and cherish them as their own bodies",
+        "Submit to them in love"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ephesians 5:28-29"
+    },
+    {
+      "id": "eph-hard-14",
+      "text": "In Ephesians 6, what specific promise does Paul connect to honoring parents?",
+      "options": [
+        "You will be blessed",
+        "Your days will be many",
+        "It may go well with you and you may live long in the land",
+        "Your children will honor you"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:2-3"
+    },
+    {
+      "id": "eph-hard-15",
+      "text": "According to Ephesians 6, what are masters reminded about their own Master?",
+      "options": [
+        "He is merciful and kind",
+        "He is coming soon",
+        "He shows no partiality",
+        "He rewards good service"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:9"
+    },
+    {
+      "id": "eph-hard-16",
+      "text": "In Ephesians 6, what does Paul say the breastplate of righteousness protects?",
+      "options": [
+        "The heart",
+        "The chest",
+        "The vital organs",
+        "Paul doesn't specify what it protects"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:14"
+    },
+    {
+      "id": "eph-hard-17",
+      "text": "According to Ephesians 6, what are we to take up to extinguish the flaming darts of the evil one?",
+      "options": [
+        "The helmet of salvation",
+        "The shield of faith",
+        "The sword of the Spirit",
+        "The belt of truth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:16"
+    },
+    {
+      "id": "eph-hard-18",
+      "text": "In Ephesians 6, for what specific group does Paul ask the Ephesians to pray?",
+      "options": [
+        "All the saints",
+        "Government leaders",
+        "The lost",
+        "Paul himself"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:19-20"
+    },
+    {
+      "id": "eph-hard-19",
+      "text": "According to Ephesians 6, whom did Paul send to the Ephesians to inform them about his circumstances?",
+      "options": [
+        "Timothy",
+        "Tychicus",
+        "Epaphras",
+        "Aristarchus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ephesians 6:21-22"
+    },
+    {
+      "id": "eph-hard-20",
+      "text": "In Ephesians 1, what does Paul specifically say was made known to us?",
+      "options": [
+        "The gospel of salvation",
+        "The way of righteousness",
+        "The mystery of his will",
+        "The plan of redemption"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ephesians 1:9"
+    }
+  ]
+}

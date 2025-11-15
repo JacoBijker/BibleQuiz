@@ -1,0 +1,41 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/campaign"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="serif-font">Quiz Setup: {{ bookName }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding quiz-setup-content">
+  <div>
+    <div class="scripture-quote">
+      "We demolish arguments and every pretension that sets itself up against the knowledge of God, and we take captive every thought to make it obedient to Christ." - 2 Corinthians 10:5
+    </div>
+
+
+    <div class="difficulty-options">
+      @for (option of difficultyOptions; track option.value) {
+      <ion-card class="difficulty-card" [class.selected]="selectedDifficulty === option.value"
+        (click)="selectDifficulty(option.value)">
+        <ion-card-header>
+          <ion-card-title class="serif-font">
+            {{ option.label }}
+          </ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          {{ option.description }}
+        </ion-card-content>
+      </ion-card>
+      }
+    </div>
+
+    <div class="start-button-container">
+      <ion-button expand="block" size="large" class="start-quiz-button" [disabled]="!selectedDifficulty"
+        (click)="startQuiz()">
+        <ion-icon name="play" slot="start"></ion-icon>
+        Start Quiz
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

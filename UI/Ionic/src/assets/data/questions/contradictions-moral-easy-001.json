@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-moral-001",
+      "text": "What moral contradiction exists between the sixth commandment and God's commands regarding the Canaanites?",
+      "options": [
+        "\"You shall not murder\" (Exodus 20:13) vs commanded genocide of Canaanites (Deuteronomy 7:1-2)",
+        "Both commands are perfectly consistent with divine justice",
+        "The commandment only applied to fellow Israelites, not enemies",
+        "The Canaanite destruction was purely metaphorical"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 20:13; Deuteronomy 7:1-2"
+    },
+    {
+      "id": "cont-moral-002",
+      "text": "How do biblical slavery regulations contradict principles of human equality?",
+      "options": [
+        "Leviticus 25:44-46 permits owning slaves forever vs Galatians 3:28 declaring all equal in Christ",
+        "The Bible consistently condemns all forms of slavery throughout",
+        "Ancient slavery was completely different from modern slavery",
+        "Paul's teachings only applied to spiritual equality, not social"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 25:44-46; Galatians 3:28"
+    },
+    {
+      "id": "cont-moral-003",
+      "text": "What contradiction exists regarding women's roles in biblical teaching?",
+      "options": [
+        "Women prophesying and leading (Judges 4:4, Acts 21:9) vs women being silent in church (1 Corinthians 14:34)",
+        "The Bible presents a completely consistent view of women's roles",
+        "All leadership roles were temporary exceptions to the general rule",
+        "Different contexts explain away all apparent contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Judges 4:4; Acts 21:9; 1 Corinthians 14:34"
+    },
+    {
+      "id": "cont-moral-004",
+      "text": "How does biblical marriage teaching present contradictory standards?",
+      "options": [
+        "Polygamy practiced by godly men (David, Solomon) vs Jesus teaching monogamy (Matthew 19:3-9)",
+        "All biblical marriages followed identical monogamous patterns",
+        "Polygamy was always condemned as sinful in the Old Testament",
+        "Jesus was only speaking about divorce, not marriage structure"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 5:13; 1 Kings 11:3; Matthew 19:3-9"
+    },
+    {
+      "id": "cont-moral-005",
+      "text": "What moral contradiction exists regarding truthfulness in the Bible?",
+      "options": [
+        "\"You shall not bear false witness\" (Exodus 20:16) vs Rahab blessed for lying (Joshua 2:4-6, Hebrews 11:31)",
+        "The Bible never presents lying in a positive light",
+        "Rahab was condemned for her deception in the text",
+        "The commandment only applied to legal testimony, not wartime deception"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 20:16; Joshua 2:4-6; Hebrews 11:31"
+    },
+    {
+      "id": "cont-moral-006",
+      "text": "How do divine actions contradict principles of justice and mercy?",
+      "options": [
+        "God destroying innocent children in floods/plagues vs being described as perfectly just and merciful",
+        "All divine judgments perfectly balance justice and mercy",
+        "Children who died were not truly innocent",
+        "Divine justice operates by different standards than human justice"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 7:21-23; Exodus 12:29; Psalm 89:14"
+    },
+    {
+      "id": "cont-moral-007",
+      "text": "What contradiction exists in teachings about enemies?",
+      "options": [
+        "\"Love your enemies\" (Matthew 5:44) vs imprecatory psalms calling for enemies' destruction (Psalm 109:8-15)",
+        "Both teachings apply to different types of enemies",
+        "The Psalms never actually call for harm to enemies",
+        "Jesus was only speaking about personal relationships, not national enemies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:44; Psalm 109:8-15"
+    },
+    {
+      "id": "cont-moral-008",
+      "text": "How do biblical teachings about violence present contradictory messages?",
+      "options": [
+        "\"Blessed are the peacemakers\" (Matthew 5:9) vs \"I have not come to bring peace but a sword\" (Matthew 10:34)",
+        "Both statements refer to the same type of peace",
+        "Jesus was speaking purely metaphorically about the sword",
+        "Peacemaking and bringing division are perfectly compatible"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:9; Matthew 10:34"
+    },
+    {
+      "id": "cont-moral-009",
+      "text": "What moral contradiction exists regarding forgiveness?",
+      "options": [
+        "\"Forgive seventy-seven times\" (Matthew 18:22) vs God showing no mercy to certain sins (Hebrews 6:4-6)",
+        "Divine and human forgiveness operate by identical principles",
+        "The Hebrews passage doesn't actually discuss forgiveness",
+        "Both passages teach unlimited forgiveness for all sins"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 18:22; Hebrews 6:4-6"
+    },
+    {
+      "id": "cont-moral-010",
+      "text": "How do biblical teachings about wealth present contradictory moral standards?",
+      "options": [
+        "\"Sell everything and give to the poor\" (Luke 18:22) vs God blessing righteous people with wealth (Job 42:10)",
+        "The Bible consistently teaches that wealth is always sinful",
+        "Jesus was only speaking to one specific rich young ruler",
+        "Wealth and poverty are presented as morally equivalent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Luke 18:22; Job 42:10; Proverbs 10:22"
+    }
+  ]
+}

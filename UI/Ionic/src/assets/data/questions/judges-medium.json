@@ -1,0 +1,266 @@
+{
+  "bookId": "judges",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "judg-medium-1",
+      "text": "What was the name of Gideon's son who became king after killing his brothers?",
+      "options": [
+        "Jotham",
+        "Abimelech",
+        "Jephthah",
+        "Obed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Judges 9:1-6"
+    },
+    {
+      "id": "judg-medium-2",
+      "text": "How many sons did Gideon have?",
+      "options": [
+        "10",
+        "50",
+        "70",
+        "100"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 8:30"
+    },
+    {
+      "id": "judg-medium-3",
+      "text": "What test did Gideon use to select his 300 men?",
+      "options": [
+        "Those who were not afraid",
+        "Those who could run the fastest",
+        "Those who lapped water like a dog rather than kneeling to drink",
+        "Those who could hit a target with a sling"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 7:5-7"
+    },
+    {
+      "id": "judg-medium-4",
+      "text": "What was another name for Gideon?",
+      "options": [
+        "Jerubaal",
+        "Joash",
+        "Jerubbesheth",
+        "Jezreel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Judges 6:32"
+    },
+    {
+      "id": "judg-medium-5",
+      "text": "What sign did God give Gideon when he destroyed the altar of Baal?",
+      "options": [
+        "Fire came down from heaven",
+        "There was a heavy rainfall",
+        "An earthquake shook the ground",
+        "No one discovered it was him despite searching"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Judges 6:27-32"
+    },
+    {
+      "id": "judg-medium-6",
+      "text": "Who was the commander of Jabin's army whom Deborah and Barak fought against?",
+      "options": [
+        "Oreb",
+        "Zeeb",
+        "Sisera",
+        "Zebah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 4:2"
+    },
+    {
+      "id": "judg-medium-7",
+      "text": "What was unusual about Ehud that helped him assassinate King Eglon?",
+      "options": [
+        "He was very tall",
+        "He was left-handed",
+        "He was related to the king",
+        "He was invisible to guards"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Judges 3:15-21"
+    },
+    {
+      "id": "judg-medium-8",
+      "text": "What did Jephthah's daughter ask for before her father fulfilled his vow?",
+      "options": [
+        "To be released from the vow",
+        "To be married first",
+        "Two months to roam the hills and weep with her friends",
+        "To offer a substitute sacrifice"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 11:37-38"
+    },
+    {
+      "id": "judg-medium-9",
+      "text": "What word could the Ephraimites not pronounce correctly, which was used to identify them?",
+      "options": [
+        "Shibboleth",
+        "Meholath",
+        "Ephraim",
+        "Jordan"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Judges 12:5-6"
+    },
+    {
+      "id": "judg-medium-10",
+      "text": "How much money did the Philistines offer Delilah to betray Samson?",
+      "options": [
+        "100 pieces of silver",
+        "500 pieces of silver",
+        "1,100 pieces of silver each",
+        "3,000 pieces of silver"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 16:5"
+    },
+    {
+      "id": "judg-medium-11",
+      "text": "What did the angel of the Lord tell Samson's mother about raising him?",
+      "options": [
+        "He must never eat unclean food or drink wine",
+        "He must be raised in the temple",
+        "He must train with weapons daily",
+        "He must marry a Philistine woman"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Judges 13:4-5"
+    },
+    {
+      "id": "judg-medium-12",
+      "text": "What was the name of the place where Samson prayed for water and God provided it from a hollow place?",
+      "options": [
+        "En Hakkore",
+        "Lehi",
+        "Ramath Lehi",
+        "Etam"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Judges 15:18-19"
+    },
+    {
+      "id": "judg-medium-13",
+      "text": "How did Abimelech die?",
+      "options": [
+        "Killed in battle",
+        "A woman dropped a millstone on his head from a tower",
+        "Poisoned by his servants",
+        "Struck by lightning"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Judges 9:53-54"
+    },
+    {
+      "id": "judg-medium-14",
+      "text": "What did the men of Succoth refuse to give Gideon and his men?",
+      "options": [
+        "Weapons",
+        "Shelter",
+        "Bread",
+        "Information"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 8:5-6"
+    },
+    {
+      "id": "judg-medium-15",
+      "text": "What did Gideon do to punish the men of Succoth?",
+      "options": [
+        "He killed them all",
+        "He destroyed their city",
+        "He disciplined them with desert thorns and briers",
+        "He made them his servants"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 8:16"
+    },
+    {
+      "id": "judg-medium-16",
+      "text": "What miracle did the angel perform when Gideon offered a sacrifice?",
+      "options": [
+        "Made water flow from a rock",
+        "Touched the offering with his staff and consumed it with fire",
+        "Multiplied the food",
+        "Made the sun stand still"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Judges 6:21"
+    },
+    {
+      "id": "judg-medium-17",
+      "text": "How many judges are named in the book of Judges?",
+      "options": [
+        "7",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 3-16"
+    },
+    {
+      "id": "judg-medium-18",
+      "text": "What tribe did Micah hire a Levite from to be his personal priest?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Ephraim",
+        "Dan"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Judges 17:7-13"
+    },
+    {
+      "id": "judg-medium-19",
+      "text": "What tribe moved north and captured the city of Laish?",
+      "options": [
+        "Naphtali",
+        "Asher",
+        "Dan",
+        "Zebulun"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Judges 18:27-29"
+    },
+    {
+      "id": "judg-medium-20",
+      "text": "What did the men of Israel do to provide wives for the remaining Benjamites?",
+      "options": [
+        "They attacked Jabesh Gilead and took their virgins",
+        "They allowed them to capture girls dancing at Shiloh",
+        "They arranged marriages with foreign women",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Judges 21:8-23"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "2timothy",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "2timothy-easy-1",
+      "text": "Who wrote the book of 2 Timothy?",
+      "options": [
+        "Peter",
+        "Paul",
+        "John",
+        "Luke"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:1"
+    },
+    {
+      "id": "2timothy-easy-2",
+      "text": "To whom was 2 Timothy written?",
+      "options": [
+        "Timothy",
+        "Titus",
+        "Philemon",
+        "Barnabas"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:2"
+    },
+    {
+      "id": "2timothy-easy-3",
+      "text": "How does Paul describe Timothy in 2 Timothy 1:2?",
+      "options": [
+        "My brother",
+        "My dear son",
+        "My fellow worker",
+        "My friend"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:2"
+    },
+    {
+      "id": "2timothy-easy-4",
+      "text": "Whose faith does Paul recall when he mentions Timothy's sincere faith?",
+      "options": [
+        "Timothy's father and mother",
+        "His grandmother Lois and mother Eunice",
+        "His grandfather and father",
+        "His aunts and uncles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:5"
+    },
+    {
+      "id": "2timothy-easy-5",
+      "text": "What gift did Timothy receive through the laying on of Paul's hands?",
+      "options": [
+        "Speaking in tongues",
+        "Healing",
+        "A gift from God (not specified)",
+        "Leadership"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:6"
+    },
+    {
+      "id": "2timothy-easy-6",
+      "text": "According to 2 Timothy 1, what has God given us instead of a spirit of fear?",
+      "options": [
+        "A spirit of joy and peace",
+        "A spirit of power, love and self-discipline",
+        "A spirit of wisdom and understanding",
+        "A spirit of courage and strength"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:7"
+    },
+    {
+      "id": "2timothy-easy-7",
+      "text": "What did Jesus Christ do to death, according to 2 Timothy 1?",
+      "options": [
+        "Defeated it",
+        "Conquered it",
+        "Destroyed it",
+        "Overcame it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:10"
+    },
+    {
+      "id": "2timothy-easy-8",
+      "text": "What does Paul call himself in 2 Timothy 1:11?",
+      "options": [
+        "An apostle, preacher and teacher",
+        "A prophet and pastor",
+        "A servant and messenger",
+        "A prisoner and martyr"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:11"
+    },
+    {
+      "id": "2timothy-easy-9",
+      "text": "What does Paul tell Timothy to do with what he had heard from Paul?",
+      "options": [
+        "Keep it secret",
+        "Guard it",
+        "Share it with everyone",
+        "Write it down"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 1:14"
+    },
+    {
+      "id": "2timothy-easy-10",
+      "text": "According to 2 Timothy 2, what must one do to be a workman who correctly handles the word of truth?",
+      "options": [
+        "Study to show themselves approved",
+        "Memorize Scripture",
+        "Learn Greek and Hebrew",
+        "Attend seminary"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Timothy 2:15"
+    },
+    {
+      "id": "2timothy-easy-11",
+      "text": "In 2 Timothy 2, to what does Paul compare himself as he suffers for the gospel?",
+      "options": [
+        "A farmer",
+        "A soldier",
+        "A prisoner",
+        "A runner"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Timothy 2:9"
+    },
+    {
+      "id": "2timothy-easy-12",
+      "text": "What does Paul tell Timothy to flee in 2 Timothy 2?",
+      "options": [
+        "False teachers",
+        "Persecution",
+        "Evil desires of youth",
+        "Idolatry"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Timothy 2:22"
+    },
+    {
+      "id": "2timothy-easy-13",
+      "text": "What does Paul say the Lord's servant must not do?",
+      "options": [
+        "Be quarrelsome",
+        "Speak boldly",
+        "Correct others",
+        "Study Scripture"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Timothy 2:24"
+    },
+    {
+      "id": "2timothy-easy-14",
+      "text": "According to 2 Timothy 3, what will be the character of people in the last days?",
+      "options": [
+        "Loving God",
+        "Lovers of themselves",
+        "Humble and kind",
+        "Focused on serving others"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 3:2"
+    },
+    {
+      "id": "2timothy-easy-15",
+      "text": "What does Paul say will happen to all who want to live a godly life in Christ Jesus?",
+      "options": [
+        "They will be wealthy",
+        "They will be persecuted",
+        "They will be blessed",
+        "They will be famous"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 3:12"
+    },
+    {
+      "id": "2timothy-easy-16",
+      "text": "According to 2 Timothy 3, what is Scripture useful for?",
+      "options": [
+        "Predicting the future",
+        "Making people wealthy",
+        "Teaching, rebuking, correcting and training in righteousness",
+        "Entertainment and leisure"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Timothy 3:16"
+    },
+    {
+      "id": "2timothy-easy-17",
+      "text": "What solemn charge does Paul give Timothy in 2 Timothy 4?",
+      "options": [
+        "To visit him in prison",
+        "To preach the word",
+        "To move to Jerusalem",
+        "To write more letters"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 4:1-2"
+    },
+    {
+      "id": "2timothy-easy-18",
+      "text": "According to 2 Timothy 4, what will people do instead of listening to sound doctrine?",
+      "options": [
+        "They will gather teachers to say what they want to hear",
+        "They will stop attending church",
+        "They will turn to other religions",
+        "They will become atheists"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Timothy 4:3"
+    },
+    {
+      "id": "2timothy-easy-19",
+      "text": "What crown does Paul say is waiting for him?",
+      "options": [
+        "Crown of life",
+        "Crown of righteousness",
+        "Crown of glory",
+        "Crown of jewels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 4:8"
+    },
+    {
+      "id": "2timothy-easy-20",
+      "text": "At the end of 2 Timothy, what does Paul ask Timothy to bring to him?",
+      "options": [
+        "Food and water",
+        "His cloak and scrolls",
+        "Money for his release",
+        "Letters from the churches"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Timothy 4:13"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-theo-h-041",
+      "text": "How does Evangelical theological conservatism regarding biblical inerrancy create interpretive tensions when confronted with progressive theological innovations that emphasize cultural and historical contextualization of scriptural authority?",
+      "options": [
+        "Conservative evangelical hermeneutics maintains textual stability while progressive theology adapts interpretation to contemporary contexts, creating methodological contradictions about scriptural authority",
+        "Both approaches are compatible since conservative theology focuses on textual preservation while progressive theology addresses contemporary application",
+        "The tension is resolved through grammatical-historical interpretation that bridges conservative textual fidelity with progressive contextual sensitivity",
+        "Progressive theological innovation represents biblical infidelity while evangelical conservatism preserves authentic scriptural interpretation without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16-17; 1 Corinthians 9:19-23"
+    },
+    {
+      "id": "cont-theo-h-042",
+      "text": "What theological contradiction emerges between Neo-orthodox dialectical theology's emphasis on divine transcendence and Liberal theological optimism's confidence in human rational capacity to comprehend divine truth?",
+      "options": [
+        "Neo-orthodox theology emphasizes God's wholly otherness while liberal theology trusts human reason, creating contradictory epistemological approaches to divine knowledge",
+        "Both approaches complement each other by emphasizing different aspects of divine-human encounter without fundamental contradiction",
+        "The apparent tension dissolves when recognizing that dialectical theology incorporates both divine transcendence and human rational response",
+        "Liberal theological optimism provides the rational foundation necessary for neo-orthodox dialectical engagement with divine revelation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 55:8-9; Romans 1:19-20"
+    },
+    {
+      "id": "cont-theo-h-043",
+      "text": "How does Barthian theological revelation's rejection of natural theology contradict the biblical witness that affirms natural knowledge of God through creation and conscience?",
+      "options": [
+        "Barth's theology of revelation exclusively through Christ contradicts biblical passages affirming natural knowledge of God through creation, conscience, and general revelation",
+        "Barthian theology properly emphasizes special revelation while incorporating natural theology as preparatio evangelica",
+        "The contradiction is resolved by understanding natural theology as providing rational prolegomena rather than salvific knowledge",
+        "Biblical natural theology references are contextual descriptions rather than theological affirmations of autonomous human rational capacity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 1:19-20; Psalm 19:1-4; Romans 2:14-15"
+    },
+    {
+      "id": "cont-theo-h-044",
+      "text": "What contradiction exists between Bultmannian theological demythologizing that eliminates supernatural elements and the biblical narrative's preservation of miraculous events as integral to theological meaning?",
+      "options": [
+        "Bultmann's demythologizing program removes supernatural elements considered essential to biblical theological narrative, creating contradictory approaches to scriptural content",
+        "Demythologizing preserves theological meaning while removing culturally dated supernatural elements, maintaining biblical coherence",
+        "The contradiction is resolved through existential interpretation that preserves spiritual truth while adapting supernatural language",
+        "Biblical miraculous narratives function as theological symbols rather than historical claims, validating Bultmannian methodology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "John 20:30-31; 1 Corinthians 15:3-8"
+    },
+    {
+      "id": "cont-theo-h-045",
+      "text": "How does Tillichian theological correlation's method of answering existential questions with theological symbols contradict biblical theological authority that claims to provide definitive rather than correlative truth?",
+      "options": [
+        "Tillich's method of correlation subordinates biblical content to existential questions while biblical theology claims authoritative truth independent of human questioning",
+        "Theological correlation enhances biblical authority by making scriptural truth relevant to contemporary existential concerns",
+        "The method preserves biblical authority while providing hermeneutical bridges between ancient text and modern experience",
+        "Biblical theological authority encompasses both definitive content and correlative methodology without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16-17; Isaiah 40:8"
+    },
+    {
+      "id": "cont-theo-h-046",
+      "text": "What theological contradiction emerges between Niebuhrian theological realism's acknowledgment of persistent human sinfulness and idealistic theological vision's confidence in spiritual transformation and ethical progress?",
+      "options": [
+        "Niebuhr's realistic assessment of human sinfulness contradicts idealistic theology's confidence in moral transformation, creating opposing anthropological evaluations",
+        "Theological realism provides necessary correction to idealistic excess while maintaining hope for incremental ethical progress",
+        "The tension is resolved through dialectical understanding that incorporates both human limitation and divine transformative grace",
+        "Idealistic theological vision represents eschatological hope while Niebuhrian realism addresses present historical limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 7:15-25; 2 Corinthians 5:17"
+    },
+    {
+      "id": "cont-theo-h-047",
+      "text": "How does Pannenbergian theological historicity's dependence on historical verification contradict the biblical emphasis on faith as the foundation for theological knowledge and eternal truth?",
+      "options": [
+        "Pannenberg's historical methodology makes theological truth dependent on empirical verification while biblical faith transcends historical contingency",
+        "Historical verification strengthens theological claims by providing objective foundation for biblical assertions",
+        "The approach integrates historical investigation with faith commitment without creating methodological contradiction",
+        "Biblical faith incorporates historical elements while maintaining transcendent truth claims beyond empirical verification"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hebrews 11:1; 2 Corinthians 5:7; John 20:29"
+    },
+    {
+      "id": "cont-theo-h-048",
+      "text": "What contradiction exists between Moltmannian theological hope's emphasis on future transformation and present theological reality's focus on current spiritual experience and immediate divine presence?",
+      "options": [
+        "Moltmann's theology of hope prioritizes eschatological future while present-focused theology emphasizes immediate spiritual reality, creating temporal theological contradictions",
+        "Theological hope and present reality complement each other through already/not yet eschatological framework",
+        "The tension is resolved by understanding hope as present anticipation rather than purely future expectation",
+        "Present theological reality provides the experiential foundation necessary for authentic eschatological hope"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Romans 8:24-25; John 14:16-17; 2 Corinthians 6:2"
+    },
+    {
+      "id": "cont-theo-h-049",
+      "text": "How does Gutierrezian theological praxis that prioritizes liberating action contradict contemplative theological reflection's emphasis on spiritual interiority and divine communion as primary theological method?",
+      "options": [
+        "Liberation theology's praxis methodology prioritizes social action while contemplative theology emphasizes spiritual reflection, creating contradictory theological methodologies",
+        "Praxis and contemplation represent complementary aspects of integral theological engagement without fundamental contradiction",
+        "The tension is resolved through understanding action as embodied contemplation and reflection as engaged spirituality",
+        "Contemplative theological tradition provides the spiritual foundation necessary for authentic liberating praxis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "James 2:14-17; Luke 10:38-42; Matthew 6:6"
+    },
+    {
+      "id": "cont-theo-h-050",
+      "text": "What theological contradiction emerges between Feminist theological reconstruction's critique of patriarchal theological formulations and traditional theological preservation's commitment to maintaining historical doctrinal continuity?",
+      "options": [
+        "Feminist theological reconstruction challenges patriarchal theological assumptions while traditional preservation maintains historical continuity, creating contradictory approaches to theological development",
+        "Feminist critique enhances traditional theology by removing cultural distortions while preserving essential theological content",
+        "The contradiction is resolved through hermeneutical methods that distinguish cultural context from theological essence",
+        "Traditional theological preservation incorporates legitimate feminist insights while maintaining doctrinal stability and continuity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 3:28; 1 Timothy 2:11-15; Genesis 1:27"
+    }
+  ]
+}

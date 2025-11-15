@@ -1,0 +1,266 @@
+{
+  "bookId": "ezekiel",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "ezekiel-easy-1",
+      "text": "What was Ezekiel's occupation before becoming a prophet?",
+      "options": [
+        "Farmer",
+        "Priest",
+        "Carpenter",
+        "Shepherd"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 1:3"
+    },
+    {
+      "id": "ezekiel-easy-2",
+      "text": "Where was Ezekiel when he received his first vision?",
+      "options": [
+        "Jerusalem",
+        "By the Chebar River in Babylon",
+        "Mount Sinai",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 1:1-3"
+    },
+    {
+      "id": "ezekiel-easy-3",
+      "text": "What strange creatures did Ezekiel see in his first vision?",
+      "options": [
+        "Four living creatures",
+        "A giant serpent",
+        "A multi-headed beast",
+        "Three flaming angels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 1:5"
+    },
+    {
+      "id": "ezekiel-easy-4",
+      "text": "What was Ezekiel commanded to eat in a vision that symbolized him receiving God's word?",
+      "options": [
+        "Bitter herbs",
+        "Bread and water",
+        "A scroll",
+        "Honey and locusts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezekiel 2:9-3:3"
+    },
+    {
+      "id": "ezekiel-easy-5",
+      "text": "What did God tell Ezekiel about the people he was being sent to?",
+      "options": [
+        "They would welcome his message",
+        "They were rebellious",
+        "They were eager to repent",
+        "They would reward him"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 2:3-5"
+    },
+    {
+      "id": "ezekiel-easy-6",
+      "text": "What dramatic vision did Ezekiel have about the temple in Jerusalem?",
+      "options": [
+        "Its reconstruction",
+        "Its destruction by fire",
+        "God's glory departing from it",
+        "Its expansion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezekiel 10:18-19"
+    },
+    {
+      "id": "ezekiel-easy-7",
+      "text": "What famous vision in Ezekiel involves dry bones coming to life?",
+      "options": [
+        "Vision of the four wheels",
+        "Vision of the valley of dry bones",
+        "Vision of the new temple",
+        "Vision of the four living creatures"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 37:1-14"
+    },
+    {
+      "id": "ezekiel-easy-8",
+      "text": "What did the vision of the valley of dry bones represent?",
+      "options": [
+        "The resurrection of all people",
+        "The restoration of Israel",
+        "The defeat of Israel's enemies",
+        "The end of the world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 37:11-14"
+    },
+    {
+      "id": "ezekiel-easy-9",
+      "text": "What was unusual about how God instructed Ezekiel to cook his food as a sign?",
+      "options": [
+        "He had to cook it over animal dung",
+        "He could only cook at night",
+        "He had to use only one pot for a year",
+        "He had to cook without water"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 4:12-15"
+    },
+    {
+      "id": "ezekiel-easy-10",
+      "text": "What dramatic action did God command Ezekiel to take with his hair?",
+      "options": [
+        "Let it grow for seven years",
+        "Dye it white",
+        "Shave it off and divide it into portions",
+        "Cover it permanently"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezekiel 5:1-4"
+    },
+    {
+      "id": "ezekiel-easy-11",
+      "text": "What did God show Ezekiel was happening in secret within the temple?",
+      "options": [
+        "People were stealing offerings",
+        "People were worshipping idols",
+        "People were planning a rebellion",
+        "People were performing unauthorized sacrifices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 8:5-18"
+    },
+    {
+      "id": "ezekiel-easy-12",
+      "text": "What mark did the man with the writing kit put on people's foreheads in Ezekiel's vision?",
+      "options": [
+        "A cross",
+        "A star",
+        "The letter 'tav'",
+        "Their names"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezekiel 9:4"
+    },
+    {
+      "id": "ezekiel-easy-13",
+      "text": "What famous parable in Ezekiel describes two eagles and a vine?",
+      "options": [
+        "Parable of the two sisters",
+        "Parable of the cooking pot",
+        "Parable of the two eagles and the vine",
+        "Parable of the shepherd"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ezekiel 17:1-10"
+    },
+    {
+      "id": "ezekiel-easy-14",
+      "text": "In Ezekiel's vision, what would happen to those with the mark on their foreheads?",
+      "options": [
+        "They would be killed first",
+        "They would be spared",
+        "They would be taken to Babylon",
+        "They would become leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 9:4-6"
+    },
+    {
+      "id": "ezekiel-easy-15",
+      "text": "What metaphor does Ezekiel use to describe Israel as an unfaithful wife?",
+      "options": [
+        "A withered vine",
+        "A broken pot",
+        "A stray sheep",
+        "A harlot"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Ezekiel 16:1-63"
+    },
+    {
+      "id": "ezekiel-easy-16",
+      "text": "What did God tell Ezekiel about the watchman's responsibility?",
+      "options": [
+        "To fight the enemies",
+        "To warn the people of coming judgment",
+        "To rebuild the walls",
+        "To oversee temple worship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 3:17-21, 33:1-9"
+    },
+    {
+      "id": "ezekiel-easy-17",
+      "text": "What personal tragedy did Ezekiel experience that God told him not to mourn publicly?",
+      "options": [
+        "The death of his wife",
+        "The loss of his home",
+        "The death of his children",
+        "Being rejected by his family"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 24:15-18"
+    },
+    {
+      "id": "ezekiel-easy-18",
+      "text": "What did Ezekiel's vision of the new temple include?",
+      "options": [
+        "A golden roof",
+        "A river flowing from the temple",
+        "Silver gates",
+        "A throne for the king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 47:1-12"
+    },
+    {
+      "id": "ezekiel-easy-19",
+      "text": "What did God promise to give the people in place of their heart of stone?",
+      "options": [
+        "A heart of gold",
+        "A heart of flesh",
+        "A heart of wisdom",
+        "A heart of courage"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 36:26"
+    },
+    {
+      "id": "ezekiel-easy-20",
+      "text": "What prophecy did Ezekiel make about the nation of Tyre?",
+      "options": [
+        "It would become wealthy",
+        "It would be destroyed",
+        "It would ally with Israel",
+        "It would conquer Egypt"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ezekiel 26:1-21"
+    }
+  ]
+}

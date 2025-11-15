@@ -1,0 +1,266 @@
+{
+  "bookId": "matthew",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "matt-hard-1",
+      "text": "How many generations does Matthew list from Abraham to Jesus?",
+      "options": [
+        "14",
+        "28",
+        "35",
+        "42"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Matthew 1:17"
+    },
+    {
+      "id": "matt-hard-2",
+      "text": "What was the name of the field purchased with Judas's betrayal money?",
+      "options": [
+        "Potter's Field",
+        "Field of Blood",
+        "Akeldama",
+        "Both B and C"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Matthew 27:8"
+    },
+    {
+      "id": "matt-hard-3",
+      "text": "What did the centurion ask Jesus to heal?",
+      "options": [
+        "His daughter",
+        "His servant",
+        "His wife",
+        "Himself"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Matthew 8:5-13"
+    },
+    {
+      "id": "matt-hard-4",
+      "text": "What is the proper translation of 'Eli, Eli, lama sabachthani'?",
+      "options": [
+        "My God, my God, why have you forsaken me?",
+        "Father, into your hands I commit my spirit",
+        "It is finished",
+        "I thirst"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 27:46"
+    },
+    {
+      "id": "matt-hard-5",
+      "text": "How many parables are recorded in Matthew chapter 13?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Matthew 13"
+    },
+    {
+      "id": "matt-hard-6",
+      "text": "In the parable of the workers in the vineyard, how much did the landowner pay each worker?",
+      "options": [
+        "According to how much they worked",
+        "According to their skill",
+        "A denarius each",
+        "Whatever was fair"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Matthew 20:1-16"
+    },
+    {
+      "id": "matt-hard-7",
+      "text": "Which two disciples did Jesus allow to witness his transfiguration along with Peter?",
+      "options": [
+        "John and Andrew",
+        "James and John",
+        "Thomas and Matthew",
+        "Bartholomew and Philip"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Matthew 17:1"
+    },
+    {
+      "id": "matt-hard-8",
+      "text": "What prophecy did Jesus fulfill by entering Jerusalem on a donkey?",
+      "options": [
+        "Isaiah's prophecy",
+        "Jeremiah's prophecy",
+        "Zechariah's prophecy",
+        "Micah's prophecy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Matthew 21:4-5, Zechariah 9:9"
+    },
+    {
+      "id": "matt-hard-9",
+      "text": "What were the names of the two blind men Jesus healed near Jericho?",
+      "options": [
+        "The names are not given",
+        "Bartimaeus and James",
+        "Simon and Rufus",
+        "Only one blind man is mentioned"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 20:29-34"
+    },
+    {
+      "id": "matt-hard-10",
+      "text": "What did Jesus say about the Queen of the South?",
+      "options": [
+        "She would condemn the generation",
+        "She was wise",
+        "She built great temples",
+        "She followed God's law"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 12:42"
+    },
+    {
+      "id": "matt-hard-11",
+      "text": "What does Jesus say is the 'sign of Jonah'?",
+      "options": [
+        "Preaching repentance",
+        "Being swallowed by a fish",
+        "Three days and nights in the heart of the earth",
+        "Bringing salvation to Gentiles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Matthew 12:40"
+    },
+    {
+      "id": "matt-hard-12",
+      "text": "How many times does Jesus tell Peter we should forgive others?",
+      "options": [
+        "7 times",
+        "70 times",
+        "77 times",
+        "70 times 7"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Matthew 18:22"
+    },
+    {
+      "id": "matt-hard-13",
+      "text": "Who requested the bodies of the dead saints arose after Jesus' crucifixion?",
+      "options": [
+        "This detail is not in Matthew",
+        "The Pharisees",
+        "Pilate",
+        "No one - they appeared to many in Jerusalem"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Matthew 27:52-53"
+    },
+    {
+      "id": "matt-hard-14",
+      "text": "What did Jesus say about new wine?",
+      "options": [
+        "It should be put in new wineskins",
+        "It is better than old wine",
+        "It represents the new covenant",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 9:17"
+    },
+    {
+      "id": "matt-hard-15",
+      "text": "What was the name of the mountain where Jesus gave the Sermon on the Mount?",
+      "options": [
+        "Mount Sinai",
+        "Mount Carmel",
+        "Mount of Olives",
+        "The name is not given"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Matthew 5:1"
+    },
+    {
+      "id": "matt-hard-16",
+      "text": "What title did Pilate put on Jesus' cross?",
+      "options": [
+        "King of the Jews",
+        "Jesus of Nazareth",
+        "This is Jesus, the King of the Jews",
+        "King of Israel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Matthew 27:37"
+    },
+    {
+      "id": "matt-hard-17",
+      "text": "Who requested the body of Jesus after his crucifixion?",
+      "options": [
+        "Nicodemus",
+        "Joseph of Arimathea",
+        "John the disciple",
+        "Mary Magdalene"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Matthew 27:57-58"
+    },
+    {
+      "id": "matt-hard-18",
+      "text": "What did the chief priests do with the money Judas returned?",
+      "options": [
+        "Put it in the treasury",
+        "Bought a potter's field as a burial place for foreigners",
+        "Divided it among themselves",
+        "Gave it to the poor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Matthew 27:6-7"
+    },
+    {
+      "id": "matt-hard-19",
+      "text": "What does Jesus say about the 'narrow gate'?",
+      "options": [
+        "It leads to destruction",
+        "Few find it",
+        "It is heavily guarded",
+        "It is locked"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Matthew 7:14"
+    },
+    {
+      "id": "matt-hard-20",
+      "text": "In the parable of the weeds, what do the weeds represent?",
+      "options": [
+        "False prophets",
+        "Sons of the evil one",
+        "Worldly temptations",
+        "Unfruitful believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Matthew 13:38"
+    }
+  ]
+}

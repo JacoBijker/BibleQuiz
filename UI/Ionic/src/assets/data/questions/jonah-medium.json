@@ -1,0 +1,266 @@
+{
+  "bookId": "jonah",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "jonah-medium-1",
+      "text": "Who was Jonah's father?",
+      "options": [
+        "Amittai",
+        "Hosea",
+        "Amos",
+        "Zechariah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jonah 1:1"
+    },
+    {
+      "id": "jonah-medium-2",
+      "text": "Why did God want Jonah to go to Nineveh?",
+      "options": [
+        "To overthrow the king",
+        "To establish a temple",
+        "To cry out against its wickedness",
+        "To make peace with Assyria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 1:2"
+    },
+    {
+      "id": "jonah-medium-3",
+      "text": "From which port city did Jonah board a ship?",
+      "options": [
+        "Tyre",
+        "Sidon",
+        "Gaza",
+        "Joppa"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Jonah 1:3"
+    },
+    {
+      "id": "jonah-medium-4",
+      "text": "What did the sailors do first when the storm hit?",
+      "options": [
+        "They threw the cargo overboard",
+        "They cried out to their gods",
+        "They blamed Jonah",
+        "They tried to return to port"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 1:5"
+    },
+    {
+      "id": "jonah-medium-5",
+      "text": "What did the captain ask Jonah to do during the storm?",
+      "options": [
+        "Help throw cargo overboard",
+        "Steer the ship",
+        "Call on his god",
+        "Jump overboard"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 1:6"
+    },
+    {
+      "id": "jonah-medium-6",
+      "text": "What did Jonah tell the sailors about himself?",
+      "options": [
+        "He was a criminal",
+        "He was a merchant",
+        "He feared the LORD, the God of heaven",
+        "He was a fisherman"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 1:9"
+    },
+    {
+      "id": "jonah-medium-7",
+      "text": "What did the sailors try to do before throwing Jonah overboard?",
+      "options": [
+        "They tried to appease God with offerings",
+        "They tried to row back to land",
+        "They tried to negotiate with Jonah",
+        "They tried to get him to jump voluntarily"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 1:13"
+    },
+    {
+      "id": "jonah-medium-8",
+      "text": "What did the sailors do after the sea grew calm?",
+      "options": [
+        "They continued their journey",
+        "They went looking for Jonah",
+        "They feared the LORD and offered sacrifices",
+        "They returned to port"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 1:16"
+    },
+    {
+      "id": "jonah-medium-9",
+      "text": "In his prayer inside the fish, what did Jonah say he would do?",
+      "options": [
+        "Build a temple",
+        "Sacrifice with a voice of thanksgiving",
+        "Convert the Ninevites",
+        "Become a better prophet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 2:9"
+    },
+    {
+      "id": "jonah-medium-10",
+      "text": "What specific phrase did Jonah use to describe his situation in the depths?",
+      "options": [
+        "\"The deep surrounded me\"",
+        "\"Weeds were wrapped around my head\"",
+        "\"I sank to the foundations of the mountains\"",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Jonah 2:5-6"
+    },
+    {
+      "id": "jonah-medium-11",
+      "text": "How large was the city of Nineveh according to the book?",
+      "options": [
+        "A day's walk across",
+        "Three days' journey across",
+        "As large as Jerusalem",
+        "Larger than any other city"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 3:3"
+    },
+    {
+      "id": "jonah-medium-12",
+      "text": "How far did Jonah walk into the city on the first day?",
+      "options": [
+        "All the way through",
+        "To the city center",
+        "A day's journey",
+        "To the king's palace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 3:4"
+    },
+    {
+      "id": "jonah-medium-13",
+      "text": "What did the king of Nineveh decree that animals should do?",
+      "options": [
+        "Be sacrificed",
+        "Be covered with sackcloth and not eat or drink",
+        "Be released from the city",
+        "Be brought into the temples"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 3:7-8"
+    },
+    {
+      "id": "jonah-medium-14",
+      "text": "What reason did Jonah give for initially fleeing from God's command?",
+      "options": [
+        "He was afraid of the Ninevites",
+        "He knew God would relent and not destroy them",
+        "He was too busy with other duties",
+        "He didn't believe God's message"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 4:2"
+    },
+    {
+      "id": "jonah-medium-15",
+      "text": "What did Jonah ask God to do after Nineveh was spared?",
+      "options": [
+        "Bless him",
+        "Send him home",
+        "Take his life",
+        "Give him another mission"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Jonah 4:3"
+    },
+    {
+      "id": "jonah-medium-16",
+      "text": "Where did Jonah go after preaching in Nineveh?",
+      "options": [
+        "Back to Israel",
+        "East of the city",
+        "To the seashore",
+        "To the mountains"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 4:5"
+    },
+    {
+      "id": "jonah-medium-17",
+      "text": "What did Jonah build for himself outside the city?",
+      "options": [
+        "A tent",
+        "A shelter",
+        "An altar",
+        "A tower"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 4:5"
+    },
+    {
+      "id": "jonah-medium-18",
+      "text": "How did Jonah feel when the plant that gave him shade died?",
+      "options": [
+        "Indifferent",
+        "Angry enough to die",
+        "Mildly disappointed",
+        "Fearful"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 4:8-9"
+    },
+    {
+      "id": "jonah-medium-19",
+      "text": "What did God send along with the worm to make Jonah miserable?",
+      "options": [
+        "Rain",
+        "A scorching east wind",
+        "Snow",
+        "Locusts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 4:8"
+    },
+    {
+      "id": "jonah-medium-20",
+      "text": "What comparison did God make between the plant and Nineveh?",
+      "options": [
+        "Both were created by God",
+        "Jonah cared about the plant he did not create, while God cared about the people He did create",
+        "Both would eventually perish",
+        "Both needed water to survive"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Jonah 4:10-11"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic-hard-005", 
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-syn-h-041",
+      "text": "What significant difference exists between paleographic manuscript dating and the traditional compositional dating assumptions for the synoptic gospels?",
+      "options": [
+        "Paleographic evidence suggests much later composition dates than traditionally assumed, creating problems for eyewitness testimony claims",
+        "Manuscript dating confirms all traditional dates exactly as church tradition maintains",
+        "Paleographic analysis is irrelevant to questions of gospel composition and dating",
+        "All manuscript evidence points to first-century composition without any scholarly debate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "P52, P66, P75; Various 2nd-3rd century papyri"
+    },
+    {
+      "id": "cont-syn-h-042",
+      "text": "How do codicological studies of early gospel manuscripts challenge assumptions about textual transmission and synoptic relationships?",
+      "options": [
+        "Codicology reveals that early codices often contained mixed textual traditions, suggesting more fluid transmission than linear dependency models assume",
+        "All early codices show identical textual relationships supporting the Two-Source Theory perfectly",
+        "Codicological analysis has no bearing on synoptic problem discussions",
+        "Early manuscript formats prove that written sources were never used in gospel composition"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Codex Vaticanus, Codex Sinaiticus; Early Christian book culture"
+    },
+    {
+      "id": "cont-syn-h-043",
+      "text": "What contradiction emerges when comparing ancient book culture evidence with modern theories of synoptic gospel literary dependence?",
+      "options": [
+        "Ancient book production costs and literacy rates suggest complex literary dependence theories are implausible for early Christian communities",
+        "All evidence supports sophisticated literary analysis being common in first-century Palestine",
+        "Ancient book culture perfectly aligns with all modern source-critical theories",
+        "Literary dependence theories require no consideration of historical context"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient Mediterranean book culture; Early Christian economic conditions"
+    },
+    {
+      "id": "cont-syn-h-044",
+      "text": "How does the concept of scriptural authority in early Christianity create problems for modern textual critical approaches to synoptic contradictions?",
+      "options": [
+        "Early Christians viewed texts as divinely authoritative, making modern critical fragmentation of sources anachronistic to their worldview",
+        "Early Christian scriptural concepts perfectly align with modern academic source criticism",
+        "Scriptural authority was never a concern for early Christian communities",
+        "Modern textual criticism was practiced identically by ancient readers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Early Christian attitudes toward scripture; Patristic hermeneutics"
+    },
+    {
+      "id": "cont-syn-h-045",
+      "text": "What methodological contradiction exists between ancient hermeneutical methods and modern synoptic analysis approaches?",
+      "options": [
+        "Ancient interpreters sought theological harmony while modern scholars emphasize literary-historical discontinuities, creating fundamentally different reading strategies",
+        "Ancient and modern hermeneutical methods are completely identical in approach",
+        "Ancient hermeneutics focused exclusively on historical-critical analysis",
+        "Modern synoptic analysis perfectly matches ancient interpretive priorities"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Patristic exegetical methods; Modern historical-critical methodology"
+    },
+    {
+      "id": "cont-syn-h-046",
+      "text": "How does the canonical formation process create contradictions with textual critical evaluations of synoptic relationships?",
+      "options": [
+        "The canonization process emphasized theological unity and apostolic authority rather than source-critical relationships, creating tension with modern analytical priorities",
+        "Canonical formation was based entirely on source-critical analysis of literary dependence",
+        "The canonical process perfectly aligns with all modern textual critical conclusions",
+        "Canonization ignored theological considerations and focused only on literary analysis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Early Christian canonical development; Muratorian Canon; Patristic canonical criteria"
+    },
+    {
+      "id": "cont-syn-h-047",
+      "text": "What contradiction emerges when comparing ancient literary criticism with modern synoptic analysis methodologies?",
+      "options": [
+        "Ancient literary analysis focused on rhetorical effectiveness and moral instruction rather than source identification and historical reconstruction",
+        "Ancient literary criticism used identical methods to modern synoptic analysis",
+        "No ancient literary critical methods existed for analyzing texts",
+        "Ancient critics were primarily concerned with source identification and literary dependence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient rhetorical criticism; Classical literary analysis; Modern historical-critical methods"
+    },
+    {
+      "id": "cont-syn-h-048",
+      "text": "How do rhetorical analysis findings contradict assumptions underlying synoptic source theories?",
+      "options": [
+        "Rhetorical analysis reveals that apparent literary dependence may actually reflect common rhetorical conventions rather than direct textual borrowing",
+        "Rhetorical analysis confirms all literary dependence theories without question",
+        "Rhetorical conventions are irrelevant to synoptic relationship questions",
+        "All rhetorical similarities prove direct copying between gospel authors"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient rhetorical conventions; Greco-Roman biographical rhetoric; Jewish rhetorical traditions"
+    },
+    {
+      "id": "cont-syn-h-049",
+      "text": "What fundamental contradiction exists between narrative criticism and historical textual investigation of the synoptic gospels?",
+      "options": [
+        "Narrative criticism treats texts as unified literary works while historical investigation fragments them into sources, creating incompatible reading strategies",
+        "Narrative criticism and historical investigation use identical methodological approaches",
+        "Narrative criticism focuses exclusively on historical source identification",
+        "Historical investigation ignores literary unity in favor of narrative coherence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Narrative critical methodology; Historical-critical source analysis; Literary versus historical approaches"
+    },
+    {
+      "id": "cont-syn-h-050",
+      "text": "How do ancient educational systems create contradictions with assumptions about gospel authors' access to written sources and literary sophistication?",
+      "options": [
+        "Ancient educational systems suggest limited literacy and restricted access to multiple written texts, challenging theories requiring sophisticated literary analysis by gospel authors",
+        "Ancient education provided universal access to extensive written libraries for all social classes",
+        "Educational systems are irrelevant to questions of gospel composition",
+        "All gospel authors definitely had access to extensive written source collections"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient Mediterranean educational systems; Early Christian social contexts; Ancient literacy rates"
+    }
+  ]
+}

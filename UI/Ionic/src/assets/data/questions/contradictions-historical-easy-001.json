@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-hist-001",
+      "text": "Who killed the giant Goliath according to different biblical accounts?",
+      "options": [
+        "David killed Goliath (1 Samuel 17), but Elhanan killed Goliath (2 Samuel 21:19)",
+        "Only David killed Goliath in all accounts",
+        "Only Elhanan killed Goliath in all accounts", 
+        "Neither David nor Elhanan killed Goliath"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Samuel 17:50; 2 Samuel 21:19"
+    },
+    {
+      "id": "cont-hist-002", 
+      "text": "How did Judas Iscariot die according to different New Testament accounts?",
+      "options": [
+        "Matthew says he hanged himself, while Acts says he fell headlong and burst open",
+        "Both accounts agree he hanged himself",
+        "Both accounts agree he fell and burst open",
+        "Neither account describes his death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 27:5; Acts 1:18"
+    },
+    {
+      "id": "cont-hist-003",
+      "text": "What contradiction exists regarding King Saul's death?",
+      "options": [
+        "1 Samuel says Saul fell on his sword, but 2 Samuel says an Amalekite killed him",
+        "All accounts agree Saul fell on his sword",
+        "All accounts agree an Amalekite killed him",
+        "No accounts describe Saul's death"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "1 Samuel 31:4; 2 Samuel 1:8-10"
+    },
+    {
+      "id": "cont-hist-004",
+      "text": "What motivated King David to conduct a census according to different accounts?",
+      "options": [
+        "2 Samuel says God incited David, while 1 Chronicles says Satan incited him",
+        "Both accounts say God incited David",
+        "Both accounts say Satan incited David",
+        "Neither account gives a reason for the census"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 24:1; 1 Chronicles 21:1"
+    },
+    {
+      "id": "cont-hist-005",
+      "text": "How many horsemen did Solomon have according to different biblical books?",
+      "options": [
+        "1 Kings says 40,000 stalls, while 2 Chronicles says 4,000 stalls",
+        "Both books agree on 40,000 stalls",
+        "Both books agree on 4,000 stalls", 
+        "Neither book mentions Solomon's horses"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 4:26; 2 Chronicles 9:25"
+    },
+    {
+      "id": "cont-hist-006",
+      "text": "What contradiction exists in the accounts of Ahaziah's age when he became king?",
+      "options": [
+        "2 Kings says he was 22 years old, while 2 Chronicles says he was 42 years old",
+        "Both accounts agree he was 22 years old",
+        "Both accounts agree he was 42 years old",
+        "Neither account mentions his age"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 8:26; 2 Chronicles 22:2"
+    },
+    {
+      "id": "cont-hist-007",
+      "text": "How many years did Jehoiachin reign according to different accounts?",
+      "options": [
+        "2 Kings says 3 months, while 2 Chronicles says 3 months and 10 days",
+        "Both accounts agree on exactly 3 months",
+        "Both accounts agree on 3 months and 10 days",
+        "The accounts differ by several years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 24:8; 2 Chronicles 36:9"
+    },
+    {
+      "id": "cont-hist-008",
+      "text": "What contradiction exists regarding the number of David's warriors who joined him at Ziklag?",
+      "options": [
+        "Different tribal counts are given in parallel accounts with varying totals",
+        "All tribal counts match exactly between accounts",
+        "Only one account gives specific numbers",
+        "No specific numbers are provided in any account"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 12:1-37"
+    },
+    {
+      "id": "cont-hist-009",
+      "text": "How do the accounts of Sennacherib's invasion of Judah differ?",
+      "options": [
+        "2 Kings and Isaiah give different details about the angel's destruction of the Assyrian army",
+        "All accounts provide identical details",
+        "Only one account mentions the angel",
+        "No accounts mention divine intervention"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 19:35; Isaiah 37:36"
+    },
+    {
+      "id": "cont-hist-010",
+      "text": "What contradiction exists in the accounts of how many sons Michal had?",
+      "options": [
+        "2 Samuel 6:23 says she had no children, but 2 Samuel 21:8 mentions her five sons",
+        "Both accounts agree she had no children",
+        "Both accounts agree she had five sons",
+        "The accounts agree she had children but differ on the number"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 6:23; 2 Samuel 21:8"
+    }
+  ]
+}

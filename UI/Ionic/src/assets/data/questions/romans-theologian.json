@@ -1,0 +1,286 @@
+{
+  "bookId": "romans",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "romans-theologian-1",
+      "text": "In Romans 1:17, what Old Testament text does Paul quote to support his doctrine of justification by faith?",
+      "options": [
+        "Psalm 14:3",
+        "Habakkuk 2:4",
+        "Isaiah 53:11",
+        "Genesis 15:6"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 1:17",
+      "explanation": "In Romans 1:17, Paul quotes Habakkuk 2:4 ('The righteous will live by faith') as the scriptural foundation for his doctrine of justification by faith. This citation is pivotal to Paul's theological argument, serving as the thematic statement for the entire epistle. The original context of Habakkuk addressed the prophet's struggle with God's justice amid Babylon's impending invasion of Judah. God's response emphasized faithfulness to divine promises despite apparent injustice. Paul reinterprets this passage christologically, understanding 'faith' not merely as general faithfulness but specifically as trust in Christ's redemptive work. The quotation establishes continuity between Old Testament theology and Paul's gospel, demonstrating that justification by faith is not a novel doctrine but was embedded in Israel's scriptures. This verse becomes the theological hinge on which Paul's entire argument turns, as he proceeds to demonstrate how all humanity—both Jews and Gentiles—stand condemned under sin (1:18-3:20) before presenting Christ's atoning work as the means of justification (3:21-5:21). The same text becomes foundational for the Protestant Reformation through Luther's emphasis on 'sola fide' (faith alone)."
+    },
+    {
+      "id": "romans-theologian-2",
+      "text": "What theological concept does Paul develop in Romans 3:21-26 regarding God's righteousness?",
+      "options": [
+        "God's omniscience",
+        "Progressive sanctification",
+        "Propitiation",
+        "Predestination"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 3:21-26",
+      "explanation": "In Romans 3:21-26, Paul develops the theological concept of propitiation (hilastērion) as central to understanding God's righteousness. This passage represents the theological core of Romans, explaining how God can be both just and the justifier of sinners. Propitiation refers to the satisfaction of divine wrath against sin through Christ's sacrificial death. Paul uses language deliberately evoking the Day of Atonement ritual where blood was sprinkled on the mercy seat (also called hilastērion in the Septuagint). Through this propitiation, God's righteous anger toward sin is appeased while his saving righteousness is demonstrated. This complex theological formulation resolves the tension established earlier in Romans: how can a righteous God declare sinners righteous without compromising his justice? The answer lies in Christ being 'put forward as a propitiation by his blood' (3:25), absorbing the judgment sinners deserve. This propitiation is received 'by faith,' not works, establishing justification as God's gift rather than human achievement. The concept encompasses both expiation (removal of sin) and propitiation (appeasement of wrath), addressing both the problem of sin and the relationship with God. This passage became foundational for later theological developments in atonement theory, particularly substitutionary atonement."
+    },
+    {
+      "id": "romans-theologian-3",
+      "text": "According to Romans 4, at what point in Abraham's life was righteousness credited to him through faith?",
+      "options": [
+        "After he was circumcised",
+        "When he offered Isaac",
+        "Before he was circumcised",
+        "When he left Ur of the Chaldeans"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 4:9-11",
+      "explanation": "In Romans 4, Paul makes the theologically significant point that righteousness was credited to Abraham through faith before he was circumcised. This chronological detail from Genesis is pivotal to Paul's argument about justification by faith apart from works of the law. By analyzing the timeline of Abraham's life, Paul notes that Genesis 15:6 (where Abraham believed God and it was credited as righteousness) occurred before Genesis 17 (where circumcision was instituted). Paul writes, 'He received the sign of circumcision as a seal of the righteousness that he had by faith while he was still uncircumcised' (4:11). This sequence establishes three critical theological principles: First, justification comes through faith, not works or rituals. Second, circumcision was a sign of the righteousness Abraham already possessed through faith, not its cause. Third, this chronology establishes Abraham as 'the father of all who believe without being circumcised' (4:11), providing theological grounds for Gentile inclusion in God's covenant people without requiring circumcision. This argument directly confronted a central assumption of Second Temple Judaism that circumcision was necessary for covenant membership, instead establishing faith as the fundamental criterion for relationship with God for both Jews and Gentiles."
+    },
+    {
+      "id": "romans-theologian-4",
+      "text": "In Romans 5:12-21, what theological parallel does Paul draw between Adam and Christ?",
+      "options": [
+        "Both were tempted by Satan",
+        "Both were types of federal headship",
+        "Both fulfilled the law perfectly",
+        "Both received direct revelation from God"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 5:12-21",
+      "explanation": "In Romans 5:12-21, Paul develops a profound theological parallel between Adam and Christ as types of federal headship—representatives whose actions have consequences extending beyond themselves to those they represent. This typological relationship is captured in Paul's designation of Adam as 'a type of the one who was to come' (5:14). Paul constructs a series of contrasts between the representative actions of Adam and Christ and their consequences: Adam's disobedience brought sin, condemnation, and death to all; Christ's obedience brings righteousness, justification, and life to all who receive it. The theological concept at work is imputation—the crediting of one person's actions to others based on a representative relationship. Just as Adam's sin is imputed to all humans because he represented humanity as its head, Christ's righteousness is imputed to believers because he represents them as the head of a new humanity. This Adam-Christ typology became foundational for theological anthropology and soteriology in Christian thought, particularly in Reformed theology with its emphasis on covenant representatives. The passage establishes both the universal problem of sin (through Adam) and its universal solution in Christ, while explaining how one person's actions can have such far-reaching implications for others."
+    },
+    {
+      "id": "romans-theologian-5",
+      "text": "What specific Greek term does Paul use in Romans 6:23 that is translated as \"wages\" in most English translations?",
+      "options": [
+        "Misthos (payment for work)",
+        "Doron (gift)",
+        "Opsonion (soldier's pay/ration)",
+        "Charis (grace/favor)"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 6:23",
+      "explanation": "In Romans 6:23, Paul uses the specific Greek term 'opsōnion' (ὀψώνιον) for 'wages' in the statement 'the wages of sin is death.' This term carries rich theological significance due to its military connotations. 'Opsōnion' originally referred to a soldier's pay or rations—compensation provided to those in military service. By choosing this specific term rather than the more general 'misthos' (payment for work), Paul creates a powerful metaphor: sin is portrayed as a military commander who pays out death as compensation to those who serve under its banner. This military imagery complements Paul's earlier discussion of being 'slaves to sin' (6:6, 16-17) and reinforces the concept of sin as an enslaving power that demands service and pays lethal wages. The term creates a stark contrast with the second half of the verse where eternal life is described not as wages earned but as a 'free gift' (charisma) of God. This deliberate terminological contrast highlights the fundamental difference between the economy of sin (military service leading to death) and the economy of grace (unmerited gift leading to life). The precise term thus reinforces Paul's broader theological argument about the nature of sin, death, and salvation throughout Romans."
+    },
+    {
+      "id": "romans-theologian-6",
+      "text": "In Romans 7:7-25, what theological view is suggested by Paul's use of the present tense when describing his struggle with sin?",
+      "options": [
+        "The pre-conversion experience of all people",
+        "The post-conversion struggle of believers",
+        "The specific experience of Jews under the law",
+        "A rhetorical device not describing Paul himself"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 7:7-25",
+      "explanation": "Paul's shift to present tense in Romans 7:14-25 ('For I know that nothing good dwells in me...') after using past tense in 7:7-13 has generated substantial theological debate. The present tense suggests Paul is describing the post-conversion struggle of believers with indwelling sin. This interpretation (associated with Augustine, Luther, Calvin, and much of Reformed theology) sees the passage as depicting the ongoing tension in Christian experience between the 'new self' that delights in God's law and the remaining indwelling sin that continues to war against it. Several textual features support this view: the spiritual self-awareness ('I know that the law is spiritual, but I am of the flesh'); the delight in God's law (characteristic of regenerate persons in biblical theology); and the concluding thanksgiving to God through Christ Jesus (7:25), suggesting a Christian perspective. This understanding portrays sanctification as a lifelong struggle rather than immediate victory over sin. Alternative interpretations include: (1) Paul describing his pre-conversion experience as a Jew under the law; (2) Paul representing the collective experience of Israel; or (3) Paul using a rhetorical device (prosopopoeia) to speak in the voice of another. The present tense usage has significant implications for understanding Christian anthropology, sanctification, and the ongoing relevance of the law for believers."
+    },
+    {
+      "id": "romans-theologian-7",
+      "text": "What is the theological significance of the phrase \"all things work together for good\" in Romans 8:28?",
+      "options": [
+        "God causes only good things to happen to believers",
+        "God providentially directs all circumstances for believers' ultimate good",
+        "God rewards good behavior with good circumstances",
+        "God prevents evil from affecting true believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 8:28",
+      "explanation": "The theological significance of Romans 8:28 ('all things work together for good to those who love God, to those who are called according to His purpose') lies in its teaching on divine providence—God's sovereign governance of all events to accomplish His purposes. This verse does not promise that only pleasant things happen to believers (contra option A) or that God shields them from evil (contra option D), but rather that God providentially incorporates all circumstances, including suffering and evil, into His redemptive purposes for their ultimate spiritual good. The verse must be understood within its context of Romans 8, which addresses suffering (8:17-18) and groaning creation (8:22-23), yet affirms that these present sufferings cannot separate believers from God's love (8:35-39). Theologically, this verse establishes several key principles: (1) God's providence encompasses 'all things,' including apparent evils; (2) The 'good' promised is defined by the subsequent verses as conformity to Christ's image (8:29), not necessarily comfort or prosperity; (3) This promise is specifically for those who 'love God' and are 'called according to his purpose,' connecting providence to election; (4) God's sovereignty does not merely permit events but actively works (synergei) through them to accomplish His purposes. This understanding of providence offers profound comfort without minimizing suffering, as it affirms that even the darkest experiences serve God's ultimate redemptive purpose."
+    },
+    {
+      "id": "romans-theologian-8",
+      "text": "What theological doctrine does Paul develop in Romans 8:29-30 with the terms \"foreknew,\" \"predestined,\" \"called,\" \"justified,\" and \"glorified\"?",
+      "options": [
+        "Progressive sanctification",
+        "The ordo salutis (order of salvation)",
+        "Kenosis (Christ's self-emptying)",
+        "The atonement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 8:29-30",
+      "explanation": "In Romans 8:29-30, Paul develops what theologians later termed the ordo salutis (order of salvation)—a logical sequence of divine actions in accomplishing salvation. The passage presents five links in a golden chain: foreknowledge, predestination, calling, justification, and glorification. This sequence begins in eternity past with God's foreknowledge (prognosis) and predestination (proorizo), moves through the historical application of salvation in calling (kaleo) and justification (dikaioo), and culminates in the eschatological completion in glorification (doxazo). Notably, Paul uses the aorist tense for all five verbs, including 'glorified'—a future event portrayed as already accomplished, emphasizing the certainty of salvation's completion for those God has chosen. Theologically, this passage establishes several critical principles: (1) salvation originates in God's sovereign choice rather than human initiative; (2) there is an unbreakable continuity in God's saving work from election to glorification; (3) those God foreknows will inevitably be glorified, affirming the security of believers; and (4) the ultimate purpose of salvation is conformity to Christ's image (v.29). This text became foundational for Reformed understandings of predestination and perseverance, though interpretive debates continue regarding whether 'foreknowledge' refers to mere prescience or to electing love, and whether the passage primarily addresses individual salvation or God's purposes for corporate Israel."
+    },
+    {
+      "id": "romans-theologian-9",
+      "text": "In Romans 9:6-13, which theological concept does Paul defend using the examples of Isaac/Ishmael and Jacob/Esau?",
+      "options": [
+        "Limited atonement",
+        "Perseverance of the saints",
+        "Unconditional election",
+        "Irresistible grace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 9:6-13",
+      "explanation": "In Romans 9:6-13, Paul uses the historical examples of Isaac/Ishmael and Jacob/Esau to defend the theological concept of unconditional election—God's sovereign choice of individuals for salvation based not on foreseen merit or works but solely on His divine prerogative. This passage appears within Paul's larger discussion of Israel's unbelief (Romans 9-11), where he addresses how God's promises to Israel can be trustworthy if many Jews are rejecting Christ. Paul demonstrates through these biblical examples that God has always worked through selective election within the physical lineage of Abraham. With Isaac and Ishmael, Paul emphasizes that mere physical descent doesn't guarantee covenant inclusion: 'Not all who are descended from Israel belong to Israel' (9:6). With Jacob and Esau, he stresses that God's choice preceded any action by the twins ('though they were not yet born and had done nothing either good or bad'), establishing that election is 'not because of works but because of him who calls' (9:11-12). The phrase 'Jacob I loved, but Esau I hated' (9:13) underscores the sovereign nature of divine choice. This passage became central to Reformed theology's understanding of predestination as unconditional and sovereign, though interpreters debate whether Paul's focus is primarily individual election to salvation or national election regarding covenant roles."
+    },
+    {
+      "id": "romans-theologian-10",
+      "text": "What theological paradox does Paul highlight in Romans 9:18-23 regarding God's sovereignty?",
+      "options": [
+        "The relationship between faith and works",
+        "The Trinity",
+        "Divine sovereignty and human responsibility",
+        "The already/not yet aspect of the kingdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 9:18-23",
+      "explanation": "In Romans 9:18-23, Paul highlights the profound theological paradox of divine sovereignty and human responsibility. After establishing God's absolute freedom in showing mercy or hardening whom He wills (9:18), Paul anticipates the logical objection: 'Why does he still find fault? For who can resist his will?' (9:19). This objection raises the apparent contradiction between God's sovereign determination and human moral accountability—if God determines all things, how can humans be held responsible for their actions? Rather than resolving this tension logically, Paul appeals to God's absolute rights as Creator over His creation through the potter/clay metaphor (9:20-21). This response maintains both poles of the paradox: God's complete sovereignty ('has mercy on whomever he wills, and hardens whomever he wills') and human accountability ('vessels of wrath prepared for destruction'). Theologically, this passage has been central to debates between Reformed and Arminian traditions, with the former emphasizing divine sovereignty and the latter emphasizing human responsibility. Paul's approach suggests these truths exist in biblical tension rather than systematic resolution. The passage also introduces the concept of God's patience with 'vessels of wrath,' revealing a complex divine purpose where even rebellion ultimately serves to demonstrate God's power and make known 'the riches of his glory for vessels of mercy' (9:22-23), adding further theological depth to the sovereignty-responsibility paradox."
+    },
+    {
+      "id": "romans-theologian-11",
+      "text": "In Romans 10:5-13, what contrast does Paul make between the righteousness based on the law and the righteousness based on faith?",
+      "options": [
+        "One is partial, the other complete",
+        "One requires works, the other confession and belief",
+        "One is for Jews, the other for Gentiles",
+        "One is temporal, the other eternal"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 10:5-13",
+      "explanation": "In Romans 10:5-13, Paul contrasts two fundamentally different approaches to righteousness: one based on law and requiring perfect works, the other based on faith and requiring confession and belief. The law-based righteousness is characterized by Moses' statement that 'the person who does the commandments shall live by them' (10:5, quoting Leviticus 18:5), establishing a standard of perfect obedience. In contrast, faith-based righteousness does not require impossible achievements ('ascending into heaven' or 'descending into the abyss') but simply confession with the mouth and belief in the heart (10:9). This contrast has profound theological implications: First, it establishes salvation as accessible rather than remote—the 'word is near you' (10:8). Second, it democratizes salvation, making it available to 'everyone who believes' without ethnic distinction (10:11-13). Third, it defines saving faith specifically as belief in Christ's resurrection and lordship rather than general religious belief. Fourth, it establishes the proper relationship between internal faith ('believes with the heart') and external confession ('confesses with the mouth'), showing both dimensions are necessary. This passage represents Paul's clearest articulation of how the righteousness that comes by faith (the letter's central theme from 1:17 onward) operates practically in an individual's salvation. The contrast illuminates why Israel, despite zeal, failed to attain righteousness—they pursued it through works rather than faith (9:31-32)."
+    },
+    {
+      "id": "romans-theologian-12",
+      "text": "What theological concept does Paul develop in Romans 11:25-27 regarding Israel's future?",
+      "options": [
+        "Replacement theology",
+        "Dual covenant theology",
+        "The mystery of Israel's partial hardening and eventual salvation",
+        "The spiritual Israel comprised only of believers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 11:25-27",
+      "explanation": "In Romans 11:25-27, Paul develops the profound theological concept of 'mystery' (μυστήριον/mysterion) regarding Israel's future, specifically their partial hardening and eventual salvation. This passage represents the climax of Paul's three-chapter discourse (Romans 9-11) on Israel's relationship to the gospel and God's redemptive plan. The mystery Paul reveals has several crucial components: First, Israel's current hardening is 'partial' (ἀπὸ μέρους/apo merous), not total, explaining why some Jews (including Paul himself) have accepted Christ. Second, this hardening is temporary—lasting only 'until the fullness of the Gentiles has come in' (11:25), suggesting a divinely appointed time limit. Third, Paul affirms that 'all Israel will be saved' (11:26), though scholars debate whether this refers to ethnic Israel as a whole, a remnant of Israel, or spiritual Israel including Gentile believers. Most importantly, this concept demonstrates God's faithfulness to His covenant promises despite Israel's current unbelief. By quoting Isaiah 59:20-21 and 27:9, Paul grounds his eschatological hope in the prophetic tradition and the character of God as the covenant keeper. This passage stands in stark contrast to 'replacement theology' (which claims the church has permanently replaced Israel in God's plan) and 'dual covenant theology' (which suggests Jews are saved through the Mosaic covenant while Gentiles are saved through Christ). Instead, Paul presents a unified divine economy where God's promises to Israel remain valid while extending salvation to Gentiles through the same Messiah."
+    },
+    {
+      "id": "romans-theologian-13",
+      "text": "In Romans 12:1, what Greek word does Paul use that is often translated as \"spiritual worship\" or \"reasonable service\"?",
+      "options": [
+        "Latreia (ritual service)",
+        "Logiken (logical/reasonable)",
+        "Pneumatiken (spiritual)",
+        "Thusian (sacrifice)"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 12:1",
+      "explanation": "In Romans 12:1, Paul uses the Greek term λογικὴν (logikēn) to describe the worship or service that believers should offer through their bodies as living sacrifices. This term has sparked significant theological discussion due to its interpretive flexibility. Derived from λόγος (logos), meaning 'word,' 'reason,' or 'logic,' logikēn can be translated as 'reasonable,' 'rational,' 'spiritual,' or even 'word-based.' The diversity of English translations reflects this complexity: 'spiritual worship' (ESV, NIV), 'reasonable service' (KJV, NKJV), and 'rational worship' (CSB). Theologically, this term creates a profound connection between worship and the rational faculties God has given humans. Unlike pagan worship, which could involve ecstatic, irrational experiences or mere external ritual, Christian worship engages the mind and reason. The term also establishes worship as something aligned with the Logos (Christ as the Word), suggesting that true worship corresponds to the nature and character of Christ. The context of Romans 12:1-2 further illuminates Paul's meaning: logikēn worship involves the transformation of the mind and discernment of God's will—intellectual and volitional processes. This worship stands in contrast to the λατρεία (latreia/ritual service) of the Mosaic sacrificial system, which Paul references elsewhere. While latreia describes the outward act of service or worship, logikēn qualifies the nature and quality of that service. Paul's careful word choice here establishes Christian ethics as flowing from reasonable worship rather than arbitrary rules, connecting practical living (chapters 12-16) with the doctrinal foundations established earlier in the letter."
+    },
+    {
+      "id": "romans-theologian-14",
+      "text": "What theology of government does Paul articulate in Romans 13:1-7?",
+      "options": [
+        "Theocracy as the ideal form of government",
+        "Divine right of kings",
+        "Government as God's servant for good",
+        "Separation of church and state"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 13:1-7",
+      "explanation": "In Romans 13:1-7, Paul presents a nuanced theology of government, describing civil authorities as 'God's servants' (διάκονοι θεοῦ/diakonoi theou) appointed for the public good. This passage establishes several key theological principles: First, governmental authority ultimately derives from God, who establishes or permits rulers (13:1). Second, government has a divinely appointed function to promote good and punish evil (13:3-4), suggesting the legitimacy of government is partially contingent on fulfilling this role. Third, Christians should submit to governing authorities not merely from fear of punishment but 'because of conscience' (13:5), grounding civil obedience in moral duty. Fourth, Christians should participate in civic responsibilities like taxation (13:6-7), seeing this as part of their broader moral obligation. However, this passage must be interpreted alongside the rest of Scripture, including Revelation's critique of Rome as 'Babylon' and the apostles' declaration that 'We must obey God rather than human beings' (Acts 5:29), suggesting limits to governmental authority when it contradicts divine commands. Paul does not endorse any specific governmental form (theocracy, monarchy, democracy), focusing instead on the function government should perform regardless of structure. This theological framework avoids both uncritical endorsement of all governmental actions ('divine right of kings') and complete separation from civic responsibilities."
+    },
+    {
+      "id": "romans-theologian-15",
+      "text": "In Romans 14:1-12, what principle does Paul establish regarding Christian liberty and disputable matters?",
+      "options": [
+        "Strong believers should conform to weak believers' scruples",
+        "Each believer will give an account to God for their own decisions",
+        "The church should establish clear rules on all matters",
+        "Liberty should always prevail over conscience"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 14:1-12",
+      "explanation": "In Romans 14:1-12, Paul establishes the theological principle of individual accountability before God in matters of Christian liberty and disputable practices (ἀδιάφορα/adiaphora). The central statement appears in verse 12: 'So then, each of us will give an account of ourselves to God.' This principle has several implications: First, it establishes limits on both communal authority and individual liberty by making God the ultimate judge in disputable matters. Second, it prevents the 'weak' (those with stricter consciences regarding food, days, etc.) from judging the 'strong' who exercise freedom, while simultaneously preventing the 'strong' from despising the 'weak' for their scruples. Third, it shifts the focus from horizontal judgment between believers to vertical accountability before God. Fourth, it acknowledges legitimate diversity within the body of Christ on non-essential matters. While Paul does urge the strong to limit their freedom for the sake of the weak (14:13-23), the theological foundation is not conformity to others' scruples but each person's direct accountability to the Lord. This principle operates within boundaries—Paul isn't addressing clear moral commands but 'disputable matters' (14:1) where sincere believers differ. This theological framework provides a middle way between rigid legalism and careless license, maintaining both unity amid diversity and freedom with responsibility."
+    },
+    {
+      "id": "romans-theologian-16",
+      "text": "In Romans 15:8-12, what theological significance does Paul attribute to Christ's ministry to the circumcised?",
+      "options": [
+        "To show God's faithfulness to promises made to the patriarchs",
+        "To replace Israel with the church",
+        "To reinstate the Mosaic law",
+        "To establish Jewish superiority"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Romans 15:8-12",
+      "explanation": "In Romans 15:8-12, Paul attributes profound theological significance to Christ's ministry to the circumcised (Jewish people), stating that Christ became 'a servant of the circumcised on behalf of the truth of God, to confirm the promises made to the patriarchs.' This interpretation establishes several key theological points: First, it anchors Christ's work in covenant faithfulness, presenting the incarnation and ministry of Jesus as God's fulfillment of promises made to Abraham, Isaac, and Jacob rather than a new, disconnected divine initiative. Second, it maintains continuity between Israel's history and the church while avoiding supersessionism (replacement theology)—Christ confirms rather than cancels God's promises to Israel. Third, this covenant faithfulness to Israel becomes the foundation for Gentile inclusion, as Paul immediately connects Jewish promise-fulfillment with Gentile praise: 'so that the Gentiles might glorify God for his mercy' (15:9). The string of Old Testament quotations that follows (from Psalms, Deuteronomy, and Isaiah) demonstrates that Gentile inclusion was always part of God's covenant plan. This theological framework resolves the tension between Jewish priority in salvation history ('to the Jew first,' 1:16) and the equality of all believers in Christ ('there is no distinction,' 3:22) by showing how faithfulness to particular promises leads to universal blessing—echoing the Abrahamic promise that 'all nations will be blessed through you' (Genesis 12:3)."
+    },
+    {
+      "id": "romans-theologian-17",
+      "text": "What is the significance of Paul's mention of Phoebe as a diakonos of the church at Cenchreae in Romans 16:1?",
+      "options": [
+        "It establishes female apostolic authority",
+        "It provides evidence for women in official ministry roles",
+        "It prohibits women from teaching roles",
+        "It establishes deaconesses as separate from deacons"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 16:1",
+      "explanation": "Paul's reference to Phoebe as διάκονος (diakonos) of the church at Cenchreae in Romans 16:1 has significant theological implications for understanding women's roles in early Christian ministry. The term diakonos (from which 'deacon' derives) is the same masculine-form word Paul uses elsewhere for official ministers, including himself (1 Corinthians 3:5) and Timothy (1 Timothy 4:6). Several aspects make this reference theologically significant: First, Paul applies a formal ministry title to a woman without qualification or apology, suggesting women held recognized positions in early church leadership. Second, the context indicates Phoebe's substantial responsibility—she likely carried Paul's letter to Rome, representing him to a church he hadn't yet visited. Third, Paul describes her as a προστάτις (prostatis, 'benefactor' or 'patron') of many, including himself, indicating she had both social standing and authority. While this passage doesn't establish female apostolic authority (option A) since apostleship had specific requirements, it does provide important evidence for women in official ministry roles. The text neither prohibits women from teaching (option C) nor establishes deaconesses as a separate office (option D). Rather, it reflects the inclusive ministry pattern evident elsewhere in Paul's writings, where he mentions numerous female coworkers like Priscilla, Euodia, Syntyche, and Junia, demonstrating that women served in various significant ministry capacities in the early church."
+    },
+    {
+      "id": "romans-theologian-18",
+      "text": "In Romans 16:25-27, what does Paul describe as having been \"kept secret for long ages\"?",
+      "options": [
+        "The Trinity",
+        "The second coming of Christ",
+        "The mystery of God's plan to include Gentiles",
+        "The resurrection of the dead"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 16:25-27",
+      "explanation": "In the doxology of Romans 16:25-27, Paul refers to 'the revelation of the mystery that was kept secret for long ages but is now disclosed' (16:25-26). This mystery, based on the context of the entire letter and Paul's usage elsewhere, clearly refers to God's plan to include Gentiles as full and equal members in the people of God through faith in Christ. Throughout Romans, this theme is central: the gospel is 'the power of God for salvation to everyone who believes, to the Jew first and also to the Greek' (1:16); 'there is no distinction between Jew and Greek' (10:12); Gentiles are grafted into the olive tree alongside natural branches (11:17-24); and Gentiles glorify God for His mercy (15:9-12). Paul consistently uses 'mystery' (μυστήριον/mysterion) in his letters to describe this previously concealed but now revealed plan of Gentile inclusion (Ephesians 3:3-6, Colossians 1:26-27). This mystery's revelation transforms salvation history from a seemingly Israel-exclusive narrative to a universal one, though hints of this inclusion existed in the prophets (as Paul demonstrates through his Old Testament quotations). The 'obedience of faith' mentioned in 16:26 as the purpose of this revelation echoes Romans 1:5, creating an inclusio (literary bracket) that unifies the letter around this theme. While Paul discusses other important theological concepts like the Trinity, Christ's return, and resurrection, the specific mystery referenced here is God's universal salvific plan that transcends ethnic boundaries."
+    },
+    {
+      "id": "romans-theologian-19",
+      "text": "Which Greek word does Paul use in Romans 3:25 that refers to the mercy seat or place of atonement?",
+      "options": [
+        "Dikaiosyne",
+        "Hilasterion",
+        "Katallage",
+        "Aphesis"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Romans 3:25",
+      "explanation": "In Romans 3:25, Paul uses the theologically rich Greek term ἱλαστήριον (hilasterion) to describe Christ's atoning work: 'God presented Christ as a hilasterion, through the shedding of his blood—to be received by faith.' This term carries profound significance in biblical theology for several reasons. In the Septuagint (Greek Old Testament), hilasterion refers specifically to the mercy seat—the gold cover of the Ark of the Covenant where the high priest sprinkled blood on the Day of Atonement (Leviticus 16). By applying this term to Christ, Paul establishes a typological connection between Old Testament sacrificial ritual and Christ's death, presenting Jesus as both the place of atonement and the sacrifice itself. The term can be translated as 'propitiation' (emphasizing the satisfaction of God's wrath), 'expiation' (emphasizing the removal of sin), or 'mercy seat' (emphasizing the location where atonement occurs). Each translation captures an aspect of Christ's multifaceted work. Theologically, this term demonstrates how Christ's death fulfills and supersedes the entire Levitical sacrificial system—the once-a-year ritual becomes the once-for-all sacrifice (Hebrews 9:12). Paul's use of hilasterion, rather than the other options listed (dikaiosyne/righteousness, katallage/reconciliation, or aphesis/forgiveness), specifically highlights the sacrificial and substitutionary dimensions of Christ's death as the means of atonement between God and humanity."
+    },
+    {
+      "id": "romans-theologian-20",
+      "text": "What theological concept does Paul develop in Romans 5:1-2 regarding the believer's position before God?",
+      "options": [
+        "Glorification",
+        "Adoption",
+        "Justification and peace with God",
+        "Sanctification"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Romans 5:1-2",
+      "explanation": "In Romans 5:1-2, Paul develops the profound theological concept of justification (δικαιωθέντες/dikaiōthentes) and its immediate result: peace with God (εἰρήνην πρὸς τὸν θεὸν/eirēnēn pros ton theon). This passage marks a crucial transition in Romans from explaining how justification is received (chapters 3-4) to exploring its benefits (chapters 5-8). Paul establishes several key theological points: First, justification is presented as a completed judicial act ('having been justified') with ongoing relational consequences ('we have peace'). Second, this justification produces peace with God, signifying the end of enmity and alienation caused by sin—a transformation from being God's enemies (5:10) to enjoying His favor. Third, justification provides privileged access (προσαγωγή/prosagōgē) to God's grace, using a term that suggests formal presentation to royalty. Fourth, justification leads to confident hope in sharing God's glory, creating a striking contrast with 3:23 ('all have sinned and fall short of the glory of God'). While Paul discusses adoption, sanctification, and glorification elsewhere in Romans, this specific passage focuses on justification and its immediate results rather than these other aspects of salvation. The aorist participle 'having been justified' (δικαιωθέντες) indicates a definitive legal declaration, while the resulting 'peace' and 'access' describe the reconciled relationship that follows. This theological concept establishes justification not merely as a legal fiction but as the foundation for a transformed relationship with God characterized by peace, access, and hopeful confidence."
+    }
+  ]
+}

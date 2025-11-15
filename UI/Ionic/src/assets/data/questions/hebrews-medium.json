@@ -1,0 +1,266 @@
+{
+  "bookId": "hebrews",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "hebrews-medium-1",
+      "text": "In what way does Hebrews describe Jesus as superior to angels?",
+      "options": [
+        "He created them",
+        "He has inherited a more excellent name than they have",
+        "He is more powerful in battle",
+        "He can appear and disappear faster"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 1:4"
+    },
+    {
+      "id": "hebrews-medium-2",
+      "text": "According to Hebrews, how was the world created?",
+      "options": [
+        "Through natural processes over time",
+        "By the word of God",
+        "By angels working together",
+        "By God physically forming it with His hands"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:3"
+    },
+    {
+      "id": "hebrews-medium-3",
+      "text": "What was Enoch's testimony before he was taken up?",
+      "options": [
+        "That he was a prophet",
+        "That he pleased God",
+        "That he was righteous",
+        "That he was sinless"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:5"
+    },
+    {
+      "id": "hebrews-medium-4",
+      "text": "What did Sarah receive by faith?",
+      "options": [
+        "Wealth and prosperity",
+        "A vision of heaven",
+        "Ability to conceive even when she was past the age",
+        "Special protection for her son"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:11"
+    },
+    {
+      "id": "hebrews-medium-5",
+      "text": "What was Abraham willing to offer as a sacrifice, showing his faith?",
+      "options": [
+        "His wealth",
+        "His own life",
+        "Isaac, his only son",
+        "His livestock"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:17"
+    },
+    {
+      "id": "hebrews-medium-6",
+      "text": "How does Hebrews describe Melchizedek?",
+      "options": [
+        "King of Israel and priest of the Most High",
+        "King of Salem and priest of the Most High",
+        "King of Judah and high priest of the temple",
+        "King of Egypt and priest of the gods"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 7:1"
+    },
+    {
+      "id": "hebrews-medium-7",
+      "text": "What role did Moses refuse when he grew up?",
+      "options": [
+        "To be called the son of Pharaoh's daughter",
+        "To be the leader of Israel",
+        "To be a priest in Egypt",
+        "To be a military commander"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:24"
+    },
+    {
+      "id": "hebrews-medium-8",
+      "text": "What did the Israelites do by faith that allowed them to pass through the Red Sea?",
+      "options": [
+        "They built boats",
+        "They swam across",
+        "They passed through on dry land",
+        "They flew over it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:29"
+    },
+    {
+      "id": "hebrews-medium-9",
+      "text": "Who was saved by faith when she welcomed the spies?",
+      "options": [
+        "Ruth",
+        "Rahab",
+        "Deborah",
+        "Jael"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:31"
+    },
+    {
+      "id": "hebrews-medium-10",
+      "text": "What imagery does Hebrews use to describe how believers should run their race of faith?",
+      "options": [
+        "With patience and endurance",
+        "With strength and power",
+        "With speed and agility",
+        "With caution and fear"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hebrews 12:1"
+    },
+    {
+      "id": "hebrews-medium-11",
+      "text": "What reason does Hebrews give for God disciplining His children?",
+      "options": [
+        "To punish them for their sins",
+        "To make them perfect in this life",
+        "For their good, that they may share in His holiness",
+        "To test if they are truly believers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hebrews 12:10"
+    },
+    {
+      "id": "hebrews-medium-12",
+      "text": "What mountain did the Israelites approach that could be touched and was burning with fire?",
+      "options": [
+        "Mount Zion",
+        "Mount Sinai",
+        "Mount Carmel",
+        "Mount Hermon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 12:18"
+    },
+    {
+      "id": "hebrews-medium-13",
+      "text": "What spiritual location does Hebrews say believers have come to instead of Mount Sinai?",
+      "options": [
+        "Mount Zion, the city of the living God",
+        "The Garden of Eden, restored",
+        "The heavenly temple",
+        "The valley of decision"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hebrews 12:22"
+    },
+    {
+      "id": "hebrews-medium-14",
+      "text": "According to Hebrews, how should believers respond to those who are in prison?",
+      "options": [
+        "Avoid them to prevent contamination",
+        "Remember them as though in prison with them",
+        "Provide only spiritual support but not material help",
+        "Wait until they are released to help them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:3"
+    },
+    {
+      "id": "hebrews-medium-15",
+      "text": "What does Hebrews say about being content?",
+      "options": [
+        "Be content only when you have abundance",
+        "Be content with whatever you have",
+        "Be content only with what you've earned",
+        "Be content only with spiritual blessings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:5"
+    },
+    {
+      "id": "hebrews-medium-16",
+      "text": "What reason does Hebrews give for being content with what you have?",
+      "options": [
+        "God has said He will never leave nor forsake us",
+        "Material things don't last anyway",
+        "Wanting more is always sinful",
+        "Having less makes you more spiritual"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:5"
+    },
+    {
+      "id": "hebrews-medium-17",
+      "text": "What does Hebrews say about imitating the faith of spiritual leaders?",
+      "options": [
+        "Imitate their lifestyle exactly",
+        "Imitate only the famous ones",
+        "Consider the outcome of their way of life and imitate their faith",
+        "Imitate only their public worship style"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:7"
+    },
+    {
+      "id": "hebrews-medium-18",
+      "text": "Where did Jesus suffer to sanctify the people?",
+      "options": [
+        "In the temple",
+        "Outside the gate",
+        "On the Mount of Olives",
+        "In Pilate's court"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:12"
+    },
+    {
+      "id": "hebrews-medium-19",
+      "text": "What specific kind of sacrifice does Hebrews say pleases God?",
+      "options": [
+        "Animal sacrifices",
+        "Monetary offerings",
+        "Self-denial",
+        "Doing good and sharing what you have"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:16"
+    },
+    {
+      "id": "hebrews-medium-20",
+      "text": "What does Hebrews say about leaders in the church?",
+      "options": [
+        "They should be wealthy and well-connected",
+        "They should be obeyed and submitted to",
+        "They should be younger people with fresh ideas",
+        "They should never be questioned"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Hebrews 13:17"
+    }
+  ]
+}

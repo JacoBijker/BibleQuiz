@@ -1,0 +1,286 @@
+{
+  "bookId": "3john",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "3john-theologian-1",
+      "text": "What theological insight can be drawn from the Elder's identification of himself without using a name in 3 John?",
+      "options": [
+        "It shows an intentional anonymity due to fear of persecution",
+        "It suggests the author had no actual authority in the church",
+        "It indicates the author was widely known and recognized by this title, suggesting established authority",
+        "It implies the content matters more than the author's identity"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:1",
+      "explanation": "The Elder's self-identification without using a personal name carries significant theological implications regarding early church authority structures. The Greek term presbyteros ('elder') reflects a leadership position recognized across early Christian communities, but the definite article ('the Elder') suggests this writer held a distinctive status recognized by his audience. This established authority reflects the apostolic-to-elder transition occurring in the late first century as the church developed its leadership structures. The author's confidence in using only this title indicates his authority was neither contested nor needed further credentials within this circle of churches—his guidance would be recognized based on established relationship rather than formal introduction. Theologically, this represents a leadership model based on recognized spiritual maturity and established relationship rather than purely institutional position. This pattern contrasts with the self-promoting authority of Diotrephes later condemned in the letter. Early church leadership was thus characterized by a relational authority that was recognized rather than imposed, reflecting Christ's teaching that true authority in the kingdom manifests through service rather than dominance. This non-individualistic leadership model challenges both hierarchical ecclesiologies that overemphasize official positions and individualistic approaches that undervalue established spiritual authority within the community of faith."
+    },
+    {
+      "id": "3john-theologian-2",
+      "text": "What theological significance might there be to the Elder's phrase 'whom I love in the truth' in 3 John 1:1?",
+      "options": [
+        "It merely expresses personal affection",
+        "It suggests a love based on shared doctrinal agreement only",
+        "It indicates a love grounded in and shaped by the reality of the gospel",
+        "It implies a conditional love dependent on Gaius' behavior"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:1",
+      "explanation": "The Elder's phrase 'whom I love in the truth' (hon egō agapō en alētheia) carries profound theological significance regarding the nature of Christian love. The preposition 'in' (en) indicates that truth is not merely the basis for love but the sphere within which this love exists and operates. This formulation suggests that genuine Christian love is not just affection derived from personal preference or natural attraction, but is fundamentally shaped by and expressed within the reality of the gospel. This elevates the Elder's love for Gaius beyond mere sentiment to a theological virtue grounded in divine reality. The phrase establishes truth and love as inseparable—countering both truth-without-love rigidity and love-without-truth sentimentality that often fracture Christian communities. This integrative understanding is consistent with Johannine theology, where Jesus embodies both 'grace and truth' (John 1:14) and calls disciples to worship 'in spirit and truth' (John 4:24). The construction 'in truth' appears several times in the Johannine epistles, consistently connecting authentic Christian experience with objective divine reality. This theological principle establishes that Christian relationships should be characterized by a love that operates within the boundaries of truth, challenging both doctrinal orthodoxy without loving practice and inclusive love that compromises central gospel truths."
+    },
+    {
+      "id": "3john-theologian-3",
+      "text": "What theological perspective on the relationship between physical and spiritual well-being is reflected in 3 John 1:2?",
+      "options": [
+        "Physical health is irrelevant compared to spiritual health",
+        "Physical prosperity is a sign of spiritual blessing",
+        "Physical well-being is acknowledged as good and worthy of prayer, while recognizing spiritual health as the standard",
+        "Physical suffering is necessary for spiritual growth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:2",
+      "explanation": "The Elder's prayer in 3 John 1:2—'I pray that you may prosper in all things and be in health, just as your soul prospers'—presents a nuanced theological perspective on the relationship between physical and spiritual well-being. This text establishes several important principles: First, it affirms the goodness of physical health and material provision as legitimate objects of prayer, countering both ascetic traditions that devalue physical welfare and prosperity theology that makes it the primary focus. Second, by making physical prosperity contingent on spiritual prosperity ('just as your soul prospers'), it establishes spiritual health as the standard and measure of true flourishing. This comparative construction (kathos) creates a hierarchy of values while affirming both dimensions. Third, the statement implies these dimensions can be disconnected—a person might thrive spiritually while suffering physically (like Paul's thorn in the flesh) or prosper materially while languishing spiritually (like the Laodicean church). This balanced perspective upholds the holistic nature of human existence while maintaining spiritual priority, challenging both Gnostic-like tendencies to denigrate physical existence and materialistic tendencies to elevate physical prosperity above spiritual vitality. This theological framework provides a foundation for Christian approaches to wellness that address physical needs without reducing salvation to material blessing or suggesting physical suffering indicates spiritual failure."
+    },
+    {
+      "id": "3john-theologian-4",
+      "text": "What theological understanding of 'truth' is presented throughout 3 John?",
+      "options": [
+        "Truth as primarily propositional and doctrinal statements",
+        "Truth as relative to each person's perspective",
+        "Truth as embodied in Christ and lived out in the community of believers",
+        "Truth as mystical knowledge available only to spiritual elites"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:1-4, 8, 12",
+      "explanation": "The concept of 'truth' (alētheia) appears seven times in this brief letter, revealing a multifaceted theological understanding that transcends mere propositional statements. In 3 John, truth is presented as an objective reality centered in Christ but also something that must be lived out in community. Several theological dimensions emerge: First, truth has a relational quality, as love exists 'in the truth' (v.1), connecting orthodoxy with orthopraxy. Second, truth has a behavioral dimension, as believers 'walk in the truth' (vv.3-4), showing that truth must be embodied in practice, not merely affirmed intellectually. Third, truth has a missional dimension, as believers become 'fellow workers for the truth' (v.8), indicating truth is not static but actively advances through cooperative ministry. Fourth, truth has a testimonial dimension, as 'the truth itself' bears witness to Demetrius (v.12), suggesting truth is self-authenticating through its visible effects in a person's life. This comprehensive view aligns with broader Johannine theology where Jesus is 'the truth' (John 14:6) and the Spirit is 'the Spirit of truth' (John 16:13), establishing truth as fundamentally personal and revelatory rather than merely propositional. This holistic understanding challenges both relativistic approaches that deny objective truth and intellectualized approaches that reduce truth to doctrinal formulations without corresponding ethical practice, presenting truth as a divine reality that transforms individuals and communities."
+    },
+    {
+      "id": "3john-theologian-5",
+      "text": "What theological perspective on the relationship between belief and behavior is reflected in the Elder's joy over those 'walking in the truth' in 3 John 1:4?",
+      "options": [
+        "Belief alone matters, behavior is secondary",
+        "Behavior alone matters, belief is secondary",
+        "True belief necessarily expresses itself in corresponding behavior",
+        "Belief and behavior are unrelated aspects of faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:3-4",
+      "explanation": "The Elder's expression of joy over believers 'walking in the truth' (peripatountas en alētheia) in 3 John 1:4 reflects a theological perspective that true belief necessarily expresses itself in corresponding behavior. The metaphor of 'walking' (peripateo) appears frequently in Johannine literature to describe the moral conduct that should characterize believers. This integration of belief and behavior establishes several important theological principles: First, it rejects both intellectualized faith that doesn't transform conduct and moralism that emphasizes external behavior without underlying conviction. Second, it presents 'truth' not merely as cognitive assent but as a lived reality that shapes one's entire way of life. Third, it creates an inseparable connection between orthodoxy (right belief) and orthopraxy (right practice), maintaining that genuine faith must manifest in ethical conduct. This theological framework challenges both antinomian tendencies that disconnect faith from moral responsibility and legalistic approaches that reduce faith to rule-following. The Elder's 'greater joy' (meizotera charan) over this integrated faith suggests that the ultimate goal of ministry is not merely correct doctrine but transformed lives. This perspective aligns with broader New Testament teaching that faith without works is dead (James 2:17) and that those who claim to know God must keep his commandments (1 John 2:4), presenting salvation as a comprehensive reality that affects both belief and behavior."
+    },
+    {
+      "id": "3john-theologian-6",
+      "text": "What theological view of hospitality is presented in 3 John?",
+      "options": [
+        "Hospitality as merely a cultural courtesy",
+        "Hospitality as optional based on personal preference",
+        "Hospitality as a theological virtue that participates in the mission of God",
+        "Hospitality as important only for church leaders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:5-8",
+      "explanation": "3 John presents hospitality (philoxenia) not merely as social courtesy but as a theological virtue directly participating in God's mission. This elevated understanding appears in several key aspects: First, hospitality is connected to faithfulness (piston poieis, 'you do faithfully,' v.5), suggesting it fulfills covenant obligations rather than merely social expectations. Second, it extends specifically to 'strangers' (xenous), echoing the biblical theme of care for the vulnerable and reflecting God's own character as one who 'loves the foreigner' (Deuteronomy 10:18). Third, hospitality directly participates in the advancement of truth, as those who support traveling ministers become 'fellow workers for the truth' (synergoi tē alētheia, v.8), establishing material support as spiritual participation. Fourth, hospitality demonstrates proper recognition of God's name (hyper tou onomatos, 'for the sake of the Name,' v.7), linking hospitality to worship and witness. This theological framework elevates hospitality from cultural nicety to essential Christian practice that embodies the gospel's welcome and advances its proclamation. Conversely, Diotrephes' refusal of hospitality (v.10) represents not merely rudeness but rebellion against apostolic authority and obstruction of gospel mission. This perspective challenges both individualistic spirituality that neglects material support of ministry and institutional approaches that separate administrative support from direct participation in mission, presenting hospitality as a concrete expression of the gospel that directly advances God's redemptive purposes."
+    },
+    {
+      "id": "3john-theologian-7",
+      "text": "What theological perspective on missionary support is presented in 3 John 1:7-8?",
+      "options": [
+        "Missionaries should be self-supporting to avoid being a burden",
+        "Missionaries should be supported by believers to avoid dependence on non-believers",
+        "Missionaries should seek support from all available sources",
+        "Missionary support is optional based on the church's resources"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "3 John 1:7-8",
+      "explanation": "3 John 1:7-8 presents a distinctive theological perspective on missionary support, establishing that missionaries should be supported by believers to avoid dependence on non-believers. The statement that these ministers 'went out for the sake of the Name, accepting nothing from the Gentiles' (ESV) establishes several theological principles: First, it creates a clear boundary between the church and the world regarding ministry support, reflecting concerns about compromising the gospel message through financial entanglements with those who do not share the faith. Second, it places responsibility for mission support squarely on the believing community, creating an ecclesiological framework where the church collectively enables mission through material support. Third, it connects financial independence from unbelievers with the integrity of witness, suggesting that dependence on non-Christian patronage could compromise the prophetic nature of gospel proclamation. This perspective aligns with Paul's occasional refusal of support to avoid any appearance of mercenary motives (1 Corinthians 9:12-18), while affirming his teaching that 'the Lord commanded that those who proclaim the gospel should get their living by the gospel' (1 Corinthians 9:14). This theological framework challenges both the expectation that ministers should be entirely self-supporting and approaches that seek secular funding for explicitly Christian mission, establishing a model where mission remains financially accountable to and dependent upon the community of faith."
+    },
+    {
+      "id": "3john-theologian-8",
+      "text": "What theological understanding of partnership in ministry is reflected in the phrase 'fellow workers for the truth' in 3 John 1:8?",
+      "options": [
+        "Only those who travel and preach are true workers for the truth",
+        "Those who financially support missionaries have a lesser role than the missionaries themselves",
+        "Those who support missionaries become full participants in the mission, sharing in both the work and the reward",
+        "Partnership is primarily about organizational structure and roles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:8",
+      "explanation": "The phrase 'fellow workers for the truth' (synergoi tē alētheia) in 3 John 1:8 reveals a profound theological understanding of partnership in ministry. By designating those who provide hospitality and support as 'fellow workers' (synergoi, co-workers), the Elder establishes material support as genuine participation in the mission itself, not merely ancillary assistance. This concept has several important theological implications: First, it dismantles any hierarchy between 'frontline' ministers and support personnel, establishing a unified missional body where different functions constitute equal participation. Second, it challenges the individualistic notion of ministry by emphasizing that mission advances through coordinated efforts of those who go and those who send. Third, it extends spiritual reward to all participants, suggesting that those who support share in the eternal reward of those they enable, similar to David's principle that 'the share of the man who stayed with the supplies is to be the same as that of him who went down to the battle' (1 Samuel 30:24). Fourth, it provides theological dignity to practical acts of support, elevating tasks like hospitality from mere practicality to spiritual ministry. This collaborative understanding of mission challenges both clericalism that overvalues public ministry roles and consumerism that reduces support to mere donation without spiritual participation. It presents a theological framework where mission advances through the diverse contributions of the entire body of Christ, each person fully participating according to their calling and capacity."
+    },
+    {
+      "id": "3john-theologian-9",
+      "text": "What theological perspective on church leadership is reflected in the Elder's criticism of Diotrephes in 3 John 1:9-10?",
+      "options": [
+        "Church leadership should be structured hierarchically with one person in charge",
+        "Church leadership should be democratic with all members having equal authority",
+        "Church leadership should be characterized by service rather than a love of preeminence",
+        "Church leadership is unimportant compared to individual spiritual growth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:9-10",
+      "explanation": "The Elder's criticism of Diotrephes in 3 John 1:9-10 reveals a theological perspective that authentic church leadership should be characterized by service rather than a love of preeminence. The specific indictment that Diotrephes 'loves to be first' (philoprōteuōn, literally 'loving to be first') directly contrasts with Jesus's teaching that true leadership involves becoming 'last of all and servant of all' (Mark 9:35). This critique establishes several theological principles: First, it presents self-promotion as fundamentally incompatible with Christian leadership, which should reflect Christ's servant model rather than worldly power structures. Second, it connects Diotrephes' love of preeminence with rejection of apostolic authority ('does not acknowledge our authority'), suggesting that authentic leadership operates within a framework of accountability rather than autonomous control. Third, it identifies specific manifestations of self-promoting leadership—spreading malicious gossip, refusing hospitality, excluding others, and preventing ministry—presenting these as symptoms of theological corruption rather than mere personality flaws. This framework challenges both hierarchical models that concentrate power in dominant individuals and democratic models that neglect legitimate spiritual authority. Instead, it presents a servant leadership model where authority derives from Christ, operates within community accountability, advances the mission rather than personal agenda, and empowers rather than controls others—a theological perspective that remains a crucial corrective to recurring tendencies toward domineering leadership in church history."
+    },
+    {
+      "id": "3john-theologian-10",
+      "text": "What theological perspective on church discipline is reflected in 3 John?",
+      "options": [
+        "Church discipline should never be practiced as it is judgmental",
+        "Church discipline is exclusively the domain of official church leaders",
+        "Church discipline may involve confronting problematic leadership and behavior",
+        "Church discipline is only appropriate for moral failings, not leadership issues"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:9-10",
+      "explanation": "3 John presents a theological perspective on church discipline that includes confronting problematic leadership and behavior, not merely addressing moral failings among regular members. The Elder's approach to Diotrephes establishes several significant principles: First, it acknowledges that leaders themselves may require discipline, challenging hierarchical models where leaders are above accountability. The Elder states, 'I will call attention to what he is doing' (v.10), indicating that public confrontation of leadership failure is sometimes necessary. Second, it connects discipline with specific problematic behaviors rather than personal disagreements—malicious gossip, refusing hospitality, exclusionary practices, and preventing ministry. Third, it demonstrates a graduated approach to discipline, beginning with written communication (v.9) before escalating to personal confrontation (v.10), similar to Matthew 18:15-17. Fourth, it establishes that discipline aims to protect the community from harmful influence, not merely punish the offender, as Diotrephes' actions threatened both individuals and the church's mission. This theological framework challenges both permissive approaches that avoid confrontation in the name of unity and authoritarian models where discipline flows only downward from unaccountable leaders. Instead, it presents church discipline as a community responsibility that maintains integrity and mission by addressing problems at all levels, establishing accountability as essential to healthy church life rather than optional or punitive."
+    },
+    {
+      "id": "3john-theologian-11",
+      "text": "What theological principle about the relationship between behavior and spiritual reality is established in 3 John 1:11?",
+      "options": [
+        "Behavior has no bearing on one's spiritual status",
+        "One's behavior reveals spiritual realities - those who do good are from God, those who do evil have not seen God",
+        "Spiritual status is determined solely by correct beliefs",
+        "Occasional good deeds can compensate for a pattern of evil behavior"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "3 John 1:11",
+      "explanation": "3 John 1:11 establishes a profound theological principle connecting behavior and spiritual reality: 'Whoever does good is from God; whoever does evil has not seen God.' This statement reveals several important theological dimensions: First, it presents behavior as revelatory of spiritual condition rather than merely consequential—actions are diagnostic of one's relationship with God, not incidental to it. The present participle forms (agathopoiōn, 'doing good'; kakopoiōn, 'doing evil') indicate ongoing patterns rather than isolated actions, suggesting that habitual conduct reveals spiritual reality. Second, it establishes a direct connection between ethical behavior and divine relationship—'doing good' indicates divine origin ('is from God'), while 'doing evil' indicates spiritual blindness ('has not seen God'). This creates an inseparable connection between relationship and behavior that challenges both antinomian grace that disconnects conduct from salvation and legalistic works-righteousness. Third, it presents ethical behavior as evidence of genuine spiritual experience rather than merely conformity to rules, suggesting that authentic encounter with God inevitably transforms conduct. This principle aligns with broader Johannine theology where 'walking in the light' and 'loving one another' function as essential evidence of genuine faith (1 John 1:7; 4:7-8). The imperative 'do not imitate evil but imitate good' builds on this theological foundation, presenting ethical transformation not as optional improvement but as fundamental to authentic Christian identity."
+    },
+    {
+      "id": "3john-theologian-12",
+      "text": "What theological understanding of the nature of testimony is reflected in 3 John 1:12's three witnesses to Demetrius' character?",
+      "options": [
+        "Testimony is only valid if it comes from church authorities",
+        "Testimony should be based on multiple sources to establish credibility",
+        "Testimony is unnecessary if someone appears trustworthy",
+        "Testimony is primarily subjective and personal"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "3 John 1:12",
+      "explanation": "3 John 1:12 presents a sophisticated theological understanding of testimony through three distinct witnesses to Demetrius' character: 'Demetrius has received a good testimony from everyone, and from the truth itself. We also add our testimony, and you know that our testimony is true.' This tripartite structure establishes several important theological principles: First, it presents testimony as properly based on multiple independent sources rather than singular opinion, reflecting the biblical principle that 'by the mouth of two or three witnesses every matter may be established' (Deuteronomy 19:15; Matthew 18:16). The three sources—the community ('everyone'), objective reality ('the truth itself'), and apostolic witness ('we also')—create a comprehensive validation. Second, it presents testimony as having both subjective and objective dimensions—human witnesses provide experiential validation while 'the truth itself' provides an objective standard transcending personal opinion. Third, it creates a hierarchy of testimonial authority, with apostolic testimony carrying special weight ('you know that our testimony is true'). This multilayered understanding of testimony provides a theological framework for discernment that balances community consensus, objective standards, and authoritative guidance, avoiding both purely subjective approaches to truth and rigid dependence on singular authorities. This pattern of multiple witnesses establishing truth appears throughout Scripture and forms the basis for both legal judgment and spiritual discernment, suggesting that authentic Christian community recognizes character through convergent testimonies rather than isolated opinions or superficial impressions."
+    },
+    {
+      "id": "3john-theologian-13",
+      "text": "What theological perspective on the relationship between written communication and personal presence is reflected in 3 John 1:13-14?",
+      "options": [
+        "Written communication is inherently inferior to face-to-face interaction",
+        "Written communication is more authoritative than personal presence",
+        "Both have value, but personal presence allows for fuller communication and relationship",
+        "The medium of communication is irrelevant to the message"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:13-14",
+      "explanation": "3 John 1:13-14 reveals a nuanced theological perspective on the relationship between written communication and personal presence: 'I had much to write to you, but I would rather not write with pen and ink. I hope to see you soon, and we will talk face to face.' This preference for in-person communication establishes several theological principles: First, it acknowledges that both written and personal communication have legitimate value in Christian ministry, as the Elder uses writing while expressing its limitations. Second, it recognizes that personal presence allows for fuller communication—the Elder has 'much to write' but prefers direct conversation, suggesting some matters are better addressed face-to-face. Third, it establishes that relationship, not merely information transfer, is a central goal of Christian communication, as indicated by the anticipation of seeing Gaius 'soon' and speaking 'face to face' (literally 'mouth to mouth,' stoma pros stoma). This perspective aligns with the incarnational principle at the heart of Christian theology—that God's fullest revelation came through personal presence ('the Word became flesh and dwelt among us,' John 1:14) rather than written communication alone. This theological framework balances appreciation for the permanent value of written revelation with recognition that embodied presence enables dimensions of communication that writing cannot fully capture, challenging both over-reliance on textual communication and dismissal of its legitimate role, while emphasizing that ultimate Christian community requires personal presence."
+    },
+    {
+      "id": "3john-theologian-14",
+      "text": "What theological understanding of the church is reflected in the Elder's references to 'friends' in 3 John 1:15?",
+      "options": [
+        "The church as primarily an institutional structure",
+        "The church as a loose association of like-minded individuals",
+        "The church as a community of friends bound together by shared faith",
+        "The church as defined by formal membership processes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:15",
+      "explanation": "The Elder's reference to 'friends' (philoi) in 3 John 1:15 reveals a profound theological understanding of the church as a community of friends bound together by shared faith. This terminology is significant for several reasons: First, it draws on Jesus's redefinition of his disciples as 'friends' rather than servants (John 15:15), suggesting the church continues this intimate relationship established by Christ. Second, it presents the church primarily in relational rather than institutional terms, emphasizing bonds of affection and shared commitment over organizational structures. Third, it elevates the interpersonal dimension of church life beyond mere functional association, suggesting that genuine affection and mutual care should characterize Christian community. The term 'friends' appears rarely in epistolary greetings, making its use here theologically significant rather than merely conventional. This relational ecclesiology balances both the formality of 'the church' (ekklēsia, mentioned in v.6 and v.9) and the informality of friendship, suggesting that Christian community maintains both structured organization and personal intimacy. This theological perspective challenges both overly institutionalized conceptions of church that reduce members to functional roles and individualistic approaches that minimize committed belonging. Instead, it presents the church as a community where believers are known personally, loved individually, and connected relationally—reflecting the trinitarian love within God himself and embodying Jesus's prayer 'that they may be one as we are one' (John 17:11)."
+    },
+    {
+      "id": "3john-theologian-15",
+      "text": "What theological perspective on the importance of individual identity is reflected in the Elder's instruction to 'greet the friends by name' in 3 John 1:15?",
+      "options": [
+        "Individual identity is subsumed into corporate identity",
+        "Individual believers are valued and recognized personally, not merely as an anonymous collective",
+        "Names have special spiritual power when used in greetings",
+        "The instruction is merely cultural with no theological significance"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "3 John 1:15",
+      "explanation": "The Elder's instruction to 'greet the friends by name' (aspazou tous philous kat' onoma) in 3 John 1:15 reveals a theological perspective that individual believers are valued and recognized personally, not merely as an anonymous collective. This seemingly simple instruction carries significant theological implications: First, it reflects the biblical principle that God knows and calls his people by name (Isaiah 43:1; John 10:3), suggesting that personal recognition within the community reflects divine recognition of individuals. Second, it establishes that Christian community, while unified in faith, maintains rather than erases personal identity, valuing distinctiveness within unity. Third, it emphasizes the dignity of each believer as worthy of specific acknowledgment rather than merely being part of an undifferentiated group. The phrase 'by name' (kat' onoma) indicates individualized attention that recognizes unique personhood, similar to Christ knowing his sheep 'by name' (John 10:3). This theology of personalized recognition provides a corrective to both collectivist approaches that subsume individual identity into group identity and impersonal institutional models that reduce people to functional roles or statistical units. It establishes a community ethic where each person is known, acknowledged, and valued specifically—reflecting God's own detailed knowledge of and care for individuals. This personalized approach aligns with broader biblical testimony that salvation involves both corporate inclusion and personal recognition, maintaining the tension between unified community and distinct personhood."
+    },
+    {
+      "id": "3john-theologian-16",
+      "text": "What theological contrast regarding models of church leadership can be drawn between Diotrephes and the Elder in 3 John?",
+      "options": [
+        "Charismatic versus institutional leadership",
+        "Self-asserting, controlling leadership versus relationally affirming, truth-oriented leadership",
+        "Practical versus theological leadership",
+        "Local versus apostolic leadership"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "3 John 1:9-12",
+      "explanation": "3 John presents a striking theological contrast between two leadership models: Diotrephes' self-asserting, controlling approach versus the Elder's relationally affirming, truth-oriented leadership. This contrast establishes several theological principles regarding authentic Christian leadership: First, regarding motivation, Diotrephes 'loves to be first' (philoprōteuōn), placing self-promotion at the center, while the Elder consistently emphasizes 'the truth' (alētheia), revealing that legitimate leadership serves truth rather than self-interest. Second, regarding methods, Diotrephes relies on malicious talk, rejection of authority, exclusion, and prohibition (v.10), while the Elder employs affirmation, testimony, and personal presence, showing that Christian leadership operates through influence rather than control. Third, regarding orientation, Diotrephes turns inward through exclusionary practices, while the Elder promotes mission by supporting traveling ministers, demonstrating that authentic leadership is outward-focused rather than self-protective. Fourth, regarding relationships, Diotrephes exercises domination over people, while the Elder establishes affirmation of people, addressing them as 'beloved' (agapēte) and 'friends' (philoi). This theological contrast presents a fundamental distinction between worldly leadership paradigms based on dominance and control versus kingdom leadership based on service and truth. This pattern reflects Jesus's teaching that while worldly leaders 'lord it over' others, his followers must lead through service (Mark 10:42-45), establishing a cruciform leadership model where authority functions through self-giving rather than self-assertion."
+    },
+    {
+      "id": "3john-theologian-17",
+      "text": "What theological insight about the relationship between truth and character is reflected in the Elder's description of Demetrius in 3 John 1:12?",
+      "options": [
+        "Truth is primarily about correct doctrine with no connection to character",
+        "Character is determined by one's popularity in the community",
+        "Truth is embodied in character, such that one's life can testify to the truth",
+        "Character is determined by formal religious position"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:12",
+      "explanation": "The Elder's remarkable statement that Demetrius 'has received a good testimony from everyone and from the truth itself' (3 John 1:12) reveals a profound theological insight that truth is embodied in character, such that one's life can actually testify to the truth. This personification of truth as a witness establishes several important theological principles: First, it presents truth not merely as abstract propositions but as a living reality that can be manifested in human character, aligning with Jesus's self-identification as 'the truth' (John 14:6). Second, it suggests that authentic character provides a visible demonstration of invisible realities, serving as evidence for the transformative power of truth. Third, it creates an inseparable connection between orthodoxy and orthopraxy, suggesting that truth properly understood necessarily shapes moral character. Fourth, it establishes that the ultimate validation of a person comes not merely from human opinion ('from everyone') but from alignment with objective reality ('from the truth itself'). This holistic understanding challenges both intellectualized approaches to truth that disconnect it from character formation and relativistic approaches that reduce character assessment to mere popularity. Instead, it presents a theological anthropology where the human person can become a living testimony to transcendent truth, reflecting John's broader emphasis that those who 'practice the truth' demonstrate their relationship with God (1 John 1:6). This understanding establishes character formation as central to Christian discipleship, where being 'of the truth' (1 John 3:19) manifests in a life that visibly demonstrates truth's reality."
+    },
+    {
+      "id": "3john-theologian-18",
+      "text": "What theological connection between the mission of the church and material support is established in 3 John?",
+      "options": [
+        "Material support is unrelated to spiritual mission",
+        "Material support is a pragmatic necessity but not a spiritual act",
+        "Material support for missionaries is a way of participating in the mission and becoming 'fellow workers for the truth'",
+        "Material support should come primarily from non-believers to prove the value of the mission"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:5-8",
+      "explanation": "3 John establishes a profound theological connection between material support and spiritual mission, presenting such support not merely as practical assistance but as genuine participation in the mission itself. The key theological statement appears in verse 8: 'Therefore we ought to support people like these, that we may be fellow workers for the truth.' This teaching establishes several important principles: First, it dissolves the artificial separation between 'spiritual' and 'material' dimensions of mission, presenting practical support as spiritually significant. The term 'fellow workers' (synergoi) indicates full participation in the mission rather than mere auxiliary assistance. Second, it creates a theological framework where mission advances through differentiated but equally valuable contributions—some travel and teach while others provide resources, yet all participate in the same mission. Third, it establishes material support as a moral obligation ('we ought,' opheilomen), not merely an optional generosity, grounding this duty in theological principles rather than pragmatic considerations. Fourth, it reveals that mission participation doesn't require geographic movement but can occur through various forms of partnership. This theology of material support challenges both the spiritualization that devalues practical assistance and the secularization that treats such support as merely transactional. Instead, it presents a holistic missiology where providing hospitality, financial resources, and practical aid constitutes genuine spiritual ministry that directly advances the gospel. This understanding reflects Paul's similar teaching that those who support missionaries become 'partners in the gospel' (Philippians 1:5), establishing material support as a form of spiritual partnership rather than mere philanthropy."
+    },
+    {
+      "id": "3john-theologian-19",
+      "text": "What theological perspective on the relationship between truth, love, and church unity is reflected throughout 3 John?",
+      "options": [
+        "Unity should be maintained even at the expense of truth",
+        "Truth should be defended even at the expense of love",
+        "Truth, love, and unity are mutually reinforcing when properly understood",
+        "These values are in constant tension and cannot be reconciled"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:1-12",
+      "explanation": "3 John presents a sophisticated theological perspective where truth, love, and unity function as mutually reinforcing rather than competing values when properly understood. This integration appears in several key aspects of the letter: First, truth and love are repeatedly connected, as the Elder loves Gaius 'in the truth' (v.1) and rejoices when believers 'walk in the truth' (v.3), establishing that authentic love operates within the boundaries of truth rather than compromising it. Second, disruption of unity is attributed not to truth-defenders but to those like Diotrephes who reject legitimate authority and exclude others (vv.9-10), suggesting that proper understanding of truth actually promotes rather than hinders unity. Third, the letter's most commended figure, Demetrius, receives testimony from both human relationships and objective truth (v.12), demonstrating the harmony between relational and veritical dimensions of faith. This integrated perspective challenges several common distortions: it counters prioritizing unity over truth, which leads to unprincipled inclusivism; it rejects pursuing truth without love, which produces harsh dogmatism; and it avoids emphasizing love without truth, which results in sentimental relativism. Instead, it presents a theological framework where love is shaped by truth, truth is expressed through love, and unity results from proper alignment with both. This perspective reflects Jesus's high-priestly prayer that his followers would be 'sanctified in the truth' and 'one as we are one' (John 17:17-23), establishing that genuine Christian unity derives from shared commitment to truth expressed through love rather than organizational conformity or theological compromise."
+    },
+    {
+      "id": "3john-theologian-20",
+      "text": "What theological understanding of the role of peace in the Christian community is reflected in the Elder's closing blessing in 3 John 1:15?",
+      "options": [
+        "Peace as merely the absence of conflict",
+        "Peace as a spiritual state unrelated to community relationships",
+        "Peace as a divine gift that should characterize the Christian community",
+        "Peace as something that will only be realized in the future kingdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "3 John 1:15",
+      "explanation": "The Elder's closing benediction in 3 John 1:15, 'Peace to you,' carries profound theological significance regarding the nature and function of peace in Christian community. The Greek term eirēnē, derived from the Hebrew shalom, encompasses far more than the absence of conflict, representing comprehensive well-being, right relationships, and divine blessing. Several theological dimensions of peace emerge from this context: First, peace is presented as a divine gift rather than merely a human achievement, as the Elder invokes it as a blessing that comes from God. Second, peace functions as a characteristic that should define the Christian community, particularly significant in a letter addressing serious conflict caused by Diotrephes. Third, peace is portrayed as relational rather than merely individual, as the greeting extends not just to Gaius but to 'the friends' (v.15), indicating peace must characterize the broader community. Fourth, peace serves as a theological counterpoint to the divisive actions of Diotrephes, establishing unity as normative and division as aberrant. This understanding of peace aligns with broader New Testament theology where peace is both Christ's gift (John 14:27) and a fruit of the Spirit (Galatians 5:22) that believers must actively pursue (Romans 14:19) and maintain (Ephesians 4:3). The placement of this blessing at the letter's conclusion creates a theological framework where, despite addressing serious conflict, the expectation remains that peace should ultimately prevail through proper relationships with truth, love, and legitimate authority. This reflects Jesus's teaching that peacemaking is characteristic of God's children (Matthew 5:9) and Paul's instruction that peace should 'rule' in Christian communities (Colossians 3:15)."
+    }
+  ]
+}

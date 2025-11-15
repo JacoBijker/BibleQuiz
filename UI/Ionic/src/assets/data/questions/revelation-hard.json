@@ -1,0 +1,266 @@
+{
+  "bookId": "revelation",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "rev-hard-1",
+      "text": "What specific title does John use to describe Jesus in the very first verse of Revelation?",
+      "options": [
+        "The Alpha and the Omega",
+        "The First and the Last",
+        "The Word of God",
+        "None of the above - Jesus is not given a specific title in verse 1"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Revelation 1:1"
+    },
+    {
+      "id": "rev-hard-2",
+      "text": "What was the specific problem Jesus had against the church in Pergamum?",
+      "options": [
+        "They had forsaken their first love",
+        "They were lukewarm",
+        "Some held to the teaching of Balaam and the Nicolaitans",
+        "They had the reputation of being alive, but were dead"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 2:14-15"
+    },
+    {
+      "id": "rev-hard-3",
+      "text": "What specific teaching did Jesus attribute to Jezebel in the church at Thyatira?",
+      "options": [
+        "To worship idols",
+        "To practice sorcery",
+        "To practice sexual immorality and eat food sacrificed to idols",
+        "To deny the resurrection of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 2:20"
+    },
+    {
+      "id": "rev-hard-4",
+      "text": "How many people in Sardis had not soiled their garments, according to Jesus?",
+      "options": [
+        "A few",
+        "Seven",
+        "Twelve",
+        "None"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 3:4"
+    },
+    {
+      "id": "rev-hard-5",
+      "text": "What specific phrase does Jesus use to describe himself to the church in Philadelphia?",
+      "options": [
+        "The First and the Last",
+        "The Alpha and the Omega",
+        "The Holy One, the True One, who has the key of David",
+        "The Son of God, who has eyes like a flame of fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 3:7"
+    },
+    {
+      "id": "rev-hard-6",
+      "text": "What specific hour will the church in Philadelphia be kept from, according to Jesus?",
+      "options": [
+        "The hour of trial",
+        "The hour of judgment",
+        "The hour of death",
+        "The hour of destruction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 3:10"
+    },
+    {
+      "id": "rev-hard-7",
+      "text": "What were the twenty-four elders wearing on their heads?",
+      "options": [
+        "Crowns of gold",
+        "Crowns of thorns",
+        "Diadems",
+        "Nothing is mentioned about their heads"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 4:4"
+    },
+    {
+      "id": "rev-hard-8",
+      "text": "What were the four living creatures covered with?",
+      "options": [
+        "Scales",
+        "Feathers",
+        "Eyes in front and behind",
+        "Wings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 4:6"
+    },
+    {
+      "id": "rev-hard-9",
+      "text": "What was the first living creature like, according to Revelation 4?",
+      "options": [
+        "A lion",
+        "A calf or ox",
+        "A human face",
+        "An eagle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 4:7"
+    },
+    {
+      "id": "rev-hard-10",
+      "text": "How many wings did each of the four living creatures have?",
+      "options": [
+        "Two",
+        "Four",
+        "Six",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 4:8"
+    },
+    {
+      "id": "rev-hard-11",
+      "text": "How many seals were on the scroll in the right hand of him who sat on the throne?",
+      "options": [
+        "Four",
+        "Seven",
+        "Twelve",
+        "Twenty-four"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Revelation 5:1"
+    },
+    {
+      "id": "rev-hard-12",
+      "text": "Who announced that the Lion of the tribe of Judah had conquered?",
+      "options": [
+        "One of the four living creatures",
+        "One of the twenty-four elders",
+        "An angel",
+        "The one seated on the throne"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Revelation 5:5"
+    },
+    {
+      "id": "rev-hard-13",
+      "text": "How many harps did the twenty-four elders have?",
+      "options": [
+        "One each",
+        "One shared among them",
+        "Twenty-four",
+        "The text doesn't specify a number"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 5:8"
+    },
+    {
+      "id": "rev-hard-14",
+      "text": "What were in the golden bowls that the twenty-four elders held?",
+      "options": [
+        "Wine",
+        "Blood",
+        "Incense, which are the prayers of the saints",
+        "Oil"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 5:8"
+    },
+    {
+      "id": "rev-hard-15",
+      "text": "What happened to the sun when the sixth seal was opened?",
+      "options": [
+        "It became as bright as seven suns",
+        "It became black as sackcloth",
+        "It fell from the sky",
+        "It gave no light for a third of the day"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Revelation 6:12"
+    },
+    {
+      "id": "rev-hard-16",
+      "text": "What happened to the moon when the sixth seal was opened?",
+      "options": [
+        "It became like blood",
+        "It became black as sackcloth",
+        "It fell from the sky",
+        "It gave no light for a third of the night"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 6:12"
+    },
+    {
+      "id": "rev-hard-17",
+      "text": "How many people from the tribe of Manasseh were sealed?",
+      "options": [
+        "None - Manasseh is not mentioned",
+        "6,000",
+        "12,000",
+        "24,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 7:6"
+    },
+    {
+      "id": "rev-hard-18",
+      "text": "Which tribe of Israel is NOT mentioned in the list of the 144,000 sealed in Revelation 7?",
+      "options": [
+        "Reuben",
+        "Dan",
+        "Gad",
+        "Simeon"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Revelation 7:5-8"
+    },
+    {
+      "id": "rev-hard-19",
+      "text": "Who gave the seven angels the seven golden bowls full of the wrath of God?",
+      "options": [
+        "God himself",
+        "The Lamb",
+        "One of the four living creatures",
+        "One of the twenty-four elders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Revelation 15:7"
+    },
+    {
+      "id": "rev-hard-20",
+      "text": "What did the angel who showed John the New Jerusalem use to measure the city?",
+      "options": [
+        "A golden reed",
+        "A measuring line",
+        "A rod of iron",
+        "A standard cubit"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 21:15"
+    }
+  ]
+}

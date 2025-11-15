@@ -1,0 +1,266 @@
+{
+  "bookId": "daniel",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "daniel-easy-1",
+      "text": "Who was the king of Babylon who besieged Jerusalem and took Daniel captive?",
+      "options": [
+        "Cyrus",
+        "Nebuchadnezzar",
+        "Belshazzar",
+        "Darius"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 1:1"
+    },
+    {
+      "id": "daniel-easy-2",
+      "text": "What food did Daniel and his friends request instead of the king's food?",
+      "options": [
+        "Bread and water",
+        "Vegetables and water",
+        "Fruit and milk",
+        "Fish and wine"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 1:12"
+    },
+    {
+      "id": "daniel-easy-3",
+      "text": "What happened to Daniel's three friends when they refused to bow to King Nebuchadnezzar's golden image?",
+      "options": [
+        "They were beheaded",
+        "They were thrown into a fiery furnace",
+        "They were imprisoned for life",
+        "They were sold as slaves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 3:19-23"
+    },
+    {
+      "id": "daniel-easy-4",
+      "text": "How many men did King Nebuchadnezzar see in the fiery furnace?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 3:25"
+    },
+    {
+      "id": "daniel-easy-5",
+      "text": "What strange dream did King Nebuchadnezzar have about himself?",
+      "options": [
+        "He would become a bird flying in the sky",
+        "He would become like an animal for seven years",
+        "He would be killed by his own son",
+        "He would rule the entire world"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 4:10-16"
+    },
+    {
+      "id": "daniel-easy-6",
+      "text": "What writing appeared on the wall during Belshazzar's feast?",
+      "options": [
+        "Mene, Mene, Tekel, Upharsin",
+        "Blessed, Blessed, Cursed, Divided",
+        "Babylon, Persia, Greece, Rome",
+        "Gold, Silver, Bronze, Iron"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Daniel 5:25"
+    },
+    {
+      "id": "daniel-easy-7",
+      "text": "Where was Daniel thrown when he defied King Darius's decree against prayer?",
+      "options": [
+        "A dungeon",
+        "A lion's den",
+        "The wilderness",
+        "A fiery furnace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 6:16"
+    },
+    {
+      "id": "daniel-easy-8",
+      "text": "What happened to the men who accused Daniel and had him thrown into the lion's den?",
+      "options": [
+        "They were promoted",
+        "They were pardoned",
+        "They were thrown into the lion's den",
+        "They were banished"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Daniel 6:24"
+    },
+    {
+      "id": "daniel-easy-9",
+      "text": "In Nebuchadnezzar's dream, what destroyed the great statue?",
+      "options": [
+        "A flood",
+        "An earthquake",
+        "A stone cut without hands",
+        "A mighty wind"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Daniel 2:34"
+    },
+    {
+      "id": "daniel-easy-10",
+      "text": "What were the materials that made up the statue in Nebuchadnezzar's dream, from top to bottom?",
+      "options": [
+        "Gold, silver, bronze, iron",
+        "Gold, silver, bronze, iron mixed with clay",
+        "Silver, gold, bronze, iron",
+        "Gold, bronze, silver, iron"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 2:31-33"
+    },
+    {
+      "id": "daniel-easy-11",
+      "text": "What was special about Daniel and his three friends, according to Daniel 1?",
+      "options": [
+        "They were stronger than all others",
+        "They had special weapons",
+        "God gave them knowledge, wisdom, and understanding",
+        "They could speak many languages"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Daniel 1:17"
+    },
+    {
+      "id": "daniel-easy-12",
+      "text": "What animals did Daniel see in his vision in chapter 7?",
+      "options": [
+        "Lion, bear, leopard, and a terrifying beast",
+        "Eagle, serpent, wolf, and dragon",
+        "Bull, ram, goat, and falcon",
+        "Horse, lion, bear, and eagle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Daniel 7:3-7"
+    },
+    {
+      "id": "daniel-easy-13",
+      "text": "How many horns did the fourth beast in Daniel's vision have?",
+      "options": [
+        "Seven",
+        "Ten",
+        "Twelve",
+        "Three"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 7:7"
+    },
+    {
+      "id": "daniel-easy-14",
+      "text": "Who did Daniel see in his vision coming with the clouds of heaven?",
+      "options": [
+        "An angel",
+        "The Ancient of Days",
+        "One like a son of man",
+        "A mighty warrior"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Daniel 7:13"
+    },
+    {
+      "id": "daniel-easy-15",
+      "text": "How long was Daniel's prayer for his people's restoration answered?",
+      "options": [
+        "Immediately",
+        "After one day",
+        "After seven days",
+        "After three weeks"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Daniel 9:20-23"
+    },
+    {
+      "id": "daniel-easy-16",
+      "text": "Who was sent to explain a vision to Daniel?",
+      "options": [
+        "Michael",
+        "Gabriel",
+        "Raphael",
+        "Uriel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 8:16, 9:21"
+    },
+    {
+      "id": "daniel-easy-17",
+      "text": "What animals represented Media and Persia in Daniel's vision?",
+      "options": [
+        "A lion and a bear",
+        "A ram and a goat",
+        "A leopard and a wolf",
+        "An eagle and a ram"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 8:3-5, 20-21"
+    },
+    {
+      "id": "daniel-easy-18",
+      "text": "What did Belshazzar do that provoked the writing on the wall?",
+      "options": [
+        "He killed his servants",
+        "He used the temple vessels for drinking",
+        "He declared himself a god",
+        "He refused to pay tribute"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Daniel 5:2-4"
+    },
+    {
+      "id": "daniel-easy-19",
+      "text": "What happened to Nebuchadnezzar after his dream came true?",
+      "options": [
+        "He was killed",
+        "He was exiled",
+        "He lived like an animal",
+        "He became even more powerful"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Daniel 4:33"
+    },
+    {
+      "id": "daniel-easy-20",
+      "text": "What did Daniel do when he heard about King Darius's decree forbidding prayer to anyone but the king?",
+      "options": [
+        "He obeyed the decree",
+        "He fled the city",
+        "He continued praying to God three times daily",
+        "He prayed in secret"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Daniel 6:10"
+    }
+  ]
+}

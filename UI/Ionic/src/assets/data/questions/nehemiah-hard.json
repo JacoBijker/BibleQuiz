@@ -1,0 +1,266 @@
+{
+  "bookId": "nehemiah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "nehemiah-hard-1",
+      "text": "Where was Nehemiah when he received the news about Jerusalem?",
+      "options": [
+        "Babylon",
+        "Jerusalem",
+        "Susa",
+        "Samaria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 1:1"
+    },
+    {
+      "id": "nehemiah-hard-2",
+      "text": "In which month did Nehemiah approach King Artaxerxes?",
+      "options": [
+        "Nisan",
+        "Chislev",
+        "Tishri",
+        "Sivan"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nehemiah 2:1"
+    },
+    {
+      "id": "nehemiah-hard-3",
+      "text": "How many months passed between Nehemiah hearing about Jerusalem and approaching the king?",
+      "options": [
+        "One month",
+        "Three months",
+        "Four months",
+        "Six months"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 1:1, 2:1"
+    },
+    {
+      "id": "nehemiah-hard-4",
+      "text": "What was the ethnicity/nationality of Sanballat?",
+      "options": [
+        "Ammonite",
+        "Horonite",
+        "Arab",
+        "Ashdodite"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nehemiah 2:10"
+    },
+    {
+      "id": "nehemiah-hard-5",
+      "text": "What was the ethnicity/nationality of Tobiah?",
+      "options": [
+        "Ammonite",
+        "Horonite",
+        "Arab",
+        "Ashdodite"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nehemiah 2:10"
+    },
+    {
+      "id": "nehemiah-hard-6",
+      "text": "What was the ethnicity/nationality of Geshem?",
+      "options": [
+        "Ammonite",
+        "Horonite",
+        "Arab",
+        "Ashdodite"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 2:19"
+    },
+    {
+      "id": "nehemiah-hard-7",
+      "text": "What animal could not pass through the area Nehemiah inspected at night?",
+      "options": [
+        "Horse",
+        "Camel",
+        "Donkey",
+        "Ox"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nehemiah 2:14"
+    },
+    {
+      "id": "nehemiah-hard-8",
+      "text": "Who was the ruler of the district of Beth-zur?",
+      "options": [
+        "Malchijah",
+        "Shallum",
+        "Azariah",
+        "Nehemiah"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nehemiah 3:16"
+    },
+    {
+      "id": "nehemiah-hard-9",
+      "text": "What social group refused to put their shoulders to the work?",
+      "options": [
+        "The priests",
+        "The nobles of Tekoa",
+        "The merchants",
+        "The singers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nehemiah 3:5"
+    },
+    {
+      "id": "nehemiah-hard-10",
+      "text": "How much of the wall was completed when the enemies first became angry?",
+      "options": [
+        "One quarter",
+        "One third",
+        "Half",
+        "Two thirds"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 4:6"
+    },
+    {
+      "id": "nehemiah-hard-11",
+      "text": "How many men did Nehemiah station behind the wall as guards?",
+      "options": [
+        "Half the men",
+        "One-third of the men",
+        "A quarter of the men",
+        "One hundred men"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nehemiah 4:16"
+    },
+    {
+      "id": "nehemiah-hard-12",
+      "text": "For how many years was Nehemiah governor of Judah?",
+      "options": [
+        "3 years",
+        "7 years",
+        "12 years",
+        "20 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 5:14"
+    },
+    {
+      "id": "nehemiah-hard-13",
+      "text": "How many people ate at Nehemiah's table during his governorship?",
+      "options": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 5:17"
+    },
+    {
+      "id": "nehemiah-hard-14",
+      "text": "How many oxen were prepared daily at Nehemiah's table?",
+      "options": [
+        "1",
+        "3",
+        "6",
+        "10"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Nehemiah 5:18"
+    },
+    {
+      "id": "nehemiah-hard-15",
+      "text": "How many choice sheep were prepared daily at Nehemiah's table?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nehemiah 5:18"
+    },
+    {
+      "id": "nehemiah-hard-16",
+      "text": "How many times did Sanballat and Geshem invite Nehemiah to meet with them?",
+      "options": [
+        "Two times",
+        "Three times",
+        "Four times",
+        "Five times"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nehemiah 6:5"
+    },
+    {
+      "id": "nehemiah-hard-17",
+      "text": "Who was the prophetess that Nehemiah's enemies hired to intimidate him?",
+      "options": [
+        "Huldah",
+        "Deborah",
+        "Noadiah",
+        "Miriam"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 6:14"
+    },
+    {
+      "id": "nehemiah-hard-18",
+      "text": "What fraction of the people were chosen by lot to live in Jerusalem?",
+      "options": [
+        "One-fifth",
+        "One-tenth",
+        "One-seventh",
+        "One-third"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Nehemiah 11:1"
+    },
+    {
+      "id": "nehemiah-hard-19",
+      "text": "What relation was Eliashib the priest to Tobiah?",
+      "options": [
+        "Father-in-law",
+        "Son-in-law",
+        "Brother-in-law",
+        "Allied to him"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Nehemiah 13:4"
+    },
+    {
+      "id": "nehemiah-hard-20",
+      "text": "What language were the children of Jews who had married women of Ashdod speaking?",
+      "options": [
+        "Hebrew",
+        "Aramaic",
+        "Language of Ashdod",
+        "Egyptian"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Nehemiah 13:23-24"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-prophecy-hard-001",
+      "text": "How do Ancient Near Eastern mari prophecies from the 18th century BCE challenge the supposed uniqueness of biblical prophetic literature regarding divine communication methods?",
+      "options": [
+        "Mari texts show identical ecstatic prophetic techniques existed centuries before biblical prophets, undermining claims of Israelite innovation",
+        "Mari prophecies focused only on political affairs while biblical prophecy was purely religious, proving distinct origins", 
+        "Biblical prophecy represents evolutionary development from ANE traditions rather than direct borrowing",
+        "The linguistic differences between Akkadian and Hebrew prophecy prove independent development of similar phenomena"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Mari Archives A.1968; Jeremiah 1:11-12; Ezekiel 1:1-3"
+    },
+    {
+      "id": "cont-prophecy-hard-002", 
+      "text": "What contradiction exists between the Mesopotamian bārû divination system and biblical prophetic claims regarding the source and reliability of divine revelation?",
+      "options": [
+        "Mesopotamian bārû practitioners used systematic hepatoscopy while biblical prophets relied on direct divine speech, proving different methodological approaches",
+        "Both systems claimed exclusive access to divine will through their respective methods, creating competing authoritative claims that cannot both be uniquely true",
+        "Biblical prophecy explicitly condemns divination while incorporating similar techniques, showing theological inconsistency",
+        "The bārû system was empirically verifiable through omens while biblical prophecy was not, demonstrating different epistemological foundations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Leviticus 19:26; Deuteronomy 18:10-12; Babylonian liver divination texts"
+    },
+    {
+      "id": "cont-prophecy-hard-003",
+      "text": "How does the Egyptian Admonitions of Ipuwer (c. 2050 BCE) problematize biblical claims about the uniqueness of prophetic social criticism and divine judgment themes?",
+      "options": [
+        "Ipuwer contains nearly identical themes of social upheaval, divine abandonment, and cosmic disorder centuries before Hebrew prophets",
+        "Egyptian texts focus on pharaonic authority while Hebrew texts focus on YHWH, showing completely different concerns",
+        "The literary forms are entirely different despite similar themes, proving independent development",
+        "Ipuwer reflects historical events while biblical prophecy is purely theological, making comparison inappropriate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard", 
+      "reference": "Papyrus Leiden 344; Isaiah 24:1-6; Jeremiah 4:23-26"
+    },
+    {
+      "id": "cont-prophecy-hard-004",
+      "text": "What methodological problem exists in comparing Neo-Assyrian prophetic texts with biblical prophetic literature regarding claims of divine commission and authority?",
+      "options": [
+        "Assyrian prophecy served imperial ideology while biblical prophecy criticized power, showing opposite political functions",
+        "Both claim divine authorization for their messages, yet contradict each other's theological and political content, raising questions about divine consistency",
+        "The linguistic differences between Akkadian and Hebrew make meaningful comparison impossible",
+        "Assyrian texts are fragmentary while biblical texts are complete, preventing accurate comparison"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Neo-Assyrian Prophecies (SAA 9); Isaiah 7:1-9; 2 Kings 18:13-37"
+    },
+    {
+      "id": "cont-prophecy-hard-005",
+      "text": "How do the Balaam inscriptions from Deir 'Alla (c. 700 BCE) challenge biblical narratives about prophetic authority and the exclusivity of Israelite revelation?",
+      "options": [
+        "The inscriptions show Balaam as a legitimate seer outside Israel, contradicting biblical claims about exclusive prophetic revelation through Israelite channels",
+        "The Deir 'Alla texts portray Balaam negatively while Numbers portrays him positively, showing consistent biblical evaluation",
+        "Archaeological dating disputes make the inscriptions irrelevant to biblical comparison",
+        "The fragmentary nature of the inscriptions prevents meaningful theological comparison"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deir 'Alla Plaster Text; Numbers 22-24; 2 Peter 2:15-16"
+    },
+    {
+      "id": "cont-prophecy-hard-006",
+      "text": "What contradiction emerges from comparing Mesopotamian prophecy's relationship to divination with biblical prophecy's claimed distinction from divination practices?",
+      "options": [
+        "Mesopotamian prophecy and divination were clearly separate practices with different methodologies and social functions",
+        "Biblical texts both condemn divination and describe prophetic techniques (lots, dreams, visions) that are functionally similar to condemned divinatory practices", 
+        "The Hebrew term 'nabi' has no relationship to divinatory practices unlike Mesopotamian terms",
+        "Biblical prophecy never used any techniques that could be classified as divinatory in nature"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Samuel 28:6; Ezekiel 21:21-22; Numbers 27:21; Deuteronomy 18:10-14"
+    },
+    {
+      "id": "cont-prophecy-hard-007",
+      "text": "How does the Zakkur inscription (c. 800 BCE) problematize biblical claims about the unique nature of YHWH's prophetic communication with Israel?",
+      "options": [
+        "The inscription shows other ANE deities communicating through seers using language nearly identical to biblical prophetic formulas",
+        "Zakkur's deity spoke only through dreams while YHWH used multiple communication methods, showing clear distinctions",
+        "The inscription is too brief to make meaningful comparison with biblical prophetic literature",
+        "Zakkur represents royal ideology while biblical prophecy represents popular religion, making comparison inappropriate"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "KAI 202 (Zakkur Inscription); 1 Kings 22:19-22; Isaiah 6:8-9"
+    },
+    {
+      "id": "cont-prophecy-hard-008",
+      "text": "What methodological contradiction exists in biblical scholarship's treatment of ANE prophetic parallels versus claims of Hebrew prophetic distinctiveness?",
+      "options": [
+        "Scholars acknowledge extensive ANE parallels while simultaneously maintaining Hebrew prophetic literature's theological uniqueness",
+        "All scholars now agree that biblical prophecy is entirely derivative from ANE sources with no distinctive elements",
+        "Comparative methodology has proven that biblical prophecy has no significant parallels in ANE literature",
+        "The linguistic barriers prevent any meaningful comparison between Hebrew and ANE prophetic texts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Comparative prophetic literature methodology; Deuteronomy 18:15-18"
+    },
+    {
+      "id": "cont-prophecy-hard-009",
+      "text": "How do the Kanesh merchant archives' references to prophetic activity (c. 1900 BCE) challenge biblical chronological claims about the development of prophetic institutions?",
+      "options": [
+        "The archives show sophisticated prophetic institutions predating biblical accounts by centuries, questioning evolutionary models of prophetic development",
+        "Kanesh prophecy dealt only with commercial matters while biblical prophecy was purely religious, showing completely different spheres",
+        "The fragmentary nature of the Kanesh texts makes comparison with biblical materials methodologically invalid",
+        "Archaeological dating of the Kanesh archives remains too uncertain to draw meaningful chronological conclusions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Kanesh Trade Archives; Genesis 20:7; 1 Samuel 9:9"
+    },
+    {
+      "id": "cont-prophecy-hard-010",
+      "text": "What contradiction exists between the Mesopotamian concept of prophetic intercession and biblical claims about the unique mediatorial role of Israelite prophets?",
+      "options": [
+        "Mesopotamian texts never describe prophetic intercession, making this a uniquely biblical innovation",
+        "Both Mesopotamian and biblical prophets claimed to intercede with deities for their peoples, undermining claims of unique Israelite mediatorial function",
+        "Mesopotamian intercession was purely ritualistic while biblical intercession was purely spiritual, showing different approaches",
+        "The concept of prophetic intercession appears only in post-exilic biblical texts, showing late development"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Mesopotamian prophetic intercession texts; Genesis 18:22-33; Jeremiah 15:1"
+    }
+  ]
+}

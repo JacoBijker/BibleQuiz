@@ -1,0 +1,266 @@
+{
+  "bookId": "lamentations",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "lamentations-medium-1",
+      "text": "What literary structure is used in the first four chapters of Lamentations?",
+      "options": [
+        "Narrative prose",
+        "Alphabetic acrostic",
+        "Chiastic structure",
+        "Parallelism"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Structure of Lamentations 1-4"
+    },
+    {
+      "id": "lamentations-medium-2",
+      "text": "How many verses are in the third chapter of Lamentations?",
+      "options": [
+        "22",
+        "44",
+        "66",
+        "88"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Lamentations 3"
+    },
+    {
+      "id": "lamentations-medium-3",
+      "text": "What metaphor is used to describe Jerusalem in Lamentations 1:1?",
+      "options": [
+        "A queen without subjects",
+        "A city full of people",
+        "A widow among nations",
+        "A bride without a groom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Lamentations 1:1"
+    },
+    {
+      "id": "lamentations-medium-4",
+      "text": "In Lamentations 2:6, what does God do to His own dwelling place?",
+      "options": [
+        "Purifies it with fire",
+        "Destroys it like a garden booth",
+        "Rebuilds it with stronger walls",
+        "Abandons it to the enemy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 2:6"
+    },
+    {
+      "id": "lamentations-medium-5",
+      "text": "What drink is associated with the writer's affliction in Lamentations 3:15?",
+      "options": [
+        "Vinegar",
+        "Gall",
+        "Wine",
+        "Water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:15"
+    },
+    {
+      "id": "lamentations-medium-6",
+      "text": "What comparison is made about the skin of the people in Lamentations 4:8?",
+      "options": [
+        "It is red like rubies",
+        "It is darker than blackness",
+        "It has shriveled on their bones",
+        "It has turned yellow like gold"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Lamentations 4:8"
+    },
+    {
+      "id": "lamentations-medium-7",
+      "text": "According to Lamentations 1:3, where has Judah gone?",
+      "options": [
+        "Into exile",
+        "To the mountains",
+        "To Egypt",
+        "To the desert"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Lamentations 1:3"
+    },
+    {
+      "id": "lamentations-medium-8",
+      "text": "In Lamentations 3:28, what should a man do when he bears a yoke?",
+      "options": [
+        "Protest loudly",
+        "Sit alone in silence",
+        "Seek the counsel of elders",
+        "Pray continually"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:28"
+    },
+    {
+      "id": "lamentations-medium-9",
+      "text": "What does the author call himself in Lamentations 3:1?",
+      "options": [
+        "A prophet of woe",
+        "A man who has seen affliction",
+        "A watchman on the walls",
+        "A voice in the wilderness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:1"
+    },
+    {
+      "id": "lamentations-medium-10",
+      "text": "What does the author say about God's punishments in Lamentations 3:31-33?",
+      "options": [
+        "They are eternal",
+        "They will never return",
+        "They are random and unpredictable",
+        "They are not from His heart"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:31-33"
+    },
+    {
+      "id": "lamentations-medium-11",
+      "text": "In Lamentations 4:10, what horrific act did compassionate women do?",
+      "options": [
+        "Abandoned their children",
+        "Cooked their own children",
+        "Sold their children as slaves",
+        "Sacrificed their children to idols"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 4:10"
+    },
+    {
+      "id": "lamentations-medium-12",
+      "text": "What does the author say the Lord has done to him in Lamentations 3:4?",
+      "options": [
+        "Made his flesh and skin waste away",
+        "Removed his heart of stone",
+        "Given him new strength",
+        "Opened his spiritual eyes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:4"
+    },
+    {
+      "id": "lamentations-medium-13",
+      "text": "In Lamentations 4:17, from whom did the people look for help in vain?",
+      "options": [
+        "The priests and elders",
+        "The king and princes",
+        "A nation that could not save",
+        "The God of their fathers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Lamentations 4:17"
+    },
+    {
+      "id": "lamentations-medium-14",
+      "text": "What does the writer say God has filled him with in Lamentations 3:15?",
+      "options": [
+        "Joy and gladness",
+        "Bitterness",
+        "Knowledge and wisdom",
+        "Strength and courage"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:15"
+    },
+    {
+      "id": "lamentations-medium-15",
+      "text": "In Lamentations 5:11, what crime is mentioned as happening to women and young girls?",
+      "options": [
+        "They were sold as slaves",
+        "They were ravished and violated",
+        "They were forced to grind at the mill",
+        "They were made to worship idols"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 5:11"
+    },
+    {
+      "id": "lamentations-medium-16",
+      "text": "What happened to the children in Jerusalem according to Lamentations 2:19?",
+      "options": [
+        "They were hidden in caves",
+        "They were faint with hunger at every street corner",
+        "They were carried away to Babylon",
+        "They were sold to neighboring nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 2:19"
+    },
+    {
+      "id": "lamentations-medium-17",
+      "text": "What does the author compare God to in Lamentations 3:10?",
+      "options": [
+        "A shepherd",
+        "A bear lying in wait",
+        "A shield and fortress",
+        "A refiner's fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 3:10"
+    },
+    {
+      "id": "lamentations-medium-18",
+      "text": "What did the enemies do when they saw Jerusalem according to Lamentations 2:15-16?",
+      "options": [
+        "They wept and mourned",
+        "They hissed, mocked, and gnashed their teeth",
+        "They bowed in reverence",
+        "They offered sacrifices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 2:15-16"
+    },
+    {
+      "id": "lamentations-medium-19",
+      "text": "In Lamentations 4:1, what is described as being 'scattered at the head of every street'?",
+      "options": [
+        "The people of Jerusalem",
+        "The holy stones of the sanctuary",
+        "The treasures of the temple",
+        "The crowns of the nobles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Lamentations 4:1"
+    },
+    {
+      "id": "lamentations-medium-20",
+      "text": "What does the author say is better than life in Lamentations 4:9?",
+      "options": [
+        "Death by the sword",
+        "Exile in a foreign land",
+        "Serving foreign gods",
+        "Being imprisoned"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Lamentations 4:9"
+    }
+  ]
+}

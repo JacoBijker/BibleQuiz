@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-creation",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-creation-hard-021",
+      "text": "How does the ancient symbolic numerical system of 'seven' in Genesis 1 conflict with literal temporal interpretation when analyzed through ancient Near Eastern cosmological frameworks?",
+      "options": [
+        "Ancient cultures used 'seven' symbolically for completeness, making literal seven-day interpretation anachronistic",
+        "Hebrew numerical systems prove Genesis intended exact temporal measurements",
+        "Archaeological evidence confirms ancient week cycles matched Genesis exactly",
+        "Mesopotamian creation myths use identical temporal frameworks to Genesis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:1-2:3; Ancient Near Eastern Creation Literature"
+    },
+    {
+      "id": "cont-creation-hard-022",
+      "text": "What contradiction emerges between theological anthropology and Genesis human nature descriptions when examined through ancient psychological understanding?",
+      "options": [
+        "Ancient psychology concepts of soul/body integration conflict with Genesis unified anthropology",
+        "Genesis psychological descriptions perfectly match ancient Near Eastern understanding",
+        "Archaeological evidence confirms Genesis anthropology was universally accepted",
+        "Mesopotamian anthropology was identical to Genesis human descriptions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:27; 2:7; Ancient Near Eastern Anthropological Texts"
+    },
+    {
+      "id": "cont-creation-hard-023",
+      "text": "How do ancient ecological knowledge systems contradict Genesis environmental accuracy when analyzed through paleoenvironmental data?",
+      "options": [
+        "Ancient ecological awareness was limited, making Genesis environmental claims historically implausible",
+        "Genesis environmental descriptions match ancient ecological knowledge perfectly",
+        "Archaeological evidence confirms Genesis ecological accuracy",
+        "Ancient peoples had superior ecological knowledge to modern science"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:11-13; Ancient Environmental Records"
+    },
+    {
+      "id": "cont-creation-hard-024",
+      "text": "What contradiction exists between comparative linguistics and Genesis language origin accounts when examined through historical linguistic development?",
+      "options": [
+        "Historical linguistics shows gradual language evolution, contradicting Genesis sudden language creation",
+        "Archaeological linguistics confirms Genesis language origin accounts",
+        "Ancient language development matches Genesis descriptions exactly",
+        "Mesopotamian language theories were identical to Genesis accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:19-20; 11:1-9; Historical Linguistic Evidence"
+    },
+    {
+      "id": "cont-creation-hard-025",
+      "text": "How does ancient psychological understanding contradict Genesis human consciousness descriptions when analyzed through cognitive archaeology?",
+      "options": [
+        "Cognitive archaeology shows gradual consciousness development, contradicting Genesis immediate full consciousness",
+        "Archaeological evidence confirms Genesis consciousness descriptions",
+        "Ancient psychology perfectly matched Genesis human consciousness accounts",
+        "Mesopotamian consciousness theories were identical to Genesis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:7, 15-17; Cognitive Archaeological Evidence"
+    },
+    {
+      "id": "cont-creation-hard-026",
+      "text": "What contradiction emerges between archaeological cultural development and Genesis civilization origin accounts through material culture analysis?",
+      "options": [
+        "Archaeological evidence shows gradual cultural development, contradicting Genesis rapid civilization emergence",
+        "Material culture evidence confirms Genesis civilization accounts",
+        "Ancient cultural development matched Genesis descriptions exactly",
+        "Mesopotamian civilization theories were identical to Genesis accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 4:17-22; Archaeological Cultural Development Evidence"
+    },
+    {
+      "id": "cont-creation-hard-027",
+      "text": "How do ancient technological knowledge systems contradict Genesis cultural development descriptions when examined through technological archaeology?",
+      "options": [
+        "Technological archaeology shows gradual innovation, contradicting Genesis rapid technological emergence",
+        "Archaeological technology confirms Genesis cultural development accounts",
+        "Ancient technological development matched Genesis descriptions perfectly",
+        "Mesopotamian technology theories were identical to Genesis accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 4:20-22; Technological Archaeological Evidence"
+    },
+    {
+      "id": "cont-creation-hard-028",
+      "text": "What contradiction exists between historical geographical knowledge and Genesis geographical accuracy when analyzed through ancient cartography?",
+      "options": [
+        "Ancient geographical knowledge was limited, making Genesis geographical claims historically questionable",
+        "Ancient cartography confirms Genesis geographical accuracy",
+        "Historical geographical knowledge matched Genesis descriptions exactly",
+        "Mesopotamian geography was identical to Genesis accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:10-14; Ancient Cartographic Evidence"
+    },
+    {
+      "id": "cont-creation-hard-029",
+      "text": "How does ancient botanical knowledge contradict Genesis plant life descriptions when examined through paleobotanical evidence?",
+      "options": [
+        "Paleobotanical evidence shows plant evolution, contradicting Genesis simultaneous plant creation",
+        "Ancient botanical knowledge confirms Genesis plant descriptions",
+        "Archaeological botanical evidence matches Genesis accounts exactly",
+        "Mesopotamian botanical theories were identical to Genesis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:11-13; Paleobotanical Evidence"
+    },
+    {
+      "id": "cont-creation-hard-030",
+      "text": "What contradiction emerges between archaeological zoological evidence and Genesis animal life accounts when analyzed through paleozoological data?",
+      "options": [
+        "Paleozoological evidence shows animal evolution and extinction, contradicting Genesis static animal creation",
+        "Archaeological zoology confirms Genesis animal accounts",
+        "Ancient zoological knowledge matched Genesis descriptions exactly",
+        "Mesopotamian animal theories were identical to Genesis accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:20-25; Paleozoological Evidence"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "titus",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "titus-hard-1",
+      "text": "In Titus 1:1, how does Paul specifically describe the purpose of his apostleship?",
+      "options": [
+        "To preach to the Gentiles",
+        "To further the faith of God's elect and their knowledge of the truth",
+        "To establish churches throughout Asia Minor",
+        "To defend the gospel against false teachers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 1:1"
+    },
+    {
+      "id": "titus-hard-2",
+      "text": "According to Titus 1:3, how was God's word revealed?",
+      "options": [
+        "Through visions and dreams",
+        "Through the prophets",
+        "Through preaching entrusted to Paul",
+        "Through angelic messengers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 1:3"
+    },
+    {
+      "id": "titus-hard-3",
+      "text": "What specific phrase does Paul use to describe God in Titus 1:3?",
+      "options": [
+        "The Almighty",
+        "Our Savior",
+        "The Creator",
+        "The Lord of hosts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 1:3"
+    },
+    {
+      "id": "titus-hard-4",
+      "text": "What specific qualification for elders mentions children in Titus 1?",
+      "options": [
+        "Must have at least two children",
+        "Must have children who are not open to the charge of being wild and disobedient",
+        "Must have adult children",
+        "Must have children who are serving in ministry"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 1:6"
+    },
+    {
+      "id": "titus-hard-5",
+      "text": "What reason does Paul give for why an overseer must be blameless?",
+      "options": [
+        "To be respected in the community",
+        "To avoid Roman persecution",
+        "Because an overseer is entrusted with God's work",
+        "To maintain church unity"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 1:7"
+    },
+    {
+      "id": "titus-hard-6",
+      "text": "What specific financial character trait should an elder not have according to Titus 1?",
+      "options": [
+        "Not pursuing dishonest gain",
+        "Not being wealthy",
+        "Not charging for ministry",
+        "Not handling church finances"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Titus 1:7"
+    },
+    {
+      "id": "titus-hard-7",
+      "text": "What specific teaching ability must an elder have according to Titus 1?",
+      "options": [
+        "Able to teach in multiple languages",
+        "Able to encourage others by sound doctrine and refute those who oppose it",
+        "Able to preach eloquently in public",
+        "Able to write theological treatises"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 1:9"
+    },
+    {
+      "id": "titus-hard-8",
+      "text": "What motivation does Paul attribute to the false teachers in Titus 1?",
+      "options": [
+        "Desire for fame and recognition",
+        "Desire to preserve Jewish traditions",
+        "Dishonest gain",
+        "Theological conviction"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 1:11"
+    },
+    {
+      "id": "titus-hard-9",
+      "text": "What does Paul say the false teachers are doing to whole households?",
+      "options": [
+        "Converting them to Judaism",
+        "Ruining them",
+        "Teaching them Greek philosophy",
+        "Demanding financial support"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 1:11"
+    },
+    {
+      "id": "titus-hard-10",
+      "text": "What does Paul say is defiled in those who are corrupted?",
+      "options": [
+        "Their bodies and spirits",
+        "Their actions and words",
+        "Their minds and consciences",
+        "Their families and relationships"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 1:15"
+    },
+    {
+      "id": "titus-hard-11",
+      "text": "How does Paul describe people who claim to know God but deny him by their actions?",
+      "options": [
+        "Confused and misled",
+        "Detestable, disobedient and unfit for doing anything good",
+        "Spiritually immature",
+        "In need of better teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 1:16"
+    },
+    {
+      "id": "titus-hard-12",
+      "text": "What specific instruction does Paul give regarding what younger women should be taught about their homes?",
+      "options": [
+        "To be busy at home",
+        "To decorate their homes beautifully",
+        "To invite guests regularly",
+        "To maintain cleanliness"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Titus 2:5"
+    },
+    {
+      "id": "titus-hard-13",
+      "text": "What specific qualities should Titus show in his teaching according to Titus 2?",
+      "options": [
+        "Eloquence and persuasiveness",
+        "Integrity, seriousness and soundness of speech",
+        "Knowledge of Scripture and tradition",
+        "Ability to speak in parables"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 2:7-8"
+    },
+    {
+      "id": "titus-hard-14",
+      "text": "What reason does Paul give for teaching with integrity and seriousness?",
+      "options": [
+        "So that the Roman authorities will approve",
+        "So that those who oppose you may be ashamed because they have nothing bad to say",
+        "So that the church will grow numerically",
+        "So that new believers will mature quickly"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 2:8"
+    },
+    {
+      "id": "titus-hard-15",
+      "text": "What specific instruction does Paul give slaves about their attitude?",
+      "options": [
+        "To seek freedom when possible",
+        "To work hard only when supervised",
+        "To not talk back",
+        "To demand fair treatment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 2:9"
+    },
+    {
+      "id": "titus-hard-16",
+      "text": "What will be brought to all people according to Titus 2:11?",
+      "options": [
+        "Judgment and condemnation",
+        "Wealth and prosperity",
+        "The grace of God that brings salvation",
+        "Knowledge and wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 2:11"
+    },
+    {
+      "id": "titus-hard-17",
+      "text": "What two time periods does Paul reference when discussing the grace of God in Titus 2?",
+      "options": [
+        "Past and present",
+        "Present and future",
+        "Creation and final judgment",
+        "Old Testament and New Testament"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 2:11-13"
+    },
+    {
+      "id": "titus-hard-18",
+      "text": "What does Paul call Jesus Christ in Titus 2:13?",
+      "options": [
+        "Our great Prophet",
+        "Our great High Priest",
+        "Our great God and Savior",
+        "Our great King"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 2:13"
+    },
+    {
+      "id": "titus-hard-19",
+      "text": "What does Paul say Jesus gave himself to create?",
+      "options": [
+        "A new covenant",
+        "A new temple",
+        "A people eager to do what is good",
+        "A new priesthood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Titus 2:14"
+    },
+    {
+      "id": "titus-hard-20",
+      "text": "According to Titus 3, through what were we saved?",
+      "options": [
+        "The blood of Christ",
+        "The washing of rebirth and renewal by the Holy Spirit",
+        "Faith alone",
+        "Keeping the commandments"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Titus 3:5"
+    }
+  ]
+}

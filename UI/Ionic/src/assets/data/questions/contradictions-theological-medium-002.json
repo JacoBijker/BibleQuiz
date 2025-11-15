@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-theo-011",
+      "text": "What theological tension exists between justification by faith (Romans 3:28) and judgment according to works (Matthew 25:31-46, Revelation 20:12)?",
+      "options": [
+        "Paul teaches salvation by faith alone while Jesus and Revelation emphasize works-based judgment",
+        "Both passages refer to different aspects of the same salvation process without contradiction",
+        "The works mentioned are evidence of faith rather than means of salvation",
+        "The passages address different covenants and thus different salvation methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 3:28; Matthew 25:31-46; Revelation 20:12"
+    },
+    {
+      "id": "cont-theo-012",
+      "text": "How do scholars address the apparent contradiction between eternal security (John 10:28-29) and warnings about falling away (Hebrews 6:4-6)?",
+      "options": [
+        "John promises eternal security while Hebrews warns genuine believers can lose salvation",
+        "The Hebrews passage refers to hypothetical rather than actual apostasy",
+        "Different authors held conflicting views on the perseverance of saints",
+        "John addresses eternal security while Hebrews discusses temporal discipline"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 10:28-29; Hebrews 6:4-6"
+    },
+    {
+      "id": "cont-theo-013",
+      "text": "What theological problem arises between the permanence of spiritual gifts (Romans 11:29) and their temporary nature (1 Corinthians 13:8-10)?",
+      "options": [
+        "Romans suggests all spiritual gifts are permanent while 1 Corinthians teaches they will cease",
+        "The passages refer to different types of gifts with different durations",
+        "Paul changed his theology about spiritual gifts between writing these letters",
+        "Romans refers to calling while 1 Corinthians refers to miraculous manifestations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 11:29; 1 Corinthians 13:8-10"
+    },
+    {
+      "id": "cont-theo-014",
+      "text": "How do theologians reconcile church unity as Christ's desire (John 17:21) with acceptance of denominational diversity throughout history?",
+      "options": [
+        "Jesus prayed for unity while reality shows his prayer was unsuccessful or conditional",
+        "Unity refers to spiritual bond rather than organizational structure",
+        "Denominational differences represent failure to follow Jesus' clear teaching",
+        "Unity was achieved in the early church but lost due to human sin"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 17:21; Ephesians 4:3-6"
+    },
+    {
+      "id": "cont-theo-015",
+      "text": "What tension exists between biblical authority as completely reliable (2 Timothy 3:16) and the need for progressive revelation adaptation in contemporary contexts?",
+      "options": [
+        "Scripture claims complete reliability while requiring significant interpretive adaptation for modern application",
+        "The inspiration applies only to original autographs, not contemporary copies",
+        "Progressive revelation means later revelations supersede earlier ones",
+        "Cultural application differs from theological principles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Timothy 3:16; Hebrews 1:1-2"
+    },
+    {
+      "id": "cont-theo-016",
+      "text": "How do scholars address the apparent contradiction between creation ex nihilo (Hebrews 11:3) and God organizing pre-existing material (Genesis 1:2)?",
+      "options": [
+        "Hebrews teaches creation from nothing while Genesis suggests organization of existing chaos",
+        "Genesis 1:2 describes a gap between initial creation and re-creation",
+        "The Hebrew 'bara' always means creation from existing material",
+        "Different authors used different creation models without concern for consistency"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Hebrews 11:3; Genesis 1:2"
+    },
+    {
+      "id": "cont-theo-017",
+      "text": "What theological problem arises between individual resurrection promises (1 Corinthians 15:52) and corporate spiritual awakening imagery (Ezekiel 37:1-14)?",
+      "options": [
+        "Paul teaches literal individual resurrection while Ezekiel uses only metaphorical corporate revival",
+        "Both passages refer to the same eschatological event described differently",
+        "Ezekiel's vision was fulfilled in the return from exile, not resurrection",
+        "Old and New Testament authors held different concepts of afterlife"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Corinthians 15:52; Ezekiel 37:1-14"
+    },
+    {
+      "id": "cont-theo-018",
+      "text": "How do theologians reconcile literal millennium expectations (Revelation 20:1-6) with symbolic kingdom interpretations throughout Scripture?",
+      "options": [
+        "Revelation presents a literal 1000-year reign while other passages use kingdom language symbolically",
+        "All kingdom language should be interpreted consistently as symbolic",
+        "The millennium represents the current church age rather than future period",
+        "Different biblical authors had conflicting eschatological expectations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Revelation 20:1-6; Matthew 13:24-30"
+    },
+    {
+      "id": "cont-theo-019",
+      "text": "What tension exists between hell as eternal conscious punishment (Matthew 25:46) and annihilation of the wicked (Malachi 4:1)?",
+      "options": [
+        "Jesus teaches eternal conscious torment while Malachi suggests complete destruction of the wicked",
+        "Both passages use metaphorical language about spiritual separation from God",
+        "Different biblical periods had different concepts of divine judgment",
+        "The Greek and Hebrew words for 'eternal' have different meanings"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 25:46; Malachi 4:1"
+    },
+    {
+      "id": "cont-theo-020",
+      "text": "How do scholars address the apparent contradiction between heaven as a physical location (Revelation 21:2) and a spiritual realm (John 4:24)?",
+      "options": [
+        "Revelation describes a physical new Jerusalem while Jesus emphasizes spiritual worship transcending location",
+        "The new Jerusalem represents the church rather than a literal city",
+        "Physical and spiritual dimensions coexist without contradiction",
+        "Different biblical authors used incompatible cosmological models"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Revelation 21:2; John 4:24"
+    }
+  ]
+}

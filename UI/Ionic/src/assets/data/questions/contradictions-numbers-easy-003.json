@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-numbers-021",
+      "text": "What numerical contradiction exists regarding the number of enemy soldiers in the same battle?",
+      "options": [
+        "Different accounts give vastly different troop counts for identical conflicts",
+        "All biblical battle accounts use consistent numerical reporting",
+        "Numbers were intentionally rounded to nearest thousand",
+        "Battle reports only counted infantry, not cavalry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 10:18; 1 Chronicles 19:18"
+    },
+    {
+      "id": "cont-numbers-022",
+      "text": "What contradiction appears in biblical records regarding trade amounts and commercial transactions?",
+      "options": [
+        "Parallel accounts report different quantities of goods and monetary values",
+        "All trade records maintain consistent accounting standards",
+        "Commercial values were adjusted for inflation between accounts",
+        "Trade amounts were recorded in different currencies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 10:14; 2 Chronicles 9:13"
+    },
+    {
+      "id": "cont-numbers-023",
+      "text": "What numerical inconsistency exists in biblical accounts of animals sacrificed at major events?",
+      "options": [
+        "Different sources report conflicting numbers of sacrificial animals",
+        "Sacrifice counts were consistently recorded across all sources",
+        "Only certain types of animals were counted",
+        "Numbers represent different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 8:63; 2 Chronicles 7:5"
+    },
+    {
+      "id": "cont-numbers-024",
+      "text": "What contradiction exists regarding crowd sizes at significant biblical events?",
+      "options": [
+        "Parallel accounts provide different attendance figures for same gatherings",
+        "All crowd estimates use identical counting methods",
+        "Different accounts count different groups of people",
+        "Crowd sizes varied based on time of day"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 14:21; Mark 6:44"
+    },
+    {
+      "id": "cont-numbers-025",
+      "text": "What numerical contradiction appears in biblical building and construction measurements?",
+      "options": [
+        "Parallel accounts give different dimensions for identical structures",
+        "All architectural measurements use consistent units",
+        "Different measurements reflect renovation phases",
+        "Measurements account for different building materials"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 7:15; 2 Chronicles 3:15"
+    },
+    {
+      "id": "cont-numbers-026",
+      "text": "What inconsistency exists in biblical records of refugee and exile populations?",
+      "options": [
+        "Different sources report conflicting numbers of displaced people",
+        "All population records maintain consistent tracking",
+        "Numbers reflect different stages of displacement",
+        "Only certain demographic groups were counted"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 2:64; Nehemiah 7:66"
+    },
+    {
+      "id": "cont-numbers-027",
+      "text": "What numerical contradiction exists regarding monetary values and financial amounts in biblical accounts?",
+      "options": [
+        "Parallel records show different monetary figures for identical transactions",
+        "All financial records use standardized accounting practices",
+        "Different currencies explain apparent discrepancies",
+        "Monetary values were adjusted for market fluctuations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 24:24; 1 Chronicles 21:25"
+    },
+    {
+      "id": "cont-numbers-028",
+      "text": "What inconsistency appears in biblical accounts regarding the number of witnesses to important events?",
+      "options": [
+        "Different sources report varying numbers of witnesses to same events",
+        "All witness accounts maintain consistent participant counts",
+        "Only official witnesses were counted in some accounts",
+        "Witness numbers varied based on social status"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 28:1; Mark 16:1; Luke 24:10"
+    },
+    {
+      "id": "cont-numbers-029",
+      "text": "What numerical contradiction exists in biblical travel time and distance measurements?",
+      "options": [
+        "Parallel accounts give different durations and distances for identical journeys",
+        "All travel records use consistent measurement standards",
+        "Different routes explain apparent time discrepancies",
+        "Travel times account for seasonal variations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 19:8; Exodus 3:18"
+    },
+    {
+      "id": "cont-numbers-030",
+      "text": "What inconsistency exists in biblical records regarding age requirements and restrictions?",
+      "options": [
+        "Different sources specify conflicting age limits for same positions or activities",
+        "All age requirements maintain consistent standards",
+        "Age requirements evolved over different time periods",
+        "Different roles had naturally different age requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 4:3; Numbers 8:24-25"
+    }
+  ]
+}

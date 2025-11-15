@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-syn-med-041",
+      "text": "What contradiction exists between the Gospels regarding the costs and requirements of discipleship?",
+      "options": [
+        "Matthew emphasizes radical abandonment while Luke includes practical considerations for family responsibilities",
+        "Mark focuses on immediate calling while John describes gradual commitment processes",
+        "Luke demands complete poverty while Matthew allows for reasonable wealth management",
+        "All Gospels present identical requirements with no significant variations in emphasis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 10:37-39; Luke 14:25-33; Mark 10:17-31"
+    },
+    {
+      "id": "cont-syn-med-042",
+      "text": "How do the Gospels contradict each other in their use of parables about the Kingdom of Heaven?",
+      "options": [
+        "Matthew uses agricultural imagery while Mark emphasizes royal and commercial metaphors",
+        "Luke focuses on social justice themes while John avoids parable teaching entirely",
+        "Mark presents simple agricultural parables while Matthew includes complex royal and judgment scenarios",
+        "All synoptic Gospels use identical parables with no thematic differences"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 13:1-52; Mark 4:1-34; Luke 8:4-18"
+    },
+    {
+      "id": "cont-syn-med-043",
+      "text": "What contradiction appears in the Gospels' portrayal of conflicts with religious leaders?",
+      "options": [
+        "Matthew emphasizes Pharisee conflicts while John focuses more on Sadducee opposition",
+        "Mark presents immediate hostility while Luke shows gradual escalation of opposition",
+        "Luke portrays some sympathetic Pharisees while Matthew presents uniformly hostile opposition",
+        "All Gospels show identical patterns of religious opposition with no variations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 23:1-39; Luke 7:36-50; Luke 13:31; Luke 14:1-6"
+    },
+    {
+      "id": "cont-syn-med-044",
+      "text": "How do the Gospel accounts contradict each other regarding healing locations and settings?",
+      "options": [
+        "Matthew focuses on synagogue healings while Mark emphasizes outdoor locations",
+        "Luke emphasizes home settings while Matthew focuses on public squares",
+        "Mark presents mostly private healings while Luke shows predominantly public demonstrations",
+        "All Gospels consistently place healings in identical settings without variation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:23; 9:35; Mark 1:21-34; Luke 4:38-41"
+    },
+    {
+      "id": "cont-syn-med-045",
+      "text": "What contradiction exists between the Gospels in their descriptions of Jesus' teaching methods?",
+      "options": [
+        "Matthew emphasizes systematic instruction while Mark focuses on spontaneous responses to questions",
+        "Luke presents formal discourse while John emphasizes private conversations",
+        "Mark shows primarily parable teaching while Matthew includes extensive direct instruction",
+        "All Gospels present identical teaching methodologies with no stylistic differences"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 5:1-7:29; Mark 4:1-34; Luke 6:17-49"
+    },
+    {
+      "id": "cont-syn-med-046",
+      "text": "How do the Gospels contradict each other in their portrayal of crowd reactions to Jesus?",
+      "options": [
+        "Matthew emphasizes amazement and wonder while Mark focuses on fear and misunderstanding",
+        "Luke shows consistent acceptance while John presents immediate rejection",
+        "Mark presents uniform positive responses while Matthew shows mixed reactions",
+        "All Gospels portray identical crowd responses with no emotional variations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 7:28-29; Mark 1:22; Mark 6:2-3; Luke 4:32"
+    },
+    {
+      "id": "cont-syn-med-047",
+      "text": "What contradiction appears in the Gospels regarding questions about Jesus' authority?",
+      "options": [
+        "Matthew shows challenges from Pharisees while Mark emphasizes Sadducee questioning",
+        "Luke presents formal legal inquiries while John shows informal discussions",
+        "Mark focuses on authority over demons while Matthew emphasizes teaching authority challenges",
+        "All Gospels present identical authority challenges with no contextual differences"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Matthew 21:23-27; Mark 11:27-33; Mark 1:27; Matthew 9:6"
+    },
+    {
+      "id": "cont-syn-med-048",
+      "text": "How do the Gospel accounts contradict each other in their citations of Old Testament prophecy fulfillment?",
+      "options": [
+        "Matthew emphasizes royal messianic texts while Luke focuses on servant prophecies",
+        "Mark avoids prophecy citations while John emphasizes festival fulfillments",
+        "Luke presents gradual revelation while Matthew shows immediate prophetic connections",
+        "All Gospels cite identical Old Testament passages with no thematic preferences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:22-23; 2:15; Luke 4:16-21; Isaiah 61:1-2"
+    },
+    {
+      "id": "cont-syn-med-049",
+      "text": "What contradiction exists between the Gospels in their descriptions of Jesus' geographic movements and purposes?",
+      "options": [
+        "Matthew emphasizes systematic regional coverage while Mark shows spontaneous travel patterns",
+        "Luke focuses on urban ministry while John emphasizes rural outreach",
+        "Mark presents primarily Galilean focus while Matthew shows extensive Judean ministry",
+        "All Gospels describe identical travel patterns with no geographic preferences"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:23-25; Mark 1:35-39; Luke 4:42-44"
+    },
+    {
+      "id": "cont-syn-med-050",
+      "text": "How do the Gospels contradict each other regarding time references and chronological specificity?",
+      "options": [
+        "Matthew provides precise day and hour details while Mark uses general time references",
+        "Luke emphasizes seasonal markers while John focuses on festival timing",
+        "Mark uses specific temporal markers while Matthew and Luke employ more general chronological references",
+        "All Gospels maintain identical chronological precision with no temporal variations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Mark 1:35; Mark 6:48; Matthew 14:25; Luke 6:12"
+    }
+  ]
+}

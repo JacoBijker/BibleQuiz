@@ -1,0 +1,266 @@
+{
+  "bookId": "james",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "james-medium-1",
+      "text": "To whom was the letter of James addressed?",
+      "options": [
+        "The church in Jerusalem",
+        "The twelve tribes in the Dispersion",
+        "The Gentile believers in Asia Minor",
+        "The elders of various churches"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 1:1"
+    },
+    {
+      "id": "james-medium-2",
+      "text": "What does James say the testing of faith produces when it has its full effect?",
+      "options": [
+        "Complete faithfulness",
+        "Complete joy",
+        "Complete understanding",
+        "Complete and lacking in nothing"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "James 1:4"
+    },
+    {
+      "id": "james-medium-3",
+      "text": "What does James say God gives to all who ask in faith?",
+      "options": [
+        "Wealth and prosperity",
+        "Wisdom",
+        "Health and long life",
+        "Freedom from trials"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 1:5-6"
+    },
+    {
+      "id": "james-medium-4",
+      "text": "What crown does James say is promised to those who endure trials?",
+      "options": [
+        "The crown of righteousness",
+        "The crown of glory",
+        "The crown of life",
+        "The crown of joy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "James 1:12"
+    },
+    {
+      "id": "james-medium-5",
+      "text": "According to James, what happens when desire conceives?",
+      "options": [
+        "It gives birth to sin",
+        "It produces temptation",
+        "It creates blessing",
+        "It reveals character"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "James 1:15"
+    },
+    {
+      "id": "james-medium-6",
+      "text": "What does James call the 'word' that is able to save souls?",
+      "options": [
+        "The written law",
+        "The implanted word",
+        "The spoken gospel",
+        "The prophetic word"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 1:21"
+    },
+    {
+      "id": "james-medium-7",
+      "text": "According to James, what is someone like who hears the word but doesn't do it?",
+      "options": [
+        "Like a tree without fruit",
+        "Like a person who looks at himself in a mirror and forgets what he looks like",
+        "Like a ship without an anchor",
+        "Like a house built on sand"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 1:23-24"
+    },
+    {
+      "id": "james-medium-8",
+      "text": "What does James call the 'perfect law'?",
+      "options": [
+        "The Ten Commandments",
+        "The law of Moses",
+        "The law of liberty",
+        "The royal law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "James 1:25"
+    },
+    {
+      "id": "james-medium-9",
+      "text": "What specific commandment does James quote as the 'royal law'?",
+      "options": [
+        "Honor your father and mother",
+        "You shall love the Lord your God with all your heart",
+        "You shall love your neighbor as yourself",
+        "You shall not commit adultery"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "James 2:8"
+    },
+    {
+      "id": "james-medium-10",
+      "text": "What does James say about the person who keeps the whole law but fails in one point?",
+      "options": [
+        "They are still mostly righteous",
+        "They have become guilty of all of it",
+        "They need only repent of that one sin",
+        "They can make up for it with good works"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 2:10"
+    },
+    {
+      "id": "james-medium-11",
+      "text": "Who is the second Old Testament figure James uses as an example of faith with works?",
+      "options": [
+        "Moses",
+        "Rahab",
+        "David",
+        "Joshua"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 2:25"
+    },
+    {
+      "id": "james-medium-12",
+      "text": "Why does James say not many should become teachers?",
+      "options": [
+        "Because teaching is too difficult",
+        "Because teachers will be judged with greater strictness",
+        "Because few are qualified intellectually",
+        "Because teachers aren't respected"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 3:1"
+    },
+    {
+      "id": "james-medium-13",
+      "text": "What everyday object does James use to illustrate how a small thing can control something large?",
+      "options": [
+        "A rudder that steers a ship",
+        "A seed that grows into a tree",
+        "A match that starts a forest fire",
+        "A pebble that causes a landslide"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "James 3:4"
+    },
+    {
+      "id": "james-medium-14",
+      "text": "What does James say about the wisdom from above?",
+      "options": [
+        "It is difficult to understand",
+        "It is available only to the educated",
+        "It is first pure, then peaceable, gentle, open to reason",
+        "It is primarily intellectual"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "James 3:17"
+    },
+    {
+      "id": "james-medium-15",
+      "text": "According to James, why do people not receive what they ask for?",
+      "options": [
+        "Because they don't pray hard enough",
+        "Because they ask with wrong motives",
+        "Because they don't have enough faith",
+        "Because they are not important enough"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 4:3"
+    },
+    {
+      "id": "james-medium-16",
+      "text": "What does James call a person who wants to be a friend of the world?",
+      "options": [
+        "Wise and discerning",
+        "An enemy of God",
+        "A good evangelist",
+        "A peacemaker"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 4:4"
+    },
+    {
+      "id": "james-medium-17",
+      "text": "According to James, what will happen if we draw near to God?",
+      "options": [
+        "We will become wealthy",
+        "We will be free from all problems",
+        "He will draw near to us",
+        "We will become famous"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "James 4:8"
+    },
+    {
+      "id": "james-medium-18",
+      "text": "What does James say about those who judge their brother?",
+      "options": [
+        "They are following God's command",
+        "They are helping their brother grow",
+        "They are judging the law and not a doer of the law",
+        "They are fulfilling their spiritual duty"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "James 4:11"
+    },
+    {
+      "id": "james-medium-19",
+      "text": "What does James say we should say about our future plans?",
+      "options": [
+        "I will definitely do this or that",
+        "If the Lord wills, we will live and do this or that",
+        "I promise to accomplish these goals",
+        "I am the master of my own destiny"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "James 4:15"
+    },
+    {
+      "id": "james-medium-20",
+      "text": "Which Old Testament prophet does James mention as an example of prayer?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel",
+        "Elijah"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "James 5:17"
+    }
+  ]
+}

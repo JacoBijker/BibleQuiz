@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers-medium-002",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-numbers-med-011",
+      "text": "What numerical contradiction exists regarding Jerusalem's wall construction timeline in Nehemiah?",
+      "options": [
+        "Nehemiah claims 52 days, but the complexity and opposition described would require much longer",
+        "The wall was built in exactly 52 days as stated with no contradictions",
+        "Multiple contradictory timeframes are given in different chapters",
+        "The construction took 7 years according to parallel accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Nehemiah 6:15; Nehemiah 4:1-23"
+    },
+    {
+      "id": "cont-numbers-med-012",
+      "text": "What contradiction appears in the enumeration of Levitical cities versus tribal territory mathematics?",
+      "options": [
+        "48 Levitical cities cannot fit proportionally within the described tribal territories",
+        "The Levites received exactly 48 cities with no mathematical issues",
+        "Different tribes gave different numbers of cities creating confusion",
+        "The total adds up to 50 cities instead of 48"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 35:7; Joshua 21:41-42"
+    },
+    {
+      "id": "cont-numbers-med-013",
+      "text": "What mathematical problem exists with Jubilee year calculations versus historical chronology?",
+      "options": [
+        "The 50-year Jubilee cycle creates chronological inconsistencies with recorded historical events",
+        "The Jubilee was celebrated every 49 years, not 50, causing confusion",
+        "Multiple Jubilee celebrations are recorded in the same generation",
+        "The Jubilee system was never actually implemented as described"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 25:10-11; 1 Kings 6:1"
+    },
+    {
+      "id": "cont-numbers-med-014",
+      "text": "What numerical contradiction exists in the reign years of kings regarding co-regency versus sole rule?",
+      "options": [
+        "Kings and Chronicles count co-regency years differently, creating apparent contradictions in total reign lengths",
+        "All kings ruled alone with no co-regencies, making calculations simple",
+        "Co-regencies are clearly distinguished from sole rule in all accounts",
+        "The reign years always exclude co-regency periods consistently"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 15:1-2; 2 Chronicles 26:1-3"
+    },
+    {
+      "id": "cont-numbers-med-015",
+      "text": "What contradiction appears in the duration of the Babylonian exile versus the prophecied 'seventy years'?",
+      "options": [
+        "The actual historical exile period doesn't precisely match the prophesied 70 years depending on how you calculate it",
+        "The exile lasted exactly 70 years with no mathematical issues",
+        "Multiple 70-year periods are referenced creating confusion",
+        "The exile lasted 80 years, not 70 as prophesied"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 25:11-12; Daniel 9:2; Ezra 1:1"
+    },
+    {
+      "id": "cont-numbers-med-016",
+      "text": "What mathematical interpretation problem exists with Daniel's prophecy of 'seventy weeks'?",
+      "options": [
+        "The mathematical calculations for the 70 weeks create multiple contradictory interpretations for historical fulfillment",
+        "The 70 weeks clearly equal 490 years with precise historical fulfillment",
+        "The prophecy refers to literal weeks, not years",
+        "All scholars agree on the mathematical interpretation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 9:24-27"
+    },
+    {
+      "id": "cont-numbers-med-017",
+      "text": "What numerical issue exists regarding the timing of David's census versus God's wrath?",
+      "options": [
+        "The chronological sequence between the census, God's anger, and the punishment creates contradictory causation",
+        "The census immediately followed God's wrath with clear chronology",
+        "Multiple censuses are described creating numerical confusion",
+        "The census took exactly one year to complete"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 24:1; 1 Chronicles 21:1"
+    },
+    {
+      "id": "cont-numbers-med-018",
+      "text": "What contradiction exists between Ezekiel's temple measurements versus Solomon's temple dimensions?",
+      "options": [
+        "Ezekiel's visionary temple measurements are incompatible with the recorded dimensions of Solomon's temple",
+        "Both temples have identical measurements confirming Ezekiel's accuracy",
+        "Ezekiel provides measurements in different units explaining discrepancies",
+        "Only the outer courts differ while the inner temple is identical"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 6:2-3; Ezekiel 41:1-4"
+    },
+    {
+      "id": "cont-numbers-med-019",
+      "text": "What numerical problem appears with the 24 priestly courses versus actual serving families?",
+      "options": [
+        "The 24 courses cannot accommodate all the priestly families mentioned in post-exilic records",
+        "Exactly 24 families served with perfect organization",
+        "The courses rotated monthly creating perfect annual coverage",
+        "Additional courses were added making 30 total divisions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Chronicles 24:7-18; Ezra 2:36-39"
+    },
+    {
+      "id": "cont-numbers-med-020",
+      "text": "What mathematical contradiction exists in Passover celebration numbers between Josiah's and Hezekiah's accounts?",
+      "options": [
+        "The reported sacrifice numbers and participant counts create logistical impossibilities for Jerusalem's capacity",
+        "Both celebrations had identical numbers confirming accurate record-keeping",
+        "Hezekiah's celebration was larger due to northern kingdom participation",
+        "The celebrations were held in different locations explaining different numbers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Chronicles 30:24; 2 Chronicles 35:7-9"
+    }
+  ]
+}

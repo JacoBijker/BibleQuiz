@@ -1,0 +1,266 @@
+{
+  "bookId": "nehemiah",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "nehemiah-easy-1",
+      "text": "What position did Nehemiah hold in the Persian court?",
+      "options": [
+        "Military commander",
+        "Treasurer",
+        "Cupbearer to the king",
+        "Chief advisor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 1:11"
+    },
+    {
+      "id": "nehemiah-easy-2",
+      "text": "What news about Jerusalem troubled Nehemiah?",
+      "options": [
+        "The temple had been destroyed again",
+        "The walls were broken down and the gates burned",
+        "A famine had struck the city",
+        "The Persian governor was oppressing the people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 1:3"
+    },
+    {
+      "id": "nehemiah-easy-3",
+      "text": "How did Nehemiah respond when he heard about Jerusalem's condition?",
+      "options": [
+        "He immediately left for Jerusalem",
+        "He organized a military force",
+        "He sent money to help rebuild",
+        "He mourned, fasted, and prayed"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Nehemiah 1:4"
+    },
+    {
+      "id": "nehemiah-easy-4",
+      "text": "What did Nehemiah ask the king for?",
+      "options": [
+        "Money",
+        "Soldiers",
+        "Permission to go rebuild Jerusalem's walls",
+        "Religious freedom for the Jews"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 2:5"
+    },
+    {
+      "id": "nehemiah-easy-5",
+      "text": "How did Nehemiah first inspect Jerusalem's walls?",
+      "options": [
+        "With a large public procession",
+        "By sending scouts ahead",
+        "At night with a few men",
+        "From the top of the temple"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 2:12-16"
+    },
+    {
+      "id": "nehemiah-easy-6",
+      "text": "Who were the main enemies that opposed the rebuilding of Jerusalem's walls?",
+      "options": [
+        "Egyptians and Philistines",
+        "Sanballat, Tobiah, and Geshem",
+        "Moabites and Ammonites",
+        "The Persian army"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 2:19"
+    },
+    {
+      "id": "nehemiah-easy-7",
+      "text": "How did the builders protect themselves while working on the wall?",
+      "options": [
+        "They built defensive towers first",
+        "They hired mercenaries",
+        "They worked with weapons at their sides",
+        "They built only at night"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 4:17-18"
+    },
+    {
+      "id": "nehemiah-easy-8",
+      "text": "What internal problem did Nehemiah have to address among the Jews?",
+      "options": [
+        "Worship of idols",
+        "Intermarriage with foreigners",
+        "Economic oppression of the poor by the rich",
+        "Refusal to work on the walls"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 5:1-5"
+    },
+    {
+      "id": "nehemiah-easy-9",
+      "text": "How long did it take to rebuild the walls of Jerusalem?",
+      "options": [
+        "52 days",
+        "52 weeks",
+        "7 months",
+        "2 years"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Nehemiah 6:15"
+    },
+    {
+      "id": "nehemiah-easy-10",
+      "text": "Who read the Law to the people after the wall was completed?",
+      "options": [
+        "Nehemiah",
+        "Ezra",
+        "Eliashib the high priest",
+        "Jeshua the priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 8:1-3"
+    },
+    {
+      "id": "nehemiah-easy-11",
+      "text": "How did the people respond when they heard the Law read?",
+      "options": [
+        "They celebrated with a feast",
+        "They wept",
+        "They immediately left Jerusalem",
+        "They offered sacrifices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 8:9"
+    },
+    {
+      "id": "nehemiah-easy-12",
+      "text": "What feast did the Israelites celebrate after hearing the Law read?",
+      "options": [
+        "Passover",
+        "Day of Atonement",
+        "Feast of Tabernacles",
+        "Feast of Trumpets"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 8:13-18"
+    },
+    {
+      "id": "nehemiah-easy-13",
+      "text": "What did the people put on and do as part of their corporate confession?",
+      "options": [
+        "Fine clothing and celebrated",
+        "Sackcloth and fasted",
+        "Priestly garments and offered sacrifices",
+        "Armor and stood guard"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 9:1-2"
+    },
+    {
+      "id": "nehemiah-easy-14",
+      "text": "What covenant did the people make after confessing their sins?",
+      "options": [
+        "To rebuild the temple",
+        "To follow all the laws of Moses",
+        "To pay taxes to Persia",
+        "To defend Jerusalem against enemies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 10:28-29"
+    },
+    {
+      "id": "nehemiah-easy-15",
+      "text": "How did Nehemiah ensure the city of Jerusalem would be populated?",
+      "options": [
+        "He offered tax incentives",
+        "He forced people to move there",
+        "Cast lots to bring one out of ten to live in Jerusalem",
+        "He built attractive housing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 11:1-2"
+    },
+    {
+      "id": "nehemiah-easy-16",
+      "text": "What problem did Nehemiah address regarding the Sabbath?",
+      "options": [
+        "People were not attending worship",
+        "People were working and trading on the Sabbath",
+        "The temple was closed on the Sabbath",
+        "Foreigners were not allowed to rest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 13:15-22"
+    },
+    {
+      "id": "nehemiah-easy-17",
+      "text": "What problem with marriage did Nehemiah address in his reforms?",
+      "options": [
+        "Divorce was too common",
+        "People were not getting married",
+        "Jews had married foreigners",
+        "Marriage age was too young"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 13:23-27"
+    },
+    {
+      "id": "nehemiah-easy-18",
+      "text": "What practical step did Nehemiah take to stop merchants from selling on the Sabbath?",
+      "options": [
+        "He had them arrested",
+        "He ordered the gates to be closed",
+        "He imposed heavy taxes",
+        "He destroyed their merchandise"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 13:19-22"
+    },
+    {
+      "id": "nehemiah-easy-19",
+      "text": "What did Nehemiah do when he found Tobiah living in a temple chamber?",
+      "options": [
+        "He allowed him to stay",
+        "He charged him rent",
+        "He threw out Tobiah's belongings",
+        "He rebuilt the chamber"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Nehemiah 13:4-9"
+    },
+    {
+      "id": "nehemiah-easy-20",
+      "text": "What repeated phrase shows Nehemiah's hope for reward from God?",
+      "options": [
+        "\"May God bless me\"",
+        "\"Remember me, O my God, for good\"",
+        "\"The Lord is my shepherd\"",
+        "\"I will praise you forever\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Nehemiah 13:14, 22, 31"
+    }
+  ]
+}

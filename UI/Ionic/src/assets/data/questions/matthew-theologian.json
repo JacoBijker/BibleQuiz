@@ -1,0 +1,286 @@
+{
+  "bookId": "matthew",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "matthew-theologian-1",
+      "text": "How does Matthew's genealogy of Jesus establish his theological argument regarding Jesus' identity?",
+      "options": [
+        "It emphasizes Jesus' military heritage to establish him as a conquering king",
+        "It traces Jesus' lineage through David and Abraham to establish him as the promised Messiah",
+        "It highlights Jesus' priestly ancestry through Aaron",
+        "It proves Jesus' Roman citizenship"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 1:1-17",
+      "explanation": "Matthew begins his Gospel by tracing Jesus' lineage specifically through King David and Abraham, establishing Jesus as the fulfillment of God's covenant promises to both figures. This genealogy legitimizes Jesus' claim as the long-awaited Messiah who would be a descendant of David and fulfill God's promise to Abraham that through his offspring all nations would be blessed."
+    },
+    {
+      "id": "matthew-theologian-2",
+      "text": "What theological significance is found in Matthew's inclusion of four women in Jesus' genealogy?",
+      "options": [
+        "It demonstrates God's plan to include women in leadership roles",
+        "It shows that Jesus descended from perfect ancestry",
+        "It highlights God's grace in using unlikely and sometimes Gentile individuals in His redemptive plan",
+        "It was merely customary in Jewish genealogies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Matthew 1:3-6",
+      "explanation": "Matthew's inclusion of Tamar, Rahab, Ruth, and Bathsheba (referred to as 'the wife of Uriah') is theologically significant because these women had complicated histories, questionable reputations, or were Gentiles. Their inclusion foreshadows Jesus' mission to save sinners and reach beyond Israel to the Gentiles, demonstrating God's grace in working through imperfect people to accomplish His redemptive purposes."
+    },
+    {
+      "id": "matthew-theologian-3",
+      "text": "How does Matthew's 'fulfillment formula' (\"this was to fulfill...\") contribute to his theological argument?",
+      "options": [
+        "It demonstrates Jesus as merely a prophet like those in the Old Testament",
+        "It establishes Jesus as the culmination of Israel's story and God's promises",
+        "It shows Jesus as a revolutionary breaking from Jewish tradition",
+        "It proves Jesus' divinity through supernatural events"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 1:22, 2:15, 2:23, etc.",
+      "explanation": "Matthew repeatedly uses the phrase 'this was to fulfill what was spoken through the prophet' to connect events in Jesus' life with Old Testament prophecies. This literary device establishes Jesus as the culmination of Israel's history and the fulfillment of God's covenant promises. Rather than presenting Jesus as breaking with Jewish tradition, Matthew portrays him as the intended goal toward which all of Israel's story had been moving."
+    },
+    {
+      "id": "matthew-theologian-4",
+      "text": "What theological concept is Matthew developing through the story of the Magi?",
+      "options": [
+        "The inclusion of Gentiles in God's salvation plan",
+        "The superiority of Jewish wisdom over pagan knowledge",
+        "The importance of astrological signs in understanding God's will",
+        "The need for ritual gift-giving in worship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Matthew 2:1-12",
+      "explanation": "Matthew's account of the Magi—non-Jewish wise men from the East—coming to worship Jesus carries profound theological significance. While Jewish leaders (Herod and the religious authorities) reject or ignore Jesus, these Gentiles travel great distances to honor him. This foreshadows how Jesus' mission would extend beyond Israel to include all nations, anticipating the Great Commission at the end of Matthew's Gospel where Jesus sends his followers to make disciples of all nations."
+    },
+    {
+      "id": "matthew-theologian-5",
+      "text": "How does Matthew's account of Jesus' baptism contribute to early Trinitarian theology?",
+      "options": [
+        "It shows Jesus receiving divine powers not previously possessed",
+        "It depicts all three persons of the Trinity functioning distinctly yet in unity",
+        "It establishes a hierarchy within the Godhead",
+        "It demonstrates that Jesus became divine at his baptism"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 3:13-17",
+      "explanation": "In Matthew's baptism account, all three persons of the Trinity are simultaneously present and active: the Son (Jesus) is being baptized, the Spirit of God descends like a dove, and the Father speaks from heaven. This scene provides an important biblical foundation for Trinitarian theology, showing the three persons of the Godhead functioning distinctly yet in perfect harmony, without suggesting that Jesus acquired divinity at this moment or establishing a hierarchy among them."
+    },
+    {
+      "id": "matthew-theologian-6",
+      "text": "What theological parallel is Matthew drawing between Jesus' temptation and Israel's history?",
+      "options": [
+        "Jesus succeeded where Israel failed in wilderness testing",
+        "Jesus' 40 days paralleled Israel's 40 years as a coincidence",
+        "Jesus relied on supernatural powers unavailable to Israel",
+        "Jesus was tested in ways completely different from Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Matthew 4:1-11",
+      "explanation": "Matthew deliberately parallels Jesus' temptation with Israel's wilderness experience. Just as Israel spent 40 years in the desert and was tested, Jesus spends 40 days in the wilderness being tempted. However, where Israel repeatedly failed their testing, Jesus remains faithful. Jesus even quotes from Deuteronomy (Israel's wilderness book) to counter Satan's temptations. This portrays Jesus as the ideal Israelite who succeeds where the nation failed, and as the true Son of God who remains obedient."
+    },
+    {
+      "id": "matthew-theologian-7",
+      "text": "How does the Sermon on the Mount present Jesus' relationship to the Mosaic Law?",
+      "options": [
+        "Jesus abolishes the Law completely",
+        "Jesus establishes a new law unrelated to Moses",
+        "Jesus fulfills the Law by revealing its true intent and deepening its application",
+        "Jesus merely endorses the Pharisees' interpretation of the Law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Matthew 5:17-48",
+      "explanation": "In the Sermon on the Mount, Jesus explicitly states that he came not to abolish the Law but to fulfill it. Then throughout his teaching, particularly in the 'You have heard it said... but I tell you' sections, Jesus reveals the deeper intent behind the Law. Rather than merely addressing external behaviors as many religious leaders did, Jesus focuses on the heart attitudes that underlie actions. This approach doesn't reject the Law but fulfills its purpose by addressing the root issues the Law was meant to regulate."
+    },
+    {
+      "id": "matthew-theologian-8",
+      "text": "What theological perspective on discipleship is revealed in Jesus' teaching on the 'narrow gate'?",
+      "options": [
+        "Salvation is limited to an exact predestined number",
+        "Discipleship involves difficult choices that go against popular paths",
+        "Only intellectually gifted individuals can understand Jesus' teachings",
+        "The Christian path should be kept secret from outsiders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 7:13-14",
+      "explanation": "Jesus' teaching about the narrow gate that leads to life contrasted with the wide gate leading to destruction presents discipleship as a path that requires difficult, counter-cultural choices. Unlike popular, easy paths that many follow, following Jesus demands self-denial and faithfulness to God's ways even when they contradict societal norms. This teaching emphasizes that authentic discipleship isn't about restriction but about choosing the less-traveled path of genuine life over the more popular route that ultimately leads to spiritual destruction."
+    },
+    {
+      "id": "matthew-theologian-9",
+      "text": "How does Matthew's account of Jesus calming the storm contribute to his Christology?",
+      "options": [
+        "It portrays Jesus as having limited power requiring the disciples' assistance",
+        "It demonstrates Jesus' authority over natural forces, a divine attribute",
+        "It shows Jesus' ability to predict weather patterns",
+        "It establishes Jesus as merely a miracle worker like other prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 8:23-27",
+      "explanation": "In the Old Testament, controlling the chaotic waters was something only God could do (Psalm 65:7, 89:9, 107:29). When Matthew portrays Jesus calming the storm with a simple command, he's attributing divine authority to Jesus. The disciples' amazed question, 'What kind of man is this? Even the winds and the sea obey him!' points to the Christological significance of this miracle - Jesus possesses authority over nature that was previously reserved for God alone, supporting Matthew's presentation of Jesus as divine."
+    },
+    {
+      "id": "matthew-theologian-10",
+      "text": "What does Jesus' statement 'I desire mercy, not sacrifice' reveal about his theological interpretation of the Law?",
+      "options": [
+        "Jesus rejects all ceremonial aspects of worship",
+        "Jesus prioritizes ethical treatment of others over empty ritual compliance",
+        "Jesus eliminates the need for repentance",
+        "Jesus rejects the entire sacrificial system"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 9:13, 12:7",
+      "explanation": "By quoting Hosea 6:6, 'I desire mercy, not sacrifice,' Jesus isn't rejecting ritual observance entirely but is establishing a proper hierarchy of values. He criticizes the Pharisees for meticulously following ceremonial laws while neglecting the more fundamental aspects of the Law—justice, mercy, and faithfulness (as he later states in Matthew 23:23). This interpretation reveals Jesus' view that genuine obedience to God must prioritize compassionate treatment of others over merely performing religious rituals correctly."
+    },
+    {
+      "id": "matthew-theologian-11",
+      "text": "What theological significance does Matthew convey through Jesus' discourse on 'binding and loosing'?",
+      "options": [
+        "The establishment of church hierarchy with Peter as supreme leader",
+        "Jesus delegating divine authority to the church to interpret and apply his teachings",
+        "The power to perform exorcisms and miracles",
+        "The ability to predict future events"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 16:19, 18:18",
+      "explanation": "In Jewish tradition, 'binding and loosing' referred to the rabbinical authority to interpret God's law—declaring what was forbidden (bound) and what was permitted (loosed). When Jesus gives this authority to Peter (16:19) and later to all the disciples representing the church (18:18), he is delegating divine authority to his followers to make authoritative decisions about doctrine and practice. This established the church's role in interpreting and applying Jesus' teachings to new situations, showing Jesus' intention to establish an ongoing community with real spiritual authority."
+    },
+    {
+      "id": "matthew-theologian-12",
+      "text": "How does the Transfiguration scene contribute to Matthew's Christology?",
+      "options": [
+        "It shows Jesus receiving authority from Moses and Elijah",
+        "It depicts Jesus as temporarily becoming divine",
+        "It reveals Jesus' divine glory that was normally veiled during his earthly ministry",
+        "It portrays Jesus as one prophet among equals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Matthew 17:1-8",
+      "explanation": "The Transfiguration reveals that Jesus' divine glory was not something he acquired but was inherent yet temporarily veiled during his earthly ministry. When his face shone like the sun and his clothes became dazzling white, the disciples glimpsed his true divine nature. This scene also places Jesus above Moses (representing the Law) and Elijah (representing the Prophets), as God's voice commands, 'Listen to him!' This supports Matthew's presentation of Jesus as more than just a prophet or lawgiver, but as God's unique Son possessing inherent divine glory."
+    },
+    {
+      "id": "matthew-theologian-13",
+      "text": "What theological principle is established in Jesus' teaching on forgiveness in Matthew 18?",
+      "options": [
+        "Forgiveness should be limited to seven times",
+        "Divine forgiveness is contingent on our willingness to forgive others",
+        "Forgiveness is optional for serious offenses",
+        "Only church leaders have authority to forgive sins"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 18:21-35",
+      "explanation": "In the parable of the unmerciful servant, Jesus establishes a direct relationship between receiving God's forgiveness and extending forgiveness to others. The servant who was forgiven an enormous debt but refused to forgive a minor one illustrates Jesus' principle that those who have experienced God's extraordinary forgiveness should naturally extend forgiveness to others. This doesn't mean we earn God's forgiveness by forgiving others, but rather that an unforgiving spirit demonstrates we haven't truly understood or received God's forgiveness."
+    },
+    {
+      "id": "matthew-theologian-14",
+      "text": "How do the Olivet Discourse prophecies in Matthew 24-25 contribute to Christian eschatology?",
+      "options": [
+        "They provide an exact timeline of end-time events",
+        "They focus exclusively on the destruction of Jerusalem in 70 AD",
+        "They blend near (Jerusalem's destruction) and far (final judgment) perspectives in a prophetic pattern",
+        "They deny any future physical return of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Matthew 24-25",
+      "explanation": "The Olivet Discourse in Matthew 24-25 exemplifies what scholars call 'prophetic telescoping,' where prophecies about near events (Jerusalem's destruction in 70 AD) and distant events (Christ's return and final judgment) are presented together without clearly distinguishing their timing. This pattern is common in biblical prophecy. Jesus' teaching here has influenced Christian eschatology by establishing core concepts like the unexpectedness of his return, the reality of judgment, and the need for faithful preparation, while allowing for various interpretations of specific details and timelines."
+    },
+    {
+      "id": "matthew-theologian-15",
+      "text": "What theological concept is conveyed through the parable of the sheep and the goats?",
+      "options": [
+        "Salvation by works alone",
+        "Predestination determines one's eternal destiny regardless of actions",
+        "True faith in Christ is evidenced by practical compassion toward others",
+        "Only those who perform spectacular miracles will enter heaven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Matthew 25:31-46",
+      "explanation": "The parable of the sheep and goats doesn't teach salvation by works, but rather illustrates that genuine faith produces practical compassion. Jesus identifies himself with 'the least of these,' teaching that how we treat the hungry, thirsty, stranger, naked, sick, and imprisoned reflects our true relationship with him. The righteous who served others unconsciously served Christ himself, showing their actions flowed naturally from their transformed hearts rather than from calculated attempts to earn salvation. This parable emphasizes that authentic faith inevitably manifests in practical love toward others."
+    },
+    {
+      "id": "matthew-theologian-16",
+      "text": "What theological significance does Matthew attach to Jesus' interpretation of the bread and wine at the Last Supper?",
+      "options": [
+        "A purely symbolic memorial with no spiritual significance",
+        "The establishment of a new covenant through Jesus' sacrificial death",
+        "The continuation of the Passover ritual unchanged",
+        "A communal meal with no religious meaning"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 26:26-29",
+      "explanation": "When Jesus identifies the bread as his body and the cup as 'my blood of the covenant, which is poured out for many for the forgiveness of sins,' he's establishing a new covenant relationship between God and his people through his sacrificial death. This directly parallels the Exodus covenant ceremony where Moses sprinkled blood on the people saying, 'This is the blood of the covenant' (Exodus 24:8). Jesus' statement that he won't drink wine again until he drinks it new in his Father's kingdom also adds an eschatological dimension, connecting this meal to the future consummation of God's kingdom."
+    },
+    {
+      "id": "matthew-theologian-17",
+      "text": "How does Jesus' cry 'My God, my God, why have you forsaken me?' contribute to our understanding of atonement theology?",
+      "options": [
+        "It proves Jesus lost faith at the end",
+        "It shows Jesus experienced the spiritual separation from God that sin causes",
+        "It demonstrates Jesus was merely human and not divine",
+        "It was simply quoting a psalm with no deeper meaning"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 27:46",
+      "explanation": "Jesus' cry from the cross quotes the first line of Psalm 22, but it's not merely a quotation—it expresses his genuine experience of spiritual abandonment. This cry reveals that Jesus experienced the ultimate consequence of sin: separation from God. In atonement theology, this supports the understanding that Jesus not only suffered physically but also spiritually bore the punishment for sin, experiencing the alienation from God that sin produces. His cry doesn't indicate a loss of faith but rather shows the depth of his substitutionary sacrifice, taking our place and experiencing the judgment we deserved."
+    },
+    {
+      "id": "matthew-theologian-18",
+      "text": "What theological significance is found in the tearing of the temple veil at Jesus' death?",
+      "options": [
+        "It was merely symbolic of the temple's coming destruction",
+        "It represented the removal of barriers between God and humanity through Christ's sacrifice",
+        "It showed God's anger at the Jewish religious leaders",
+        "It was an accidental coincidence with no meaning"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 27:51",
+      "explanation": "The temple veil separated the Holy of Holies (where God's presence dwelled) from the rest of the temple, and only the high priest could enter once a year. When this veil was torn from top to bottom at Jesus' death, it symbolized that his sacrifice had opened direct access to God for all believers. The direction of tearing (top to bottom) indicates divine action rather than human. This event theologically signifies the end of the old covenant sacrificial system and the inauguration of a new covenant where barriers between God and humanity are removed through Christ's once-for-all sacrifice."
+    },
+    {
+      "id": "matthew-theologian-19",
+      "text": "How does Matthew's resurrection account contribute to early Christian theology?",
+      "options": [
+        "It describes a spiritual but not physical resurrection",
+        "It establishes the resurrection as God's vindication of Jesus and the foundation of Christian hope",
+        "It portrays the resurrection as a metaphor for spiritual renewal",
+        "It suggests Jesus merely survived the crucifixion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 28:1-10",
+      "explanation": "Matthew's resurrection account presents Jesus' resurrection as a real, physical event (not merely spiritual) that vindicates Jesus' claims and ministry. The angelic announcement, the empty tomb, the physical appearances, and Jesus' continued authority all establish that God has vindicated Jesus despite his rejection and execution. This resurrection becomes the foundation for Christian hope, as it confirms Jesus' identity, demonstrates God's power over death, validates Jesus' teachings, and guarantees the future resurrection of believers. Matthew's emphasis on the women as first witnesses also adds historical credibility, as invented stories in that culture would not have featured female witnesses."
+    },
+    {
+      "id": "matthew-theologian-20",
+      "text": "What theological foundations for Christian mission are established in the Great Commission?",
+      "options": [
+        "Evangelism limited to Jewish communities",
+        "Jesus' authority, disciple-making across all nations, baptism, teaching obedience, and Christ's presence",
+        "Focus on political change through Christian influence",
+        "Establishment of church buildings in every nation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Matthew 28:18-20",
+      "explanation": "The Great Commission establishes several theological foundations for Christian mission: 1) It's based on Jesus' universal authority ('all authority in heaven and on earth'), 2) It extends to all nations, breaking ethnic boundaries, 3) It involves making disciples through baptism and teaching, not merely getting conversions, 4) It requires teaching obedience to all Jesus commanded, emphasizing transformation of life, and 5) It promises Christ's continued presence with his disciples. This comprehensive commission forms the theological basis for the church's ongoing mission in the world, connecting back to Matthew's opening themes of Jesus as Emmanuel ('God with us')."
+    }
+  ]
+}

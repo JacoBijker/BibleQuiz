@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-laws-001",
+      "text": "What contradiction exists between Leviticus 11:7-8 and Acts 10:13-15 regarding clean and unclean animals?",
+      "options": [
+        "Leviticus forbids eating pork while Acts shows God telling Peter all animals are clean",
+        "Both passages agree that pork should never be eaten",
+        "Leviticus allows eating pork while Acts forbids it",
+        "There is no contradiction as they refer to different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11:7-8; Acts 10:13-15"
+    },
+    {
+      "id": "cont-laws-002", 
+      "text": "How do the Sabbath work prohibitions in Exodus 20:10 conflict with Jesus' actions in John 5:16-18?",
+      "options": [
+        "Exodus forbids all work on Sabbath while Jesus healed and told others to work",
+        "Both passages support complete Sabbath rest",
+        "Exodus allows healing while Jesus forbade it",
+        "There is no conflict as healing was never considered work"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "Exodus 20:10; John 5:16-18"
+    },
+    {
+      "id": "cont-laws-003",
+      "text": "What contradiction appears between Leviticus 24:16 and Matthew 5:39 regarding responding to offenses?",
+      "options": [
+        "Leviticus commands death for blasphemy while Jesus teaches turning the other cheek",
+        "Both passages teach the same response to offenses",
+        "Leviticus teaches forgiveness while Jesus commands punishment",
+        "These passages address completely different situations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 24:16; Matthew 5:39"
+    },
+    {
+      "id": "cont-laws-004",
+      "text": "How do inheritance laws differ between Numbers 27:8-11 and Ruth 4:3-6?",
+      "options": [
+        "Numbers gives inheritance to nearest male relative while Ruth shows property going to kinsman-redeemer",
+        "Both passages describe identical inheritance procedures",
+        "Numbers favors female inheritance while Ruth favors male inheritance",
+        "There is no difference in the inheritance laws described"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Numbers 27:8-11; Ruth 4:3-6"
+    },
+    {
+      "id": "cont-laws-005",
+      "text": "What contradiction exists between Leviticus 21:17-23 and 1 Corinthians 12:22-24 regarding physical disabilities?",
+      "options": [
+        "Leviticus bars physically disabled from priestly service while Paul says weaker members are essential",
+        "Both passages show equal treatment of all people",
+        "Leviticus honors disabled people while Paul excludes them",
+        "These passages refer to different types of service"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 21:17-23; 1 Corinthians 12:22-24"
+    },
+    {
+      "id": "cont-laws-006",
+      "text": "How do temple worship requirements in 1 Kings 8:27-30 conflict with Jesus' teaching in John 4:21-24?",
+      "options": [
+        "Kings emphasizes worship at the temple while Jesus says worship location doesn't matter",
+        "Both passages require worship only at the temple",
+        "Kings allows worship anywhere while Jesus requires temple worship",
+        "There is no contradiction about worship location"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 8:27-30; John 4:21-24"
+    },
+    {
+      "id": "cont-laws-007",
+      "text": "What contradiction appears between Leviticus 11:10-12 and Matthew 15:11 regarding dietary restrictions?",
+      "options": [
+        "Leviticus forbids eating shellfish while Jesus says nothing entering the mouth defiles a person",
+        "Both passages have identical dietary rules",
+        "Leviticus allows all seafood while Jesus forbids it",
+        "These passages address different aspects of diet"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11:10-12; Matthew 15:11"
+    },
+    {
+      "id": "cont-laws-008",
+      "text": "How do purification rituals in Leviticus 15:19-24 conflict with Jesus' interaction in Mark 5:25-34?",
+      "options": [
+        "Leviticus declares menstruating women unclean while Jesus wasn't defiled by the bleeding woman's touch",
+        "Both passages show the same approach to ritual purity",
+        "Leviticus shows compassion while Jesus maintains strict separation",
+        "There is no difference in how ceremonial uncleanness is handled"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 15:19-24; Mark 5:25-34"
+    },
+    {
+      "id": "cont-laws-009",
+      "text": "What contradiction exists between Exodus 21:23-25 and Matthew 5:38-42 regarding justice?",
+      "options": [
+        "Exodus teaches 'eye for eye' retribution while Jesus teaches non-resistance",
+        "Both passages teach identical approaches to justice",
+        "Exodus teaches forgiveness while Jesus teaches strict retribution",
+        "These passages apply to completely different situations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 21:23-25; Matthew 5:38-42"
+    },
+    {
+      "id": "cont-laws-010",
+      "text": "How do festival observance requirements in Leviticus 23:4-8 conflict with Colossians 2:16-17?",
+      "options": [
+        "Leviticus commands strict festival observance while Paul says not to let anyone judge about festivals",
+        "Both passages require identical festival observance",
+        "Leviticus discourages festivals while Paul mandates them",
+        "There is no contradiction regarding festival requirements"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 23:4-8; Colossians 2:16-17"
+    }
+  ]
+}

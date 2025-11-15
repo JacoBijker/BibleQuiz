@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-genea-hard-011",
+      "text": "What methodological contradiction emerges when comparing Josephus's genealogical accounts in 'Antiquities' with biblical genealogical records regarding post-exilic Jewish leadership?",
+      "options": [
+        "Josephus uses Hellenistic biographical conventions while biblical genealogies serve theological legitimation purposes",
+        "Josephus relies on oral tradition while biblical genealogies use written sources exclusively",
+        "Josephus includes women systematically while biblical genealogies exclude them entirely",
+        "Josephus focuses on political succession while biblical genealogies emphasize spiritual inheritance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Josephus, Antiquities 11.297-347; Ezra 7:1-5; 1 Chronicles 6:1-15",
+      "explanation": "Josephus adopts Hellenistic historiographical methods emphasizing individual character and political achievement, while biblical genealogies serve primarily theological functions of establishing covenant continuity and divine legitimation of leadership."
+    },
+    {
+      "id": "cont-genea-hard-012",
+      "text": "What textual critical issue creates contradictions in genealogical transmission between Qumran manuscripts and proto-Masoretic genealogical traditions?",
+      "options": [
+        "Qumran manuscripts show systematic scribal harmonization attempts while proto-Masoretic texts preserve textual diversity",
+        "Qumran manuscripts contain expanded genealogical lists while proto-Masoretic texts show abbreviated forms",
+        "Qumran manuscripts use different chronological calculation systems than proto-Masoretic numerical frameworks",
+        "Qumran manuscripts reflect sectarian theological editing while proto-Masoretic texts maintain historical neutrality"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "4Q158, 4Q364-367; 1 Chronicles 1-9; Genesis 5, 11",
+      "explanation": "Qumran manuscripts demonstrate alternative chronological systems, particularly in antediluvian genealogies, suggesting different scribal traditions for calculating temporal frameworks rather than mere copying errors."
+    },
+    {
+      "id": "cont-genea-hard-013",
+      "text": "How do Ancient Near Eastern king lists create methodological contradictions with biblical genealogical chronological systems?",
+      "options": [
+        "Ancient Near Eastern lists use astronomical calculations while biblical genealogies rely on agricultural cycles",
+        "Ancient Near Eastern lists serve propagandistic functions while biblical genealogies maintain historical objectivity",
+        "Ancient Near Eastern lists employ regnal year synchronisms while biblical genealogies use generational counting",
+        "Ancient Near Eastern lists include mythological elements while biblical genealogies exclude supernatural components"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Sumerian King List; Assyrian King List; 1 Kings 14:21; 2 Chronicles 12:13",
+      "explanation": "Ancient Near Eastern chronological systems typically calculate time through regnal years and synchronistic dating methods, while biblical genealogical systems primarily count generations, creating incompatible temporal frameworks."
+    },
+    {
+      "id": "cont-genea-hard-014",
+      "text": "What manuscript tradition contradictions exist between Codex Alexandrinus and Codex Vaticanus regarding genealogical textual variants?",
+      "options": [
+        "Alexandrinus preserves Septuagintal expansions while Vaticanus reflects proto-Masoretic abbreviations",
+        "Alexandrinus shows Byzantine harmonization while Vaticanus maintains Alexandrian textual diversity",
+        "Alexandrinus includes Latin Vulgate influences while Vaticanus preserves Greek textual purity",
+        "Alexandrinus reflects later theological editing while Vaticanus preserves original authorial intent"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Codex Alexandrinus; Codex Vaticanus; Matthew 1:1-17; Luke 3:23-38",
+      "explanation": "Alexandrinus demonstrates Byzantine textual characteristics including harmonizing tendencies in genealogical passages, while Vaticanus represents the Alexandrian text-type's preservation of textual variants and apparent contradictions."
+    },
+    {
+      "id": "cont-genea-hard-015",
+      "text": "How do Targum genealogical expansions create interpretive contradictions with Hebrew textual genealogical economy?",
+      "options": [
+        "Targums add explanatory material that contradicts the Hebrew text's theological implications",
+        "Targums use Aramaic linguistic structures that alter genealogical relationships",
+        "Targums reflect later historical knowledge that anachronistically updates genealogical contexts",
+        "Targums include midrashic traditions that expand genealogical information beyond textual evidence"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Targum Onqelos Genesis 4:17-24; Targum Pseudo-Jonathan Genesis 5:1-32; Hebrew Masoretic Text",
+      "explanation": "Targums incorporate extensive midrashic genealogical traditions that provide biographical details and explanatory material not present in the Hebrew text, creating apparent contradictions between textual economy and interpretive expansion."
+    },
+    {
+      "id": "cont-genea-hard-016",
+      "text": "What contradictions emerge between early church fathers' genealogical interpretations and modern genealogical scholarship methodologies?",
+      "options": [
+        "Church fathers emphasized allegorical genealogical meanings while modern scholarship focuses on historical accuracy",
+        "Church fathers used typological genealogical interpretation while modern scholarship employs literary criticism",
+        "Church fathers applied christological genealogical hermeneutics while modern scholarship uses comparative methodology",
+        "Church fathers integrated theological genealogical purposes while modern scholarship separates historical and theological concerns"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Justin Martyr, Dialogue 100; Jerome, Commentary on Matthew; Modern genealogical criticism",
+      "explanation": "Early church fathers interpreted genealogies as integral theological statements serving christological and ecclesiological purposes, while modern scholarship attempts to separate historical genealogical accuracy from theological genealogical function."
+    },
+    {
+      "id": "cont-genea-hard-017",
+      "text": "How does archaeological population genetics create contradictions with biblical genealogical demographic claims?",
+      "options": [
+        "Archaeological evidence suggests larger ancient populations than biblical genealogies indicate",
+        "Archaeological evidence shows different migration patterns than biblical genealogies describe",
+        "Archaeological evidence indicates genetic diversity levels inconsistent with biblical genealogical bottlenecks",
+        "Archaeological evidence demonstrates technological development rates incompatible with biblical genealogical timelines"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ancient DNA studies; Genesis 6:19-20, 7:7-9; Mitochondrial Eve research",
+      "explanation": "Population genetic studies suggest levels of human genetic diversity that require longer timelines and larger population sizes than biblical genealogical accounts allow, particularly regarding post-flood demographic recovery."
+    },
+    {
+      "id": "cont-genea-hard-018",
+      "text": "What contradiction exists between Comparative Semitic genealogical systems and claims of Israelite genealogical distinctiveness?",
+      "options": [
+        "Comparative Semitic systems show identical genealogical structures undermining Israelite uniqueness claims",
+        "Comparative Semitic systems demonstrate common Ancient Near Eastern genealogical conventions",
+        "Comparative Semitic systems reveal shared genealogical ancestors contradicting Israelite election theology",
+        "Comparative Semitic systems use similar genealogical functions for legitimation and identity formation"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Mesopotamian genealogies; Ugaritic genealogical lists; Biblical genealogical theology",
+      "explanation": "Comparative analysis demonstrates that genealogical systems throughout the Ancient Near East serve similar functions of political legitimation, religious authority, and ethnic identity formation, challenging claims of unique Israelite genealogical purposes."
+    },
+    {
+      "id": "cont-genea-hard-019",
+      "text": "How do pseudepigraphic genealogies in 1 Enoch and Jubilees contradict canonical genealogical accounts?",
+      "options": [
+        "Pseudepigraphic genealogies include angelic genealogical elements while canonical accounts exclude supernatural genealogies",
+        "Pseudepigraphic genealogies use different chronological systems than canonical temporal frameworks",
+        "Pseudepigraphic genealogies provide expanded biographical information contradicting canonical genealogical economy",
+        "Pseudepigraphic genealogies reflect later theological development inconsistent with canonical genealogical theology"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Enoch 6-11, 93:3-10; Jubilees 4:1-33; Genesis 5:1-32",
+      "explanation": "Second Temple period pseudepigraphic literature employs alternative chronological calculations and genealogical frameworks that create systematic contradictions with canonical genealogical temporal systems and numerical schemes."
+    },
+    {
+      "id": "cont-genea-hard-020",
+      "text": "What methodological contradiction emerges between rabbinic genealogical traditions and biblical textual genealogical evidence?",
+      "options": [
+        "Rabbinic traditions use halakhic genealogical interpretation while biblical texts employ historical genealogical reporting",
+        "Rabbinic traditions include oral genealogical preservation while biblical texts rely on written genealogical transmission",
+        "Rabbinic traditions emphasize genealogical legal functions while biblical texts focus on genealogical theological purposes",
+        "Rabbinic traditions apply midrashic genealogical expansion while biblical texts maintain genealogical textual economy"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Talmud Bavli Sanhedrin 38a-b; Midrash Rabbah Genesis; Biblical genealogical passages",
+      "explanation": "Rabbinic literature extensively expands genealogical accounts through midrashic interpretation, adding biographical details, moral evaluations, and theological explanations that go beyond and sometimes contradict the biblical text's economical genealogical presentation."
+    }
+  ]
+}

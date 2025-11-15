@@ -1,0 +1,266 @@
+{
+  "bookId": "1corinthians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1cor-easy-1",
+      "text": "Who wrote the book of 1 Corinthians?",
+      "options": [
+        "Peter",
+        "John",
+        "Paul",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 1:1"
+    },
+    {
+      "id": "1cor-easy-2",
+      "text": "To which city was the letter of 1 Corinthians written?",
+      "options": [
+        "Rome",
+        "Jerusalem",
+        "Corinth",
+        "Ephesus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 1:2"
+    },
+    {
+      "id": "1cor-easy-3",
+      "text": "What problem did Paul address when some Corinthians said, \"I follow Paul,\" or \"I follow Apollos\"?",
+      "options": [
+        "Idolatry",
+        "Division in the church",
+        "False teaching",
+        "Financial mismanagement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 1:12-13"
+    },
+    {
+      "id": "1cor-easy-4",
+      "text": "What does Paul say is \"foolishness to those who are perishing\"?",
+      "options": [
+        "The law",
+        "The prophets",
+        "The message of the cross",
+        "Speaking in tongues"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 1:18"
+    },
+    {
+      "id": "1cor-easy-5",
+      "text": "What did Paul say he resolved to know nothing among the Corinthians except?",
+      "options": [
+        "The Old Testament law",
+        "Jesus Christ and him crucified",
+        "The wisdom of the Greeks",
+        "The end times prophecies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 2:2"
+    },
+    {
+      "id": "1cor-easy-6",
+      "text": "What metaphor does Paul use to describe the Corinthian believers in chapter 3?",
+      "options": [
+        "Sheep",
+        "Soldiers",
+        "Infants in Christ",
+        "Branches"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 3:1"
+    },
+    {
+      "id": "1cor-easy-7",
+      "text": "What foundation does Paul say has been laid in the Corinthian church?",
+      "options": [
+        "The apostles",
+        "The law of Moses",
+        "The prophets",
+        "Jesus Christ"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 3:11"
+    },
+    {
+      "id": "1cor-easy-8",
+      "text": "According to 1 Corinthians 6, what should believers not do with other believers?",
+      "options": [
+        "Share meals",
+        "Go to court against them",
+        "Worship together",
+        "Share possessions"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 6:1-7"
+    },
+    {
+      "id": "1cor-easy-9",
+      "text": "What does Paul say your body is in 1 Corinthians 6?",
+      "options": [
+        "A vessel of honor",
+        "A living sacrifice",
+        "A temple of the Holy Spirit",
+        "A member of Christ"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 6:19"
+    },
+    {
+      "id": "1cor-easy-10",
+      "text": "In 1 Corinthians 7, what topic does Paul primarily address?",
+      "options": [
+        "Spiritual gifts",
+        "Marriage and singleness",
+        "Church leadership",
+        "Giving and tithing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 7:1-40"
+    },
+    {
+      "id": "1cor-easy-11",
+      "text": "In 1 Corinthians 8, what issue does Paul address regarding food?",
+      "options": [
+        "Fasting",
+        "Food offered to idols",
+        "Jewish dietary laws",
+        "Gluttony"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 8:1-13"
+    },
+    {
+      "id": "1cor-easy-12",
+      "text": "In 1 Corinthians 9, Paul says he has made himself a slave to everyone to win as many as possible. What does he say he becomes to the Jews?",
+      "options": [
+        "A teacher",
+        "Like a Jew",
+        "A prophet",
+        "A priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 9:20"
+    },
+    {
+      "id": "1cor-easy-13",
+      "text": "What famous passage in 1 Corinthians 13 describes the characteristics of love?",
+      "options": [
+        "The Love Chapter",
+        "The Way of Love",
+        "The Greatest Commandment",
+        "The Perfect Love"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 13:1-13"
+    },
+    {
+      "id": "1cor-easy-14",
+      "text": "In 1 Corinthians 13, which of these does Paul say will never fail?",
+      "options": [
+        "Faith",
+        "Hope",
+        "Love",
+        "Knowledge"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 13:8"
+    },
+    {
+      "id": "1cor-easy-15",
+      "text": "According to 1 Corinthians 14, which gift should the church pursue above other spiritual gifts?",
+      "options": [
+        "Tongues",
+        "Prophecy",
+        "Healing",
+        "Teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 14:1"
+    },
+    {
+      "id": "1cor-easy-16",
+      "text": "In 1 Corinthians 15, what important doctrine does Paul explain at length?",
+      "options": [
+        "Baptism",
+        "Communion",
+        "Resurrection",
+        "Second coming"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 15:1-58"
+    },
+    {
+      "id": "1cor-easy-17",
+      "text": "According to 1 Corinthians 15, who is mentioned first in Paul's list of resurrection appearances?",
+      "options": [
+        "Mary Magdalene",
+        "Peter (Cephas)",
+        "The twelve disciples",
+        "James"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 15:5"
+    },
+    {
+      "id": "1cor-easy-18",
+      "text": "In 1 Corinthians 15, Paul states, \"The last enemy to be destroyed is...\"",
+      "options": [
+        "Satan",
+        "Sin",
+        "Death",
+        "Sickness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 15:26"
+    },
+    {
+      "id": "1cor-easy-19",
+      "text": "In 1 Corinthians 16, Paul gives instructions about a collection for whom?",
+      "options": [
+        "The apostles",
+        "The poor in Jerusalem",
+        "Widows and orphans",
+        "The church in Corinth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 16:1-3"
+    },
+    {
+      "id": "1cor-easy-20",
+      "text": "What final exhortation does Paul give in 1 Corinthians 16:14?",
+      "options": [
+        "\"Stand firm in the faith\"",
+        "\"Be courageous\"",
+        "\"Do everything in love\"",
+        "\"Pray without ceasing\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Corinthians 16:14"
+    }
+  ]
+}

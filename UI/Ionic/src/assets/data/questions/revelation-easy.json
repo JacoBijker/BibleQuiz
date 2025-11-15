@@ -1,0 +1,266 @@
+{
+  "bookId": "revelation",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "rev-easy-1",
+      "text": "Who is the author of the Book of Revelation?",
+      "options": [
+        "Paul",
+        "Peter",
+        "John",
+        "Luke"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 1:1-2"
+    },
+    {
+      "id": "rev-easy-2",
+      "text": "Where was John when he received the revelation?",
+      "options": [
+        "Jerusalem",
+        "Rome",
+        "Patmos",
+        "Ephesus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 1:9"
+    },
+    {
+      "id": "rev-easy-3",
+      "text": "On what day did John receive the revelation?",
+      "options": [
+        "The Sabbath",
+        "The Lord's Day",
+        "Passover",
+        "Pentecost"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 1:10"
+    },
+    {
+      "id": "rev-easy-4",
+      "text": "How many churches in Asia does Jesus address in Revelation?",
+      "options": [
+        "Three",
+        "Five",
+        "Seven",
+        "Twelve"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 1:11"
+    },
+    {
+      "id": "rev-easy-5",
+      "text": "How does Jesus describe himself in Revelation 1?",
+      "options": [
+        "The Good Shepherd",
+        "The First and the Last",
+        "The Bread of Life",
+        "The Light of the World"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 1:17"
+    },
+    {
+      "id": "rev-easy-6",
+      "text": "What did Jesus hold in his right hand according to John's vision?",
+      "options": [
+        "A sword",
+        "A scroll",
+        "Seven stars",
+        "A crown"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 1:16"
+    },
+    {
+      "id": "rev-easy-7",
+      "text": "Which church did Jesus say had left its first love?",
+      "options": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum",
+        "Thyatira"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Revelation 2:4"
+    },
+    {
+      "id": "rev-easy-8",
+      "text": "Which church did Jesus say was poor but rich?",
+      "options": [
+        "Ephesus",
+        "Smyrna",
+        "Sardis",
+        "Philadelphia"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 2:9"
+    },
+    {
+      "id": "rev-easy-9",
+      "text": "Which church did Jesus describe as lukewarm?",
+      "options": [
+        "Thyatira",
+        "Sardis",
+        "Philadelphia",
+        "Laodicea"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Revelation 3:16"
+    },
+    {
+      "id": "rev-easy-10",
+      "text": "What was the appearance of the one seated on the throne in Revelation 4?",
+      "options": [
+        "Like a man clothed in white",
+        "Like jasper and carnelian",
+        "Like the sun in full strength",
+        "Like a flaming fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 4:3"
+    },
+    {
+      "id": "rev-easy-11",
+      "text": "How many living creatures surround the throne in Revelation 4?",
+      "options": [
+        "Three",
+        "Four",
+        "Seven",
+        "Twenty-four"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 4:6"
+    },
+    {
+      "id": "rev-easy-12",
+      "text": "Who was worthy to open the scroll and break its seals?",
+      "options": [
+        "John",
+        "An angel",
+        "The Lamb",
+        "One of the elders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 5:9"
+    },
+    {
+      "id": "rev-easy-13",
+      "text": "What color was the horse of the first horseman of the apocalypse?",
+      "options": [
+        "White",
+        "Red",
+        "Black",
+        "Pale green"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Revelation 6:2"
+    },
+    {
+      "id": "rev-easy-14",
+      "text": "What did the rider on the red horse take from the earth?",
+      "options": [
+        "Health",
+        "Peace",
+        "Food",
+        "Water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 6:4"
+    },
+    {
+      "id": "rev-easy-15",
+      "text": "How many people were sealed as servants of God in Revelation 7?",
+      "options": [
+        "12,000",
+        "144,000",
+        "200,000,000",
+        "A multitude that no one could count"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 7:4"
+    },
+    {
+      "id": "rev-easy-16",
+      "text": "What fell from heaven when the third angel sounded his trumpet?",
+      "options": [
+        "Hail and fire mixed with blood",
+        "A great mountain burning with fire",
+        "A great star, blazing like a torch",
+        "A cloud of locusts"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 8:10"
+    },
+    {
+      "id": "rev-easy-17",
+      "text": "What was the name of the star that fell from heaven when the third angel sounded his trumpet?",
+      "options": [
+        "Lucifer",
+        "Wormwood",
+        "Abaddon",
+        "Morningstar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 8:11"
+    },
+    {
+      "id": "rev-easy-18",
+      "text": "What came out of the Abyss when the fifth angel sounded his trumpet?",
+      "options": [
+        "Fire and smoke",
+        "A great army",
+        "Locusts",
+        "Four horsemen"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Revelation 9:3"
+    },
+    {
+      "id": "rev-easy-19",
+      "text": "What did John see descending from heaven in Revelation 21?",
+      "options": [
+        "A new temple",
+        "The New Jerusalem",
+        "A ladder",
+        "A throne"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Revelation 21:2"
+    },
+    {
+      "id": "rev-easy-20",
+      "text": "What does Jesus call himself at the end of Revelation?",
+      "options": [
+        "The Beginning and the End",
+        "The Alpha and the Omega",
+        "The First and the Last",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Revelation 22:13"
+    }
+  ]
+}

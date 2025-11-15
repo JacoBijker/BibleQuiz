@@ -1,0 +1,266 @@
+{
+  "bookId": "2peter",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2peter-medium-1",
+      "text": "What does Peter say we have received through God's divine power?",
+      "options": [
+        "Political authority",
+        "Material wealth",
+        "Precious and very great promises",
+        "Perfect health"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:4"
+    },
+    {
+      "id": "2peter-medium-2",
+      "text": "What does Peter say believers have escaped through the knowledge of Christ?",
+      "options": [
+        "Physical death",
+        "The corruption that is in the world because of sinful desire",
+        "Financial hardship",
+        "Religious persecution"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:4"
+    },
+    {
+      "id": "2peter-medium-3",
+      "text": "What does Peter say will be richly provided for those who possess the qualities he lists?",
+      "options": [
+        "Earthly riches",
+        "Political power",
+        "Entrance into the eternal kingdom",
+        "Perfect health"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:11"
+    },
+    {
+      "id": "2peter-medium-4",
+      "text": "What event in his own life does Peter say he expects to happen soon?",
+      "options": [
+        "Receiving a special revelation",
+        "Going on a missionary journey",
+        "The removal of his tent (death)",
+        "Writing more letters"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:14"
+    },
+    {
+      "id": "2peter-medium-5",
+      "text": "What does Peter say they did not follow when they made known the power and coming of the Lord?",
+      "options": [
+        "Jewish traditions",
+        "Roman laws",
+        "Cleverly devised myths",
+        "Greek philosophy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:16"
+    },
+    {
+      "id": "2peter-medium-6",
+      "text": "What did Peter say they heard on the holy mountain?",
+      "options": [
+        "Angels singing",
+        "Thunder and lightning",
+        "The voice of God declaring Jesus His beloved Son",
+        "The voice of Moses and Elijah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:17-18"
+    },
+    {
+      "id": "2peter-medium-7",
+      "text": "To what does Peter compare the prophetic word?",
+      "options": [
+        "A sword",
+        "A lamp shining in a dark place",
+        "A trumpet call",
+        "A flowing river"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:19"
+    },
+    {
+      "id": "2peter-medium-8",
+      "text": "According to Peter, how did prophecy come about?",
+      "options": [
+        "Through human research and wisdom",
+        "Through angelic dictation",
+        "Through men speaking from God as they were carried along by the Holy Spirit",
+        "Through dreams and visions only"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 1:21"
+    },
+    {
+      "id": "2peter-medium-9",
+      "text": "What does Peter say false teachers will secretly bring in?",
+      "options": [
+        "Political ideologies",
+        "Destructive heresies",
+        "Foreign customs",
+        "New rituals"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:1"
+    },
+    {
+      "id": "2peter-medium-10",
+      "text": "What effect will false teachers have on the way of truth, according to Peter?",
+      "options": [
+        "It will be strengthened",
+        "It will be blasphemed",
+        "It will be clarified",
+        "It will be ignored"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:2"
+    },
+    {
+      "id": "2peter-medium-11",
+      "text": "What motivation does Peter attribute to false teachers?",
+      "options": [
+        "Sincere but misguided faith",
+        "Desire to help others",
+        "Greed",
+        "Desire for religious reform"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:3"
+    },
+    {
+      "id": "2peter-medium-12",
+      "text": "Who does Peter say God did not spare when they sinned?",
+      "options": [
+        "Adam and Eve",
+        "Cain",
+        "Angels",
+        "The Israelites in the wilderness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:4"
+    },
+    {
+      "id": "2peter-medium-13",
+      "text": "Who does Peter call a 'herald of righteousness'?",
+      "options": [
+        "Abraham",
+        "Moses",
+        "Noah",
+        "Elijah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:5"
+    },
+    {
+      "id": "2peter-medium-14",
+      "text": "What did God make Sodom and Gomorrah into, according to Peter?",
+      "options": [
+        "A memorial",
+        "A warning sign",
+        "An example by reducing them to ashes",
+        "A tourist attraction"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:6"
+    },
+    {
+      "id": "2peter-medium-15",
+      "text": "What specific Old Testament prophet does Peter mention in connection with a donkey?",
+      "options": [
+        "Elijah",
+        "Balaam",
+        "Jonah",
+        "Isaiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:15-16"
+    },
+    {
+      "id": "2peter-medium-16",
+      "text": "What does Peter compare false teachers to in terms of natural phenomena?",
+      "options": [
+        "Storms and lightning",
+        "Earthquakes and floods",
+        "Waterless springs and mists driven by a storm",
+        "Mountains and valleys"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:17"
+    },
+    {
+      "id": "2peter-medium-17",
+      "text": "What does Peter say has happened to those who are again entangled in the defilements of the world?",
+      "options": [
+        "Their last state has become better than the first",
+        "They are given another chance",
+        "Their last state has become worse than the first",
+        "They are automatically forgiven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:20"
+    },
+    {
+      "id": "2peter-medium-18",
+      "text": "What proverbs does Peter quote to describe those who return to their old ways?",
+      "options": [
+        "\"Like a bird returning to its nest\"",
+        "\"Like a moth drawn to a flame\"",
+        "\"The dog returns to its own vomit, and the washed sow returns to wallowing in the mire\"",
+        "\"Like the blind leading the blind\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 2:22"
+    },
+    {
+      "id": "2peter-medium-19",
+      "text": "What does Peter say about the Lord's timing in relation to His promises?",
+      "options": [
+        "The Lord is slow because He forgets",
+        "The Lord is slow because He doesn't care",
+        "The Lord is not slow but patient, not wishing any to perish",
+        "The Lord is bound by human timetables"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Peter 3:9"
+    },
+    {
+      "id": "2peter-medium-20",
+      "text": "How does Peter describe the day of the Lord's coming?",
+      "options": [
+        "As a gradual dawning",
+        "Like a thief",
+        "As a public announcement",
+        "With great fanfare"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Peter 3:10"
+    }
+  ]
+}

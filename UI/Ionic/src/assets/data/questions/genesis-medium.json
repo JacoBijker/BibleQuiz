@@ -1,0 +1,266 @@
+{
+  "bookId": "genesis",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "gen-medium-1",
+      "text": "Which of Noah's sons was the father of Canaan?",
+      "options": [
+        "Shem",
+        "Ham",
+        "Japheth",
+        "Seth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 9:18"
+    },
+    {
+      "id": "gen-medium-2",
+      "text": "What was the name of Abraham's nephew who lived in Sodom?",
+      "options": [
+        "Ishmael",
+        "Isaac",
+        "Lot",
+        "Laban"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Genesis 19:1"
+    },
+    {
+      "id": "gen-medium-3",
+      "text": "Which of Jacob's sons had a dream about the sun, moon, and eleven stars bowing to him?",
+      "options": [
+        "Reuben",
+        "Judah",
+        "Benjamin",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Genesis 37:9"
+    },
+    {
+      "id": "gen-medium-4",
+      "text": "What was Jacob's name changed to after wrestling with God?",
+      "options": [
+        "Israel",
+        "Ishmael",
+        "Isaac",
+        "Ibrahim"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 32:28"
+    },
+    {
+      "id": "gen-medium-5",
+      "text": "What was the sign of God's covenant with Noah after the flood?",
+      "options": [
+        "A star",
+        "A rainbow",
+        "A pillar of fire",
+        "A dove"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 9:13"
+    },
+    {
+      "id": "gen-medium-6",
+      "text": "What was the name of Abraham's servant who was sent to find a wife for Isaac?",
+      "options": [
+        "Eliezer",
+        "Ishmael",
+        "Ephron",
+        "Eleazar"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 15:2, 24:2"
+    },
+    {
+      "id": "gen-medium-7",
+      "text": "What was the name of the place where Abraham nearly sacrificed Isaac?",
+      "options": [
+        "Sinai",
+        "Moriah",
+        "Bethel",
+        "Horeb"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 22:2"
+    },
+    {
+      "id": "gen-medium-8",
+      "text": "What was the name of the first city built according to Genesis?",
+      "options": [
+        "Babel",
+        "Enoch",
+        "Ur",
+        "Sodom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 4:17"
+    },
+    {
+      "id": "gen-medium-9",
+      "text": "How many people entered Noah's ark?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 7:13"
+    },
+    {
+      "id": "gen-medium-10",
+      "text": "What happened to Pharaoh's household because of Sarah?",
+      "options": [
+        "They were afflicted with great plagues",
+        "They were blessed with wealth",
+        "They were given many servants",
+        "They were granted land"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 12:17"
+    },
+    {
+      "id": "gen-medium-11",
+      "text": "How many silver pieces did Joseph's brothers sell him for?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 37:28"
+    },
+    {
+      "id": "gen-medium-12",
+      "text": "Which son of Jacob and Leah became an ancestor of Jesus?",
+      "options": [
+        "Reuben",
+        "Simeon",
+        "Levi",
+        "Judah"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Genesis 49:10"
+    },
+    {
+      "id": "gen-medium-13",
+      "text": "What was the name of Esau's brother?",
+      "options": [
+        "Joseph",
+        "Isaac",
+        "Jacob",
+        "Benjamin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Genesis 25:26"
+    },
+    {
+      "id": "gen-medium-14",
+      "text": "What food did Jacob cook that Esau traded his birthright for?",
+      "options": [
+        "Bread",
+        "Lentil stew",
+        "Lamb stew",
+        "Fish"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 25:29-34"
+    },
+    {
+      "id": "gen-medium-15",
+      "text": "How long did the waters of the flood prevail on the earth?",
+      "options": [
+        "40 days",
+        "150 days",
+        "1 year",
+        "7 days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 7:24"
+    },
+    {
+      "id": "gen-medium-16",
+      "text": "What animal did Abraham sacrifice instead of Isaac?",
+      "options": [
+        "Lamb",
+        "Bull",
+        "Ram",
+        "Goat"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Genesis 22:13"
+    },
+    {
+      "id": "gen-medium-17",
+      "text": "How many years did Jacob serve Laban for Rachel and Leah?",
+      "options": [
+        "7 years",
+        "14 years",
+        "20 years",
+        "40 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 29:18-30"
+    },
+    {
+      "id": "gen-medium-18",
+      "text": "What was Rebekah's brother's name?",
+      "options": [
+        "Bethuel",
+        "Laban",
+        "Nahor",
+        "Eliezer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 24:29"
+    },
+    {
+      "id": "gen-medium-19",
+      "text": "What did the chief cupbearer and chief baker both have that Joseph interpreted?",
+      "options": [
+        "Visions",
+        "Dreams",
+        "Illnesses",
+        "Prophecies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Genesis 40:5-19"
+    },
+    {
+      "id": "gen-medium-20",
+      "text": "How many years of plenty did Joseph predict before the famine in Egypt?",
+      "options": [
+        "3 years",
+        "5 years",
+        "7 years",
+        "10 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Genesis 41:29"
+    }
+  ]
+}

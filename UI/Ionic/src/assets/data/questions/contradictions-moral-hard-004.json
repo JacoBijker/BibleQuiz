@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-moral",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-moral-hard-031",
+      "text": "How does the biblical emphasis on creative work as divine image-bearing (Genesis 1:27, Exodus 31:3-5) conflict with ancient craftsmanship ethics that valued technical skill over theological meaning?",
+      "options": [
+        "Ancient craftsmanship focused on technical mastery while biblical creativity emphasizes divine partnership and moral purpose",
+        "Both systems equally valued technical skill and spiritual significance in creative work",
+        "Biblical craftsmanship was purely utilitarian while ancient systems were more spiritually oriented",
+        "The conflict is resolved when considering that biblical artisans like Bezalel combined both approaches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 1:27; Exodus 31:3-5; 1 Chronicles 28:12"
+    },
+    {
+      "id": "cont-moral-hard-032",
+      "text": "What contradiction exists between Mesopotamian guild-based resource hoarding ethics and biblical sharing mandates (Acts 2:44-47, Deuteronomy 15:7-11)?",
+      "options": [
+        "Mesopotamian guilds emphasized professional exclusivity and resource control while biblical ethics demanded radical economic sharing",
+        "Both systems encouraged communal resource management through different organizational structures",
+        "Biblical communities actually practiced guild-like resource control despite theoretical sharing ideals",
+        "The contradiction dissolves when recognizing that Acts describes a temporary experiment, not normative ethics"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 2:44-47; Deuteronomy 15:7-11; Nehemiah 5:1-12"
+    },
+    {
+      "id": "cont-moral-hard-033",
+      "text": "How does ancient Near Eastern settlement ethics, which prioritized clan territorial rights, contradict biblical community-building that transcends kinship boundaries (Galatians 3:28, Ruth 1:16)?",
+      "options": [
+        "Ancient settlement patterns reinforced tribal exclusivity while biblical community ethics emphasized inclusive belonging beyond blood relations",
+        "Both systems equally valued kinship ties as the foundation of community organization",
+        "Biblical settlement actually maintained stricter tribal boundaries than surrounding cultures",
+        "The apparent contradiction reflects different historical periods rather than conflicting ethical systems"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 3:28; Ruth 1:16; Ephesians 2:11-22"
+    },
+    {
+      "id": "cont-moral-hard-034",
+      "text": "What ethical contradiction emerges between Egyptian ma'at-based governance that emphasized cosmic order maintenance and biblical justice that demands systemic transformation (Isaiah 58:6-12, Amos 5:24)?",
+      "options": [
+        "Egyptian governance ethics sought to preserve existing cosmic order while biblical justice calls for radical structural change to liberate the oppressed",
+        "Both systems equally emphasized maintaining social stability through just laws",
+        "Biblical justice actually reinforced existing power structures more than Egyptian ma'at",
+        "The contradiction is superficial since both systems ultimately sought the same social outcomes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 58:6-12; Amos 5:24; Micah 6:8"
+    },
+    {
+      "id": "cont-moral-hard-035",
+      "text": "How do Mesopotamian diplomatic ethics, which normalized deception in international relations, contradict biblical truth-telling requirements even with enemies (Zechariah 8:16, Ephesians 4:25)?",
+      "options": [
+        "Mesopotamian diplomacy accepted strategic deception as necessary statecraft while biblical ethics demanded truth-telling regardless of consequences",
+        "Both traditions recognized that complete honesty in international relations was impractical",
+        "Biblical narratives actually endorse diplomatic deception more frequently than Mesopotamian texts",
+        "The contradiction is resolved by distinguishing between personal and political ethical spheres"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zechariah 8:16; Ephesians 4:25; Proverbs 12:22"
+    },
+    {
+      "id": "cont-moral-hard-036",
+      "text": "What contradiction exists between ancient mystery religion ethics that emphasized esoteric knowledge for spiritual elites and biblical revelation ethics that democratizes spiritual truth (1 Corinthians 2:10-16, Matthew 11:25)?",
+      "options": [
+        "Mystery religions restricted spiritual knowledge to initiated elites while biblical ethics insist that divine truth is accessible to all people regardless of social status",
+        "Both systems maintained that spiritual knowledge required special preparation and training",
+        "Biblical revelation was actually more exclusive than mystery religions in determining spiritual access",
+        "The contradiction disappears when recognizing that biblical 'mysteries' function similarly to ancient esoteric traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Corinthians 2:10-16; Matthew 11:25; James 1:5"
+    },
+    {
+      "id": "cont-moral-hard-037",
+      "text": "How does ancient worship ethics that emphasized ritual purity boundaries conflict with biblical worship that transcends ceremonial distinctions (Acts 10:9-16, Romans 14:14-17)?",
+      "options": [
+        "Ancient worship systems maintained strict purity boundaries to separate sacred and profane while biblical worship ethics eliminate such categorical distinctions",
+        "Both traditions equally emphasized the importance of proper ritual preparation for worship",
+        "Biblical worship actually maintained more stringent purity requirements than surrounding cultures",
+        "The contradiction is resolved by recognizing that New Testament freedom applies only to dietary laws, not worship ethics"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 10:9-16; Romans 14:14-17; 1 Corinthians 10:25-31"
+    },
+    {
+      "id": "cont-moral-hard-038",
+      "text": "What ethical contradiction emerges between Mesopotamian kinship loyalty systems that prioritized family honor over individual conscience and biblical moral autonomy that sometimes requires family dissent (Matthew 10:34-37, Luke 14:26)?",
+      "options": [
+        "Mesopotamian ethics subordinated individual moral judgment to family honor while biblical ethics demand personal moral responsibility even against family pressure",
+        "Both systems equally balanced individual conscience with family loyalty obligations",
+        "Biblical family ethics actually demanded stronger loyalty than Mesopotamian kinship systems",
+        "The contradiction is artificial since Jesus' words about family conflict are hyperbolic rather than literal ethical teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 10:34-37; Luke 14:26; Acts 5:29"
+    },
+    {
+      "id": "cont-moral-hard-039",
+      "text": "How do ancient complementarian gender ethics that assigned fixed roles based on biological differences contradict biblical functional equality that allows role flexibility based on gifts and calling (Galatians 3:28, Romans 16:1-16)?",
+      "options": [
+        "Ancient systems rigidly assigned gender roles based on biological determinism while biblical ethics allow functional equality and gift-based role distribution",
+        "Both traditions maintained identical gender role expectations with similar biological justifications",
+        "Biblical gender ethics were actually more restrictive than ancient Near Eastern practices",
+        "The contradiction dissolves when recognizing that Galatians 3:28 refers only to spiritual, not social equality"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Galatians 3:28; Romans 16:1-16; 1 Corinthians 11:11-12"
+    },
+    {
+      "id": "cont-moral-hard-040",
+      "text": "What contradiction exists between ancient wisdom traditions that emphasized accumulated life experience as moral authority and biblical wisdom that prioritizes divine insight accessible to the young (1 Timothy 4:12, Psalm 119:99-100)?",
+      "options": [
+        "Ancient wisdom systems equated age with moral authority while biblical wisdom recognizes that divine insight can supersede human experience regardless of age",
+        "Both traditions equally valued the relationship between age, experience, and moral wisdom",
+        "Biblical wisdom literature actually shows stronger age-based authority patterns than surrounding cultures",
+        "The contradiction is superficial since biblical respect for elders ultimately aligns with ancient wisdom traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Timothy 4:12; Psalm 119:99-100; Ecclesiastes 12:12-13"
+    }
+  ]
+}

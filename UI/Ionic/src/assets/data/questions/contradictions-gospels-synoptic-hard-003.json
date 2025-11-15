@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-hard-021",
+      "text": "How do manuscript variants in the Western textual tradition affect the Lukan narrative of Jesus' arrest compared to the Alexandrian textual tradition?",
+      "options": [
+        "The Western text adds substantial material about Jesus' bloody sweat and angelic strengthening that creates theological tensions with Luke's portrait of a composed Christ",
+        "The Alexandrian text removes original Markan priority elements, making Luke appear more independent than manuscript evidence suggests",
+        "Both traditions preserve identical arrest narratives, proving early textual stability in this crucial Gospel passage",
+        "The Western text shortens the arrest account, contradicting Luke's typically detailed narrative style found elsewhere"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 22:43-44; manuscript evidence from Codex Bezae vs Alexandrian witnesses"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-022",
+      "text": "What textual-critical problem emerges when comparing the Syriac Peshitta's rendering of the Sermon on the Mount with Greek manuscript traditions?",
+      "options": [
+        "The Peshitta preserves an Aramaic substratum that suggests Matthew's Greek version is a translation, contradicting Greek originality assumptions",
+        "The Syriac version removes all Semitic idioms, proving that Matthew wrote directly in Greek for Gentile audiences",
+        "Both versions contain identical linguistic structures, confirming that translation had no impact on theological content",
+        "The Peshitta adds material not found in any Greek manuscript, indicating later theological expansion"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:3-12; Syriac Peshitta vs Greek manuscript tradition; Aramaic linguistic analysis"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-023",
+      "text": "How does the Diatessaron's harmonization of the feeding accounts expose fundamental contradictions in the synoptic source relationships?",
+      "options": [
+        "Tatian's harmony reveals that the evangelists used irreconcilably different numerical traditions, forcing artificial harmonization that obscures original contradictions",
+        "The Diatessaron proves that all feeding accounts derive from a single historical event, eliminating any textual contradictions",
+        "Tatian's work demonstrates perfect synoptic agreement, showing that apparent contradictions result from modern misunderstanding",
+        "The harmony shows that only Mark's account is historically reliable, while Matthew and Luke contain purely theological inventions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 14:13-21; 15:32-39; Mark 6:30-44; 8:1-10; Luke 9:10-17; Tatian's Diatessaron"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-024",
+      "text": "What manuscript evidence from Coptic translations reveals about the contradiction between synoptic resurrection chronologies?",
+      "options": [
+        "Sahidic and Bohairic Coptic versions preserve different temporal sequences, indicating that early translators recognized irreconcilable chronological contradictions in their Greek sources",
+        "All Coptic versions harmonize the resurrection accounts identically, proving that contradictions only exist in later Greek manuscript traditions",
+        "The Coptic translations add extra days to the resurrection timeline, creating contradictions that don't exist in the original Greek",
+        "Coptic versions omit resurrection accounts entirely, avoiding the chronological problems found in Greek manuscripts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 28:1-10; Mark 16:1-8; Luke 24:1-12; Coptic manuscript evidence"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-025",
+      "text": "How do early patristic quotations reveal manuscript variants that create additional contradictions in the synoptic temptation accounts?",
+      "options": [
+        "Church fathers quote different orderings and details of the temptations, indicating that their manuscript sources contained variants that are now lost but created theological contradictions",
+        "Patristic quotations are perfectly uniform, demonstrating that all manuscript variants are the result of later scribal errors",
+        "Church fathers never quote the temptation accounts, indicating these passages were added to the Gospels after the patristic period",
+        "All patristic quotations harmonize the temptation sequence, proving that contradictions only appeared in medieval manuscript traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 4:1-11; Luke 4:1-13; early patristic quotations and manuscript variants"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-026",
+      "text": "What does the presence of the 'Caesarean text' manuscript family reveal about contradictions in Peter's confession accounts?",
+      "options": [
+        "Caesarean manuscripts preserve readings that intensify the contradiction between Matthew's theological emphasis and Mark's messianic secrecy theme, suggesting competing early Christian interpretations",
+        "The Caesarean text eliminates all contradictions by providing a perfect harmony between all synoptic accounts of Peter's confession",
+        "Caesarean manuscripts omit Peter's confession entirely, avoiding the theological contradictions found in other textual traditions",
+        "This textual family contains identical readings to all other manuscript traditions, proving no variants exist in this passage"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 16:13-20; Mark 8:27-30; Luke 9:18-21; Caesarean textual family"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-027",
+      "text": "How do Gothic manuscript fragments complicate our understanding of synoptic contradictions in the crucifixion accounts?",
+      "options": [
+        "Wulfila's Gothic translation preserves readings that suggest his Greek sources contained variants different from standard texts, adding new dimensions to existing synoptic contradictions about timing and details",
+        "The Gothic version perfectly harmonizes all crucifixion accounts, indicating that contradictions only exist in Greek manuscript traditions",
+        "Gothic fragments contain completely different crucifixion accounts, proving they derive from non-canonical sources",
+        "The Gothic translation omits all crucifixion details, avoiding the contradictory elements found in Greek manuscripts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 27:32-56; Mark 15:21-41; Luke 23:26-49; Gothic manuscript evidence"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-028",
+      "text": "What textual evidence from Armenian manuscript traditions reveals about contradictions in the synoptic genealogies?",
+      "options": [
+        "Armenian manuscripts preserve variant readings in the genealogical lists that create additional contradictions beyond those visible in standard Greek texts, indicating early scribal awareness of genealogical problems",
+        "The Armenian tradition completely harmonizes Matthew and Luke's genealogies, eliminating all contradictory elements",
+        "Armenian manuscripts contain genealogies that are identical to Greek texts, providing no new textual evidence",
+        "The Armenian version omits genealogies entirely, avoiding the contradictory elements found in other manuscript traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 1:1-17; Luke 3:23-38; Armenian manuscript variants"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-029",
+      "text": "How does paleographic analysis of early papyrus fragments (P45, P75) illuminate contradictions in synoptic miracle accounts?",
+      "options": [
+        "These papyri preserve textual variants in miracle narratives that suggest the evangelists worked from different source traditions with incompatible details, supporting the existence of genuine contradictions rather than harmonizable differences",
+        "P45 and P75 contain identical miracle accounts across all synoptics, proving that contradictions are the result of later manuscript corruption",
+        "These papyri omit all miracle accounts, indicating that supernatural elements were added to the Gospels after the second century",
+        "Paleographic analysis shows that all apparent contradictions result from scribal misreading of identical original texts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Synoptic miracle accounts; P45 (Chester Beatty I); P75 (Bodmer XIV-XV)"
+    },
+    {
+      "id": "cont-gospels-synoptic-hard-030",
+      "text": "What do Ethiopian Ge'ez manuscripts reveal about textual variants that intensify contradictions in the synoptic passion predictions?",
+      "options": [
+        "Ge'ez manuscripts preserve readings that suggest different understandings of Jesus' predictions about his death, creating theological contradictions about the necessity versus contingency of the crucifixion",
+        "The Ethiopian tradition harmonizes all passion predictions perfectly, indicating that contradictions only exist in other manuscript families",
+        "Ge'ez manuscripts contain passion predictions not found in any other textual tradition, proving they derive from independent sources",
+        "Ethiopian manuscripts omit all passion predictions, avoiding the contradictory elements found in Greek and Latin traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 16:21; 17:22-23; 20:17-19; Mark 8:31; 9:31; 10:32-34; Luke 9:22; 9:44; 18:31-34; Ge'ez manuscript evidence"
+    }
+  ]
+}

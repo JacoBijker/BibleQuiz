@@ -1,0 +1,266 @@
+{
+  "bookId": "2timothy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "2timothy-hard-1",
+      "text": "According to 2 Timothy 1, how many generations of faith does Paul mention in Timothy's family?",
+      "options": [
+        "One generation",
+        "Two generations",
+        "Three generations",
+        "Four generations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 1:5"
+    },
+    {
+      "id": "2timothy-hard-2",
+      "text": "What does Paul say God did before the beginning of time according to 2 Timothy 1:9?",
+      "options": [
+        "Created the angels",
+        "Chose the elect",
+        "Gave us grace in Christ Jesus",
+        "Established the covenant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 1:9"
+    },
+    {
+      "id": "2timothy-hard-3",
+      "text": "For what cities does Paul mention that Onesiphorus searched for him?",
+      "options": [
+        "Jerusalem and Antioch",
+        "Ephesus and Corinth",
+        "Athens and Philippi",
+        "Rome (only one city mentioned)"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "2 Timothy 1:17"
+    },
+    {
+      "id": "2timothy-hard-4",
+      "text": "What metaphor does Paul use to describe a soldier's focus?",
+      "options": [
+        "Not wearing civilian clothes",
+        "Not being entangled in civilian affairs",
+        "Not retreating from battle",
+        "Not sleeping on duty"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:4"
+    },
+    {
+      "id": "2timothy-hard-5",
+      "text": "According to the athletic metaphor Paul uses, what must an athlete do to receive the victor's crown?",
+      "options": [
+        "Train harder than everyone else",
+        "Defeat all opponents",
+        "Compete according to the rules",
+        "Win the favor of the judges"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:5"
+    },
+    {
+      "id": "2timothy-hard-6",
+      "text": "In the farmer metaphor, what should the hardworking farmer receive?",
+      "options": [
+        "A good harvest",
+        "Fair weather",
+        "The first share of the crops",
+        "Help from others"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:6"
+    },
+    {
+      "id": "2timothy-hard-7",
+      "text": "What does Paul say is not chained?",
+      "options": [
+        "The Holy Spirit",
+        "The word of God",
+        "The truth of the gospel",
+        "The church of Christ"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:9"
+    },
+    {
+      "id": "2timothy-hard-8",
+      "text": "What does Paul say will happen if we endure?",
+      "options": [
+        "We will be rewarded",
+        "We will also reign with him",
+        "We will be honored",
+        "We will receive eternal life"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:12"
+    },
+    {
+      "id": "2timothy-hard-9",
+      "text": "What will happen if we disown Christ, according to 2 Timothy 2?",
+      "options": [
+        "We will be punished",
+        "We will lose rewards",
+        "He will also disown us",
+        "We will be condemned"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:12"
+    },
+    {
+      "id": "2timothy-hard-10",
+      "text": "What does Paul tell Timothy to avoid in 2 Timothy 2:14?",
+      "options": [
+        "Foolish questions",
+        "Quarreling about words",
+        "False teachings",
+        "Pagan practices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:14"
+    },
+    {
+      "id": "2timothy-hard-11",
+      "text": "What does Paul say that godless chatter will lead to?",
+      "options": [
+        "More and more ungodliness",
+        "Confusion in the church",
+        "Division among believers",
+        "Loss of faith"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:16"
+    },
+    {
+      "id": "2timothy-hard-12",
+      "text": "According to 2 Timothy 2:19, what are the two sayings on God's solid foundation?",
+      "options": [
+        "\"The Lord knows those who are his\" and \"Everyone who confesses the name of the Lord must turn away from wickedness\"",
+        "\"The Lord is my shepherd\" and \"I shall not want\"",
+        "\"Love the Lord your God\" and \"Love your neighbor as yourself\"",
+        "\"I am the way, the truth, and the life\" and \"No one comes to the Father except through me\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:19"
+    },
+    {
+      "id": "2timothy-hard-13",
+      "text": "In 2 Timothy 2:21, what must one do to be an instrument for special purposes?",
+      "options": [
+        "Be ordained by church leaders",
+        "Study Scripture diligently",
+        "Cleanse themselves from ignoble purposes",
+        "Perform miraculous signs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:21"
+    },
+    {
+      "id": "2timothy-hard-14",
+      "text": "With whom does Paul tell Timothy to pursue righteousness, faith, love and peace?",
+      "options": [
+        "All believers",
+        "Church elders",
+        "Those who call on the Lord out of a pure heart",
+        "Those who teach sound doctrine"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:22"
+    },
+    {
+      "id": "2timothy-hard-15",
+      "text": "What specific kind of evil desires does Paul tell Timothy to flee?",
+      "options": [
+        "Worldly desires",
+        "Fleshly desires",
+        "Youthful desires",
+        "Sinful desires"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:22"
+    },
+    {
+      "id": "2timothy-hard-16",
+      "text": "According to 2 Timothy 2:25-26, what might God grant to those who oppose the truth?",
+      "options": [
+        "Punishment",
+        "Wisdom",
+        "Repentance",
+        "Faith"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 2:25-26"
+    },
+    {
+      "id": "2timothy-hard-17",
+      "text": "In 2 Timothy 3, Paul compares false teachers to whom from the Old Testament?",
+      "options": [
+        "Korah and Dathan",
+        "Cain and Abel",
+        "Jannes and Jambres",
+        "Nadab and Abihu"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:8"
+    },
+    {
+      "id": "2timothy-hard-18",
+      "text": "What city does Paul mention where he suffered persecutions?",
+      "options": [
+        "Lystra, Iconium and Antioch",
+        "Jerusalem, Damascus and Antioch",
+        "Rome, Ephesus and Corinth",
+        "Athens, Thessalonica and Berea"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:11"
+    },
+    {
+      "id": "2timothy-hard-19",
+      "text": "According to 2 Timothy 3:16, all Scripture is God-breathed and useful for what purposes?",
+      "options": [
+        "Teaching, rebuking, correcting and training in righteousness",
+        "Prophecy, wisdom, instruction and encouragement",
+        "Salvation, sanctification, service and spiritual growth",
+        "Evangelism, edification, exhortation and education"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "2 Timothy 3:16"
+    },
+    {
+      "id": "2timothy-hard-20",
+      "text": "In 2 Timothy 4:14, who did Paul say did him a great deal of harm?",
+      "options": [
+        "Demas",
+        "Alexander the metalworker",
+        "Hymenaeus",
+        "Philetus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "2 Timothy 4:14"
+    }
+  ]
+}

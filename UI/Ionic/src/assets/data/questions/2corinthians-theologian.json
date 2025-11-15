@@ -1,0 +1,286 @@
+{
+  "bookId": "2corinthians",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "2cor-theologian-1",
+      "text": "In 2 Corinthians 1:21-22, what three actions does Paul attribute to God regarding believers?",
+      "options": [
+        "Justifying, sanctifying, and glorifying",
+        "Calling, choosing, and saving",
+        "Establishing, anointing, and sealing",
+        "Forgiving, redeeming, and adopting"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 1:21-22",
+      "explanation": "In 2 Corinthians 1:21-22, Paul attributes three significant divine actions to God regarding believers: 'Now it is God who establishes us with you in Christ, and has anointed us, and who has also put his seal on us and given us his Spirit in our hearts as a guarantee.' First, God 'establishes' (βεβαιῶν/bebaiōn) believers, denoting the divine action of strengthening, confirming, and securing their position in Christ. This term carries legal overtones of validation and authentication. Second, God 'anoints' (χρίσας/chrisas) believers, using language that evokes the consecration of priests, prophets, and kings in the Old Testament, suggesting believers' participation in Christ's (the 'Anointed One') royal and priestly status. Third, God 'seals' (σφραγισάμενος/sphragisamenos) believers, indicating divine ownership, authentication, and protection. The passive construction of these verbs emphasizes God's initiative and action rather than human effort. This theological formulation highlights several aspects of soteriology: the security of believers in Christ, their new status and identity, and God's sovereign claim on them. While Paul elsewhere discusses justification, sanctification, and glorification (option A), as well as calling and election (option B), this specific passage highlights the three distinct yet interconnected divine actions of establishing, anointing, and sealing. The Spirit's role as 'guarantee' (ἀρραβῶνα/arrabōna), mentioned in the latter part of verse 22, functions as an elaboration on the sealing rather than a fourth distinct action."
+    },
+    {
+      "id": "2cor-theologian-2",
+      "text": "What is the theological significance of Paul's use of the term \"arrabon\" (deposit/guarantee) in 2 Corinthians 1:22?",
+      "options": [
+        "It refers to baptism as a sign of the covenant",
+        "It indicates the Spirit as a down payment guaranteeing our full inheritance",
+        "It represents the Law as a pledge of God's faithfulness",
+        "It symbolizes Christ's death as a promissory payment"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 1:22",
+      "explanation": "Paul's use of the term ἀρραβών (arrabōn) in 2 Corinthians 1:22 carries profound theological significance. This commercial term, borrowed from Semitic languages into Greek, refers to a down payment or deposit that both guarantees a full future payment and obligates the giver to complete the transaction. Paul states that God 'has also put his seal on us and given us his Spirit in our hearts as a guarantee (arrabōn).' Several theological implications emerge: First, arrabōn establishes an inaugurated eschatology—believers experience the Spirit now as a partial realization of full salvation yet to come, creating the 'already but not yet' tension in Christian experience. Second, the metaphor emphasizes continuity between present and future salvation—the Spirit isn't merely a sign pointing to something different but the actual substance of our inheritance in preliminary form. Third, it highlights the certainty of future glory—God has obligated Himself to complete what He started by giving this deposit. Fourth, it creates a trinitarian framework where the Father gives the Spirit as the guarantee of our full inheritance in Christ. Paul reuses this metaphor in 2 Corinthians 5:5 regarding the resurrection body and Ephesians 1:14 regarding our final redemption, showing its centrality to his soteriology. While baptism functions as a covenant sign (option A) and Christ's death secures redemption (option D), neither is directly connected to arrabōn in Paul's theology. Option C misappropriates the concept entirely, as Paul contrasts the Spirit-guarantee with the Law throughout his writings. The arrabōn metaphor thus provides one of Paul's most powerful expressions of the Spirit's role in salvation and the security of believers."
+    },
+    {
+      "id": "2cor-theologian-3",
+      "text": "In 2 Corinthians 3, what theological contrast does Paul draw between the old and new covenants?",
+      "options": [
+        "One is based on works, the other on faith",
+        "One is temporary, the other is eternal",
+        "One brings death, the other brings life",
+        "All of the above"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 3:6-11",
+      "explanation": "In 2 Corinthians 3:6-11, Paul develops a sophisticated theological contrast between the old and new covenants that becomes foundational for Christian covenant theology. His comparison operates on multiple interconnected levels, all of which are captured in the 'all of the above' option. First, regarding the works/faith dichotomy, Paul describes the old covenant as 'the letter' (τοῦ γράμματος/tou grammatos) that 'kills' in contrast to the Spirit-based new covenant (3:6). This parallels his more explicit formulation in Romans and Galatians contrasting law-works with faith. Second, Paul explicitly contrasts temporality versus permanence (3:11): 'For if what was being brought to an end (τὸ καταργούμενον/to katargoumenon) came with glory, much more will what is permanent (τὸ μένον/to menon) have glory.' The old covenant was designed to be transitory, while the new covenant remains perpetually. Third, Paul juxtaposes death versus life (3:6-7): 'The letter kills, but the Spirit gives life.' The old covenant, while inherently holy (Rom 7:12), ultimately brought condemnation and death when isolated from the transformative power of the Spirit. The new covenant, by contrast, is characterized as 'the ministry of the Spirit' (ἡ διακονία τοῦ πνεύματος/hē diakonia tou pneumatos) that brings righteousness and life. Throughout this passage, Paul uses terminology of comparative glory (δόξα/doxa), noting that while the old covenant had glory, the new covenant surpasses it immeasurably. This comparison serves Paul's larger apologetic purpose of defending his apostolic ministry while articulating a profound theological hermeneutic that influenced Christian understanding of salvation history throughout church history. The comprehensive nature of Paul's contrast is best captured in 'all of the above,' as each option represents a facet of his multidimensional contrast between the covenants."
+    },
+    {
+      "id": "2cor-theologian-4",
+      "text": "What theological principle is Paul establishing in 2 Corinthians 3:17 when he says, \"Where the Spirit of the Lord is, there is freedom\"?",
+      "options": [
+        "Political liberation theology",
+        "Freedom from ceremonial requirements of the Law",
+        "Liberty to do whatever one pleases",
+        "Freedom from the bondage of sin and the letter of the Law"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 3:17",
+      "explanation": "In 2 Corinthians 3:17, Paul's declaration 'where the Spirit of the Lord is, there is freedom' (οὗ δὲ τὸ πνεῦμα κυρίου, ἐλευθερία) establishes a profound theological principle regarding the transformative power of the Spirit in the new covenant. This statement follows Paul's allegorical interpretation of Moses' veiled face (Exodus 34:29-35), where the veil represents the spiritual blindness preventing Israel from recognizing Christ as the fulfillment of the Law. The 'freedom' (ἐλευθερία/eleutheria) Paul references is specifically freedom from the bondage of sin and the letter of the Law. This interpretation aligns with Paul's broader theological framework throughout his epistles, particularly Romans 8:1-2 ('no condemnation for those in Christ') and Galatians 5:1 ('for freedom Christ has set us free'). The Spirit's presence liberates believers from: (1) the veil of spiritual blindness that prevents understanding Christ as the Law's telos, (2) the condemnation that results from failure to keep the Law perfectly, and (3) the bondage of sin-dominated existence that the Law exposed but couldn't remedy. This freedom is fundamentally soteriological and pneumatological rather than political (option A), which would be an anachronistic reading disconnected from Paul's argument. While it includes freedom from ceremonial requirements (option B), this represents only a partial aspect of the broader freedom Paul describes. Importantly, this freedom is not antinomian license (option C), as Paul makes clear elsewhere that believers are freed to fulfill the 'law of Christ' (Gal 6:2) and that the Spirit enables obedience to God's moral will (Rom 8:4). Rather, it describes the comprehensive spiritual liberation that results from the Spirit's transformative presence enabling believers to 'behold the glory of the Lord' and be 'transformed into the same image from one degree of glory to another' (3:18). This pneumatological understanding of freedom became foundational for later Christian theological developments concerning sanctification, the Christian life, and the relationship between law and gospel."
+    },
+    {
+      "id": "2cor-theologian-5",
+      "text": "In 2 Corinthians 4:4, Paul refers to Satan as \"the god of this age.\" What theological concept does this illustrate?",
+      "options": [
+        "Satan as a deity equal to God",
+        "The concept of limited dualism in the present age",
+        "Satan's temporary authority over the world system",
+        "The deification of evil in human society"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 4:4",
+      "explanation": "In 2 Corinthians 4:4, Paul's reference to Satan as 'the god of this age' (ὁ θεὸς τοῦ αἰῶνος τούτου/ho theos tou aiōnos toutou) illustrates the theological concept of Satan's temporary authority over the world system. This designation must be understood within Paul's eschatological framework dividing history into 'this age' (αἰὼν οὗτος/aiōn houtos) and 'the age to come' (αἰὼν μέλλων/aiōn mellōn). Several theological nuances are significant: First, Paul's language affirms Satan's genuine but limited power—he can blind unbelievers' minds to the gospel's light, yet his domain is restricted to 'this age,' implying temporality rather than ultimacy. Second, the title 'god' (θεός/theos) doesn't attribute deity to Satan but recognizes his usurped position of authority in the present world order, where he receives worship through idolatry and rebellion against God. Third, this concept aligns with other New Testament descriptions of Satan as 'the ruler of this world' (John 12:31), having 'dominion of darkness' (Col 1:13), and controlling 'the whole world' (1 John 5:19). This is distinctly different from Persian or Gnostic dualism (option B), which posits eternal, ontologically equal forces of good and evil. Paul's theology maintains strict monotheism—Satan is a created being whose authority is derivative, limited, and permitted by God for purposes within His sovereign plan. Option A incorrectly suggests Satan possesses divine attributes equal to God, which Paul would categorically reject. Option D misinterprets the passage by focusing on humanity's moral corruption rather than Satan's genuine but temporary dominion. This concept has significant implications for Paul's theology of redemption, as Christ's work not only saves individuals but inaugurates the new age that will ultimately overthrow Satan's dominion (Col 2:15), a process completed at Christ's return when Satan will be finally defeated (Rom 16:20)."
+    },
+    {
+      "id": "2cor-theologian-6",
+      "text": "What theological concept does Paul develop in 2 Corinthians 4:7-12 regarding suffering and the manifestation of Christ?",
+      "options": [
+        "Vicarious atonement",
+        "The prosperity gospel",
+        "Life through death paradox",
+        "Progressive sanctification"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 4:7-12",
+      "explanation": "In 2 Corinthians 4:7-12, Paul develops the profound theological concept of the 'life through death paradox,' a central motif in his theology of suffering. Using vivid imagery, Paul describes how apostolic suffering becomes the vehicle through which Christ's life is manifested. The passage begins with the metaphor of 'treasure in jars of clay' (θησαυρὸν τοῦτον ἐν ὀστρακίνοις σκεύεσιν/thēsauron touton en ostrakinois skeuesin), contrasting the fragility of human existence with the surpassing power (ὑπερβολὴ τῆς δυνάμεως/hyperbolē tēs dynameōs) of God. This establishes the theological foundation: human weakness becomes the canvas for divine power. Paul then elaborates this paradox through a series of parallel statements in verses 8-9, showing how apostolic suffering doesn't lead to destruction but reveals divine preservation. The theological climax appears in verses 10-11, where Paul twice states that the purpose of carrying 'the dying of Jesus' (τὴν νέκρωσιν τοῦ Ἰησοῦ/tēn nekrōsin tou Iēsou) in his body is so that 'the life of Jesus' (ἡ ζωὴ τοῦ Ἰησοῦ/hē zōē tou Iēsou) may be revealed. This 'life through death paradox' functions at multiple levels: historically (Christ's death brought life), apostolically (Paul's suffering reveals Christ's power), ecclesiologically (the church's suffering produces life in others, v.12), and eschatologically (present death prepares for resurrection life). This concept differs from vicarious atonement (option A), which refers specifically to Christ's substitutionary death, not apostolic suffering. It stands in direct opposition to prosperity theology (option B), which sees suffering as contrary to God's purposes rather than a means of revealing His power. While related to progressive sanctification (option D), the passage focuses more on how suffering reveals Christ's power than on individual moral transformation. This paradoxical theology of suffering became foundational for Paul's defense of his apostolic ministry and offers a profound counter-cultural framework for understanding Christian suffering."
+    },
+    {
+      "id": "2cor-theologian-7",
+      "text": "In 2 Corinthians 5:1-10, what theological concept does Paul develop regarding the intermediate state?",
+      "options": [
+        "Soul sleep until resurrection",
+        "Conscious existence with the Lord after death",
+        "Immediate resurrection after death",
+        "Purgatorial cleansing after death"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 5:1-10",
+      "explanation": "In 2 Corinthians 5:1-10, Paul develops a nuanced theology of the intermediate state—the condition of believers between death and resurrection. This passage constitutes one of the most significant New Testament texts addressing this theological question. Using architectural metaphors, Paul contrasts the present body ('earthly tent'/ἐπίγειος οἰκία τοῦ σκήνους) with the resurrection body ('building from God'/οἰκοδομὴν ἐκ θεοῦ). The theological tension arises in verses 2-4, where Paul expresses his desire not to be 'unclothed' (ἐκδύσασθαι/ekdysasthai)—a metaphor for the disembodied state after death—but rather to be 'further clothed' (ἐπενδύσασθαι/ependysasthai) with the resurrection body. Despite this preference for avoiding the intermediate state altogether, Paul affirms in verses 6-8 that being 'away from the body' means being 'at home with the Lord' (ἐνδημῆσαι πρὸς τὸν κύριον/endēmēsai pros ton kyrion). This unequivocally indicates conscious existence with Christ after death, before resurrection. Several theological implications emerge: First, Paul rejects the concept of 'soul sleep' (option A), as he explicitly states that to be absent from the body is to be present with the Lord—implying conscious fellowship. Second, Paul distinguishes this intermediate state from the final resurrection (option C), maintaining the future bodily resurrection as the ultimate hope while acknowledging a blessed interim state. Third, there is no indication of purgatorial cleansing (option D), as Paul presents being with the Lord as the immediate consequence of death for believers. This passage has been central to Christian theological formulations regarding the afterlife, supporting the traditional view of a conscious intermediate state in communion with Christ while awaiting bodily resurrection. This understanding balances affirmation of post-mortem consciousness with the essential Christian hope of bodily resurrection, avoiding both Greek dualism (which would devalue the body) and materialistic monism (which would deny post-mortem consciousness)."
+    },
+    {
+      "id": "2cor-theologian-8",
+      "text": "What doctrine does Paul articulate in 2 Corinthians 5:17-21 regarding Christ's work?",
+      "options": [
+        "Substitutionary atonement",
+        "Christus Victor (Christ as conqueror)",
+        "Moral influence theory",
+        "Ransom theory"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 5:17-21",
+      "explanation": "In 2 Corinthians 5:17-21, Paul articulates one of the New Testament's clearest expressions of substitutionary atonement, a doctrine concerning how Christ's death effects reconciliation between God and humanity. The theological core appears in verse 21: 'God made him who had no sin to be sin for us, so that in him we might become the righteousness of God.' This statement contains several critical elements of substitutionary atonement: First, the sinlessness of Christ (τὸν μὴ γνόντα ἁμαρτίαν/ton mē gnonta hamartian), establishing his qualification as a perfect sacrifice. Second, God's action in making Christ 'to be sin' (ἁμαρτίαν ἐποίησεν/hamartian epoiēsen), indicating the imputation or transfer of human sin to Christ. Third, the substitutionary nature ('for us'/ὑπὲρ ἡμῶν/hyper hēmōn), where Christ stands in humanity's place. Fourth, the purpose ('so that'/ἵνα/hina) of this exchange—believers receiving God's righteousness. This double imputation (our sin to Christ; his righteousness to us) forms the heart of substitutionary atonement. The surrounding context reinforces this with the language of reconciliation (καταλλαγή/katallagē), emphasizing both God's initiative in reconciliation and the non-imputation of sins to believers. While elements of other atonement theories appear elsewhere in Paul's writings, this passage distinctly emphasizes substitution rather than Christ's victory over evil powers (Christus Victor), moral example (moral influence theory), or payment to Satan (ransom theory). This theological formulation profoundly influenced later Protestant soteriology, particularly Reformed understandings of imputation and justification, though the passage has been interpreted in various ways throughout church history."
+    },
+    {
+      "id": "2cor-theologian-9",
+      "text": "In 2 Corinthians 5:21, what does Paul mean when he says, \"God made him who had no sin to be sin for us\"?",
+      "options": [
+        "Christ literally became sinful",
+        "Christ took on a sin nature",
+        "Christ became a sin offering or bore our sin as our substitute",
+        "Christ experienced the feeling of sinfulness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 5:21",
+      "explanation": "Paul's declaration in 2 Corinthians 5:21 that 'God made him who had no sin to be sin for us' (τὸν μὴ γνόντα ἁμαρτίαν ὑπὲρ ἡμῶν ἁμαρτίαν ἐποίησεν) has been the subject of extensive theological reflection. The statement does not mean Christ literally became sinful or morally corrupt (option A), which would contradict the consistent New Testament witness to Christ's sinlessness, including the first clause of this very verse. Nor does it indicate Christ took on a sin nature (option B), which would undermine the Chalcedonian definition of Christ's impeccable divine nature united with complete human nature. Rather, the phrase means Christ became a sin offering or bore sin as our substitute (option C). Several exegetical considerations support this interpretation: First, the Hebrew term for 'sin' (חַטָּאת/chattat) in the Old Testament frequently refers to both 'sin' and 'sin offering,' providing a conceptual background for Paul's statement. Second, the preposition 'for us' (ὑπὲρ ἡμῶν/hyper hēmōn) carries substitutionary force throughout Paul's writings. Third, the parallel clause ('so that in him we might become the righteousness of God') indicates an exchange or imputation rather than an ontological transformation. Fourth, this interpretation aligns with other Pauline texts like Romans 8:3, where God condemned sin by sending his Son 'in the likeness of sinful flesh to be a sin offering' (περὶ ἁμαρτίας/peri hamartias). The phrase 'made to be sin' therefore indicates Christ's identification with sinners as their representative and substitute, bearing sin's penalty rather than becoming inherently sinful. This vicarious, substitutionary understanding formed the foundation for later theological developments in penal substitutionary atonement theory, particularly in Reformed theology."
+    },
+    {
+      "id": "2cor-theologian-10",
+      "text": "What theological concept is Paul emphasizing in 2 Corinthians 6:14-18 regarding the relationship between believers and unbelievers?",
+      "options": [
+        "Social separation from society",
+        "Racial segregation within the church",
+        "Spiritual and moral distinctiveness",
+        "Ecclesiastical isolationism"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 6:14-18",
+      "explanation": "In 2 Corinthians 6:14-18, Paul emphasizes the theological concept of spiritual and moral distinctiveness for believers. The passage begins with the prohibition against being 'unequally yoked with unbelievers' (μὴ γίνεσθε ἑτεροζυγοῦντες ἀπίστοις/mē ginesthe heterozygountes apistois), employing agricultural imagery from Deuteronomy 22:10 that prohibits yoking different animals together. Paul then develops this principle through a series of rhetorical questions highlighting fundamental incompatibilities: righteousness with lawlessness, light with darkness, Christ with Belial, believer with unbeliever, and God's temple with idols. These antitheses establish not racial or social separation but spiritual and ethical distinctiveness based on covenant identity. The passage culminates with a catena of Old Testament quotations (primarily from Isaiah and Ezekiel) reapplied to the church as God's temple, emphasizing the covenant formula: 'I will be their God, and they will be my people.' This distinctiveness is characterized by holiness (ἀφορίσθητε/aphoristhēte, 'be separate') and avoiding moral/spiritual defilement (ἀκαθάρτου μὴ ἅπτεσθε/akathartou mē haptesthe, 'touch no unclean thing'). Paul's emphasis is not on social isolation (option A), as he elsewhere explicitly advocates engagement with unbelievers (1 Cor 5:9-10; 9:19-23) while maintaining moral boundaries. It certainly isn't advocating racial segregation (option B), which contradicts Paul's unified body theology. Nor is it ecclesiastical isolationism (option D), as Paul encourages missional engagement with society. Rather, it emphasizes maintaining covenant distinctiveness through spiritual and ethical purity while living in a pagan society—a theological balance between engagement and separation that became formative for Christian social ethics."
+    },
+    {
+      "id": "2cor-theologian-11",
+      "text": "In 2 Corinthians 7:8-11, what theological distinction does Paul make between types of sorrow?",
+      "options": [
+        "Temporary sorrow versus permanent sorrow",
+        "Sorrow for punishment versus sorrow for consequences",
+        "Godly sorrow leading to repentance versus worldly sorrow leading to death",
+        "Personal sorrow versus communal sorrow"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 7:8-11",
+      "explanation": "In 2 Corinthians 7:8-11, Paul develops a sophisticated theological distinction between two fundamentally different types of sorrow: 'godly sorrow' (κατὰ θεὸν λύπη/kata theon lypē, literally 'sorrow according to God') and 'worldly sorrow' (τοῦ κόσμου λύπη/tou kosmou lypē). This distinction transcends mere emotional experience to address the orientation, results, and ultimate trajectory of sorrow. Godly sorrow, Paul explains, produces repentance (μετάνοιαν/metanoian)—a fundamental reorientation of mind and behavior—leading to salvation. This sorrow is characterized by specific evidences Paul enumerates: earnestness, eagerness to clear oneself, indignation, fear, longing, zeal, and readiness for justice. The Corinthians' response to Paul's letter demonstrated these qualities, confirming their sorrow was godly. By contrast, worldly sorrow produces death (θάνατον κατεργάζεται/thanaton katergazetai). This distinction isn't primarily about duration (temporary versus permanent, option A) or the object of sorrow (punishment versus consequences, option B, or personal versus communal, option D), but about its fundamental spiritual orientation and outcome. Godly sorrow springs from recognition of sin as offense against God and leads to transformative repentance and life. Worldly sorrow focuses merely on consequences, self-pity, or lost pleasures, producing only regret without genuine change, ultimately leading to spiritual death. This theological distinction became foundational for Christian understanding of repentance, confessional practices, and pastoral care. It distinguishes mere emotional remorse from true repentance, which involves a divinely-enabled turning from sin toward God that produces observable change in attitude and behavior."
+    },
+    {
+      "id": "2cor-theologian-12",
+      "text": "What theological principle regarding wealth does Paul establish in 2 Corinthians 8:13-15?",
+      "options": [
+        "Complete communal ownership of property",
+        "A progressive taxation system",
+        "Relative equality through voluntary redistribution",
+        "The abolition of private property"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 8:13-15",
+      "explanation": "In 2 Corinthians 8:13-15, Paul establishes the theological principle of relative equality through voluntary redistribution, offering a nuanced Christian approach to material resources that avoids both radical communism and unchecked individualism. Paul writes, 'Our desire is not that others might be relieved while you are hard pressed, but that there might be equality (ἰσότης/isotēs).' He clarifies this equality is not absolute but relative and reciprocal: 'At the present time your plenty will supply what they need, so that in turn their plenty will supply what you need. The goal is equality.' To ground this principle theologically, Paul quotes Exodus 16:18 regarding manna collection: 'The one who gathered much did not have too much, and the one who gathered little did not have too little.' This indicates a divine pattern where resources are redistributed to meet everyone's needs without mandating identical ownership. This principle differs from complete communal ownership (option A) or abolition of private property (option D), as Paul assumes continued private stewardship, only encouraging voluntary sharing. It isn't a progressive taxation system (option B), which would involve governmental redistribution rather than voluntary church-based giving. Rather, it establishes a middle path—voluntary redistribution based on present needs and abilities, motivated by Christ's example (8:9) and coordinated through the church. This theological approach to wealth influenced Christian economic ethics throughout history, inspiring both charitable institutions and systems of care while respecting private property rights. Paul's principle recognizes economic inequalities exist but argues the Christian community should voluntarily work to moderate extreme disparities, ensuring basic needs are met for all members of Christ's body."
+    },
+    {
+      "id": "2cor-theologian-13",
+      "text": "In 2 Corinthians 9:6-15, what theological principle does Paul establish about the relationship between God's grace and human giving?",
+      "options": [
+        "Giving earns God's grace",
+        "God's grace is the source and model for human generosity",
+        "Giving is required to maintain God's grace",
+        "God's grace is proportional to human giving"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 9:6-15",
+      "explanation": "In 2 Corinthians 9:6-15, Paul establishes the theological principle that God's grace functions as both the source and model for human generosity. This counters any transactional understanding of the divine-human relationship regarding giving. The theological foundation appears in verse 8, where Paul states that 'God is able to bless you abundantly, so that in all things at all times, having all that you need, you will abound in every good work.' The Greek construction (δυνατεῖ ὁ θεὸς πᾶσαν χάριν περισσεῦσαι εἰς ὑμᾶς/dynatei ho theos pasan charin perisseusai eis hymas) emphasizes God's power to make all grace abound toward believers. This establishes divine grace as the prior and enabling cause of human generosity. Paul reinforces this in verse 10 by identifying God as 'he who supplies seed to the sower and bread for food,' indicating all resources ultimately come from God. The theological climax appears in verse 15, where Paul exclaims, 'Thanks be to God for his indescribable gift!' (τὴν ἀνεκδιήγητον αὐτοῦ δωρεάν/tēn anekdiēgēton autou dōrean), referring to salvation in Christ as God's supreme gift that models and motivates Christian generosity. This formulation excludes merit-based understandings where giving earns grace (option A) or maintains grace (option C), as well as proportional understandings where divine grace corresponds to human giving levels (option D). Instead, Paul presents a theology where God's prior, abundant grace creates a cycle of blessing: God gives to believers, who give to others, resulting in thanksgiving that returns to God. This grace-based approach to generosity influenced Christian stewardship theology throughout church history, emphasizing that believers give not to earn God's favor but in grateful response to grace already received."
+    },
+    {
+      "id": "2cor-theologian-14",
+      "text": "What theological concept is Paul defending in 2 Corinthians 10:3-6 regarding spiritual warfare?",
+      "options": [
+        "Physical resistance against persecution",
+        "Political activism against pagan governments",
+        "Spiritual rather than carnal methods of ministry",
+        "Separatism from worldly influences"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 10:3-6",
+      "explanation": "In 2 Corinthians 10:3-6, Paul defends the theological concept that Christian ministry and spiritual warfare must employ spiritual rather than carnal methods. This passage emerges from Paul's defense of his apostolic authority against opponents who apparently emphasized rhetorical prowess, personal presence, and perhaps worldly credentials. Paul begins with the paradoxical statement that 'though we live (περιπατοῦντες/peripatountes, lit. 'walk') in the flesh, we do not wage war according to the flesh' (10:3). This establishes a fundamental distinction between physical existence and spiritual methodology. Paul then elaborates on the nature of spiritual weaponry with a series of military metaphors: 'The weapons of our warfare are not of the flesh but have divine power to destroy strongholds' (10:4). The Greek term for 'divine power' (δυνατὰ τῷ θεῷ/dynata tō theō) emphasizes these weapons derive their effectiveness from God rather than human strength or strategy. Paul identifies the targets of this spiritual warfare as 'arguments' (λογισμούς/logismous) and 'every lofty opinion' (πᾶν ὕψωμα/pan hypsōma)—intellectual and ideological constructs opposed to God. The ultimate aim is 'taking every thought captive to obey Christ' (10:5), indicating the battleground is primarily noetic and volitional rather than physical or political. This theological framework directly opposes physical resistance (option A) or political activism (option B) as primary methods of Christian ministry. It also differs from mere separatism (option D), as Paul advocates active engagement with opposing ideas rather than withdrawal. The passage established a distinctively Christian approach to apologetics, evangelism, and church discipline that relies on truth, prayer, and spiritual authority rather than coercion, rhetoric, or worldly power—a concept that would later influence Augustine's approach to combating heresy and Calvin's understanding of spiritual authority."
+    },
+    {
+      "id": "2cor-theologian-15",
+      "text": "In 2 Corinthians 11:2-4, what theological concept does Paul express through the metaphor of betrothing the church to Christ?",
+      "options": [
+        "The marriage supper of the Lamb",
+        "The church as the bride of Christ",
+        "The exclusivity of devotion to the true gospel",
+        "The sanctity of Christian marriage"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 11:2-4",
+      "explanation": "In 2 Corinthians 11:2-4, Paul employs the betrothal metaphor to express the theological concept of exclusive devotion to the true gospel. He writes, 'I am jealous for you with a godly jealousy. I promised you to one husband, to Christ, so that I might present you as a pure virgin to him' (11:2). This marital imagery creates the framework for Paul's primary concern: 'But I am afraid that just as Eve was deceived by the serpent's cunning, your minds may somehow be led astray from your sincere and pure devotion to Christ' (11:3). The Greek term for 'devotion' (ἁπλότητος/haplotētos) denotes singleness of mind or undivided loyalty. Paul then identifies the specific threat—'a different Jesus... a different spirit... a different gospel' being preached by false apostles (11:4). While this passage does employ bride imagery (option B), the theological emphasis isn't primarily ecclesiological (identifying the church as Christ's bride) but soteriological and missiological—maintaining exclusive fidelity to the authentic gospel. The metaphor doesn't reference the eschatological marriage supper (option A), which appears in Revelation but isn't Paul's focus here. Nor is Paul primarily addressing the sanctity of Christian marriage (option D), though the virginity metaphor would carry moral implications. Rather, Paul's urgent concern is theological and christological fidelity. The betrothal metaphor functions to emphasize that theological corruption is a form of spiritual infidelity, as dangerous as marital unfaithfulness. This establishes a theological framework where doctrinal purity isn't merely intellectual correctness but relational faithfulness to Christ himself. This connection between orthodoxy and spiritual fidelity became influential in later Christian tradition, where heresy was often characterized using adultery metaphors."
+    },
+    {
+      "id": "2cor-theologian-16",
+      "text": "In 2 Corinthians 11:13-15, what theological warning does Paul give regarding false apostles?",
+      "options": [
+        "They openly oppose the gospel",
+        "They transform themselves to appear as apostles of Christ",
+        "They are easily identified by their immoral behavior",
+        "They reject the authority of Scripture"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 11:13-15",
+      "explanation": "In 2 Corinthians 11:13-15, Paul issues a profound theological warning about false apostles, emphasizing their deceptive nature rather than overt opposition. He states that these false apostles 'transform themselves' (μετασχηματιζόμενοι/metaschēmatizomenoi) to appear as apostles of Christ. This Greek term denotes a change in outward appearance or form without altering essential nature—suggesting calculated disguise rather than genuine transformation. Paul then provides a theological framework for understanding this deception by connecting it to Satan's own methodology: 'And no wonder, for Satan himself transforms himself into an angel of light' (11:14). This establishes a theological principle of discernment: spiritual deception typically comes not through open opposition to the gospel (option A) but through subtle counterfeiting of truth. Paul's warning directly contradicts the notion that false teachers are easily identified by outward immorality (option C). While they might eventually manifest corrupt behavior (as Paul suggests in other texts), their primary characteristic is deceptive appearance of righteousness—they present as 'servants of righteousness' (διάκονοι δικαιοσύνης/diakonoi dikaiosynēs). Similarly, while they might effectively reject scriptural authority in practice (option D), they wouldn't necessarily do so explicitly, as this would unmask their deception. The passage establishes several theological principles: First, spiritual deception operates through mimicry of authentic ministry. Second, discernment requires attention beyond surface appearances to underlying message and fruit. Third, false teaching connects to satanic strategy rather than mere human error. This warning against disguised opposition influenced Christian approaches to heresy throughout church history, emphasizing that the most dangerous theological errors often come cloaked in apparent righteousness and biblical language."
+    },
+    {
+      "id": "2cor-theologian-17",
+      "text": "What theological principle regarding divine revelation is illustrated in 2 Corinthians 12:1-7?",
+      "options": [
+        "All believers receive special revelations",
+        "Special revelation is normative for church doctrine",
+        "Extraordinary revelations may be given but with safeguards against pride",
+        "Revelations are the highest form of spiritual experience"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 12:1-7",
+      "explanation": "In 2 Corinthians 12:1-7, Paul reluctantly narrates his extraordinary revelatory experience—being caught up to the 'third heaven' and 'paradise'—to illustrate the theological principle that while God may grant extraordinary revelations, they come with divine safeguards against pride. This passage presents a nuanced understanding of revelatory experiences within a theological framework of humility. Paul begins by acknowledging the necessity of discussing 'visions and revelations' (ὀπτασίας καὶ ἀποκαλύψεις/optasias kai apokalypseis) despite his reluctance (12:1). He then describes his transcendent experience using third-person language ('I know a man in Christ'), suggesting both the objectivity of the experience and his hesitance to claim personal merit for it. Crucially, Paul reveals the divine safeguard that accompanied this revelation: 'To keep me from becoming conceited because of these surpassingly great revelations, there was given me a thorn in my flesh, a messenger of Satan, to torment me' (12:7). This establishes the theological principle that extraordinary revelations come with divinely appointed humbling mechanisms to prevent spiritual pride. Paul's approach contradicts the notion that all believers receive special revelations (option A) or that such revelations constitute the highest form of spiritual experience (option D). He presents his experience as exceptional rather than normative. Nor does Paul suggest that personal revelations should become normative for church doctrine (option B)—indeed, he barely discloses the content of what he heard, describing it as 'inexpressible things that no one is permitted to tell' (12:4). Instead, Paul establishes a theological framework where divine revelation operates within an economy of humility, where God balances extraordinary spiritual experiences with humbling limitations to preserve spiritual health. This principle influenced later Christian mystical traditions, which similarly emphasized humility as the essential context for authentic revelatory experiences."
+    },
+    {
+      "id": "2cor-theologian-18",
+      "text": "What theological paradox does Paul articulate in 2 Corinthians 12:9-10 regarding weakness and strength?",
+      "options": [
+        "Human strength is needed to complement God's power",
+        "God's power is perfected in human weakness",
+        "Weakness should be overcome through spiritual disciplines",
+        "Strength comes through self-improvement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 12:9-10",
+      "explanation": "In 2 Corinthians 12:9-10, Paul articulates one of the most profound theological paradoxes in Christian spirituality—that God's power is perfected in human weakness. This counterintuitive principle emerges from Paul's personal experience with his 'thorn in the flesh.' After pleading three times for its removal, Paul receives the divine response: 'My grace is sufficient for you, for my power is made perfect in weakness' (ἡ γὰρ δύναμίς ἐν ἀσθενείᾳ τελεῖται/hē gar dynamis en astheneia teleitai). The Greek verb τελεῖται (teleitai) means 'is perfected' or 'reaches its goal,' suggesting that divine power achieves its full expression and purpose precisely through human limitation. Paul then embraces this paradoxical principle: 'Therefore I will boast all the more gladly about my weaknesses, so that Christ's power may rest on me' (12:9b). He concludes with the comprehensive application: 'For when I am weak, then I am strong' (12:10), a statement that inverts conventional understanding of strength and weakness. This theological paradox directly contradicts human-centered approaches that view strength as something to be cultivated independently (options A, C, and D). Rather than human strength complementing divine power (option A), Paul presents human weakness as the very context for divine power's manifestation. Instead of weakness being something to overcome through disciplines (option C) or strength developing through self-improvement (option D), Paul presents weakness as the permanent condition for experiencing God's power. This paradox became foundational for Christian spirituality, influencing traditions from Augustine through Luther and beyond, establishing a distinctively Christian understanding of power operating not through self-sufficiency but through acknowledged dependence. It creates a theology where human limitations become the very locations of divine presence rather than obstacles to it."
+    },
+    {
+      "id": "2cor-theologian-19",
+      "text": "In 2 Corinthians 13:5, what theological practice does Paul advocate?",
+      "options": [
+        "Regular church attendance",
+        "Self-examination and testing of faith",
+        "Mutual accountability",
+        "Confession of sin to church leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 13:5",
+      "explanation": "In 2 Corinthians 13:5, Paul advocates the theological practice of self-examination and testing of faith: 'Examine yourselves to see whether you are in the faith; test yourselves' (ἑαυτοὺς πειράζετε εἰ ἐστὲ ἐν τῇ πίστει, ἑαυτοὺς δοκιμάζετε/heautous peirazete ei este en tē pistei, heautous dokimazete). This imperative emerges within a specific context: the Corinthians had been questioning Paul's apostolic authority and demanding proof that Christ was speaking through him (13:3). Paul responds by redirecting their scrutiny toward themselves—rather than demanding proof from Paul, they should examine their own spiritual condition. The two Greek verbs Paul employs are significant: πειράζετε (peirazete, 'examine/test') suggests thorough investigation, while δοκιμάζετε (dokimazete, 'test/prove') implies testing to determine genuineness, as with metals. The object of this examination is whether they are 'in the faith' (ἐν τῇ πίστει/en tē pistei), which can mean both objective doctrinal adherence and subjective trust in Christ. Paul then adds a crucial theological point: 'Do you not realize that Christ Jesus is in you—unless, of course, you fail the test?' This establishes the indwelling presence of Christ as the definitive evidence of authentic faith. This practice differs from regular church attendance (option A), which, while important, focuses on external participation rather than internal spiritual reality. It is related to but distinct from mutual accountability (option C), as Paul specifically directs individuals to examine themselves rather than relying primarily on community assessment. It also differs from confession to church leaders (option D), which involves disclosure to others rather than self-examination. This theological practice of self-examination became foundational for various Christian traditions of spiritual discernment and influenced practices ranging from the Ignatian Examen to Puritan self-examination traditions."
+    },
+    {
+      "id": "2cor-theologian-20",
+      "text": "What theological formulation of the Trinity appears in 2 Corinthians 13:14?",
+      "options": [
+        "The ontological Trinity (focus on being)",
+        "The economic Trinity (focus on function)",
+        "The immanent Trinity (focus on internal relations)",
+        "The social Trinity (focus on community)"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "2 Corinthians 13:14",
+      "explanation": "In 2 Corinthians 13:14, Paul presents a trinitarian benediction that clearly exemplifies the economic Trinity—a theological formulation focusing on how the three persons of the Godhead function in relation to creation and redemption: 'The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with you all.' This formulation is 'economic' (from οἰκονομία/oikonomia, meaning 'arrangement' or 'administration') because it emphasizes the distinctive roles or operations of each person in the divine economy of salvation. Each person is associated with a particular salvific blessing that corresponds to their economic role: Christ with grace (χάρις/charis), reflecting his redemptive work; God (the Father) with love (ἀγάπη/agapē), reflecting his initiating role in salvation; and the Spirit with fellowship (κοινωνία/koinōnia), reflecting his role in creating communion between God and believers. This differs from the ontological or immanent Trinity (options A and C), which focus on the eternal being and internal relations of the divine persons apart from creation. While these aspects are presupposed in Paul's formulation, they aren't explicitly addressed. The trinitarian formula also cannot be properly categorized as primarily representing the social Trinity (option D), a modern theological development emphasizing divine community as a model for human community. Though Paul's inclusion of κοινωνία (fellowship) has social implications, the text primarily highlights the distinctive operations of the three persons toward believers. This benediction represents one of the earliest explicit trinitarian formulations in Christian literature, appearing before the development of formal trinitarian doctrine in later centuries. Its functional, soteriological approach to the Trinity became foundational for Christian worship and theology, demonstrating that trinitarian thinking emerged not from abstract speculation but from the experience of God's redemptive work through Father, Son, and Spirit."
+    }
+  ]
+}

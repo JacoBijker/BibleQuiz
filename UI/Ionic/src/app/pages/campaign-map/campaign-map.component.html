@@ -1,0 +1,59 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="serif-font">Bible Campaign</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div>
+    <!-- <h1 class="page-title serif-font">Choose a Book</h1> -->
+
+    <ion-segment [(ngModel)]="selectedTestament" (ionChange)="switchTestament(selectedTestament)"
+      class="testament-segment">
+      <ion-segment-button value="old">
+        <ion-label>Old Testament</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="new">
+        <ion-label>New Testament</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+
+    <div class="scripture-quote">
+      "Your word is a lamp for my feet, a light on my path." - Psalm 119:105
+    </div>
+
+    <ion-grid class="book-grid">
+      <ion-row>
+
+        <ion-col size="6" size-md="4" size-lg="3" *ngFor="let book of filteredBooks">
+          <ion-card class="clickable" (click)="selectBook(book)">
+            <ion-card-header>
+              <ion-card-title class="serif-font">{{ book.name }}</ion-card-title>
+            </ion-card-header>
+            <ion-card-content>
+              <div class="star-container">
+
+                <div *ngFor="let difficulty of difficultyLevels" class="star star-outline"
+                  [class.gray-outline]="!progressService.Progress[book.bookId][difficulty]"
+                  [class.bronze-outline]="progressService.Progress[book.bookId][difficulty] > 0 && progressService.Progress[book.bookId][difficulty] < 12"
+                  [class.silver-outline]="progressService.Progress[book.bookId][difficulty] >= 12 && progressService.Progress[book.bookId][difficulty] < 20"
+                  [class.gold-outline]="progressService.Progress[book.bookId][difficulty] == 20">
+                  <div class="star filled" style="margin:4px"
+                    [class.gray]="!progressService.Progress[book.bookId][difficulty]"
+                    [class.bronze]="progressService.Progress[book.bookId][difficulty] > 0 && progressService.Progress[book.bookId][difficulty] < 12"
+                    [class.silver]="progressService.Progress[book.bookId][difficulty] >= 12 && progressService.Progress[book.bookId][difficulty] < 20"
+                    [class.gold]="progressService.Progress[book.bookId][difficulty] == 20">
+                  </div>
+                </div>
+              </div>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+
+      </ion-row>
+    </ion-grid>
+  </div>
+</ion-content>

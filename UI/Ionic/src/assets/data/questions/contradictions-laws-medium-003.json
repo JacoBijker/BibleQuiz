@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-laws",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-laws-021",
+      "text": "What contradiction exists between the temple access requirements in Leviticus versus the gradual purification process described in other texts?",
+      "options": [
+        "Leviticus requires immediate purification before entering, while other texts describe a gradual process of becoming clean",
+        "All biblical texts consistently describe the same purification timeline",
+        "Temple access was never restricted by purity requirements",
+        "The contradiction only exists in later rabbinic interpretation, not biblical text"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 16:1-34; Numbers 19:11-22; 2 Chronicles 30:17-20"
+    },
+    {
+      "id": "cont-laws-022",
+      "text": "How do the offering requirements present a contradiction between voluntary giving in some passages and mandatory obligations in others?",
+      "options": [
+        "Some passages emphasize voluntary freewill offerings while others mandate specific required offerings",
+        "All biblical offerings were always voluntary with no mandatory requirements",
+        "All biblical offerings were mandatory with no provision for voluntary gifts",
+        "The distinction between voluntary and mandatory offerings is a modern misunderstanding"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 1:3; Deuteronomy 12:6; 1 Chronicles 29:9; 2 Corinthians 9:7"
+    },
+    {
+      "id": "cont-laws-023",
+      "text": "What inconsistency appears regarding feast observance between local celebration and Jerusalem-centralized worship?",
+      "options": [
+        "Early texts allow local feast celebration while Deuteronomy requires all feasts be observed in Jerusalem",
+        "All biblical texts consistently require Jerusalem-only feast observance",
+        "The Bible never specifies any location requirements for feast observance",
+        "Local celebration was only permitted during times of temple destruction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 12:21-28; Deuteronomy 16:5-7; 1 Kings 12:26-33"
+    },
+    {
+      "id": "cont-laws-024",
+      "text": "How do ritual garment requirements create contradictions between priestly and common clothing regulations?",
+      "options": [
+        "Priests had specific garment requirements while common people had different or no clothing regulations",
+        "All Israelites were required to wear identical ritual garments",
+        "The Bible provides no specific clothing requirements for anyone",
+        "Clothing requirements only applied during temple ceremonies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 28:1-43; Numbers 15:37-41; Deuteronomy 22:11-12"
+    },
+    {
+      "id": "cont-laws-025",
+      "text": "What contradiction exists between the tabernacle design in Exodus and the temple design in 1 Kings regarding sacred space conception?",
+      "options": [
+        "The tabernacle was portable and temporary while the temple was permanent and fixed, suggesting different theological concepts",
+        "Both structures were identical in design and theological meaning",
+        "The temple was merely an enlarged version of the tabernacle with no theological differences",
+        "The Bible provides no detailed descriptions of either structure"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 25:8-9; 1 Kings 6:1-38; 2 Chronicles 3:1-17"
+    },
+    {
+      "id": "cont-laws-026",
+      "text": "How do covenant signs create tension between circumcision as the sign of the Abrahamic covenant and baptism in the New Testament?",
+      "options": [
+        "Circumcision was the permanent physical sign for Abraham's descendants while baptism became the spiritual sign for believers",
+        "Circumcision and baptism are identical in meaning and practice",
+        "The Bible never describes circumcision as a covenant sign",
+        "Baptism was always practiced alongside circumcision with no replacement intended"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 17:9-14; Romans 4:11; Colossians 2:11-12"
+    },
+    {
+      "id": "cont-laws-027",
+      "text": "What inconsistency appears regarding legal precedent between customary law practice and written law authority in biblical texts?",
+      "options": [
+        "Some situations rely on customary practices while others appeal to written commandments as ultimate authority",
+        "The Bible consistently prioritizes written law over all customs",
+        "Customary law always takes precedence over written commands",
+        "No distinction between custom and written law exists in biblical texts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 38:24; Ruth 4:1-12; Deuteronomy 25:5-10; Nehemiah 13:1-3"
+    },
+    {
+      "id": "cont-laws-028",
+      "text": "How does community discipline present contradictions between exclusion and restoration as the primary goal?",
+      "options": [
+        "Some texts emphasize excluding violators while others focus on restoration and reconciliation",
+        "All biblical discipline consistently aims only at exclusion",
+        "Biblical discipline never involves exclusion from the community",
+        "The Bible provides no guidance on community discipline procedures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 13:45-46; Deuteronomy 13:12-16; Matthew 18:15-17; Galatians 6:1"
+    },
+    {
+      "id": "cont-laws-029",
+      "text": "What contradiction exists in the religious calendar between weekly sabbath observance and annual festival requirements?",
+      "options": [
+        "Weekly sabbaths were regular ongoing obligations while annual festivals had specific timing that could conflict with other laws",
+        "All religious observances followed identical patterns with no conflicts",
+        "The Bible only prescribed weekly observances with no annual requirements",
+        "Annual festivals completely replaced weekly sabbath observance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 20:8-11; Leviticus 23:1-44; Numbers 28:9-10"
+    },
+    {
+      "id": "cont-laws-030",
+      "text": "How do ceremonial washing requirements create inconsistencies regarding frequency versus occasion-specific requirements?",
+      "options": [
+        "Some washings were required regularly while others were tied to specific events or contamination",
+        "All ceremonial washing followed identical frequency requirements",
+        "The Bible requires continuous washing without regard to specific occasions",
+        "No ceremonial washing requirements exist in biblical law"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 15:1-33; Numbers 19:7-10; Deuteronomy 23:10-11; Mark 7:3-4"
+    }
+  ]
+}

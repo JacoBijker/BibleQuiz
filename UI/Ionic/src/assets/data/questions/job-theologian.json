@@ -1,0 +1,286 @@
+{
+  "bookId": "job",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "job-theologian-1",
+      "text": "What theological problem is central to the book of Job?",
+      "options": [
+        "The nature of salvation",
+        "The problem of evil and suffering",
+        "The question of biblical inspiration",
+        "The role of religious ritual"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Entire book",
+      "explanation": "The book of Job grapples centrally with the profound theological problem of evil and suffering, particularly why the righteous suffer in a world governed by a good and all-powerful God. This question forms the narrative and theological core of the book, as Job - explicitly described as 'blameless and upright' (1:1) - experiences devastating suffering that challenges simplistic understandings of divine justice. While salvation themes appear (option A), they aren't central; biblical inspiration (option C) isn't addressed; and religious ritual (option D) appears only peripherally. The book profoundly examines theodicy - how God's goodness can be reconciled with evil's existence. This theological problem helps resolve apparent contradictions between biblical passages promising blessing for righteousness and the observable reality of righteous suffering. Job ultimately suggests that divine justice operates on a scale beyond human comprehension, that suffering isn't always punitive, and that relationship with God transcends prosperity theology. This anticipates New Testament perspectives on suffering having purposes beyond punishment (John 9:1-3) and even potentially contributing to spiritual formation (Romans 5:3-5). The book demonstrates Scripture's willingness to engage honestly with life's most difficult theological questions without providing simplistic answers."
+    },
+    {
+      "id": "job-theologian-2",
+      "text": "Which theological concept does the book of Job most directly challenge?",
+      "options": [
+        "Monotheism",
+        "Retribution theology (that suffering is always caused by sin)",
+        "The existence of angels",
+        "The need for sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 1:1, 8; 2:3",
+      "explanation": "The book of Job most directly challenges retribution theology - the simplistic notion that suffering is always caused by sin and prosperity always results from righteousness. This theology, repeatedly articulated by Job's friends, is explicitly rejected when God declares that they 'have not spoken the truth about me, as my servant Job has' (42:7). The book's premise - that Job suffers despite being 'blameless and upright' (1:1) - directly contradicts retributive theology. This challenge doesn't extend to monotheism (option A), which the book actually affirms through God's sovereignty; nor to the existence of angels (option C), which appear in the heavenly court scenes; nor to sacrifice (option D), which Job performs. This theological correction helps resolve apparent contradictions between passages linking obedience with blessing (Deuteronomy 28) and the reality that the righteous sometimes suffer. Job demonstrates that divine-human relationships aren't based on simple transaction but on more complex purposes within God's wisdom. This challenge to retribution theology anticipates Jesus's rejection of simplistic cause-effect explanations for suffering (John 9:1-3) and prepares for New Testament teachings about suffering's potential redemptive purposes (Romans 5:3-5; 1 Peter 1:6-7). The book thus significantly refines Old Testament theology by showing that God's justice operates beyond the simplistic framework of immediate reward and punishment."
+    },
+    {
+      "id": "job-theologian-3",
+      "text": "What theological insight about God's sovereignty is revealed in the prologue of Job?",
+      "options": [
+        "God has limited control over evil",
+        "God must answer to a heavenly council",
+        "God permits Satan to act but sets boundaries",
+        "God has no interaction with spiritual beings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 1:12; 2:6",
+      "explanation": "Job's prologue reveals the profound theological insight that God permits Satan to act but sets boundaries on his activities. When Satan challenges Job's motives, God allows testing but explicitly limits its extent: 'Everything he has is in your power, but on the man himself do not lay a finger' (1:12) and later, 'he is in your hands; but you must spare his life' (2:6). This understanding rejects the notion that God has limited control over evil (option A), as God clearly maintains ultimate authority over Satan's actions. It contradicts the idea that God must answer to a heavenly council (option B), as God permits Satan's challenge but remains the sovereign decision-maker. And it certainly denies that God has no interaction with spiritual beings (option D). This theological insight helps resolve apparent contradictions between God's goodness and evil's existence by showing that evil operates only within divinely established boundaries and ultimately serves divine purposes. This balances divine sovereignty with the reality of evil in a way that neither diminishes God's power nor makes God the author of evil. This understanding anticipates New Testament teachings that Satan must obtain permission to test believers (Luke 22:31-32) and that God limits temptation to what believers can bear (1 Corinthians 10:13)."
+    },
+    {
+      "id": "job-theologian-4",
+      "text": "What theological position did Job's friends consistently advocate?",
+      "options": [
+        "God punishes the wicked and rewards the righteous",
+        "Suffering is random and has no meaning",
+        "God is absent from human affairs",
+        "Repentance has no effect on one's circumstances"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Job 4:7-9; 8:3-7; 11:13-20",
+      "explanation": "Job's friends consistently advocate retribution theology - that God predictably punishes the wicked and rewards the righteous in this life. Eliphaz confidently asserts, 'Who, being innocent, has ever perished? Where were the upright ever destroyed?' (4:7). Bildad similarly argues, 'Does God pervert justice? Does the Almighty pervert what is right?' (8:3), implying that Job's suffering must indicate guilt. Zophar adds that if Job would repent, prosperity would return (11:13-20). This position contradicts the view that suffering is random (option B), as they insist suffering is precisely targeted based on sin. It opposes the notion that God is absent (option C), as they emphasize divine involvement in human affairs. And it rejects the idea that repentance has no effect (option D), as they repeatedly urge Job to repent to restore his fortunes. This theological position helps us understand why certain biblical passages seem to promise material prosperity for obedience - they reflect a perspective that Scripture ultimately nuances and sometimes challenges. The dramatic irony is that while the friends defend God's justice, God ultimately condemns their theology (42:7), demonstrating that Scripture presents multiple theological perspectives and progressively refines them. This anticipates Jesus's correction of similar retributive thinking in passages like John 9:1-3, showing Scripture's self-critical nature."
+    },
+    {
+      "id": "job-theologian-5",
+      "text": "How does the book of Job contribute to the biblical understanding of Satan?",
+      "options": [
+        "Satan is presented as God's equal opposite",
+        "Satan is portrayed as an accuser who challenges human motives",
+        "Satan is depicted as a mythological figure without real existence",
+        "Satan is shown to be more powerful than humans but weaker than angels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 1:6-12; 2:1-7",
+      "explanation": "The book of Job significantly contributes to biblical satanology by portraying Satan (literally 'the accuser' or 'adversary') as one who challenges human motives, particularly questioning whether Job serves God from genuine devotion or merely for benefits: 'Does Job fear God for nothing?' (1:9). This portrayal contradicts the dualistic notion that Satan is God's equal opposite (option A), as Satan clearly operates under divine permission and constraints. It rejects the view that Satan is merely mythological without real existence (option C), as the narrative presents him interacting with God and affecting the physical world. And it doesn't support the hierarchy suggested in option D. This understanding helps resolve apparent contradictions in how Satan appears across Scripture, from the serpent in Genesis to the more developed adversary in later writings. Job represents a crucial stage in progressive revelation about Satan, showing him as a real spiritual being who functions as an accuser within divine constraints. This anticipates New Testament descriptions of Satan as 'the accuser of our brothers and sisters' (Revelation 12:10) and one who seeks permission to test believers (Luke 22:31). While the book doesn't present a complete demonology, it provides essential groundwork for understanding spiritual opposition within the framework of divine sovereignty."
+    },
+    {
+      "id": "job-theologian-6",
+      "text": "What is the theological significance of God speaking to Job from the whirlwind?",
+      "options": [
+        "It demonstrates God's anger toward Job",
+        "It shows God is found primarily in natural disasters",
+        "It reveals God's transcendence and mystery",
+        "It proves God's absence from human suffering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 38-41",
+      "explanation": "God speaking to Job from the whirlwind holds profound theological significance by revealing God's transcendence and mystery - the vast difference between divine and human perspective and knowledge. The whirlwind (or storm) symbolizes divine power and otherness, while God's questions to Job ('Where were you when I laid the earth's foundation?' 38:4) emphasize the limitations of human understanding before divine wisdom. This interpretation rejects the notion that the whirlwind primarily demonstrates divine anger (option A), as God engages Job intellectually rather than punitively. It contradicts the claim that God is found primarily in natural disasters (option B), as the whirlwind is a medium of communication, not God's essential nature. And it certainly doesn't suggest divine absence from suffering (option D), as God's appearance demonstrates engagement with Job's situation. This principle helps resolve apparent contradictions between God's immanence and transcendence in Scripture. The whirlwind theophany shows that while God enters into relationship with humans, divine nature and wisdom remain partially inaccessible to human comprehension. This anticipates New Testament themes of divine mystery (Romans 11:33-34) and the paradox that God is both revealed and yet not fully comprehensible. God's appearance affirms both divine sovereignty over creation and willingness to engage with human questioning."
+    },
+    {
+      "id": "job-theologian-7",
+      "text": "What theological truth does God's speech from the whirlwind emphasize?",
+      "options": [
+        "The centrality of human understanding",
+        "The divine order and complexity of creation",
+        "The temporary nature of suffering",
+        "The importance of religious ritual"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 38-41",
+      "explanation": "God's speech from the whirlwind powerfully emphasizes the theological truth of divine order and complexity in creation. Through a series of rhetorical questions about natural phenomena - from establishing the earth's measurements (38:4-6) to the behavior of wild animals (39:1-30) to the power of Behemoth and Leviathan (40:15-41:34) - God reveals creation's intricate design and divine governance. This perspective contradicts the notion that human understanding is central (option A), as the speech repeatedly highlights the limitations of human knowledge. It doesn't focus on suffering's temporary nature (option C), offering no timeline for Job's restoration. And it makes no mention of religious ritual (option D). This principle helps resolve apparent contradictions between biblical passages emphasizing human significance and those highlighting human limitations. The speech presents a theocentric rather than anthropocentric view of reality, where creation's purpose extends beyond human understanding or benefit. While humans hold a special place (reflected in God bothering to answer Job at all), we aren't creation's center. This theological perspective anticipates New Testament teachings that all creation, not just humanity, reveals divine glory (Romans 1:20) and that the natural world has value beyond human utility (Romans 8:19-22). God's speech reveals that proper theology begins with acknowledging divine wisdom and power in the created order."
+    },
+    {
+      "id": "job-theologian-8",
+      "text": "What aspect of theodicy (defense of God's goodness despite evil) does the book of Job particularly address?",
+      "options": [
+        "Evil as necessary for free will",
+        "Suffering as punishment for ancestral sin",
+        "The limitations of human understanding about divine purposes",
+        "Evil as purely illusory"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 42:1-6",
+      "explanation": "The book of Job uniquely contributes to theodicy by emphasizing the limitations of human understanding about divine purposes in suffering. Job's final response - 'Surely I spoke of things I did not understand, things too wonderful for me to know' (42:3) - encapsulates this realization. Rather than providing a philosophical explanation for suffering, God's response emphasizes the vast gap between divine and human perspective. This approach doesn't argue that evil exists for free will (option A), a concept not developed in Job. It explicitly rejects suffering as punishment for ancestral sin (option B), as Job is declared 'blameless.' And it certainly doesn't suggest evil is illusory (option D), as Job's suffering is painfully real. This principle helps resolve apparent contradictions between God's goodness and evil's reality by suggesting that the contradiction may exist primarily within our limited understanding. The book implies that from God's broader perspective, current suffering may serve purposes beyond our comprehension, without denying suffering's reality or minimizing its pain. This anticipates Isaiah's teaching that God's thoughts and ways transcend human understanding (Isaiah 55:8-9) and Paul's acknowledgment of seeing only partially now (1 Corinthians 13:12). Job thus offers not a philosophical solution to the problem of evil but a relational one - encountering God personally transforms the question itself."
+    },
+    {
+      "id": "job-theologian-9",
+      "text": "What theological position about divine justice does Elihu introduce?",
+      "options": [
+        "God's justice is arbitrary and unpredictable",
+        "Suffering can be disciplinary rather than punitive",
+        "Divine justice is suspended until the afterlife",
+        "Justice is administered by angels rather than God directly"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 32-37",
+      "explanation": "Elihu introduces the significant theological position that suffering can be disciplinary rather than merely punitive - designed to correct and educate rather than simply punish sin. He states, 'God disciplines people for their own good, to rescue them from the grave' (33:19-30) and '[God] repays everyone for what they have done; he brings on them what their conduct deserves. It is unthinkable that God would do wrong...' (34:11-12). This nuanced view transcends both Job's friends (who see suffering as purely punitive) and Job's protests. This perspective rejects the notion that divine justice is arbitrary (option A), as Elihu emphasizes God's moral consistency. It doesn't suggest justice awaits the afterlife (option C), focusing instead on God's present activity. And it doesn't delegate justice to angels (option D). This theological insight helps resolve apparent contradictions between God's justice and the suffering of the righteous by suggesting suffering may serve redemptive purposes beyond punishment. Elihu's position anticipates New Testament teachings about God disciplining those He loves (Hebrews 12:5-11) and suffering potentially producing character and hope (Romans 5:3-5). His speeches form a theological bridge between the rigid retribution theology of Job's friends and God's transcendent perspective, introducing the concept that suffering might serve formative rather than merely retributive purposes."
+    },
+    {
+      "id": "job-theologian-10",
+      "text": "What theological understanding of prayer emerges from Job's experience?",
+      "options": [
+        "Prayer should focus on praise rather than complaint",
+        "God never responds to human questioning",
+        "Honest wrestling with God is a valid form of prayer",
+        "Prayer requires formal religious language"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 7:7-21; 10:1-22; 13:20-28",
+      "explanation": "Job's experience reveals the profound theological understanding that honest wrestling with God constitutes a valid form of prayer. Throughout the book, Job directly questions God's justice (13:23-24), expresses bitter complaints (7:11), demands answers (13:22), and refuses to mask his true feelings with pious language. Remarkably, God honors this raw honesty by responding to Job while condemning the friends' conventionally pious but theologically flawed speeches (42:7). This understanding contradicts the notion that prayer should focus exclusively on praise (option A), as Job's complaints are validated. It rejects the idea that God never responds to questioning (option B), as God explicitly answers Job. And it counters the belief that prayer requires formal religious language (option D), as Job's emotionally raw expressions receive divine response. This principle helps resolve apparent tensions between biblical passages encouraging reverent prayer and those containing laments and complaints. It demonstrates that authentic relationship with God can include questioning, doubt, and even accusation when expressed from a foundation of faith. This understanding anticipates Jesus's own cry of dereliction ('My God, why have you forsaken me?' - Matthew 27:46) and Paul's teaching about the Spirit interceding through our wordless groans (Romans 8:26). Job thus affirms that genuine prayer emerges from honest engagement with God, not formulaic expressions."
+    },
+    {
+      "id": "job-theologian-11",
+      "text": "What does Job's statement \"I know that my Redeemer lives\" (Job 19:25) suggest theologically?",
+      "options": [
+        "A clearly developed doctrine of resurrection",
+        "A hope for vindication, possibly beyond death",
+        "Knowledge of the coming Messiah",
+        "An established belief in reincarnation"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 19:25-27",
+      "explanation": "Job's profound declaration 'I know that my Redeemer lives' (19:25) most accurately suggests a hope for vindication that possibly extends beyond death. In context, Job expresses confidence that someone (the 'redeemer' or 'vindicator' - Hebrew go'el) will ultimately arise to defend his cause and clear his name, even if this occurs after his death. This represents an emerging hope rather than a clearly developed resurrection doctrine (option A), as Old Testament understanding of afterlife was still developing. The passage contains ambiguities that prevent definitive interpretation as direct Messianic prophecy (option C), though Christian tradition has often read it this way retrospectively. It certainly doesn't suggest reincarnation (option D), which contradicts biblical theology. This theological perspective helps resolve apparent tensions between the Old Testament's limited afterlife references and the New Testament's developed resurrection theology. Job's statement represents a significant theological moment where personal faith pushes against the boundaries of established understanding, reaching toward a conviction that God's justice must ultimately prevail even if death intervenes. This anticipates later biblical development of resurrection hope in passages like Daniel 12:2, and ultimately finds fulfillment in New Testament teaching about Christ as both redeemer and resurrection guarantor (1 Corinthians 15:20-22). The passage demonstrates how faith sometimes intuitively grasps truths not yet fully revealed - a pattern seen throughout redemptive history."
+    },
+    {
+      "id": "job-theologian-12",
+      "text": "What theological insight about wisdom is presented in Job 28?",
+      "options": [
+        "Wisdom is attainable through intellectual effort",
+        "Wisdom is reserved only for religious leaders",
+        "Wisdom is found in nature rather than revelation",
+        "Wisdom belongs to God and is inaccessible except as God reveals it"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Job 28:12-28",
+      "explanation": "Job 28 presents the profound theological insight that wisdom ultimately belongs to God and remains inaccessible to humans except as God chooses to reveal it. This poetic chapter begins by describing humanity's remarkable ability to mine precious metals from deep within the earth, yet concludes that wisdom proves more elusive: 'God understands the way to it and he alone knows where it dwells' (28:23). The chapter culminates with the revelation that human wisdom consists in fearing God: 'The fear of the Lord—that is wisdom' (28:28). This perspective rejects the notion that wisdom is attainable through purely intellectual effort (option A), as the text explicitly states that wisdom 'cannot be found in the land of the living' (28:13) despite human searching. It's not reserved only for religious leaders (option B), as the text addresses humans generally. And it's not primarily found in nature (option C), though nature testifies to God's wisdom. This theological principle helps resolve apparent contradictions between passages praising human wisdom and those emphasizing its limitations. It suggests that while humans may acquire knowledge and skill, ultimate wisdom about life's deepest questions - including suffering's purpose - remains with God. This anticipates New Testament teachings about Christ as the embodiment of God's wisdom (1 Corinthians 1:24, 30) and James's instruction to request wisdom from God (James 1:5). Job 28 thus profoundly articulates wisdom theology's central premise: true wisdom begins with proper relationship to God rather than mere intellectual achievement."
+    },
+    {
+      "id": "job-theologian-13",
+      "text": "What theological perspective on the natural world is presented in God's speeches?",
+      "options": [
+        "Nature is chaotic and beyond divine control",
+        "Nature exists primarily for human use",
+        "The natural world has value and purpose independent of humanity",
+        "Nature is illusory and temporary"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 38-41",
+      "explanation": "God's speeches from the whirlwind present the profound theological perspective that the natural world has value and purpose independent of humanity. Throughout these chapters, God describes aspects of creation that exist beyond human utility or even observation - from the storehouses of snow (38:22) to the mountain goats giving birth (39:1-4) to the untamable Behemoth and Leviathan (40-41). God celebrates these elements of creation without reference to their usefulness to humans. This understanding contradicts the notion that nature is chaotic (option A), as God emphasizes creation's order and divine management. It challenges anthropocentric views that nature exists primarily for human use (option B), presenting instead a theocentric creation where many elements serve God's purposes apart from human benefit. And it certainly doesn't suggest nature is illusory (option D), as God celebrates its concrete reality. This theological perspective helps resolve apparent tensions between biblical passages emphasizing human dominion and those celebrating creation's intrinsic value. It suggests that while humans have a special role in creation, we aren't its exclusive purpose or sole focus of divine care. This anticipates New Testament teachings about God's care for seemingly insignificant creatures (Matthew 6:26-30) and creation's eager anticipation of redemption (Romans 8:19-22). God's speeches thus present a remarkably non-anthropocentric theology of nature that challenges human-centered interpretations of the cosmos while affirming divine sovereignty over all created reality."
+    },
+    {
+      "id": "job-theologian-14",
+      "text": "What theological significance might be found in God's description of Behemoth and Leviathan?",
+      "options": [
+        "They represent demonic forces that God cannot control",
+        "They are powerful creatures that demonstrate God's might in creation",
+        "They are mythological creatures showing the Bible's incorporation of pagan beliefs",
+        "They symbolize foreign nations that threatened Israel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 40:15-41:34",
+      "explanation": "God's elaborate descriptions of Behemoth and Leviathan carry profound theological significance as powerful creatures that demonstrate God's might in creation. God presents these creatures - whether literal animals (possibly hippopotamus and crocodile) or enhanced literary depictions - as exhibits of divine creative power and sovereignty. God explicitly declares ownership over Behemoth ('which I made' - 40:15) and describes Leviathan as ultimately submissive to divine authority despite being untamable by humans. This understanding rejects the notion that they represent uncontrollable demonic forces (option A), as God clearly asserts sovereignty over them. While they may incorporate imagery from Ancient Near Eastern mythology, the text transforms such references to serve monotheistic theology rather than endorsing pagan beliefs (contradicting option C). And they don't primarily symbolize threatening nations (option D), though such applications developed in later apocalyptic literature. This theological presentation helps resolve apparent contradictions between biblical passages emphasizing creation's orderliness and those acknowledging its fearsome aspects. These creatures represent the untamed, even dangerous elements of creation that, while beyond human control, remain under divine authority. God's point to Job is profound: if Job cannot control these mighty creatures, how can he comprehend or challenge the Creator who made and governs them? This perspective anticipates later biblical affirmations that even chaotic or threatening forces ultimately serve divine purposes (Psalm 74:14; Isaiah 27:1; Revelation 13:1-10), placing all reality - even its most intimidating elements - under God's sovereign rule."
+    },
+    {
+      "id": "job-theologian-15",
+      "text": "What theological understanding of divine justice emerges at the conclusion of Job?",
+      "options": [
+        "Righteousness is always rewarded materially in this life",
+        "God's justice operates beyond human comprehension but is real",
+        "Justice is primarily eschatological rather than temporal",
+        "Divine justice is ultimately arbitrary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 42:7-17",
+      "explanation": "The conclusion of Job presents the profound theological understanding that God's justice operates beyond human comprehension but is nonetheless real. While Job ultimately receives restoration, this comes only after God's lengthy speeches emphasizing the limits of human understanding (38-41) and Job's acknowledgment that he spoke of things beyond his comprehension (42:3). Even Job's restoration doesn't fully explain his prior suffering; rather, it affirms that God's justice ultimately prevails in ways humans may not fully grasp. This understanding rejects the simplistic view that righteousness is always rewarded materially in this life (option A), which the book systematically dismantles through Job's innocent suffering. It doesn't limit justice to eschatological fulfillment (option C), as the book focuses on present divine governance. And it certainly denies that divine justice is arbitrary (option D), affirming instead that it follows a higher wisdom. This theological perspective helps resolve apparent contradictions between biblical promises of blessing and observable reality by suggesting that divine justice operates according to wisdom transcending human understanding. The book ultimately presents a theology of trust rather than explanation - confidence in God's character even when His ways remain mysterious. This anticipates New Testament teachings about 'the depth of the riches of the wisdom and knowledge of God' and the inscrutable nature of His judgments (Romans 11:33-34). Job thus presents a sophisticated theology that maintains divine justice while acknowledging its operation beyond full human comprehension."
+    },
+    {
+      "id": "job-theologian-16",
+      "text": "How does the book of Job contribute to biblical anthropology (understanding of human nature)?",
+      "options": [
+        "Humans are primarily rational beings",
+        "Humans are morally perfectible",
+        "Humans are finite creatures with limited understanding before an infinite God",
+        "Humans are inherently evil and corrupt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 38:1-42:6",
+      "explanation": "Job profoundly contributes to biblical anthropology by emphasizing that humans are finite creatures with limited understanding before an infinite God. This emerges powerfully in God's speeches from the whirlwind, which overwhelm Job with questions he cannot answer about creation's complexities, and culminates in Job's confession: 'I have uttered what I did not understand, things too wonderful for me, which I did not know' (42:3). This anthropological perspective rejects the notion that humans are primarily rational beings (option A) capable of comprehending all reality through reason. It contradicts the view that humans are morally perfectible (option B), as even righteous Job must ultimately acknowledge his limitations. And it doesn't characterize humans as inherently evil (option D), as Job is repeatedly affirmed as 'blameless and upright' (1:1). This perspective helps resolve apparent contradictions between biblical passages celebrating human dignity and those emphasizing human limitation. Job teaches that human finitude is not a moral flaw but a created reality - the proper human position is not sinfulness but creatureliness. Our limits reflect our status as creatures rather than Creator. This anthropology anticipates New Testament teachings about seeing 'through a glass, darkly' (1 Corinthians 13:12) and Paul's rebuke to those who question God: 'Who are you, O man, to answer back to God?' (Romans 9:20). Job thus articulates a theological anthropology centered on the creature-Creator distinction, presenting human limitation not as something to transcend but as a reality to accept in proper relationship with God."
+    },
+    {
+      "id": "job-theologian-17",
+      "text": "What theological paradigm shift does Job experience through his suffering?",
+      "options": [
+        "From believing in God to atheism",
+        "From knowing about God to encountering God directly",
+        "From monotheism to polytheism",
+        "From hope in this life to hope only in the afterlife"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Job 42:5",
+      "explanation": "Job experiences a profound theological paradigm shift from intellectual knowledge about God to direct personal encounter with God. He powerfully articulates this transformation: 'My ears had heard of you but now my eyes have seen you' (42:5). This represents not a change in belief content but a deepening of relational knowledge - from theological proposition to personal encounter. This understanding rejects the notion that Job moved from belief to atheism (option A), as he consistently maintains faith in God despite his questioning. It certainly doesn't suggest a shift toward polytheism (option C), as the book firmly maintains monotheism throughout. And it doesn't indicate abandonment of earthly hope for exclusively afterlife focus (option D), as Job's restoration occurs in this life. This paradigm shift helps resolve apparent contradictions between biblical passages emphasizing theological knowledge and those prioritizing direct divine encounter. Job demonstrates that intellectual understanding of God, while valuable, remains incomplete without personal relationship. His suffering becomes the context for deeper divine encounter - suggesting that suffering, while not good in itself, can sometimes serve as the crucible for spiritual transformation. This theological journey anticipates New Testament emphasis on knowing Christ personally rather than merely knowing about Him (Philippians 3:8-10). Job thus presents a profound spiritual progression from secondhand religious knowledge to firsthand divine encounter - revealing that theological correctness alone proves insufficient without personal relationship with the living God."
+    },
+    {
+      "id": "job-theologian-18",
+      "text": "How does the book of Job relate to covenant theology in the rest of the Old Testament?",
+      "options": [
+        "It reinforces the covenant promises of Deuteronomy",
+        "It operates outside the covenant framework, dealing with universal human questions",
+        "It redefines the covenant in purely spiritual terms",
+        "It rejects covenant theology entirely"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Entire book",
+      "explanation": "The book of Job distinctively operates outside the typical Israelite covenant framework, addressing universal human questions about suffering, divine justice, and the human-divine relationship. Unlike most Old Testament books, Job contains virtually no references to Israel's covenant history, law, or distinctive religious practices. Set in the land of Uz with a non-Israelite protagonist, it explores theological questions applicable to all humanity. This perspective doesn't reinforce Deuteronomic covenant promises (option A) linking obedience with blessing and disobedience with cursing - indeed, it challenges such a mechanical understanding by presenting a righteous man who suffers extensively. It doesn't redefine the covenant spiritually (option C), as it simply doesn't address covenant theology directly. And it certainly doesn't reject covenant theology (option D), merely operating in a different theological framework. This distinctive approach helps resolve apparent tensions between covenant-specific texts and the Bible's universal elements. Job demonstrates that alongside Israel's particular covenant relationship with God stands a broader divine engagement with all humanity based on creation rather than covenant. This theological perspective anticipates New Testament universalizing of God's redemptive purposes beyond Israel to all nations. The book thus makes a unique contribution to biblical theology by addressing fundamental questions of human existence from outside the specifically Israelite framework, showing that divine wisdom speaks not only to covenant insiders but to universal human experience."
+    },
+    {
+      "id": "job-theologian-19",
+      "text": "What theological perspective on intercessory prayer is presented at the end of Job?",
+      "options": [
+        "Prayer for others is ineffective",
+        "Only the prayers of the righteous are effective",
+        "The one who has suffered can effectively intercede for others",
+        "Prayer should focus on personal needs rather than intercession"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 42:7-9",
+      "explanation": "The conclusion of Job presents the profound theological perspective that the one who has suffered can effectively intercede for others. God specifically instructs Job's friends to ask Job to pray for them: 'My servant Job will pray for you, and I will accept his prayer and not deal with you according to your folly' (42:8). Remarkably, the very man who experienced immense suffering becomes the intercessor whose prayers spare his friends from judgment. This understanding rejects the notion that prayer for others is ineffective (option A), as God explicitly states He will accept Job's intercession. While Job is indeed righteous, the text doesn't suggest effectiveness depends primarily on the intercessor's righteousness (option B) but rather on Job's unique position as one who has suffered and been vindicated. And it certainly doesn't suggest prayer should focus on personal needs (option D), as Job's final recorded act is intercessory. This theological principle helps resolve apparent tensions between suffering and spiritual purpose by suggesting that personal suffering may equip believers for unique intercessory ministry. Having experienced God's restoration, Job can effectively mediate that grace to others. This perspective anticipates Christ's perfect intercessory role as the suffering servant who 'always lives to intercede' for believers (Hebrews 7:25) and Paul's teaching that we can comfort others with the comfort we ourselves have received (2 Corinthians 1:3-4). Job thus presents suffering not merely as something to endure but potentially as preparation for unique spiritual service."
+    },
+    {
+      "id": "job-theologian-20",
+      "text": "What theological understanding of restoration is presented in the epilogue of Job?",
+      "options": [
+        "Restoration is always immediate if faith is sufficient",
+        "Material restoration is guaranteed for the righteous",
+        "God's restoration surpasses what was lost, but doesn't erase the reality of suffering",
+        "Restoration is purely spiritual with no material component"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Job 42:10-17",
+      "explanation": "The epilogue of Job presents the profound theological understanding that God's restoration surpasses what was lost, but doesn't erase the reality of suffering. Job receives 'twice as much as he had before' (42:10) - double the livestock, ten new children, and prolonged life. Yet this abundance doesn't undo his suffering; his original children remain dead, and the scars of his experience undoubtedly remain. This nuanced perspective rejects the prosperity gospel notion that restoration is automatic and immediate with sufficient faith (option A), as Job endured prolonged suffering despite his righteousness. It contradicts the claim that material restoration is guaranteed for all righteous sufferers (option B), as Job's case doesn't establish a universal promise. And it denies that restoration is purely spiritual (option D), as Job's restoration includes substantial material blessing. This theological principle helps resolve apparent contradictions between biblical promises of blessing and the persistent reality of suffering. It suggests that while God can restore beyond what was lost, restoration doesn't typically erase suffering's reality but rather incorporates it into a larger story of divine grace. This understanding anticipates the New Testament's transformation of suffering into resurrection - not erasing the crucifixion but transcending it with greater glory. Even Christ's resurrected body bears nail prints (John 20:27). Job thus presents a theologically sophisticated view of restoration that acknowledges both divine abundance and the enduring reality of life's hardships, offering hope without denying suffering's genuine impact."
+    }
+  ]
+}

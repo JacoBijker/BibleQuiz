@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-theo-001",
+      "text": "What theological tension exists between God's immutability (unchangeableness) and biblical descriptions of God's emotional responses to human actions?",
+      "options": [
+        "God's eternal nature remains constant while expressing relational responses within time",
+        "God literally changes emotions, contradicting immutability doctrine",
+        "All emotional language is purely metaphorical with no real divine experience",
+        "The Bible presents two incompatible concepts of God's nature"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Malachi 3:6; Numbers 23:19; Genesis 6:6; 1 Samuel 15:11"
+    },
+    {
+      "id": "cont-theo-002",
+      "text": "How do biblical statements about God's omniscience conflict with passages describing God as testing or learning from human behavior?",
+      "options": [
+        "God's testing serves human development rather than divine knowledge acquisition",
+        "God's knowledge is limited and grows through human interaction",
+        "These passages prove God is not truly omniscient",
+        "The Bible contains irreconcilable views of divine knowledge"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Psalm 139:1-4; Genesis 22:12; Deuteronomy 8:2; 2 Chronicles 32:31"
+    },
+    {
+      "id": "cont-theo-003",
+      "text": "What contradiction appears between God's omnipresence and biblical descriptions of localized divine presence in theophanies and temple dwelling?",
+      "options": [
+        "God accommodates human perception through localized manifestations while remaining omnipresent",
+        "God is not truly omnipresent but moves from place to place",
+        "Temple presence contradicts the doctrine of divine omnipresence",
+        "The Bible teaches both limited and unlimited divine presence inconsistently"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 8:27; Exodus 3:1-6; 2 Chronicles 7:1-3; Acts 17:24-28"
+    },
+    {
+      "id": "cont-theo-004",
+      "text": "How does the doctrine of divine simplicity (God has no parts) conflict with biblical descriptions of God's complex emotional and relational attributes?",
+      "options": [
+        "Divine simplicity refers to essence while complexity appears in God's relational expressions",
+        "The Bible contradicts philosophical theology about God's simplicity",
+        "God truly has emotional parts that change and develop",
+        "Classical theology and biblical descriptions are fundamentally incompatible"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 6:4; John 4:24; Hosea 11:8-9; Jeremiah 31:20"
+    },
+    {
+      "id": "cont-theo-005",
+      "text": "What tension exists between God's eternal decisions and biblical passages showing temporal divine responses to changing circumstances?",
+      "options": [
+        "God's eternal plan accommodates genuine temporal interactions without compromising sovereignty",
+        "God makes new decisions in response to human choices",
+        "Biblical temporality contradicts divine eternality",
+        "The Bible presents two irreconcilable views of divine decision-making"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ephesians 1:4; Isaiah 46:9-10; Jonah 3:10; Jeremiah 18:7-10"
+    },
+    {
+      "id": "cont-theo-006",
+      "text": "How do biblical statements about God's unconditional love conflict with passages describing conditional divine blessing and curse?",
+      "options": [
+        "God's essential love remains constant while covenant blessings operate conditionally",
+        "God's love is genuinely conditional based on human behavior",
+        "Conditional passages contradict the doctrine of unconditional divine love",
+        "The Bible contains contradictory teachings about divine love"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 John 4:8; Romans 8:38-39; Deuteronomy 28:1-2,15; Malachi 1:2-3"
+    },
+    {
+      "id": "cont-theo-007",
+      "text": "What theological problem arises between God's perfect justice and divine mercy that overlooks or forgives sin?",
+      "options": [
+        "Justice and mercy unite in Christ's atoning work satisfying both divine attributes",
+        "God must choose between justice and mercy, creating internal conflict",
+        "Divine mercy contradicts perfect justice by excusing sin",
+        "The Bible presents incompatible views of divine justice and mercy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 3:25-26; Psalm 85:10; Exodus 34:6-7; Isaiah 53:5"
+    },
+    {
+      "id": "cont-theo-008",
+      "text": "How does divine sovereignty conflict with biblical teachings about genuine human responsibility and moral choice?",
+      "options": [
+        "God's sovereignty operates through rather than against genuine human agency",
+        "Human freedom limits God's sovereignty in moral decisions",
+        "Divine sovereignty makes human responsibility impossible",
+        "The Bible teaches both determinism and free will contradictorily"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Acts 4:27-28; Philippians 2:12-13; Romans 9:19-21; Deuteronomy 30:19"
+    },
+    {
+      "id": "cont-theo-009",
+      "text": "What contradiction exists between predestination doctrines and biblical urgency in evangelistic appeals to human response?",
+      "options": [
+        "Predestination operates through rather than despite human proclamation and response",
+        "Evangelistic urgency contradicts predestination doctrine",
+        "Human preaching is unnecessary if God predestines salvation",
+        "The Bible contradicts itself about divine election and human response"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Romans 8:29-30; 2 Timothy 2:10; Acts 17:30; 2 Peter 3:9"
+    },
+    {
+      "id": "cont-theo-010",
+      "text": "How do substitutionary atonement theories conflict with moral influence theories of Christ's death in biblical teaching?",
+      "options": [
+        "Christ's death accomplishes both substitutionary payment and moral transformation",
+        "The Bible teaches only substitutionary atonement",
+        "Moral influence theory contradicts substitutionary teaching",
+        "Scripture presents incompatible atonement theories"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Corinthians 5:21; 1 Peter 2:24; 1 John 2:2; 2 Corinthians 5:14-15"
+    }
+  ]
+}

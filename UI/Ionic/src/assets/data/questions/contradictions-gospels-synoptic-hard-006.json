@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-gos-syn-h-051",
+      "text": "How does the Syriac Peshitta's handling of synoptic variations in the Sermon on the Mount (Matthew 5-7 vs Luke 6) challenge assumptions about early manuscript uniformity?",
+      "options": [
+        "The Peshitta harmonizes differences through careful theological editing, suggesting active manuscript management",
+        "Syriac translations simply follow Greek variants without independent editorial decisions",
+        "The Peshitta preserves original Aramaic substratum that predates Greek composition",
+        "Syrian manuscript traditions show no awareness of synoptic problem complexities"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:1-7:29; Luke 6:17-49; Syriac Peshitta manuscript tradition"
+    },
+    {
+      "id": "cont-gos-syn-h-052",
+      "text": "What do Latin Vulgate manuscript variants in the resurrection accounts reveal about Jerome's editorial approach to synoptic differences?",
+      "options": [
+        "Jerome systematically harmonized discrepancies to create theological coherence",
+        "The Vulgate preserves Old Latin diversity without editorial intervention",
+        "Jerome ignored synoptic problems entirely, focusing only on translation accuracy",
+        "Vulgate manuscripts show later scribal harmonization rather than Jerome's work"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 28:1-20; Mark 16:1-20; Luke 24:1-53; Jerome's Vulgate editorial principles"
+    },
+    {
+      "id": "cont-gos-syn-h-053",
+      "text": "How do Gothic translation choices in Codex Argenteus illuminate early Christian attitudes toward synoptic narrative consistency?",
+      "options": [
+        "Gothic translations reveal theological priorities that shaped manuscript transmission patterns",
+        "The Gothic version simply follows Greek manuscripts without interpretive choices",
+        "Codex Argenteus shows no awareness of synoptic differences or their implications",
+        "Gothic translations are too fragmentary to provide reliable evidence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Codex Argenteus; Gothic Bible translation methodology; Synoptic gospel differences"
+    },
+    {
+      "id": "cont-gos-syn-h-054",
+      "text": "What does the Armenian manuscript tradition reveal about Eastern Christian approaches to synoptic gospel harmonization?",
+      "options": [
+        "Armenian manuscripts show sophisticated awareness of synoptic problems and developed solutions",
+        "Eastern Christian traditions ignored synoptic differences entirely",
+        "Armenian translations follow Byzantine text types without independent analysis",
+        "The Armenian church rejected synoptic gospels in favor of gospel harmonies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Armenian manuscript tradition; Eastern Christian textual criticism; Synoptic problem awareness"
+    },
+    {
+      "id": "cont-gos-syn-h-055",
+      "text": "How does the Georgian manuscript tradition's treatment of synoptic parallels reflect Caucasian Christian theological priorities?",
+      "options": [
+        "Georgian manuscripts reveal regional theological emphases that influenced textual choices",
+        "Caucasian Christians simply copied Greek texts without theological interpretation",
+        "The Georgian tradition shows no awareness of synoptic differences",
+        "Georgian manuscripts are too late to provide insight into early Christian attitudes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Georgian manuscript tradition; Caucasian Christianity; Synoptic gospel textual transmission"
+    },
+    {
+      "id": "cont-gos-syn-h-056",
+      "text": "What do Ethiopic manuscript variants in synoptic passion narratives suggest about African Christian textual consciousness?",
+      "options": [
+        "Ethiopic manuscripts demonstrate active engagement with textual problems and theological solutions",
+        "African Christian traditions passively received texts without critical evaluation",
+        "The Ethiopic church rejected synoptic gospels for other gospel texts",
+        "Ethiopian manuscripts are too dependent on Arabic sources to be significant"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ethiopic manuscript tradition; African Christianity; Passion narrative synoptic differences"
+    },
+    {
+      "id": "cont-gos-syn-h-057",
+      "text": "How do Old Latin manuscript families (Afra, Europaea, Itala) handle synoptic differences differently, revealing varied early Christian approaches?",
+      "options": [
+        "Different Old Latin families show distinct strategies for managing synoptic tensions",
+        "All Old Latin manuscripts handle synoptic problems identically",
+        "Pre-Vulgate Latin traditions show no awareness of synoptic difficulties",
+        "Old Latin manuscripts are too corrupt to provide reliable evidence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Old Latin manuscript families; Pre-Vulgate textual diversity; Synoptic problem management"
+    },
+    {
+      "id": "cont-gos-syn-h-058",
+      "text": "What does Tatian's Diatessaron reveal about second-century Christian comfort levels with synoptic narrative diversity?",
+      "options": [
+        "The Diatessaron's popularity suggests early Christian preference for harmonized rather than diverse accounts",
+        "Tatian's harmony was rejected by mainstream Christianity, showing acceptance of diversity",
+        "The Diatessaron preserves synoptic differences without attempting harmonization",
+        "Second-century Christians were unaware of synoptic problems requiring solutions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Tatian's Diatessaron; Second-century Christian attitudes; Gospel harmony vs. diversity"
+    },
+    {
+      "id": "cont-gos-syn-h-059",
+      "text": "How do Gnostic gospel parallels to synoptic material challenge assumptions about orthodox textual transmission superiority?",
+      "options": [
+        "Gnostic texts sometimes preserve earlier textual forms than canonical manuscripts",
+        "All Gnostic gospel material represents later corruption of orthodox texts",
+        "Gnostic gospels have no relationship to synoptic gospel traditions",
+        "Orthodox transmission always preserved more accurate textual forms"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Gnostic gospel parallels; Orthodox vs. heterodox textual transmission; Synoptic material preservation"
+    },
+    {
+      "id": "cont-gos-syn-h-060",
+      "text": "What do apocryphal gospel relationships to synoptic traditions reveal about early Christian attitudes toward textual authority and innovation?",
+      "options": [
+        "Apocryphal gospels show that early Christians felt free to adapt and expand synoptic material creatively",
+        "All apocryphal material represents complete independence from synoptic traditions",
+        "Early Christians strictly separated canonical from non-canonical material without cross-influence",
+        "Apocryphal gospels prove that synoptic gospels were unknown in early Christianity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Apocryphal gospel literature; Early Christian textual creativity; Synoptic tradition influence"
+    }
+  ]
+}

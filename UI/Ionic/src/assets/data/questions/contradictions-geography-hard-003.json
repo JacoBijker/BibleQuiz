@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-geography",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-geog-hard-021",
+      "text": "How does the Mesopotamian river system knowledge documented in cuneiform texts challenge biblical hydrological accuracy, particularly regarding the four rivers of Eden?",
+      "options": [
+        "Ancient Mesopotamian geographical texts demonstrate sophisticated understanding of regional hydrology that contradicts the Eden river system's geographical impossibility",
+        "The Eden rivers represent theological symbolism rather than geographical reality, making comparison with historical hydrological knowledge irrelevant",
+        "Both ancient Mesopotamian and biblical texts show similar limitations in geographical knowledge, indicating contemporary understanding levels",
+        "The four rivers of Eden can be identified with actual Mesopotamian waterways when accounting for ancient geographical nomenclature changes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 2:10-14; Mesopotamian geographical texts; Ancient Near Eastern hydrology"
+    },
+    {
+      "id": "cont-geog-hard-022",
+      "text": "What contradiction emerges between ancient mountain range identification methods and biblical elevation descriptions, particularly regarding Mount Sinai's location?",
+      "options": [
+        "Ancient geographical surveying techniques and topographical knowledge contradict biblical descriptions of Sinai's accessibility and environmental conditions",
+        "The biblical Mount Sinai represents a composite of various sacred mountain traditions rather than a specific geographical location",
+        "Archaeological evidence supports multiple possible Sinai locations, validating the biblical geographical descriptions",
+        "Ancient mountain identification relied primarily on religious significance rather than geographical accuracy, explaining the discrepancies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 19:1-25; Ancient topographical surveys; Archaeological mountain identification"
+    },
+    {
+      "id": "cont-geog-hard-023",
+      "text": "How does Egyptian desert geographical knowledge challenge biblical wilderness accuracy, particularly regarding the Israelites' 40-year wandering route?",
+      "options": [
+        "Egyptian geographical records demonstrate detailed knowledge of Sinai Peninsula topography that makes the biblical wandering route geographically implausible",
+        "The 40-year wilderness period represents theological symbolism rather than historical geography, making route verification impossible",
+        "Both Egyptian and biblical geographical knowledge show similar limitations in desert navigation and topographical accuracy",
+        "Egyptian desert maps can be reconciled with biblical descriptions when accounting for ancient seasonal migration patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 33:1-49; Egyptian geographical texts; Sinai Peninsula archaeology"
+    },
+    {
+      "id": "cont-geog-hard-024",
+      "text": "What geographical contradiction exists between ancient coastal geographical mapping and biblical maritime descriptions, particularly regarding Jonah's Tarshish voyage?",
+      "options": [
+        "Ancient Mediterranean navigational knowledge and coastal mapping contradict biblical descriptions of maritime distances and sailing conditions",
+        "The Tarshish voyage represents prophetic literature's symbolic geography rather than historical maritime accuracy",
+        "Both ancient and biblical geographical knowledge reflect contemporary limitations in long-distance maritime understanding",
+        "Archaeological evidence of ancient shipping routes supports the geographical plausibility of the Tarshish voyage description"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jonah 1:1-3; Ancient Mediterranean navigation; Maritime archaeological evidence"
+    },
+    {
+      "id": "cont-geog-hard-025",
+      "text": "How does Mesopotamian urban geographical planning challenge biblical city location accuracy, particularly regarding Babylon's description in biblical texts?",
+      "options": [
+        "Archaeological excavations and Mesopotamian urban planning records contradict biblical descriptions of Babylon's size, layout, and geographical features",
+        "Biblical Babylon represents composite imagery from various ancient cities rather than accurate geographical description of historical Babylon",
+        "Both Mesopotamian and biblical sources show similar exaggeration in describing urban geographical features and city specifications",
+        "The biblical descriptions of Babylon can be harmonized with archaeological evidence when accounting for different historical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Revelation 18:1-24; Mesopotamian urban planning; Babylon archaeological excavations"
+    },
+    {
+      "id": "cont-geog-hard-026",
+      "text": "What contradiction emerges between ancient road geographical systems and biblical travel route accuracy, particularly regarding Paul's missionary journeys?",
+      "options": [
+        "Roman road engineering and ancient geographical surveys contradict biblical descriptions of travel times, distances, and route accessibility",
+        "Paul's missionary journeys prioritized theological significance over geographical accuracy, explaining route description discrepancies",
+        "Both Roman and biblical geographical knowledge reflect similar limitations in accurate distance measurement and travel time calculation",
+        "Archaeological evidence of Roman road networks supports the geographical accuracy of Paul's recorded missionary journey routes"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 13-28; Roman road systems; Ancient travel route documentation"
+    },
+    {
+      "id": "cont-geog-hard-027",
+      "text": "How does Egyptian trade geographical networks challenge biblical commercial route descriptions, particularly regarding Solomon's trade relationships?",
+      "options": [
+        "Egyptian commercial geographical records and archaeological trade evidence contradict biblical descriptions of Solomon's trade route accessibility and commercial capacity",
+        "Solomon's trade descriptions represent idealized royal propaganda rather than accurate geographical commercial reality",
+        "Both Egyptian and biblical sources show similar exaggeration in describing ancient commercial geographical networks and trade capabilities",
+        "Archaeological discoveries of ancient trade goods support the geographical accuracy of biblical descriptions of Solomonic commercial networks"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 9:26-28; Egyptian trade records; Ancient commercial archaeology"
+    },
+    {
+      "id": "cont-geog-hard-028",
+      "text": "What geographical contradiction exists between ancient climate geographical patterns and biblical environmental accuracy, particularly regarding agricultural descriptions?",
+      "options": [
+        "Paleoclimatological evidence and ancient agricultural records contradict biblical descriptions of regional climate patterns and agricultural productivity",
+        "Biblical agricultural descriptions represent theological idealization rather than accurate geographical environmental conditions",
+        "Both ancient scientific and biblical sources show similar limitations in understanding long-term climate geographical patterns",
+        "Archaeological botanical evidence supports biblical descriptions of ancient Near Eastern agricultural geography and climate conditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 8:7-9; Paleoclimatological data; Ancient agricultural evidence"
+    },
+    {
+      "id": "cont-geog-hard-029",
+      "text": "How does Mesopotamian agricultural geographical zones challenge biblical farming location accuracy, particularly regarding the Promised Land's fertility descriptions?",
+      "options": [
+        "Mesopotamian agricultural records and soil analysis contradict biblical descriptions of Promised Land agricultural geographical zones and productivity levels",
+        "The Promised Land's fertility represents theological promise rather than accurate geographical agricultural assessment",
+        "Both Mesopotamian and biblical agricultural knowledge reflect contemporary limitations in soil science and agricultural geographical understanding",
+        "Archaeological evidence of ancient Palestinian agriculture supports biblical descriptions of the land's geographical farming potential"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Numbers 13:23-27; Mesopotamian agricultural texts; Palestinian soil analysis"
+    },
+    {
+      "id": "cont-geog-hard-030",
+      "text": "What contradiction emerges between ancient mineral geographical deposits and biblical resource location accuracy, particularly regarding Solomon's mining operations?",
+      "options": [
+        "Geological surveys and ancient mining records contradict biblical descriptions of mineral geographical deposits and mining accessibility in Solomonic territories",
+        "Solomon's mining descriptions represent royal administrative exaggeration rather than accurate geographical resource assessment",
+        "Both ancient geological and biblical knowledge show similar limitations in understanding mineral geographical distribution and mining potential",
+        "Archaeological evidence of ancient mining operations supports biblical descriptions of mineral resources and geographical mining locations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Kings 9:26-28; Ancient mining archaeology; Geological surveys of ancient Palestine"
+    }
+  ]
+}

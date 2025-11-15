@@ -1,0 +1,286 @@
+{
+  "bookId": "haggai",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "haggai-theologian-1",
+      "text": "What theological concept is reinforced by the repeated phrase \"Thus says the LORD of hosts\" in Haggai?",
+      "options": [
+        "Divine revelation",
+        "Divine authority",
+        "Divine omniscience",
+        "Divine omnipresence"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Throughout Haggai",
+      "explanation": "The repeated phrase 'Thus says the LORD of hosts' underscores divine authority, emphasizing that the message comes directly from God. This phrase establishes the prophet's words as carrying the weight of divine command, reinforcing the theological principle of God's sovereign authority over His people and creation."
+    },
+    {
+      "id": "haggai-theologian-2",
+      "text": "What theological principle is illustrated by God withholding agricultural blessing because of the unbuilt temple?",
+      "options": [
+        "Retributive justice",
+        "Covenant conditionality",
+        "Divine sovereignty",
+        "Sacrificial atonement"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 1:5-11",
+      "explanation": "God withholding agricultural blessings due to the unbuilt temple illustrates covenant conditionality. This principle highlights the reciprocal relationship between God and His people, where blessings are contingent upon obedience to His commands, as seen in the Mosaic Covenant."
+    },
+    {
+      "id": "haggai-theologian-3",
+      "text": "How does Haggai's message about rebuilding the temple relate to covenant theology?",
+      "options": [
+        "It emphasizes the New Covenant replacing the Old",
+        "It demonstrates the permanence of the Abrahamic Covenant",
+        "It reinforces the conditional nature of the Mosaic Covenant",
+        "It introduces the concept of the Davidic Covenant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 1:1-15",
+      "explanation": "Haggai's message about rebuilding the temple reinforces the conditional nature of the Mosaic Covenant. The people's obedience to rebuild the temple is tied to their covenantal blessings, demonstrating the ongoing relevance of covenant faithfulness."
+    },
+    {
+      "id": "haggai-theologian-4",
+      "text": "What theological significance does the phrase \"I am with you\" have in Haggai 1:13?",
+      "options": [
+        "It emphasizes God's omnipresence",
+        "It reaffirms the covenant relationship",
+        "It suggests divine indwelling",
+        "It promises military protection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 1:13",
+      "explanation": "The phrase 'I am with you' in Haggai 1:13 reaffirms the covenant relationship between God and His people. It serves as a divine assurance of His presence and support, encouraging the people to fulfill their covenantal obligations."
+    },
+    {
+      "id": "haggai-theologian-5",
+      "text": "How does Haggai's teaching about holiness and uncleanness relate to ritual purity laws?",
+      "options": [
+        "It abolishes the ritual purity system",
+        "It intensifies ritual requirements",
+        "It illustrates the asymmetric nature of holiness and uncleanness",
+        "It transfers ritual purity from objects to persons"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:11-14",
+      "explanation": "Haggai's teaching on holiness and uncleanness illustrates the asymmetric nature of ritual purity. Holiness is not easily transferable, whereas uncleanness spreads more readily, emphasizing the need for intentional sanctification and obedience."
+    },
+    {
+      "id": "haggai-theologian-6",
+      "text": "What theological concept is represented by God's ownership of silver and gold in Haggai 2:8?",
+      "options": [
+        "Divine providence",
+        "Divine sovereignty",
+        "Divine omnipotence",
+        "Divine omniscience"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:8",
+      "explanation": "God's ownership of silver and gold in Haggai 2:8 represents divine sovereignty. It underscores that all resources ultimately belong to God, who directs their use according to His purposes."
+    },
+    {
+      "id": "haggai-theologian-7",
+      "text": "How does the prophet's use of \"consider\" (\"set your heart on\") function theologically in Haggai?",
+      "options": [
+        "It emphasizes emotional connection with God",
+        "It calls for rational analysis of circumstances",
+        "It demands theological reflection on experience",
+        "It requires memorization of the law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 1:5, 7; 2:15, 18",
+      "explanation": "The repeated call to 'consider' in Haggai emphasizes theological reflection on experience. It invites the people to discern God's hand in their circumstances and align their actions with His will."
+    },
+    {
+      "id": "haggai-theologian-8",
+      "text": "What eschatological theme is introduced in Haggai's prophecy about shaking the heavens and earth?",
+      "options": [
+        "The final judgment",
+        "The messianic kingdom",
+        "The day of the LORD",
+        "Cosmic renewal"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:6-7",
+      "explanation": "The eschatological theme of shaking the heavens and earth in Haggai introduces the concept of cosmic renewal. This imagery points to God's ultimate plan to restore and renew creation."
+    },
+    {
+      "id": "haggai-theologian-9",
+      "text": "How does the author of Hebrews interpret the \"shaking\" prophecy of Haggai 2:6?",
+      "options": [
+        "As a reference to Christ's first coming",
+        "As evidence of God's wrath against sin",
+        "As a warning about coming earthquakes",
+        "As the removal of temporary things to establish the unshakable kingdom"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:6; Hebrews 12:26-28",
+      "explanation": "The author of Hebrews interprets Haggai's 'shaking' prophecy as the removal of temporary things to establish the unshakable kingdom. This interpretation connects Haggai's message to the eschatological hope of God's eternal reign."
+    },
+    {
+      "id": "haggai-theologian-10",
+      "text": "What is the theological significance of the phrase \"the desire of all nations shall come\" in Haggai 2:7?",
+      "options": [
+        "A prediction of universal salvation",
+        "A reference to material wealth coming to the temple",
+        "A messianic prophecy about Christ",
+        "A promise of international peace"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:7",
+      "explanation": "The phrase 'the desire of all nations shall come' in Haggai 2:7 is a messianic prophecy about Christ. It anticipates the coming of the Messiah, who fulfills the longing of all nations."
+    },
+    {
+      "id": "haggai-theologian-11",
+      "text": "What theological concept is represented by the comparison between the former and latter glory of the temple?",
+      "options": [
+        "Progressive revelation",
+        "Redemptive history",
+        "Typological fulfillment",
+        "Covenant renewal"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:3, 9",
+      "explanation": "The comparison between the former and latter glory of the temple represents typological fulfillment. It points to the ultimate fulfillment of God's presence and glory in Christ and His church."
+    },
+    {
+      "id": "haggai-theologian-12",
+      "text": "How does the \"signet ring\" metaphor for Zerubbabel relate to earlier prophecies about Jehoiachin?",
+      "options": [
+        "It confirms Jehoiachin's restoration to the throne",
+        "It reverses the curse on Jehoiachin who was cast off like a signet ring",
+        "It transfers kingship from Jehoiachin's line to Zerubbabel's line",
+        "It symbolizes Zerubbabel's administrative authority only"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:23; Jeremiah 22:24-30",
+      "explanation": "The 'signet ring' metaphor for Zerubbabel reverses the curse on Jehoiachin, symbolizing God's restoration of the Davidic line and His faithfulness to His covenant promises."
+    },
+    {
+      "id": "haggai-theologian-13",
+      "text": "What messianic implications does the selection of Zerubbabel as God's signet ring have?",
+      "options": [
+        "Zerubbabel himself would be the Messiah",
+        "A king from Zerubbabel's line would rule in the last days",
+        "Zerubbabel would anoint the coming Messiah",
+        "Zerubbabel typologically represents the Messiah who would come from his lineage"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:23; Matthew 1:12-13",
+      "explanation": "Zerubbabel as God's signet ring typologically represents the Messiah, who would come from his lineage. This connection underscores the messianic hope rooted in the Davidic Covenant."
+    },
+    {
+      "id": "haggai-theologian-14",
+      "text": "What theological principle is illustrated by the people's immediate obedience to Haggai's message?",
+      "options": [
+        "Free will and divine sovereignty in harmony",
+        "Progressive sanctification",
+        "The effectual power of God's word",
+        "The remnant theology"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 1:12-14",
+      "explanation": "The people's immediate obedience to Haggai's message illustrates the effectual power of God's word. It demonstrates how divine revelation compels human response and aligns actions with God's will."
+    },
+    {
+      "id": "haggai-theologian-15",
+      "text": "What theological concept is emphasized by God's repeated command to \"be strong\" in Haggai 2:4?",
+      "options": [
+        "Human responsibility within divine sovereignty",
+        "Sanctification as a process",
+        "The need for moral courage",
+        "Self-reliance in spiritual matters"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:4",
+      "explanation": "God's repeated command to 'be strong' in Haggai 2:4 emphasizes human responsibility within divine sovereignty. It calls for active participation in God's work while relying on His strength."
+    },
+    {
+      "id": "haggai-theologian-16",
+      "text": "How does Haggai's message about the temple relate to later New Testament theology?",
+      "options": [
+        "It anticipates the abolition of temple worship",
+        "It points to Christ and the church as the true temple",
+        "It reinforces the permanent necessity of a physical temple",
+        "It predicts the Roman destruction of the Second Temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:6-9; John 2:19-22; 1 Corinthians 3:16",
+      "explanation": "Haggai's message about the temple anticipates New Testament theology, pointing to Christ and the church as the true temple. This shift highlights the spiritual fulfillment of God's presence among His people."
+    },
+    {
+      "id": "haggai-theologian-17",
+      "text": "What theological pattern is demonstrated in the economic struggles described in Haggai 1:6?",
+      "options": [
+        "The natural consequences of sin",
+        "Divine punishment for idolatry",
+        "Covenant curses for disobedience",
+        "The vanity of human effort apart from God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 1:6; Deuteronomy 28:38-40",
+      "explanation": "The economic struggles in Haggai 1:6 demonstrate covenant curses for disobedience. This pattern reflects the consequences outlined in Deuteronomy for failing to uphold the covenant."
+    },
+    {
+      "id": "haggai-theologian-18",
+      "text": "How does Haggai's teaching on ritual impurity (2:11-14) relate to Jesus' teaching on defilement?",
+      "options": [
+        "Jesus directly contradicts Haggai's teaching",
+        "Jesus extends Haggai's principle to show moral impurity is more serious",
+        "Jesus reaffirms Haggai's teaching without modification",
+        "Jesus applies Haggai's teaching only to religious leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:11-14; Mark 7:14-23",
+      "explanation": "Haggai's teaching on ritual impurity relates to Jesus' teaching on defilement by extending the principle to moral impurity. Jesus emphasizes the heart's condition over external rituals."
+    },
+    {
+      "id": "haggai-theologian-19",
+      "text": "What theological principle about divine blessing is established in Haggai 2:19?",
+      "options": [
+        "Blessing is proportional to human merit",
+        "Blessing begins from the moment of obedience",
+        "Blessing comes only after complete holiness is achieved",
+        "Blessing is entirely unpredictable and arbitrary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:19",
+      "explanation": "Haggai 2:19 establishes that divine blessing begins from the moment of obedience. This principle highlights God's readiness to bless His people when they align with His will."
+    },
+    {
+      "id": "haggai-theologian-20",
+      "text": "How does Haggai's prophecy about the overthrow of kingdoms (2:22) relate to apocalyptic literature?",
+      "options": [
+        "It contradicts apocalyptic expectations of cosmic judgment",
+        "It establishes a purely political view of eschatology",
+        "It provides early language and imagery later developed in apocalyptic literature",
+        "It has no connection to apocalyptic literature"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Haggai 2:22; Daniel 2:44; Revelation 19:11-21",
+      "explanation": "Haggai's prophecy about the overthrow of kingdoms relates to apocalyptic literature by providing early language and imagery of God's ultimate victory and cosmic judgment."
+    }
+  ]
+}

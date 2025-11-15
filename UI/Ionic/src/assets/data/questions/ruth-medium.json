@@ -1,0 +1,266 @@
+{
+  "bookId": "ruth",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "ruth-medium-1",
+      "text": "How long did Naomi's family live in Moab?",
+      "options": [
+        "About 5 years",
+        "About 10 years",
+        "About 20 years",
+        "The Bible doesn't specify"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 1:4"
+    },
+    {
+      "id": "ruth-medium-2",
+      "text": "What name did Naomi tell the people of Bethlehem to call her?",
+      "options": [
+        "Widow",
+        "Mara",
+        "Afflicted",
+        "Forsaken"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 1:20"
+    },
+    {
+      "id": "ruth-medium-3",
+      "text": "What does the name 'Mara' mean?",
+      "options": [
+        "Beloved",
+        "Bitter",
+        "Blessed",
+        "Broken"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 1:20"
+    },
+    {
+      "id": "ruth-medium-4",
+      "text": "At what time in the agricultural year did Naomi and Ruth return to Bethlehem?",
+      "options": [
+        "Planting season",
+        "Middle of summer",
+        "Beginning of barley harvest",
+        "After all harvests were complete"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 1:22"
+    },
+    {
+      "id": "ruth-medium-5",
+      "text": "What special permission did Boaz give to Ruth while gleaning?",
+      "options": [
+        "To take grain from the sheaves",
+        "To drink from the water jars",
+        "To eat with his servants",
+        "All of these"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Ruth 2:9, 14-16"
+    },
+    {
+      "id": "ruth-medium-6",
+      "text": "What did Boaz tell his young men to do for Ruth?",
+      "options": [
+        "To protect her from harassment",
+        "To deliberately drop grain for her",
+        "To help her carry her gleanings",
+        "Both A and B"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Ruth 2:9, 15-16"
+    },
+    {
+      "id": "ruth-medium-7",
+      "text": "How much barley did Ruth glean on her first day?",
+      "options": [
+        "A handful",
+        "About a bushel",
+        "About an ephah",
+        "Three ephahs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 2:17"
+    },
+    {
+      "id": "ruth-medium-8",
+      "text": "What did Naomi advise Ruth to do before going to the threshing floor?",
+      "options": [
+        "Pray all night",
+        "Wash, put on perfume, and change clothes",
+        "Practice what to say to Boaz",
+        "Fast for three days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 3:3"
+    },
+    {
+      "id": "ruth-medium-9",
+      "text": "What did Boaz do after eating and drinking at the threshing floor?",
+      "options": [
+        "He went home",
+        "He lay down at the far end of the grain pile",
+        "He continued working through the night",
+        "He sent for the other redeemer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 3:7"
+    },
+    {
+      "id": "ruth-medium-10",
+      "text": "When did Ruth approach Boaz at the threshing floor?",
+      "options": [
+        "During the day",
+        "Just after sunset",
+        "In the middle of the night",
+        "At dawn"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 3:8"
+    },
+    {
+      "id": "ruth-medium-11",
+      "text": "What symbolic action did Ruth perform when she approached Boaz?",
+      "options": [
+        "She bowed before him",
+        "She kissed his hand",
+        "She uncovered his feet and lay down",
+        "She poured oil on his head"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 3:7-8"
+    },
+    {
+      "id": "ruth-medium-12",
+      "text": "What did Boaz give Ruth before she left the threshing floor?",
+      "options": [
+        "Money",
+        "A ring",
+        "Six measures of barley",
+        "A new cloak"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 3:15"
+    },
+    {
+      "id": "ruth-medium-13",
+      "text": "Where did Boaz go to meet the closer relative?",
+      "options": [
+        "The relative's house",
+        "The city gate",
+        "The temple",
+        "The king's court"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 4:1"
+    },
+    {
+      "id": "ruth-medium-14",
+      "text": "How many witnesses did Boaz gather to witness his transaction with the closer relative?",
+      "options": [
+        "3 elders",
+        "10 elders",
+        "12 elders",
+        "The entire town"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 4:2"
+    },
+    {
+      "id": "ruth-medium-15",
+      "text": "What was the name of Naomi's husband?",
+      "options": [
+        "Boaz",
+        "Elimelech",
+        "Mahlon",
+        "Chilion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 1:2"
+    },
+    {
+      "id": "ruth-medium-16",
+      "text": "What reason did the closer relative give for not redeeming Ruth?",
+      "options": [
+        "He was too old",
+        "He already had too many wives",
+        "He might endanger his own inheritance",
+        "He did not want a Moabite in his family"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 4:6"
+    },
+    {
+      "id": "ruth-medium-17",
+      "text": "What blessing did the elders pronounce on Ruth?",
+      "options": [
+        "That she would be like Sarah and Rebekah",
+        "That she would have many sons",
+        "That she would be like Rachel and Leah who built the house of Israel",
+        "That she would live a long life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 4:11"
+    },
+    {
+      "id": "ruth-medium-18",
+      "text": "Who was Obed's grandson?",
+      "options": [
+        "Saul",
+        "Solomon",
+        "David",
+        "Samuel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 4:21-22"
+    },
+    {
+      "id": "ruth-medium-19",
+      "text": "What were the names of Naomi's sons?",
+      "options": [
+        "Boaz and Obed",
+        "Elimelech and Tob",
+        "Mahlon and Chilion",
+        "Jesse and Obed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 1:2"
+    },
+    {
+      "id": "ruth-medium-20",
+      "text": "Which Moabite woman was Ruth's sister-in-law?",
+      "options": [
+        "Tamar",
+        "Orpah",
+        "Rachel",
+        "Naomi"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ruth 1:4"
+    }
+  ]
+}

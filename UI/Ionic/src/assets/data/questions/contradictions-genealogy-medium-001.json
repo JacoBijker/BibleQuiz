@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-genealogy-med-001",
+      "text": "What genealogical contradiction exists between Zerubbabel's lineage in Matthew 1:12-13 and 1 Chronicles 3:19-20?",
+      "options": [
+        "Matthew lists Shealtiel as Zerubbabel's father, while Chronicles shows Pedaiah as his father",
+        "The number of generations between David and Zerubbabel differs significantly",
+        "Zerubbabel's sons are listed differently in each account",
+        "No contradiction exists; they describe different genealogical lines"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:12-13; 1 Chronicles 3:19-20",
+      "explanation": "Matthew's genealogy consistently lists Shealtiel as Zerubbabel's father (Matt 1:12), but 1 Chronicles 3:19 identifies Pedaiah, Shealtiel's brother, as Zerubbabel's father. This discrepancy likely reflects either a levirate marriage situation or adoption practices in ancient genealogies."
+    },
+    {
+      "id": "cont-genealogy-med-002",
+      "text": "How do the genealogical records of Jehoiachin's sons create a contradiction regarding the cursed line and Jesus' genealogy?",
+      "options": [
+        "Jeremiah 22:30 declares no descendant of Jehoiachin would prosper as king, yet Matthew traces Jesus through this line",
+        "Jehoiachin had no sons according to some passages but many sons according to others",
+        "The timing of Jehoiachin's sons' births contradicts the exile chronology",
+        "Different spellings of Jehoiachin's name indicate different people"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 22:30; Matthew 1:11-12; 1 Chronicles 3:17-18",
+      "explanation": "Jeremiah's prophecy states that none of Jehoiachin's (Coniah's) offspring would 'prosper, sitting on the throne of David' (Jer 22:30), yet Matthew's genealogy traces Jesus through this apparently cursed royal line, creating a theological tension about Messianic legitimacy."
+    },
+    {
+      "id": "cont-genealogy-med-003",
+      "text": "What contradiction appears in the genealogical relationship between Shealtiel and Zerubbabel across different biblical accounts?",
+      "options": [
+        "Sometimes Shealtiel is Zerubbabel's father, other times his uncle or brother",
+        "Shealtiel appears in some genealogies but is completely absent from others",
+        "The birth order of Shealtiel and his brothers varies between accounts",
+        "Shealtiel's tribal affiliation changes between different genealogical records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:12; Luke 3:27; 1 Chronicles 3:17-19; Ezra 3:2",
+      "explanation": "While Matthew and Luke consistently present Shealtiel as Zerubbabel's father, 1 Chronicles 3:19 indicates that Zerubbabel was actually the son of Pedaiah, who was Shealtiel's brother. This suggests either adoption, levirate marriage, or different individuals with the same name."
+    },
+    {
+      "id": "cont-genealogy-med-004",
+      "text": "How does Rahab's placement in Jesus' genealogy in Matthew 1:5 create chronological contradictions?",
+      "options": [
+        "The timeline between Rahab (Joshua's era) and David spans too few generations for the period involved",
+        "Rahab is listed as a Canaanite but genealogies require pure Israelite lineage",
+        "Rahab's profession contradicts the moral requirements for Messianic ancestry",
+        "Rahab appears in multiple contradictory tribal genealogies simultaneously"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:5; Joshua 2:1; Ruth 4:21-22; 1 Chronicles 2:11-15",
+      "explanation": "Matthew places Rahab as the mother of Boaz, yet the chronological gap between the conquest (Rahab's era) and King David spans approximately 300-400 years with only about 4-5 generations listed, suggesting either missing generations or telescoped genealogy."
+    },
+    {
+      "id": "cont-genealogy-med-005",
+      "text": "What genealogical contradiction exists regarding Ruth's integration into Judah's tribal lineage?",
+      "options": [
+        "Ruth is listed as both Boaz's wife and as belonging to different tribal genealogies",
+        "The kinsman-redeemer laws should have prevented Ruth's marriage to Boaz",
+        "Ruth's Moabite heritage contradicts laws prohibiting Moabite integration for ten generations",
+        "Ruth appears in genealogies before her actual historical conversion to Judaism"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ruth 4:13-17; Deuteronomy 23:3; Matthew 1:5",
+      "explanation": "Deuteronomy 23:3 explicitly states that 'no Ammonite or Moabite shall enter the assembly of the LORD' even to the tenth generation, yet Ruth the Moabite is included in the Messianic genealogy, apparently contradicting this exclusionary law."
+    },
+    {
+      "id": "cont-genealogy-med-006",
+      "text": "How do the birth order records of Perez and Zerah create genealogical complications in tribal lineages?",
+      "options": [
+        "Zerah's hand appeared first but Perez was born first, affecting primogeniture rights in genealogies",
+        "Different accounts list them as twins versus separate births",
+        "Their tribal assignments contradict their actual birth sequence",
+        "One brother appears in Judah's genealogy while the other appears in Benjamin's"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 38:27-30; 1 Chronicles 2:4; Matthew 1:3",
+      "explanation": "Genesis 38:28-29 describes the unusual birth where Zerah's hand emerged first (receiving the scarlet thread) but then withdrew, allowing Perez to be born first. This creates questions about primogeniture rights and genealogical positioning in Davidic lineage calculations."
+    },
+    {
+      "id": "cont-genealogy-med-007",
+      "text": "What contradiction appears in Tamar's genealogical positioning across different biblical accounts?",
+      "options": [
+        "Tamar appears as both Judah's daughter-in-law and as an independent tribal ancestor",
+        "Different accounts identify Tamar as belonging to different tribes before marriage",
+        "Tamar's children are attributed to different fathers in various genealogies",
+        "The timing of Tamar's story contradicts other chronological genealogical markers"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 38:6-30; 1 Chronicles 2:4; Matthew 1:3",
+      "explanation": "Tamar is simultaneously presented as Judah's daughter-in-law (through marriage to Er and Onan) and as the mother of Judah's own children (Perez and Zerah), creating a complex genealogical relationship that appears both as in-law and direct ancestor."
+    },
+    {
+      "id": "cont-genealogy-med-008",
+      "text": "How does Boaz's genealogical lineage create contradictions regarding his father Salmon?",
+      "options": [
+        "Salmon's genealogical gaps suggest missing generations between the Exodus and the monarchy",
+        "Salmon appears in multiple tribal genealogies simultaneously",
+        "Different accounts give Salmon different fathers and tribal affiliations",
+        "Salmon's marriage to Rahab contradicts his listed genealogical timeline"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:4-5; Ruth 4:20-21; 1 Chronicles 2:11",
+      "explanation": "If Salmon was Boaz's father and Rahab was Salmon's wife (as Matthew suggests), the chronological span from the conquest period to David's time requires either significant genealogical gaps or impossibly long lifespans for the individuals involved."
+    },
+    {
+      "id": "cont-genealogy-med-009",
+      "text": "What genealogical contradiction exists in Jesse's lineage variations across different biblical accounts?",
+      "options": [
+        "Jesse's father is named differently in various genealogical records",
+        "The number of Jesse's sons differs between Samuel and Chronicles",
+        "Jesse appears in both Judah and Benjamin tribal genealogies",
+        "Jesse's place in the Davidic line conflicts with other royal genealogy claims"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "1 Samuel 16:10-11; 1 Samuel 17:12; 1 Chronicles 2:13-15",
+      "explanation": "1 Samuel 17:12 states Jesse had eight sons, and 1 Samuel 16:10-11 describes seven sons passing before Samuel before David (the eighth) was called. However, 1 Chronicles 2:13-15 only lists seven sons total, with David being the seventh, not the eighth."
+    },
+    {
+      "id": "cont-genealogy-med-010",
+      "text": "How do the genealogical records create contradictions between Solomon and Nathan as ancestors of Jesus?",
+      "options": [
+        "Matthew traces Jesus through Solomon while Luke traces through Nathan, both sons of David",
+        "Solomon and Nathan are listed as the same person in different genealogies",
+        "The tribal inheritance laws prevent both lines from producing legitimate heirs",
+        "Solomon's temple building disqualifies his line from Messianic genealogy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 1:6-7; Luke 3:31; 1 Chronicles 3:5",
+      "explanation": "Matthew's genealogy traces Jesus' lineage through Solomon, David's son and temple builder, while Luke's genealogy traces through Nathan, another son of David. This creates two distinct genealogical paths from David to Jesus, raising questions about legal versus biological inheritance."
+    }
+  ]
+}

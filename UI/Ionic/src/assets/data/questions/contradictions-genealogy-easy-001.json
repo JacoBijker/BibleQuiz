@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-genealogy-001",
+      "text": "What contradiction exists between Matthew 1:16 and Luke 3:23 regarding Jesus' genealogy?",
+      "options": [
+        "Matthew lists Joseph's father as Jacob, while Luke lists Joseph's father as Heli",
+        "Matthew starts with Abraham, while Luke starts with Adam",
+        "Matthew has 42 generations, while Luke has 77 generations",
+        "There is no contradiction, both genealogies are identical"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 1:16; Luke 3:23"
+    },
+    {
+      "id": "cont-genealogy-002",
+      "text": "According to the genealogies, how many generations are there from Abraham to David in Matthew versus 1 Chronicles?",
+      "options": [
+        "Matthew lists 14 generations, while 1 Chronicles implies a different count",
+        "Both accounts list exactly the same number of generations",
+        "Matthew has more generations than 1 Chronicles",
+        "1 Chronicles doesn't include a genealogy from Abraham to David"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 1:17; 1 Chronicles 1-2"
+    },
+    {
+      "id": "cont-genealogy-003",
+      "text": "What contradiction appears regarding who was the father of Shealtiel in the post-exilic genealogies?",
+      "options": [
+        "1 Chronicles 3:17 says Jeconiah was his father, while Haggai 1:1 implies Shealtiel was son of someone else",
+        "Ezra and Nehemiah give completely different fathers for Shealtiel",
+        "Matthew and Luke disagree about Shealtiel's parentage",
+        "All biblical sources agree on Shealtiel's father"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Chronicles 3:17; Haggai 1:1; Matthew 1:12"
+    },
+    {
+      "id": "cont-genealogy-004",
+      "text": "In the genealogies of Judah's sons, what discrepancy exists between Genesis and 1 Chronicles?",
+      "options": [
+        "Genesis 46:12 lists Er and Onan as dying in Canaan, but their inclusion in lists varies",
+        "Genesis names different sons of Judah than 1 Chronicles",
+        "The birth order of Judah's sons is completely reversed",
+        "1 Chronicles omits Judah's genealogy entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 46:12; 1 Chronicles 2:3-4"
+    },
+    {
+      "id": "cont-genealogy-005",
+      "text": "What contradiction exists in the genealogy of Levi regarding the sons of Kohath?",
+      "options": [
+        "Exodus 6:18 and Numbers 3:19 list the same sons but 1 Chronicles 6:2 has variations in some manuscripts",
+        "Exodus lists 4 sons while Numbers lists 3 sons",
+        "The ages of Kohath's sons differ between accounts",
+        "Numbers places Kohath in a different generation than Exodus"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 6:18; Numbers 3:19; 1 Chronicles 6:2"
+    },
+    {
+      "id": "cont-genealogy-006",
+      "text": "Regarding the genealogy of King Jehoiakim, what contradiction exists between 2 Kings and 1 Chronicles?",
+      "options": [
+        "2 Kings 23:36 and 1 Chronicles 3:15 differ on the order and identity of Josiah's sons",
+        "2 Kings omits Jehoiakim entirely from Josiah's lineage",
+        "1 Chronicles places Jehoiakim in the wrong generation",
+        "Both accounts are identical with no contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Kings 23:36; 1 Chronicles 3:15"
+    },
+    {
+      "id": "cont-genealogy-007",
+      "text": "What discrepancy exists between Genesis 11:12 and Luke 3:35-36 regarding the post-flood genealogy?",
+      "options": [
+        "Luke includes Cainan between Arphaxad and Shelah, but Genesis omits this generation",
+        "Genesis has Arphaxad living longer than Luke indicates",
+        "Luke reverses the order of Arphaxad and Shelah",
+        "Genesis includes extra generations that Luke omits"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 11:12; Luke 3:35-36"
+    },
+    {
+      "id": "cont-genealogy-008",
+      "text": "In the genealogy of Benjamin, what contradiction appears between Genesis 46:21 and 1 Chronicles 8:1-2?",
+      "options": [
+        "Genesis lists 10 sons of Benjamin while 1 Chronicles lists only 5, with different names",
+        "Genesis and 1 Chronicles list the same sons in different birth orders",
+        "1 Chronicles places Benjamin's sons in different tribes",
+        "Genesis omits Benjamin's genealogy entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 46:21; 1 Chronicles 8:1-2"
+    },
+    {
+      "id": "cont-genealogy-009",
+      "text": "What contradiction exists regarding the genealogy of Aaron in Exodus versus 1 Chronicles?",
+      "options": [
+        "The priestly line shows some variations in names and generations between the accounts",
+        "Exodus places Aaron in the tribe of Benjamin, 1 Chronicles in Levi",
+        "1 Chronicles omits Aaron's sons entirely",
+        "Exodus gives Aaron different parents than 1 Chronicles"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Exodus 6:20-23; 1 Chronicles 6:3"
+    },
+    {
+      "id": "cont-genealogy-010",
+      "text": "Regarding the genealogy of Esau, what discrepancy exists between Genesis 36:4 and 1 Chronicles 1:35?",
+      "options": [
+        "Genesis 36:4 names Esau's wife as Adah, but the sons attributed to her vary between accounts",
+        "Genesis gives Esau 5 sons while 1 Chronicles gives him 3",
+        "1 Chronicles places Esau's descendants in different lands",
+        "Genesis and 1 Chronicles use completely different names for all of Esau's family"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 36:4-5; 1 Chronicles 1:35"
+    }
+  ]
+}

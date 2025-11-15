@@ -1,0 +1,266 @@
+{
+  "bookId": "judges",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "judg-easy-1",
+      "text": "Who was the left-handed judge who killed King Eglon of Moab?",
+      "options": [
+        "Gideon",
+        "Samson",
+        "Ehud",
+        "Jephthah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 3:15-21"
+    },
+    {
+      "id": "judg-easy-2",
+      "text": "Which female judge led Israel to victory over Sisera?",
+      "options": [
+        "Deborah",
+        "Miriam",
+        "Esther",
+        "Hannah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Judges 4:4-9"
+    },
+    {
+      "id": "judg-easy-3",
+      "text": "Who killed Sisera by driving a tent peg through his temple?",
+      "options": [
+        "Deborah",
+        "Jael",
+        "Rahab",
+        "Delilah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 4:21"
+    },
+    {
+      "id": "judg-easy-4",
+      "text": "How did Gideon test God using a fleece?",
+      "options": [
+        "He asked for it to catch fire",
+        "He asked for it to turn a different color",
+        "He asked for it to be wet while the ground was dry, then dry while the ground was wet",
+        "He asked for it to float on water"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 6:36-40"
+    },
+    {
+      "id": "judg-easy-5",
+      "text": "How many men did God choose to be in Gideon's army to fight the Midianites?",
+      "options": [
+        "300",
+        "1,000",
+        "3,000",
+        "10,000"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Judges 7:7"
+    },
+    {
+      "id": "judg-easy-6",
+      "text": "What unusual weapons did Gideon's army use to defeat the Midianites?",
+      "options": [
+        "Swords and shields",
+        "Bows and arrows",
+        "Trumpets, clay jars, and torches",
+        "Slingshots and stones"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 7:16-22"
+    },
+    {
+      "id": "judg-easy-7",
+      "text": "What was the source of Samson's strength?",
+      "options": [
+        "His diet",
+        "His uncut hair",
+        "His armor",
+        "His weapons"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 16:17"
+    },
+    {
+      "id": "judg-easy-8",
+      "text": "Who betrayed Samson to the Philistines?",
+      "options": [
+        "His mother",
+        "His wife",
+        "Delilah",
+        "A servant"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 16:18-19"
+    },
+    {
+      "id": "judg-easy-9",
+      "text": "What happened to Samson after his hair was cut?",
+      "options": [
+        "He became stronger",
+        "He lost his strength",
+        "He died immediately",
+        "He became invisible"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 16:19-21"
+    },
+    {
+      "id": "judg-easy-10",
+      "text": "How did Samson die?",
+      "options": [
+        "He was beheaded",
+        "He was killed in battle",
+        "He pushed apart the pillars of a Philistine temple, collapsing it on himself and others",
+        "He was poisoned"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 16:29-30"
+    },
+    {
+      "id": "judg-easy-11",
+      "text": "What did Jephthah vow to sacrifice if God gave him victory?",
+      "options": [
+        "100 sheep",
+        "His enemy's weapons",
+        "Whatever came out of his house first to meet him",
+        "His best horse"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 11:30-31"
+    },
+    {
+      "id": "judg-easy-12",
+      "text": "What animal did Samson find honey in after he killed it?",
+      "options": [
+        "A bear",
+        "A lion",
+        "A wolf",
+        "A boar"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 14:8-9"
+    },
+    {
+      "id": "judg-easy-13",
+      "text": "What riddle did Samson pose to the Philistines at his wedding feast?",
+      "options": [
+        "\"What is sweeter than honey? What is stronger than a lion?\"",
+        "\"Out of the eater came something to eat, out of the strong came something sweet\"",
+        "\"What has four legs in the morning, two at noon, and three in the evening?\"",
+        "\"What goes on four legs, then two, then three?\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 14:14"
+    },
+    {
+      "id": "judg-easy-14",
+      "text": "What did Gideon make from the gold earrings of the Midianites?",
+      "options": [
+        "A crown",
+        "A sword",
+        "An ephod",
+        "A shield"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 8:27"
+    },
+    {
+      "id": "judg-easy-15",
+      "text": "Who was the first judge of Israel mentioned in the book of Judges?",
+      "options": [
+        "Samson",
+        "Gideon",
+        "Othniel",
+        "Ehud"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 3:9-11"
+    },
+    {
+      "id": "judg-easy-16",
+      "text": "What phrase appears repeatedly in Judges to describe Israel's moral condition?",
+      "options": [
+        "\"The people sinned greatly in the eyes of the Lord\"",
+        "\"Israel had no king and everyone did as they saw fit\"",
+        "\"The land had peace for forty years\"",
+        "\"The people worshiped the gods of Canaan\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 17:6, 21:25"
+    },
+    {
+      "id": "judg-easy-17",
+      "text": "What animals did Samson tie torches to in order to burn Philistine fields?",
+      "options": [
+        "Horses",
+        "Foxes",
+        "Dogs",
+        "Goats"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 15:4-5"
+    },
+    {
+      "id": "judg-easy-18",
+      "text": "What did Samson use to kill a thousand Philistines?",
+      "options": [
+        "A sword",
+        "A sling and stone",
+        "The jawbone of a donkey",
+        "His bare hands"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 15:15"
+    },
+    {
+      "id": "judg-easy-19",
+      "text": "What weapon did Shamgar use to kill 600 Philistines?",
+      "options": [
+        "A sword",
+        "An oxgoad",
+        "A spear",
+        "A sling"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Judges 3:31"
+    },
+    {
+      "id": "judg-easy-20",
+      "text": "What tribe almost became extinct after a civil war in Israel?",
+      "options": [
+        "Judah",
+        "Simeon",
+        "Benjamin",
+        "Dan"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Judges 20-21"
+    }
+  ]
+}

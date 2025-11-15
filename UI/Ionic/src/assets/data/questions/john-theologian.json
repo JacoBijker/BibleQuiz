@@ -1,0 +1,286 @@
+{
+  "bookId": "john",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "john-theologian-1",
+      "text": "What theological concept is John establishing in his prologue by using the term 'Logos' (Word)?",
+      "options": [
+        "Jesus as a created being",
+        "Jesus as a prophet with God's message",
+        "Jesus as the divine self-expression of God, eternally existing and incarnate",
+        "Jesus as the written Scripture"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 1:1-18",
+      "explanation": "John's use of 'Logos' (Word) in his prologue establishes Jesus' divine nature, eternal existence, and incarnation in human form. By stating 'In the beginning was the Word, and the Word was with God, and the Word was God,' John affirms both Christ's distinction from the Father ('with God') and his full deity ('was God'). This term carried rich significance in both Jewish and Greek thought: to Jews, God's 'word' was his creative and revelatory power; to Greeks, 'logos' represented divine reason ordering the universe. John brilliantly employs this concept to present Jesus as God's perfect self-expression who 'became flesh' (1:14). This establishes the theological foundation for John's Gospel: Jesus is not merely a prophet or created being, but God's eternal self-revelation in human form—fully divine yet distinct in person from the Father, making the invisible God known (1:18)."
+    },
+    {
+      "id": "john-theologian-2",
+      "text": "What theological significance does John give to Jesus' first sign at Cana?",
+      "options": [
+        "It demonstrates Jesus' concern for social situations",
+        "It symbolizes the replacement of the old covenant (water for purification) with the new covenant (wine)",
+        "It shows Jesus' power over natural elements",
+        "It proves Jesus' divine nature"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 2:1-11",
+      "explanation": "John presents Jesus' first sign at Cana as symbolizing the replacement of the old covenant with the new. The six stone water jars were used 'for the Jewish rites of purification' (2:6), representing the ceremonial system of the old covenant. Jesus transforms this purification water into abundant, high-quality wine—approximately 120-180 gallons—symbolizing the superior nature and joy of the new covenant he brings. This interpretation aligns with John's consistent theme of Jesus fulfilling and surpassing Jewish religious institutions (temple, festivals, etc.). The statement that Jesus 'manifested his glory' (2:11) through this sign indicates its revelatory purpose beyond merely solving a social problem. This transformation marks the beginning of Jesus' signs that reveal his identity and mission, establishing a theological pattern for John's Gospel where material elements (water, bread, light) symbolize spiritual realities Christ brings."
+    },
+    {
+      "id": "john-theologian-3",
+      "text": "What theological concept is Jesus teaching Nicodemus about regeneration?",
+      "options": [
+        "The necessity of physical rebirth",
+        "The role of baptism in salvation",
+        "The sovereignty of the Spirit in bringing about spiritual rebirth",
+        "The need for following the law"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 3:1-8",
+      "explanation": "Jesus teaches Nicodemus about the sovereignty of the Holy Spirit in spiritual regeneration through the metaphor of wind/spirit (the Greek word 'pneuma' means both). When Jesus states, 'The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is born of the Spirit' (3:8), he emphasizes that spiritual rebirth is not controlled by human will or religious ritual but by God's sovereign Spirit. This countered Nicodemus's belief that righteousness came through knowledge and observance of the law. Jesus insists on a radical, Spirit-initiated transformation—being 'born again/from above' (3:3)—that transcends human effort or understanding. This teaching establishes John's theology of salvation as divine initiative rather than human achievement, foreshadowing later Johannine themes of God's sovereign election (6:44, 65) and the Spirit's life-giving work (6:63)."
+    },
+    {
+      "id": "john-theologian-4",
+      "text": "What theological theme does Jesus develop when speaking to the Samaritan woman about worship?",
+      "options": [
+        "The exclusivity of Jerusalem for worship",
+        "The superiority of Jewish worship traditions",
+        "The transcendence of true worship beyond physical locations to spiritual reality",
+        "The irrelevance of worship locations"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 4:21-24",
+      "explanation": "Jesus develops the theological theme that true worship transcends physical locations and focuses on spiritual reality. When he tells the Samaritan woman, 'a time is coming when you will worship the Father neither on this mountain nor in Jerusalem... true worshipers will worship the Father in the Spirit and in truth' (4:21, 23), Jesus radically redefines worship beyond the territorial disputes between Jews and Samaritans. This teaching represents a profound theological shift from location-based worship (centered on temples and sacred sites) to worship based on the worshiper's inner spiritual orientation. While acknowledging the historical validity of Jewish worship ('salvation is from the Jews,' 4:22), Jesus announces a new era where God's presence is not confined to physical sanctuaries but experienced through Spirit-enabled, truth-centered worship. This aligns with John's incarnational theology where God's presence dwells not in buildings but in Christ himself (1:14) and later in believers through the Spirit."
+    },
+    {
+      "id": "john-theologian-5",
+      "text": "What theological claim is Jesus making when He says \"My Father is always at his work to this very day, and I too am working\"?",
+      "options": [
+        "He is a hard worker like His Father",
+        "He is claiming divine authority and equality with God",
+        "He is establishing the importance of work",
+        "He is defining the Jewish work ethic"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 5:17-18",
+      "explanation": "Jesus' statement 'My Father is always at his work to this very day, and I too am working' constitutes a profound claim to divine authority and equality with God. The Jewish leaders immediately recognized this implication, as John notes they sought to kill him because 'he was even calling God his own Father, making himself equal with God' (5:18). By asserting his right to work on the Sabbath just as God does, Jesus claims a unique divine relationship that transcends the creature-Creator distinction. In Jewish theology, while God rested on the seventh day from creation work, he continued his sustaining and life-giving work (including on the Sabbath) through activities like causing rain, birth, and judgment. By placing himself in this same category of unceasing divine work, Jesus claims not just a special relationship with God but functional equality. This statement initiates John 5's extended discourse on the Son's divine authority, establishing Christological foundations for John's high view of Jesus' divinity."
+    },
+    {
+      "id": "john-theologian-6",
+      "text": "What theological concept does Jesus develop with the 'Bread of Life' discourse?",
+      "options": [
+        "The importance of physical nourishment",
+        "His role as provider of material needs",
+        "His identity as the source of spiritual life requiring complete dependence",
+        "The symbolism of communion only"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 6:25-59",
+      "explanation": "In the Bread of Life discourse, Jesus develops the profound theological concept that he himself is the essential source of spiritual life requiring complete dependence from believers. This discourse moves through three progressive stages: Jesus first redirects the crowd from seeking physical bread to spiritual food (6:26-27), then identifies himself as the true bread from heaven that gives life (6:32-35), and finally makes the startling claim that this life comes through consuming his flesh and blood (6:53-56). This final stage caused many disciples to desert him (6:66). The theological depth extends beyond mere metaphor or communion symbolism to Jesus' assertion that intimate, dependent union with him is necessary for eternal life. His repeated 'I am' statements in this discourse (6:35, 48, 51) connect to Exodus divine identity claims, while his insistence that 'no one can come to me unless the Father draws him' (6:44) establishes divine sovereignty in salvation, a distinctive Johannine emphasis."
+    },
+    {
+      "id": "john-theologian-7",
+      "text": "What theological understanding about the Holy Spirit is conveyed in Jesus' statement about 'rivers of living water'?",
+      "options": [
+        "The Spirit's role in creation",
+        "The indwelling and outflowing nature of the Spirit in believers",
+        "The Spirit's temporary presence",
+        "The Spirit's role in baptism only"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 7:37-39",
+      "explanation": "Jesus' statement about 'rivers of living water' flowing from within believers conveys the theological understanding of the Holy Spirit as both indwelling and outflowing. John explicitly interprets this saying: 'By this he meant the Spirit, whom those who believed in him were later to receive' (7:39). This teaching establishes several important pneumatological concepts: the Spirit would dwell within believers (not just come upon them temporarily as in some Old Testament experiences); the Spirit's presence would be abundant ('rivers,' not just a trickle); and the Spirit would flow outward from believers to affect others. This depicts the Spirit's work as both internal transformation and external witness. John notes this referred to the post-resurrection/glorification gift of the Spirit, connecting to his later teaching about the Paraclete (14-16) and the breathing of the Spirit (20:22). This theology presents the Spirit as the continuing presence of Jesus in and through believers after his departure."
+    },
+    {
+      "id": "john-theologian-8",
+      "text": "What theological claim is Jesus making when He says \"Before Abraham was, I am\"?",
+      "options": [
+        "He existed in God's plans before Abraham",
+        "He is claiming to be older than Abraham",
+        "He is claiming eternal existence and divine identity (connecting to God's name in Exodus 3:14)",
+        "He is speaking metaphorically about his importance"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 8:58-59",
+      "explanation": "When Jesus declares, 'Before Abraham was, I am' (8:58), he makes the profound theological claim of eternal existence and divine identity by deliberately echoing God's self-revelation to Moses in Exodus 3:14 ('I AM WHO I AM'). This is not merely a claim to preexistence or age, but an explicit identification with the divine name YHWH. The Jewish leaders immediately understood this claim—they picked up stones to kill him for blasphemy (8:59). The Greek construction is striking: Jesus could have said 'Before Abraham was, I was' to simply claim preexistence, but instead uses the present tense 'I am' (egō eimi) to indicate timeless, eternal being. This declaration comes as the climax of a discourse about identity and represents the most explicit claim to deity in this chapter. It connects with John's other 'I am' statements and reinforces the prologue's assertion that the Word was God and was with God 'in the beginning.'"
+    },
+    {
+      "id": "john-theologian-9",
+      "text": "What theological theme is developed through the healing of the man born blind?",
+      "options": [
+        "The connection between sin and suffering",
+        "Jesus as bringer of physical and spiritual sight, and the increasing blindness of His opponents",
+        "The power of faith alone to heal",
+        "The importance of keeping the Sabbath"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 9:1-41",
+      "explanation": "The healing of the man born blind develops the theological theme of Jesus as the bringer of both physical and spiritual sight, contrasted with the increasing spiritual blindness of his opponents. This narrative presents a powerful theological irony: as the physically blind man gains both physical sight and spiritual insight (progressively recognizing Jesus as 'man' (9:11), 'prophet' (9:17), one from God (9:33), and finally 'Lord' worthy of worship (9:38)), the religious leaders who claim to see become increasingly blind in their opposition to Jesus. Jesus frames this theme explicitly at the beginning ('I am the light of the world,' 9:5) and conclusion ('For judgment I have come into this world, so that the blind will see and those who see will become blind,' 9:39). The chapter also refutes the simplistic theology that suffering results directly from personal sin (9:2-3) and explores the motif of judgment, as the healed man becomes judge of his interrogators while the leaders who claim judgment authority are themselves judged for their willful blindness."
+    },
+    {
+      "id": "john-theologian-10",
+      "text": "What theological significance does Jesus attach to His role as the Good Shepherd?",
+      "options": [
+        "His pastoral leadership style",
+        "His care for Israel only",
+        "His sacrificial death for His sheep and His authority to lay down and take up His life",
+        "His ability to guide people morally"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 10:11-18",
+      "explanation": "In the Good Shepherd discourse, Jesus attaches profound theological significance to his sacrificial death and his divine authority over life itself. He explicitly states, 'I am the good shepherd. The good shepherd lays down his life for the sheep' (10:11), contrasting himself with hired hands who abandon the flock in danger. Jesus emphasizes his sacrificial death three more times (10:15, 17, 18), but then makes the astonishing claim that he has authority to both lay down his life and take it up again (10:18)—asserting power over death itself. This transcends the Old Testament shepherd imagery (Ezekiel 34, Psalm 23) by combining sacrificial love with divine authority over life and death. Jesus also indicates the universal scope of his shepherding mission ('other sheep...not of this sheep pen,' 10:16) and his unique relationship with the Father who has authorized this mission (10:15, 18). This passage presents Jesus' death not as a tragedy but as a sovereign, purposeful action accomplishing redemption."
+    },
+    {
+      "id": "john-theologian-11",
+      "text": "What theological significance does John give to the raising of Lazarus?",
+      "options": [
+        "It demonstrates Jesus' compassion only",
+        "It shows Jesus' power as a miracle worker",
+        "It reveals Jesus as 'the resurrection and the life' who has power over death",
+        "It proves Jesus' friendship with Lazarus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 11:17-44",
+      "explanation": "John presents the raising of Lazarus as Jesus' supreme sign, revealing him as 'the resurrection and the life' with absolute power over death. Jesus explicitly frames this miracle with the profound theological declaration: 'I am the resurrection and the life. The one who believes in me will live, even though they die' (11:25). This miracle demonstrates that Jesus doesn't merely predict resurrection or facilitate it—he embodies resurrection power within himself. John strategically places this event immediately before the Passion narrative, establishing that Jesus enters his own death as the one who has already demonstrated authority over death. The narrative also reveals theological tensions: Jesus' genuine human emotion (he weeps, 11:35) alongside divine sovereignty (he intentionally delays, knowing the outcome, 11:4-6); and the paradox that giving life to Lazarus leads to the plot to take Jesus' life (11:45-53). Additionally, Jesus' command 'Lazarus, come out!' echoes God's creative word and foreshadows his own resurrection, establishing his divine identity as life-giver."
+    },
+    {
+      "id": "john-theologian-12",
+      "text": "What theological theme is highlighted in Jesus' statement about a grain of wheat falling into the earth and dying?",
+      "options": [
+        "Agricultural principles",
+        "The necessity of His sacrificial death to bring salvation to many",
+        "The cycle of seasons",
+        "The importance of planting seeds of faith"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 12:23-24",
+      "explanation": "Jesus' statement that 'unless a grain of wheat falls into the earth and dies, it remains just a single grain; but if it dies, it bears much fruit' (12:24) highlights the theological necessity of his sacrificial death as the means to bring salvation to many. This agricultural metaphor appears at a pivotal moment in John's narrative when Jesus announces, 'The hour has come for the Son of Man to be glorified' (12:23)—John's language for Jesus' crucifixion and exaltation. The metaphor communicates several theological truths: that Jesus' death is purposeful rather than accidental; that apparent defeat paradoxically produces abundant life; and that his single death will yield a vast harvest of salvation. John places this saying immediately after Greeks seek Jesus (12:20-22), suggesting the 'much fruit' includes Gentile believers. This principle also extends to disciples who must 'hate their life in this world' to gain eternal life (12:25), establishing sacrificial death as a pattern for Christian discipleship as well as Christ's atonement."
+    },
+    {
+      "id": "john-theologian-13",
+      "text": "What theological significance does foot washing have in John's account?",
+      "options": [
+        "It was merely a cultural courtesy",
+        "It symbolizes baptism",
+        "It models humble service as essential to discipleship",
+        "It represents ritual purification"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 13:1-17",
+      "explanation": "In John's account, the foot washing carries profound theological significance as a model of humble service essential to authentic discipleship. Jesus explicitly states its purpose: 'I have set you an example, that you also should do as I have done to you' (13:15). This action, which John places where the Synoptics record the institution of the Lord's Supper, demonstrates that discipleship requires not just correct belief but transformative action—specifically, self-humbling service to others. The theological depth increases when we consider that John introduces this scene by noting Jesus' consciousness of his divine authority and origin: 'Jesus, knowing that the Father had given all things into his hands, and that he had come from God and was going to God' (13:3). This emphasizes that true greatness in God's kingdom involves using power to serve rather than dominate. Peter's resistance reveals human reluctance to accept both being served by Christ and the call to similar humility. Jesus' statement 'you are clean, though not all of you' (13:10) adds layers about spiritual cleansing and Judas's betrayal."
+    },
+    {
+      "id": "john-theologian-14",
+      "text": "What theological concept about the Holy Spirit does Jesus develop in His farewell discourse?",
+      "options": [
+        "The Spirit as a distant force",
+        "The Spirit as the Paraclete (Advocate/Helper) who will continue Jesus' presence and work",
+        "The Spirit as an impersonal power",
+        "The Spirit as active only in the apostolic age"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 14:15-31, 16:5-15",
+      "explanation": "In his farewell discourse, Jesus develops the theological concept of the Holy Spirit as the Paraclete (παράκλητος) or Advocate/Helper who will continue Jesus' presence and work after his departure. Jesus describes the Spirit with personal pronouns ('he,' not 'it') and with functions requiring personhood: teaching, reminding, testifying, guiding, speaking, declaring, and glorifying Christ (14:26, 15:26, 16:7-14). This presents the Spirit not as an impersonal force but as the personal divine presence who makes Christ's absence into a new form of presence. The Spirit's ministries include advocacy (defending believers and prosecuting the world concerning sin, righteousness, and judgment), illumination (guiding into all truth), and glorification of Christ (taking what belongs to Jesus and declaring it to believers). John's pneumatology is distinctively Christocentric—the Spirit doesn't bring new revelation but illuminates Christ's person and work. This theological concept provides the foundation for the church's continued experience of Christ and understanding of truth after his ascension."
+    },
+    {
+      "id": "john-theologian-15",
+      "text": "What theological understanding of unity is presented in Jesus' vine metaphor?",
+      "options": [
+        "Organizational unity of churches",
+        "Political unity of believers",
+        "Organic unity with Christ as the source of life and fruitfulness",
+        "Unity in doctrine only"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 15:1-8",
+      "explanation": "Jesus' vine metaphor presents a theological understanding of unity that is organic and life-giving rather than merely organizational or doctrinal. By declaring 'I am the vine, you are the branches' (15:5), Jesus establishes that unity with him is not primarily about affiliation but about vital connection that enables spiritual life itself: 'apart from me you can do nothing.' This metaphor conveys several theological truths: the absolute dependence of believers on Christ; the organic, living nature of this relationship; the expectation of fruitfulness as evidence of genuine connection; and the Father's active role as the vinedresser who prunes for greater fruitfulness. This unity is both vertical (believers with Christ) and horizontal (branches with each other through the vine). Unlike institutional concepts of unity based on human structures, this theological understanding grounds unity in a living, abiding relationship with Christ from which all spiritual vitality flows. The necessity of 'remaining' (μένω, used 11 times in this passage) emphasizes the ongoing, dynamic nature of this unity."
+    },
+    {
+      "id": "john-theologian-16",
+      "text": "What theological theme is central to Jesus' high priestly prayer in John 17?",
+      "options": [
+        "The condemnation of unbelievers",
+        "The establishment of the church as an institution",
+        "Unity between believers based on the unity of the Father and Son",
+        "The importance of missionary work"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 17:20-26",
+      "explanation": "The central theological theme of Jesus' high priestly prayer is the unity of believers grounded in and modeled after the unity of the Father and Son. Jesus repeatedly prays 'that they may all be one, just as you, Father, are in me, and I in you' (17:21) and 'that they may be one even as we are one' (17:22). This establishes a profound theological truth: the Trinity provides both the pattern and the power for Christian unity. This unity is not merely functional or organizational but relational and ontological, reflecting the mutual indwelling of Father and Son. The prayer reveals several aspects of this unity: it has a divine origin ('the glory that you have given me I have given to them,' 17:22); it has an evangelistic purpose ('so that the world may believe that you have sent me,' 17:21); it transcends time (including future believers, 17:20); and it culminates in the shared experience of divine love (17:26). This prayer connects unity not to institutional structures but to the believers' participation in the divine life—a unity of shared spiritual reality rather than merely human arrangement."
+    },
+    {
+      "id": "john-theologian-17",
+      "text": "What theological significance does John give to Jesus' statement \"It is finished\" on the cross?",
+      "options": [
+        "Jesus was relieved His suffering was ending",
+        "Jesus was admitting defeat",
+        "Jesus was announcing the completion of His redemptive work",
+        "Jesus was saying goodbye to His followers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 19:30",
+      "explanation": "John presents Jesus' declaration 'It is finished' (τετέλεσται, literally 'It has been completed') as a triumphant announcement of the fulfillment of his redemptive mission rather than a cry of relief or defeat. This single Greek word carries profound theological significance as it indicates not merely cessation but perfect completion of the work the Father gave him. Throughout John's Gospel, Jesus speaks of his assignment to complete the Father's work (4:34, 5:36, 17:4), making this final word the declaration that this divine mission has been perfectly accomplished. The perfect tense indicates a completed action with ongoing effects—the redemptive work is now complete with enduring results. In John's narrative, Jesus is portrayed not as a victim but as the sovereign Lord who willingly lays down his life and determines the moment of its completion. This aligns with John's portrayal of the cross as Jesus' 'glorification' and 'lifting up.' The word was also used for the full payment of debts, suggesting theological connections to Christ's atoning work satisfying the debt of sin."
+    },
+    {
+      "id": "john-theologian-18",
+      "text": "What theological significance does John give to the piercing of Jesus' side and the flow of blood and water?",
+      "options": [
+        "It was merely a historical detail",
+        "It confirmed Jesus was truly dead",
+        "It symbolizes the cleansing (water) and atonement (blood) that come from Christ's death",
+        "It represents Jesus' humanity only"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 19:34-37",
+      "explanation": "John's emphasis on the flow of blood and water (αἷμα καὶ ὕδωρ) from Jesus' pierced side represents one of the Gospel's most symbolically rich theological moments. The evangelist's extraordinary stress on this detail—'He who saw it has borne witness...that you also may believe' (19:35)—signals its profound theological significance beyond mere historical reporting. Three aspects of Johannine theology converge in this image. First, the water symbolizes the cleansing and life-giving power of the Spirit, connecting to Jesus' earlier declarations: 'whoever drinks of the water that I will give him will never be thirsty again' (4:14) and 'out of his heart will flow rivers of living water' (7:38), which John explicitly states referred to the Spirit (7:39). This creates a theological connection between Christ's death and the subsequent gift of the Spirit. Second, the blood represents sacrificial atonement, connecting to Jesus as the 'Lamb of God who takes away the sin of the world' (1:29) and his role as the ultimate Passover sacrifice (being crucified as the Passover lambs were being slaughtered). The blood-water combination likely also alludes to purification rituals in the Hebrew Bible where these elements were used together for cleansing (Leviticus 14:5-7; Numbers 19:9). Third, the physical detail authenticates Jesus' genuine humanity against later docetic heresies that denied Christ had a real body. John's insistence that this actually happened ('his testimony is true, and he knows that he is telling the truth') suggests he's countering early challenges to the reality of Jesus' physical death. The passage is further enriched by John's citation of two scriptural fulfillments: 'Not one of his bones will be broken' (19:36, citing Exodus 12:46 regarding the Passover lamb) and 'They will look on him whom they have pierced' (19:37, citing Zechariah 12:10). This dual fulfillment establishes Jesus as both the perfect Passover sacrifice and the divine one whose piercing leads to repentance and cleansing in Zechariah's prophecy. The first-century medical understanding that the heart was surrounded by water (pericardial fluid) may contribute to John's perception of this event as miraculous and significant. The theological impact of this image extended into early Christian sacramental understanding—many Church Fathers, including Augustine, saw in this flow of blood and water the origins of the sacraments of Eucharist and Baptism. The image of the pierced side also became a powerful theological metaphor for the Church being born from Christ's side, similar to Eve from Adam's side, particularly in patristic interpretations. In 1 John 5:6-8, the author (traditionally identified with the same author as the Gospel) returns to this blood-water symbolism, connecting it to testimony about Jesus, further emphasizing its central theological significance in Johannine thought."
+    },
+    {
+      "id": "john-theologian-19",
+      "text": "What theological concept does Thomas' confession \"My Lord and my God\" emphasize?",
+      "options": [
+        "Thomas' emotional response only",
+        "The full deity of the risen Christ",
+        "Thomas' recognition of Jesus as a great teacher",
+        "The Jewish hope for a Messiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "John 20:26-28",
+      "explanation": "Thomas' confession 'My Lord and my God!' emphasizes the full deity of the risen Christ, providing one of the New Testament's clearest affirmations of Jesus' divine nature. This climactic declaration forms an inclusio with John's prologue ('the Word was God,' 1:1), bookending the Gospel with explicit affirmations of Christ's deity. The Greek construction (ὁ κύριός μου καὶ ὁ θεός μου) uses the definite article twice, making this an absolute identification rather than a mere emotional exclamation. This confession goes beyond recognizing Jesus as Messiah to explicitly attributing to him the divine title reserved for YHWH in Jewish understanding. Jesus' acceptance of this worship further confirms the theological significance—he does not correct Thomas as an angel or apostle would if wrongly worshipped (Revelation 19:10, Acts 14:15). John places this confession near his Gospel's conclusion, suggesting it represents the ideal faith response to the evidence presented throughout his narrative. This theological high point establishes that genuine faith acknowledges not just Jesus' lordship but his full deity."
+    },
+    {
+      "id": "john-theologian-20",
+      "text": "What theological purpose does John explicitly state for writing his gospel?",
+      "options": [
+        "To provide a complete historical account",
+        "To prove Jesus was a great teacher",
+        "That readers may believe Jesus is the Christ, the Son of God, and have life in His name",
+        "To establish the authority of the apostles"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "John 20:30-31",
+      "explanation": "John explicitly states his theological purpose for writing: 'that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name' (20:31). This purpose statement reveals several key aspects of John's theological framework: First, it establishes his Gospel as explicitly evangelistic and pastoral rather than merely historical—it aims to produce faith and spiritual life. Second, it identifies two essential theological claims about Jesus' identity—his messiahship ('the Christ') and his divine sonship ('the Son of God'). Third, it connects belief in these truths with receiving 'life'—John's characteristic term for salvation, which appears 36 times in his Gospel. This stated purpose explains why John selected and arranged his material as he did, focusing on seven significant signs and extended discourses that reveal Jesus' identity and mission. It also clarifies that John's Gospel is not intended as a comprehensive biography but as a theological witness designed to bring readers to faith and the life that comes through that faith."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "1john",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "1john-hard-1",
+      "text": "What specific term does John use to describe Jesus in 1 John 2:1?",
+      "options": [
+        "Savior",
+        "Redeemer",
+        "Advocate (Paraclete)",
+        "High Priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 2:1"
+    },
+    {
+      "id": "1john-hard-2",
+      "text": "In 1 John 2:7-8, John speaks of a commandment that is both old and new. Which commandment is he referring to?",
+      "options": [
+        "To believe in Jesus Christ",
+        "To love one another",
+        "To keep the Sabbath",
+        "To proclaim the gospel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 2:7-8"
+    },
+    {
+      "id": "1john-hard-3",
+      "text": "What specific reason does John give for writing to 'fathers' in 1 John 2:13?",
+      "options": [
+        "Because they are strong",
+        "Because they have overcome the evil one",
+        "Because they have known him who is from the beginning",
+        "Because they have the word of God abiding in them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 2:13"
+    },
+    {
+      "id": "1john-hard-4",
+      "text": "What specific reason does John give for writing to 'young men' in 1 John 2:13?",
+      "options": [
+        "Because they are strong",
+        "Because they have overcome the evil one",
+        "Because they have known him who is from the beginning",
+        "Because they have the word of God abiding in them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 2:13"
+    },
+    {
+      "id": "1john-hard-5",
+      "text": "In 1 John 2:18, John says 'it is the last hour.' What evidence does he give for this statement?",
+      "options": [
+        "Wars and rumors of wars",
+        "Signs in the heavens",
+        "Many antichrists have come",
+        "The church is being persecuted"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 2:18"
+    },
+    {
+      "id": "1john-hard-6",
+      "text": "According to 1 John 2:19, why did the antichrists go out from the community?",
+      "options": [
+        "To spread false teaching",
+        "To persecute true believers",
+        "To establish rival churches",
+        "Because they were not of us"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 John 2:19"
+    },
+    {
+      "id": "1john-hard-7",
+      "text": "In 1 John 2:20, what does John say the believers have received?",
+      "options": [
+        "The Holy Spirit",
+        "The word of truth",
+        "An anointing from the Holy One",
+        "The gift of eternal life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 2:20"
+    },
+    {
+      "id": "1john-hard-8",
+      "text": "According to 1 John 2:23, who has the Father?",
+      "options": [
+        "Whoever prays to Him",
+        "Whoever keeps His commandments",
+        "Whoever confesses the Son",
+        "Whoever walks in the light"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 2:23"
+    },
+    {
+      "id": "1john-hard-9",
+      "text": "What specific promise does John mention in 1 John 2:25?",
+      "options": [
+        "The Holy Spirit",
+        "Eternal life",
+        "God's protection",
+        "Answered prayer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 2:25"
+    },
+    {
+      "id": "1john-hard-10",
+      "text": "In 1 John 3:1, what reason does John give for why the world does not know believers?",
+      "options": [
+        "Because believers are hidden in Christ",
+        "Because the world hates righteousness",
+        "Because the world did not know Him (God/Christ)",
+        "Because believers are few in number"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 3:1"
+    },
+    {
+      "id": "1john-hard-11",
+      "text": "According to 1 John 3:9, why does one born of God not keep on sinning?",
+      "options": [
+        "Because they fear God's judgment",
+        "Because they love righteousness",
+        "Because God's seed abides in them",
+        "Because they have strong willpower"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 3:9"
+    },
+    {
+      "id": "1john-hard-12",
+      "text": "In 1 John 3:12, who does John cite as an example of one who 'was of the evil one'?",
+      "options": [
+        "Judas",
+        "Cain",
+        "Pharaoh",
+        "Saul"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 3:12"
+    },
+    {
+      "id": "1john-hard-13",
+      "text": "According to 1 John 3:17, what specifically should we share with a brother in need?",
+      "options": [
+        "Our prayers",
+        "Our faith",
+        "The world's goods (material possessions)",
+        "Our wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 3:17"
+    },
+    {
+      "id": "1john-hard-14",
+      "text": "In 1 John 3:24, how do we know that God abides in us?",
+      "options": [
+        "By our love for one another",
+        "By our knowledge of Scripture",
+        "By the Spirit whom He has given us",
+        "By our obedience to His commands"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 3:24"
+    },
+    {
+      "id": "1john-hard-15",
+      "text": "According to 1 John 4:3, what is the spirit of the antichrist?",
+      "options": [
+        "The one who denies God exists",
+        "The one who denies that Jesus is from God",
+        "The one who denies that Jesus Christ has come in the flesh",
+        "The one who denies the resurrection"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 4:3"
+    },
+    {
+      "id": "1john-hard-16",
+      "text": "In 1 John 4:10, what definition of love does John give?",
+      "options": [
+        "That we loved God first",
+        "That God loved us and sent his Son to be the propitiation for our sins",
+        "That we keep God's commandments",
+        "That we sacrifice ourselves for others"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 4:10"
+    },
+    {
+      "id": "1john-hard-17",
+      "text": "According to 1 John 4:17, how is love perfected with us?",
+      "options": [
+        "By loving our enemies",
+        "By loving God with all our heart",
+        "So that we may have confidence for the day of judgment",
+        "By loving one another as Christ loved us"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 John 4:17"
+    },
+    {
+      "id": "1john-hard-18",
+      "text": "In 1 John 5:1, who does John say is born of God?",
+      "options": [
+        "Whoever keeps God's commandments",
+        "Whoever believes that Jesus is the Christ",
+        "Whoever loves God",
+        "Whoever has the Spirit"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 5:1"
+    },
+    {
+      "id": "1john-hard-19",
+      "text": "According to 1 John 5:6, what did Jesus come by?",
+      "options": [
+        "Water and blood",
+        "Spirit and truth",
+        "Grace and mercy",
+        "Water and spirit"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 John 5:6"
+    },
+    {
+      "id": "1john-hard-20",
+      "text": "In 1 John 5:16-17, what distinction does John make regarding sin?",
+      "options": [
+        "Between intentional and unintentional sin",
+        "Between sin that leads to death and sin that does not lead to death",
+        "Between sins of commission and sins of omission",
+        "Between sins against God and sins against others"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 John 5:16-17"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "genesis",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "gen-easy-1",
+      "text": "Who was the first man created according to Genesis?",
+      "options": [
+        "Noah",
+        "Adam",
+        "Abraham",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 2:7"
+    },
+    {
+      "id": "gen-easy-2",
+      "text": "How many days did it take God to create the world according to Genesis?",
+      "options": [
+        "3 days",
+        "6 days",
+        "7 days",
+        "40 days"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 1:31-2:2"
+    },
+    {
+      "id": "gen-easy-3",
+      "text": "What did God create on the first day?",
+      "options": [
+        "Animals",
+        "Plants",
+        "Light",
+        "Humans"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Genesis 1:3-5"
+    },
+    {
+      "id": "gen-easy-4",
+      "text": "Who built an ark to save his family from the flood?",
+      "options": [
+        "Abraham",
+        "Noah",
+        "Moses",
+        "Adam"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 6:14"
+    },
+    {
+      "id": "gen-easy-5",
+      "text": "Who was the wife of Abraham?",
+      "options": [
+        "Rachel",
+        "Rebekah",
+        "Sarah",
+        "Leah"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Genesis 17:15"
+    },
+    {
+      "id": "gen-easy-6",
+      "text": "Who was the first son of Adam and Eve?",
+      "options": [
+        "Abel",
+        "Cain",
+        "Seth",
+        "Enoch"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 4:1"
+    },
+    {
+      "id": "gen-easy-7",
+      "text": "What was the name of Abraham's first son?",
+      "options": [
+        "Isaac",
+        "Ishmael",
+        "Esau",
+        "Jacob"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 16:15"
+    },
+    {
+      "id": "gen-easy-8",
+      "text": "Which of Abraham's relatives was captured and later rescued by Abraham?",
+      "options": [
+        "Sarah",
+        "Lot",
+        "Hagar",
+        "Eliezer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 14:12-16"
+    },
+    {
+      "id": "gen-easy-9",
+      "text": "What was the name of Jacob's favorite son?",
+      "options": [
+        "Reuben",
+        "Judah",
+        "Benjamin",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Genesis 37:3"
+    },
+    {
+      "id": "gen-easy-10",
+      "text": "Which animal tempted Eve in the Garden of Eden?",
+      "options": [
+        "Lion",
+        "Serpent",
+        "Eagle",
+        "Wolf"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 3:1"
+    },
+    {
+      "id": "gen-easy-11",
+      "text": "What was the sign of God's covenant with Noah after the flood?",
+      "options": [
+        "A star",
+        "A rainbow",
+        "A dove",
+        "A pillar of cloud"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 9:13"
+    },
+    {
+      "id": "gen-easy-12",
+      "text": "Who was Abraham's nephew?",
+      "options": [
+        "Isaac",
+        "Lot",
+        "Ishmael",
+        "Laban"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 11:27"
+    },
+    {
+      "id": "gen-easy-13",
+      "text": "What was Jacob's other name?",
+      "options": [
+        "Israel",
+        "Abraham",
+        "Isaac",
+        "Joseph"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 32:28"
+    },
+    {
+      "id": "gen-easy-14",
+      "text": "How many sons did Jacob have?",
+      "options": [
+        "10",
+        "12",
+        "7",
+        "14"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 35:22-26"
+    },
+    {
+      "id": "gen-easy-15",
+      "text": "What was Joseph's position in Egypt after interpreting Pharaoh's dreams?",
+      "options": [
+        "Servant",
+        "Soldier",
+        "Governor/Second-in-command",
+        "Priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Genesis 41:41-43"
+    },
+    {
+      "id": "gen-easy-16",
+      "text": "What did God create on the sixth day?",
+      "options": [
+        "Sun and moon",
+        "Birds and fish",
+        "Plants",
+        "Humans and land animals"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Genesis 1:24-31"
+    },
+    {
+      "id": "gen-easy-17",
+      "text": "What was the name of the garden where Adam and Eve lived?",
+      "options": [
+        "Garden of Paradise",
+        "Garden of Eden",
+        "Garden of Delight",
+        "Garden of Life"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 2:8"
+    },
+    {
+      "id": "gen-easy-18",
+      "text": "Which of Jacob's sons was sold into slavery by his brothers?",
+      "options": [
+        "Benjamin",
+        "Judah",
+        "Joseph",
+        "Reuben"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Genesis 37:28"
+    },
+    {
+      "id": "gen-easy-19",
+      "text": "What was the forbidden fruit that Adam and Eve ate?",
+      "options": [
+        "Apple",
+        "The Bible doesn't specify",
+        "Fig",
+        "Pomegranate"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 3:3"
+    },
+    {
+      "id": "gen-easy-20",
+      "text": "Who was the father of Abraham?",
+      "options": [
+        "Nahor",
+        "Terah",
+        "Haran",
+        "Shem"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Genesis 11:26-27"
+    }
+  ]
+}

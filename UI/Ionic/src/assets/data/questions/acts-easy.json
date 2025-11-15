@@ -1,0 +1,266 @@
+{
+  "bookId": "acts",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "acts-easy-1",
+      "text": "How long did Jesus remain with the disciples after His resurrection?",
+      "options": [
+        "7 days",
+        "14 days",
+        "40 days",
+        "50 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 1:3"
+    },
+    {
+      "id": "acts-easy-2",
+      "text": "Where were the disciples told to wait for the Holy Spirit?",
+      "options": [
+        "Galilee",
+        "Jerusalem",
+        "Bethlehem",
+        "Nazareth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 1:4-5"
+    },
+    {
+      "id": "acts-easy-3",
+      "text": "Who was chosen to replace Judas as an apostle?",
+      "options": [
+        "Barnabas",
+        "Silas",
+        "Matthias",
+        "Timothy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 1:26"
+    },
+    {
+      "id": "acts-easy-4",
+      "text": "On what Jewish feast day did the Holy Spirit come upon the disciples?",
+      "options": [
+        "Passover",
+        "Pentecost",
+        "Day of Atonement",
+        "Feast of Tabernacles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 2:1"
+    },
+    {
+      "id": "acts-easy-5",
+      "text": "What visible sign accompanied the coming of the Holy Spirit?",
+      "options": [
+        "A bright light",
+        "A dove",
+        "Tongues of fire",
+        "A strong wind"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 2:3"
+    },
+    {
+      "id": "acts-easy-6",
+      "text": "How many people were baptized after Peter's sermon at Pentecost?",
+      "options": [
+        "About 120",
+        "About 1,000",
+        "About 3,000",
+        "About 5,000"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 2:41"
+    },
+    {
+      "id": "acts-easy-7",
+      "text": "What time of day were Peter and John going to the temple when they healed the lame man?",
+      "options": [
+        "Morning",
+        "Noon",
+        "The ninth hour (3 PM)",
+        "Evening"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 3:1"
+    },
+    {
+      "id": "acts-easy-8",
+      "text": "Who lied about the price of some land they sold and died as a result?",
+      "options": [
+        "Barnabas and Sapphira",
+        "Ananias and Sapphira",
+        "Simon and his wife",
+        "Aquila and Priscilla"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 5:1-10"
+    },
+    {
+      "id": "acts-easy-9",
+      "text": "How many men were chosen to serve as the first deacons?",
+      "options": [
+        "3",
+        "7",
+        "12",
+        "70"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 6:3"
+    },
+    {
+      "id": "acts-easy-10",
+      "text": "Who was the first Christian martyr?",
+      "options": [
+        "Peter",
+        "James",
+        "Stephen",
+        "Paul"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 7:54-60"
+    },
+    {
+      "id": "acts-easy-11",
+      "text": "Who preached to the Ethiopian eunuch?",
+      "options": [
+        "Peter",
+        "Paul",
+        "Philip",
+        "Barnabas"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 8:26-40"
+    },
+    {
+      "id": "acts-easy-12",
+      "text": "What was Saul (Paul) doing when he saw a light from heaven?",
+      "options": [
+        "Sleeping",
+        "Praying",
+        "Traveling to Damascus",
+        "Persecuting Christians in Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 9:3-4"
+    },
+    {
+      "id": "acts-easy-13",
+      "text": "Who was the first Gentile convert to Christianity?",
+      "options": [
+        "Lydia",
+        "Cornelius",
+        "Timothy",
+        "Sergius Paulus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 10:1-48"
+    },
+    {
+      "id": "acts-easy-14",
+      "text": "Who was miraculously released from prison after the church prayed for him?",
+      "options": [
+        "Paul",
+        "Peter",
+        "John",
+        "Silas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 12:5-11"
+    },
+    {
+      "id": "acts-easy-15",
+      "text": "In what city were believers first called Christians?",
+      "options": [
+        "Jerusalem",
+        "Rome",
+        "Antioch",
+        "Ephesus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 11:26"
+    },
+    {
+      "id": "acts-easy-16",
+      "text": "What was the main topic of the Jerusalem Council in Acts 15?",
+      "options": [
+        "Whether to allow women in leadership",
+        "Whether Gentiles needed to be circumcised",
+        "How to handle food offered to idols",
+        "The divinity of Jesus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 15:1-29"
+    },
+    {
+      "id": "acts-easy-17",
+      "text": "Who joined Paul on his second missionary journey?",
+      "options": [
+        "Barnabas",
+        "John Mark",
+        "Silas",
+        "Timothy"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 15:40"
+    },
+    {
+      "id": "acts-easy-18",
+      "text": "What happened at midnight when Paul and Silas were in prison in Philippi?",
+      "options": [
+        "An angel appeared",
+        "A great earthquake",
+        "The guards fell asleep",
+        "A bright light appeared"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Acts 16:25-26"
+    },
+    {
+      "id": "acts-easy-19",
+      "text": "What did Paul find an altar dedicated to in Athens?",
+      "options": [
+        "Zeus",
+        "Apollo",
+        "The Unknown God",
+        "Artemis"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 17:23"
+    },
+    {
+      "id": "acts-easy-20",
+      "text": "How long did Paul stay in Ephesus during his third missionary journey?",
+      "options": [
+        "Six months",
+        "One year",
+        "Two years",
+        "Five years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Acts 19:10"
+    }
+  ]
+}

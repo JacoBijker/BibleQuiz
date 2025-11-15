@@ -1,0 +1,266 @@
+{
+  "bookId": "john",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "john-easy-1",
+      "text": "How does John describe Jesus in the opening of his gospel?",
+      "options": [
+        "As a good shepherd",
+        "As the Word",
+        "As the Son of David",
+        "As a teacher"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 1:1"
+    },
+    {
+      "id": "john-easy-2",
+      "text": "Who was sent to bear witness of the Light?",
+      "options": [
+        "Peter",
+        "Paul",
+        "John the Baptist",
+        "Mary"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 1:6-8"
+    },
+    {
+      "id": "john-easy-3",
+      "text": "What did John the Baptist call Jesus when he saw Him coming?",
+      "options": [
+        "King of Kings",
+        "Master",
+        "Lamb of God",
+        "Son of David"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 1:29"
+    },
+    {
+      "id": "john-easy-4",
+      "text": "What was the first miracle Jesus performed in John's gospel?",
+      "options": [
+        "Feeding the 5,000",
+        "Healing a blind man",
+        "Raising Lazarus",
+        "Turning water into wine"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "John 2:1-11"
+    },
+    {
+      "id": "john-easy-5",
+      "text": "Who came to Jesus by night to question him?",
+      "options": [
+        "Peter",
+        "Nicodemus",
+        "Thomas",
+        "Mary Magdalene"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 3:1-2"
+    },
+    {
+      "id": "john-easy-6",
+      "text": "What famous verse begins with \"For God so loved the world\"?",
+      "options": [
+        "John 3:16",
+        "John 1:1",
+        "John 14:6",
+        "John 11:35"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "John 3:16"
+    },
+    {
+      "id": "john-easy-7",
+      "text": "Where did Jesus meet the Samaritan woman?",
+      "options": [
+        "In the temple",
+        "At a well",
+        "On a mountain",
+        "By the sea"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 4:6-7"
+    },
+    {
+      "id": "john-easy-8",
+      "text": "How many husbands had the Samaritan woman had?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "None"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 4:18"
+    },
+    {
+      "id": "john-easy-9",
+      "text": "How long had the man at the pool of Bethesda been ill?",
+      "options": [
+        "12 years",
+        "38 years",
+        "40 years",
+        "From birth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 5:5"
+    },
+    {
+      "id": "john-easy-10",
+      "text": "How many loaves did the boy have when Jesus fed the 5,000?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 6:9"
+    },
+    {
+      "id": "john-easy-11",
+      "text": "What did Jesus call Himself in John 8:12?",
+      "options": [
+        "The Bread of Life",
+        "The Good Shepherd",
+        "The Light of the World",
+        "The Way, the Truth, and the Life"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 8:12"
+    },
+    {
+      "id": "john-easy-12",
+      "text": "What did Jesus do to heal the man born blind?",
+      "options": [
+        "Touched his eyes",
+        "Made mud with saliva and put it on his eyes",
+        "Told him to wash in the Jordan",
+        "Simply spoke the word"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 9:6-7"
+    },
+    {
+      "id": "john-easy-13",
+      "text": "What did Jesus call Himself in John 10?",
+      "options": [
+        "The Vine",
+        "The Good Shepherd",
+        "The Bread of Life",
+        "The Light of the World"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 10:11"
+    },
+    {
+      "id": "john-easy-14",
+      "text": "Who was raised from the dead after being in the tomb for four days?",
+      "options": [
+        "Jairus' daughter",
+        "The widow's son",
+        "Lazarus",
+        "Tabitha"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 11:1-44"
+    },
+    {
+      "id": "john-easy-15",
+      "text": "What did Jesus wash during the Last Supper?",
+      "options": [
+        "The bread",
+        "His hands",
+        "The disciples' feet",
+        "The cup"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 13:5"
+    },
+    {
+      "id": "john-easy-16",
+      "text": "What new commandment did Jesus give His disciples?",
+      "options": [
+        "To pray daily",
+        "To love one another",
+        "To preach the gospel",
+        "To baptize believers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 13:34"
+    },
+    {
+      "id": "john-easy-17",
+      "text": "What did Jesus call Himself in John 14:6?",
+      "options": [
+        "The Bread of Life",
+        "The Good Shepherd",
+        "The Way, the Truth, and the Life",
+        "The Light of the World"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 14:6"
+    },
+    {
+      "id": "john-easy-18",
+      "text": "What plant did Jesus use to illustrate His relationship with His followers?",
+      "options": [
+        "Fig tree",
+        "Olive tree",
+        "Vine",
+        "Cedar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "John 15:1-5"
+    },
+    {
+      "id": "john-easy-19",
+      "text": "Which disciple doubted Jesus' resurrection until he saw Him?",
+      "options": [
+        "Peter",
+        "John",
+        "James",
+        "Thomas"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "John 20:24-29"
+    },
+    {
+      "id": "john-easy-20",
+      "text": "What question did Jesus ask Peter three times after His resurrection?",
+      "options": [
+        "\"Will you follow me?\"",
+        "\"Do you love me?\"",
+        "\"Will you feed my sheep?\"",
+        "\"Do you believe in me?\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 21:15-17"
+    }
+  ]
+}

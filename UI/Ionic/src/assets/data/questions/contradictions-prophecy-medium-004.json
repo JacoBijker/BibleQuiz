@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-prophecy-031",
+      "text": "What contradiction exists between Jeremiah's new covenant prophecy and the Letter to the Hebrews regarding the timing and nature of its fulfillment?",
+      "options": [
+        "Jeremiah describes an immediate covenant with Israel, while Hebrews presents it as fulfilled in Christ for all believers",
+        "Both passages describe identical timing and scope for the new covenant",
+        "Jeremiah's covenant is purely spiritual while Hebrews emphasizes material blessings",
+        "The new covenant in both passages applies only to ethnic Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Jeremiah 31:31-34; Hebrews 8:6-13"
+    },
+    {
+      "id": "cont-prophecy-032",
+      "text": "How do Joel's and Peter's interpretations of the Spirit's outpouring create a tension regarding the scope and timing of prophetic fulfillment?",
+      "options": [
+        "Joel promises universal outpouring on 'all flesh' while Peter applies it selectively to believers",
+        "Both describe identical recipients and timing for the Spirit's outpouring",
+        "Joel's prophecy is purely eschatological while Peter sees no contemporary application",
+        "Peter expands Joel's prophecy beyond its original ethnic limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joel 2:28-32; Acts 2:14-21"
+    },
+    {
+      "id": "cont-prophecy-033",
+      "text": "What prophetic contradiction appears between Old Testament Israel restoration promises and New Testament spiritual Israel teachings?",
+      "options": [
+        "OT promises focus on national/territorial restoration while NT emphasizes spiritual inheritance for all believers",
+        "Both testaments describe identical restoration processes and recipients",
+        "OT spiritual themes are replaced by NT material promises",
+        "Only ethnic Israel receives restoration promises in both testaments"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 36:24-28; Galatians 6:16; Romans 9:6-8"
+    },
+    {
+      "id": "cont-prophecy-034",
+      "text": "How do competing interpretations of Zerubbabel's temple rebuilding and Ezekiel's temple vision create prophetic tension?",
+      "options": [
+        "Zerubbabel's temple was historical while Ezekiel's remains unfulfilled or symbolic",
+        "Both describe the same temple with identical specifications",
+        "Ezekiel's temple was built first, then Zerubbabel improved it",
+        "Neither prophecy was intended for literal fulfillment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Haggai 2:1-9; Ezekiel 40-48"
+    },
+    {
+      "id": "cont-prophecy-035",
+      "text": "What contradiction exists between Moses' promise of a coming prophet and various New Testament claims about its fulfillment?",
+      "options": [
+        "Multiple figures (Jesus, John the Baptist, various prophets) are claimed as fulfillments of the single prophecy",
+        "Only Jesus is universally accepted as the fulfillment across all NT writings",
+        "Moses' prophecy was fulfilled immediately after his death",
+        "The prophecy refers to a collective priesthood rather than individual"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 18:15-19; John 1:21; Acts 3:22; Acts 7:37"
+    },
+    {
+      "id": "cont-prophecy-036",
+      "text": "How do different biblical interpretations of David's eternal throne create prophetic contradictions?",
+      "options": [
+        "Physical dynastic continuation conflicts with spiritual/messianic interpretation in Christ",
+        "All interpretations consistently support continuous physical kingship",
+        "The throne promise was purely symbolic from the beginning",
+        "Christ's kingship fulfills only the political aspects of the promise"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Samuel 7:12-16; 1 Kings 9:4-5; Luke 1:32-33"
+    },
+    {
+      "id": "cont-prophecy-037",
+      "text": "What tension exists between territorial land promises to Abraham and their spiritual reinterpretation in Christian theology?",
+      "options": [
+        "Specific geographical boundaries conflict with universal spiritual inheritance concepts",
+        "Both physical and spiritual promises have identical scope and recipients",
+        "Land promises were always understood as purely metaphorical",
+        "Christian interpretation fulfills the literal territorial aspects"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 15:18-21; Romans 4:13; Hebrews 11:8-16"
+    },
+    {
+      "id": "cont-prophecy-038",
+      "text": "How do Old Testament resurrection prophecies contradict New Testament timing and scope descriptions?",
+      "options": [
+        "OT describes general resurrection while NT presents inaugurated/already-not yet framework",
+        "Both testaments describe identical resurrection timing and participants",
+        "OT focuses on individual resurrection while NT emphasizes collective raising",
+        "Resurrection concepts are completely absent from Old Testament prophecy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 12:2; Isaiah 26:19; 1 Corinthians 15:20-26"
+    },
+    {
+      "id": "cont-prophecy-039",
+      "text": "What prophetic contradiction appears between kingdom establishment prophecies and their historical/spiritual fulfillment?",
+      "options": [
+        "Political/earthly kingdom expectations conflict with spiritual/heavenly kingdom reality",
+        "All kingdom prophecies describe purely spiritual realities",
+        "Kingdom establishment occurred exactly as political prophecies predicted",
+        "Spiritual and political kingdoms developed simultaneously as prophesied"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 2:44; Micah 4:1-4; John 18:36; Colossians 1:13"
+    },
+    {
+      "id": "cont-prophecy-040",
+      "text": "How do prophecies about Gentile inclusion create tension between exclusivity and universality themes?",
+      "options": [
+        "Some prophecies emphasize Gentile submission to Israel while others describe equal participation",
+        "All prophecies consistently describe Gentile exclusion from covenant blessings",
+        "Universal inclusion was always the clear prophetic expectation",
+        "Gentile prophecies apply only to the eschaton, not historical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Isaiah 60:10-14; Isaiah 49:6; Acts 15:13-18; Ephesians 2:11-22"
+    }
+  ]
+}

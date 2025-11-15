@@ -1,0 +1,286 @@
+{
+  "bookId": "malachi",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "malachi-theologian-1",
+      "text": "How does Malachi's opening oracle about Jacob and Esau relate to the theological concept of election?",
+      "options": [
+        "It demonstrates God's foreknowledge of individual character",
+        "It establishes a pattern of divine favoritism based on birth order",
+        "It illustrates God's sovereign choice apart from human merit",
+        "It shows God's response to the brothers' different moral choices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 1:2-3",
+      "explanation": "Malachi's oracle about Jacob and Esau illustrates God's sovereign choice apart from human merit. This theological concept of election emphasizes God's freedom to choose based on His purposes rather than human actions."
+    },
+    {
+      "id": "malachi-theologian-2",
+      "text": "What theological principle is illustrated by God's statement that His name will be great among the nations?",
+      "options": [
+        "Universal salvation",
+        "Universality of divine revelation",
+        "Religious pluralism",
+        "Eschatological judgment of pagan nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Malachi 1:11",
+      "explanation": "God's statement that His name will be great among the nations underscores the universality of divine revelation. It points to God's plan to be glorified by all peoples, transcending Israel's boundaries."
+    },
+    {
+      "id": "malachi-theologian-3",
+      "text": "How does Malachi's condemnation of defiled offerings relate to the concept of worship?",
+      "options": [
+        "It emphasizes outward ritual purity over inward devotion",
+        "It demonstrates that the attitude of the worshiper determines the acceptability of worship",
+        "It suggests that only perfect offerings have spiritual value",
+        "It indicates that the temple system was inherently flawed"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Malachi 1:6-14",
+      "explanation": "Malachi's condemnation of defiled offerings highlights that the attitude of the worshiper determines the acceptability of worship. True worship requires sincerity and reverence, not just ritual compliance."
+    },
+    {
+      "id": "malachi-theologian-4",
+      "text": "What theological concept is being developed in Malachi's description of the covenant with Levi?",
+      "options": [
+        "Conditional covenant obligations",
+        "Priestly mediation as a type of Christ",
+        "Perpetual validity of Levitical priesthood",
+        "Superiority of priesthood over kingship"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Malachi 2:4-9",
+      "explanation": "The covenant with Levi in Malachi emphasizes conditional covenant obligations. It reflects the priestly role as a mediator of God's truth and the necessity of faithfulness in that role."
+    },
+    {
+      "id": "malachi-theologian-5",
+      "text": "How does Malachi's teaching on marriage and divorce advance theological understanding of covenant?",
+      "options": [
+        "It establishes marriage as a sacrament",
+        "It extends covenant theology from the national to the interpersonal realm",
+        "It prioritizes ritual purity over relational fidelity",
+        "It introduces the concept of marriage as a patriarchal institution"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Malachi 2:10-16",
+      "explanation": "Malachi's teaching on marriage and divorce extends covenant theology to interpersonal relationships. It portrays marriage as a reflection of God's covenantal faithfulness and calls for relational integrity."
+    },
+    {
+      "id": "malachi-theologian-6",
+      "text": "What theological concept lies behind God's statement, \"I the LORD do not change\"?",
+      "options": [
+        "Divine immutability",
+        "Divine impassibility",
+        "Divine omniscience",
+        "Divine omnipresence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:6",
+      "explanation": "God's statement 'I the LORD do not change' affirms divine immutability. This concept assures God's consistent character and faithfulness to His covenant promises."
+    },
+    {
+      "id": "malachi-theologian-7",
+      "text": "How does Malachi's messenger prophecy relate to the New Testament understanding of John the Baptist?",
+      "options": [
+        "It provides a direct prediction that was literally fulfilled",
+        "It offers a typological pattern that was applied by Jesus to John",
+        "It creates a dual fulfillment prophecy involving both Elijah and John",
+        "It establishes a prophetic office that John inherited"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:1, 4:5-6; Matthew 11:10-14",
+      "explanation": "Malachi's messenger prophecy creates a dual fulfillment involving both Elijah and John the Baptist. It establishes a typological pattern of prophetic forerunners preparing the way for divine intervention."
+    },
+    {
+      "id": "malachi-theologian-8",
+      "text": "What theological principle undergirds Malachi's teaching on tithing?",
+      "options": [
+        "Prosperity theology",
+        "Sacrificial giving",
+        "Covenant reciprocity",
+        "Merit-based blessing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:8-12",
+      "explanation": "The principle of covenant reciprocity undergirds Malachi's teaching on tithing. It highlights the mutual responsibilities between God and His people within the covenant relationship."
+    },
+    {
+      "id": "malachi-theologian-9",
+      "text": "How does Malachi's \"book of remembrance\" relate to covenant theology?",
+      "options": [
+        "It suggests a works-based salvation record",
+        "It symbolizes divine omniscience",
+        "It represents covenant faithfulness being remembered by God",
+        "It prefigures the judgment books in Revelation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:16-18",
+      "explanation": "The 'book of remembrance' symbolizes God's recognition of covenant faithfulness. It assures the faithful that their devotion is noted and will be rewarded by God."
+    },
+    {
+      "id": "malachi-theologian-10",
+      "text": "What theological concept is developed in Malachi's portrayal of the Lord as a refiner's fire?",
+      "options": [
+        "Purgatorial cleansing",
+        "Sanctification through testing",
+        "Judgment as purification",
+        "Divine wrath against sin"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:2-3",
+      "explanation": "The portrayal of the Lord as a refiner's fire in Malachi develops the concept of judgment as purification. It emphasizes God's work in sanctifying His people through trials and discipline."
+    },
+    {
+      "id": "malachi-theologian-11",
+      "text": "How does the \"sun of righteousness\" metaphor in Malachi relate to Christology?",
+      "options": [
+        "It directly identifies Christ as a solar deity",
+        "It provides apocalyptic imagery later applied to Christ",
+        "It establishes a messianic title adopted in the New Testament",
+        "It symbolizes divine justice and healing later fulfilled in Christ's ministry"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Malachi 4:2",
+      "explanation": "The 'sun of righteousness' metaphor symbolizes divine justice and healing. It is fulfilled in Christ's ministry, bringing restoration and righteousness to His people."
+    },
+    {
+      "id": "malachi-theologian-12",
+      "text": "What theological concept underlies God's complaint that He is being \"robbed\" in tithes and offerings?",
+      "options": [
+        "Divine ownership of all things",
+        "Works-based relationship with God",
+        "Necessity of temple worship",
+        "Spiritual economy of exchange"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:8-10",
+      "explanation": "God's complaint about being 'robbed' in tithes and offerings reflects the theological concept of divine ownership. It reminds believers that all resources ultimately belong to God."
+    },
+    {
+      "id": "malachi-theologian-13",
+      "text": "How does Malachi's teaching on the \"day of the Lord\" develop eschatological theology?",
+      "options": [
+        "It introduces the concept of final judgment",
+        "It equates the day with Christ's first coming",
+        "It combines both judgment and salvation aspects in a single future event",
+        "It predicts specific historical judgments on Israel's enemies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 4:1-3",
+      "explanation": "Malachi's teaching on the 'day of the Lord' combines judgment and salvation in a single future event. It develops eschatological theology by portraying God's ultimate intervention in history."
+    },
+    {
+      "id": "malachi-theologian-14",
+      "text": "What theological principle is illustrated by the contrast between Jacob and Esau in Malachi?",
+      "options": [
+        "God's preference for younger sons",
+        "The concept of covenant faithfulness versus covenant breaking",
+        "The reversal of human expectations",
+        "The pattern of exile and restoration"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Malachi 1:2-5",
+      "explanation": "The contrast between Jacob and Esau illustrates covenant faithfulness versus covenant breaking. It highlights God's commitment to His promises and the consequences of rejecting them."
+    },
+    {
+      "id": "malachi-theologian-15",
+      "text": "How does Malachi's focus on proper sacrifices relate to New Testament theology?",
+      "options": [
+        "It establishes the permanent necessity of animal sacrifice",
+        "It shows the inadequacy of the sacrificial system",
+        "It demonstrates that God values sincere worship over ritual correctness",
+        "It points toward Christ as both the perfect priest and perfect sacrifice"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Malachi 1:6-14; Hebrews 7-10",
+      "explanation": "Malachi's focus on proper sacrifices points toward Christ as the perfect priest and sacrifice. It underscores the inadequacy of the old system and the fulfillment of its purpose in Christ."
+    },
+    {
+      "id": "malachi-theologian-16",
+      "text": "What theological paradigm is established by Malachi's depiction of the priests as \"messengers of the LORD\"?",
+      "options": [
+        "Prophetic authority of the priesthood",
+        "Mediatorial role later fulfilled in Christ",
+        "Superiority of priestly office over prophetic office",
+        "Divine inspiration of priestly teaching"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Malachi 2:7",
+      "explanation": "The depiction of priests as 'messengers of the LORD' establishes their mediatorial role, later fulfilled in Christ. It highlights the priestly responsibility to faithfully communicate God's truth."
+    },
+    {
+      "id": "malachi-theologian-17",
+      "text": "How does Malachi's teaching on divorce contribute to biblical sexual ethics?",
+      "options": [
+        "It provides a list of acceptable grounds for divorce",
+        "It establishes marriage as a temporary covenant",
+        "It emphasizes faithfulness in covenant relationships as reflecting God's character",
+        "It focuses exclusively on the ceremonial impurity of divorce"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 2:14-16",
+      "explanation": "Malachi's teaching on divorce emphasizes faithfulness in covenant relationships. It reflects God's character and calls for relational integrity as a reflection of divine faithfulness."
+    },
+    {
+      "id": "malachi-theologian-18",
+      "text": "What theological concept is developed in Malachi's reference to God as father and master?",
+      "options": [
+        "Divine transcendence",
+        "Divine immanence",
+        "Covenant relationship",
+        "Divine authority"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Malachi 1:6",
+      "explanation": "The reference to God as father and master develops the concept of divine authority. It portrays God as both a loving parent and a sovereign ruler deserving honor and obedience."
+    },
+    {
+      "id": "malachi-theologian-19",
+      "text": "How does Malachi's portrayal of the messenger \"preparing the way\" develop messianic expectation?",
+      "options": [
+        "It predicts a political revolutionary who will overthrow Rome",
+        "It establishes a pattern of prophetic forerunner followed by divine visitation",
+        "It suggests the Messiah would come as a judge rather than a savior",
+        "It implies the Messiah would be a priestly rather than royal figure"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Malachi 3:1",
+      "explanation": "The portrayal of the messenger 'preparing the way' establishes a pattern of prophetic forerunner followed by divine visitation. It develops messianic expectation fulfilled in John the Baptist and Christ."
+    },
+    {
+      "id": "malachi-theologian-20",
+      "text": "What theological concept is illustrated by the statement that Elijah will \"turn the hearts of fathers to their children\"?",
+      "options": [
+        "The social nature of repentance",
+        "The primacy of family relationships",
+        "The generational impact of covenant renewal",
+        "The patriarchal authority structure"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Malachi 4:6",
+      "explanation": "The statement about Elijah turning the hearts of fathers to their children illustrates the generational impact of covenant renewal. It emphasizes the social and relational dimensions of repentance."
+    }
+  ]
+}

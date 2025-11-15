@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-001",
+      "text": "What contradiction exists between Jesus' statement about the Law in Matthew 5:17-18 and Paul's teaching in Romans 10:4 regarding the Law's permanence?",
+      "options": [
+        "Jesus said He came to fulfill the Law and it would never pass away, while Paul declares Christ is the end of the Law",
+        "Both Jesus and Paul taught identical views about the Law's continuity",
+        "Jesus abolished the Law while Paul sought to maintain it",
+        "The passages refer to different aspects of the Law with no contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 5:17-18; Romans 10:4"
+    },
+    {
+      "id": "cont-old-vs-new-002",
+      "text": "How do the Old Testament covenant promises to Abraham in Genesis 17:7-8 contradict the New Testament teaching about covenant relationships in Hebrews 8:6-13?",
+      "options": [
+        "Abraham's covenant was described as 'everlasting' while Hebrews calls the Old Covenant 'obsolete'",
+        "Both covenants are presented as temporary arrangements",
+        "The New Testament confirms the permanence of the Abrahamic covenant",
+        "Genesis and Hebrews discuss completely different covenant concepts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 17:7-8; Hebrews 8:6-13"
+    },
+    {
+      "id": "cont-old-vs-new-003",
+      "text": "What tension exists between the exclusivity of Israel as God's chosen people in Deuteronomy 7:6 and the universal inclusion taught in Galatians 3:28?",
+      "options": [
+        "Deuteronomy emphasizes Israel's unique chosenness while Galatians declares equality among all peoples in Christ",
+        "Both passages teach identical principles of universal acceptance",
+        "Galatians maintains Israel's exclusive status while expanding it",
+        "The passages address different contexts with no inherent contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 7:6; Galatians 3:28"
+    },
+    {
+      "id": "cont-old-vs-new-004",
+      "text": "How does the centralized temple worship mandated in Deuteronomy 12:5-14 conflict with Jesus' teaching about worship in John 4:21-24?",
+      "options": [
+        "Deuteronomy requires worship at one designated place while Jesus declares location irrelevant for true worship",
+        "Both passages emphasize the importance of centralized worship",
+        "Jesus reinforced the temple's exclusive role in worship",
+        "The teachings complement each other without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 12:5-14; John 4:21-24"
+    },
+    {
+      "id": "cont-old-vs-new-005",
+      "text": "What contradiction appears between the Levitical priesthood requirements in Numbers 3:10 and the Christian priesthood concept in 1 Peter 2:9?",
+      "options": [
+        "Numbers restricts priesthood to Aaron's descendants while Peter declares all believers are priests",
+        "Both passages teach identical priesthood principles",
+        "Peter confirms the continuation of Levitical priesthood exclusively",
+        "The passages describe different functions without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Numbers 3:10; 1 Peter 2:9"
+    },
+    {
+      "id": "cont-old-vs-new-006",
+      "text": "How do the ongoing animal sacrifice requirements in Leviticus 17:11 contradict the finality of Christ's sacrifice taught in Hebrews 10:10-14?",
+      "options": [
+        "Leviticus establishes perpetual animal sacrifices while Hebrews declares Christ's sacrifice ended all need for offerings",
+        "Both systems were designed to work together permanently",
+        "Hebrews maintains the necessity of continuing animal sacrifices",
+        "The sacrificial systems serve different purposes without conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 17:11; Hebrews 10:10-14"
+    },
+    {
+      "id": "cont-old-vs-new-007",
+      "text": "What tension exists between the Sabbath as a creation ordinance in Genesis 2:2-3 and Paul's teaching about Sabbath observance in Colossians 2:16-17?",
+      "options": [
+        "Genesis presents Sabbath as a universal creation principle while Paul treats it as a shadow fulfilled in Christ",
+        "Both passages equally emphasize Sabbath observance requirements",
+        "Paul strengthens the creation Sabbath mandate",
+        "The passages address different aspects of rest without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 2:2-3; Colossians 2:16-17"
+    },
+    {
+      "id": "cont-old-vs-new-008",
+      "text": "How does the dietary law system in Leviticus 11:4-8 conflict with Peter's vision and teaching in Acts 10:13-15?",
+      "options": [
+        "Leviticus declares certain animals unclean forever while Peter's vision declares all animals clean",
+        "Both passages maintain identical dietary restrictions",
+        "Acts 10 reinforces the Levitical dietary laws",
+        "The passages address different contexts without contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:4-8; Acts 10:13-15"
+    },
+    {
+      "id": "cont-old-vs-new-009",
+      "text": "What contradiction appears between circumcision as an everlasting covenant sign in Genesis 17:13 and Paul's teaching in Galatians 5:2-6?",
+      "options": [
+        "Genesis establishes circumcision as perpetual while Paul warns that circumcision negates Christ's benefit",
+        "Both passages equally emphasize circumcision's continuing importance",
+        "Paul reinforces the everlasting nature of circumcision",
+        "The passages describe different aspects of covenant without conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 17:13; Galatians 5:2-6"
+    },
+    {
+      "id": "cont-old-vs-new-010",
+      "text": "How does the holy war mandate in Deuteronomy 20:16-17 contradict Jesus' teaching about enemies in Matthew 5:44?",
+      "options": [
+        "Deuteronomy commands complete destruction of enemies while Jesus commands loving and praying for enemies",
+        "Both passages teach identical approaches to dealing with enemies",
+        "Jesus reinforced the holy war principles of the Old Testament",
+        "The passages address different situations without inherent contradiction"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Deuteronomy 20:16-17; Matthew 5:44"
+    }
+  ]
+}

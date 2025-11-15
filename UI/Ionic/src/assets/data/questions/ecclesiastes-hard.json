@@ -1,0 +1,266 @@
+{
+  "bookId": "ecclesiastes",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "ecclesiastes-hard-1",
+      "text": "In Ecclesiastes 2, what specific animals did the author say he kept as part of his acquisitions?",
+      "options": [
+        "Horses and camels",
+        "Sheep and oxen",
+        "Flocks and herds",
+        "Lions and bears"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 2:7"
+    },
+    {
+      "id": "ecclesiastes-hard-2",
+      "text": "In Ecclesiastes 10, what is said to make the ointment of the perfumer give off a stench?",
+      "options": [
+        "A little folly",
+        "Dead flies",
+        "Rotten wood",
+        "Impure oil"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 10:1"
+    },
+    {
+      "id": "ecclesiastes-hard-3",
+      "text": "According to Ecclesiastes, what does a bribe do?",
+      "options": [
+        "Corrupts the heart",
+        "Destroys wisdom",
+        "Ruins relationships",
+        "Makes the heart merry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 7:7"
+    },
+    {
+      "id": "ecclesiastes-hard-4",
+      "text": "In Ecclesiastes 11, what are people advised to divide into seven, or even eight?",
+      "options": [
+        "Their wealth",
+        "Their time",
+        "Their portion",
+        "Their offerings"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 11:2"
+    },
+    {
+      "id": "ecclesiastes-hard-5",
+      "text": "In Ecclesiastes 4, who is described as better off than both the living and the dead?",
+      "options": [
+        "The wise",
+        "The righteous",
+        "The one who has not yet been",
+        "The contented"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 4:3"
+    },
+    {
+      "id": "ecclesiastes-hard-6",
+      "text": "What specific musical instruments does the author of Ecclesiastes mention acquiring?",
+      "options": [
+        "Harps and lyres",
+        "Flutes and cymbals",
+        "Trumpets and tambourines",
+        "Musical instruments of all kinds"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 2:8"
+    },
+    {
+      "id": "ecclesiastes-hard-7",
+      "text": "In Ecclesiastes 7, what fraction of a thousand did the Preacher say represents the ratio he found?",
+      "options": [
+        "One in a hundred",
+        "One in a thousand",
+        "Ten in a thousand",
+        "Seven in a thousand"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 7:28"
+    },
+    {
+      "id": "ecclesiastes-hard-8",
+      "text": "According to Ecclesiastes 10, what direction do a fool's feet take him?",
+      "options": [
+        "To the right",
+        "To the left",
+        "Forward",
+        "Backward"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 10:2"
+    },
+    {
+      "id": "ecclesiastes-hard-9",
+      "text": "In Ecclesiastes 12, what is the spirit said to return to upon death?",
+      "options": [
+        "The heavens",
+        "The earth",
+        "God who gave it",
+        "The ancestors"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 12:7"
+    },
+    {
+      "id": "ecclesiastes-hard-10",
+      "text": "In Ecclesiastes 4, what reason is given for why the second child who replaces the old king is ultimately not celebrated?",
+      "options": [
+        "He becomes corrupt",
+        "Those who come later will not rejoice in him",
+        "He dies young",
+        "He loses a war"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 4:16"
+    },
+    {
+      "id": "ecclesiastes-hard-11",
+      "text": "In Ecclesiastes 11, what time of day is associated with not withholding your hand from work?",
+      "options": [
+        "Morning",
+        "Noon",
+        "Evening",
+        "Night"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 11:6"
+    },
+    {
+      "id": "ecclesiastes-hard-12",
+      "text": "According to Ecclesiastes 10, what happens when a serpent bites before being charmed?",
+      "options": [
+        "The victim dies quickly",
+        "There is no advantage to the charmer",
+        "The serpent becomes more dangerous",
+        "The charmer loses his skill"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 10:11"
+    },
+    {
+      "id": "ecclesiastes-hard-13",
+      "text": "In Ecclesiastes 9, what does the author say no one knows?",
+      "options": [
+        "The future",
+        "The meaning of life",
+        "Whether love or hate awaits them",
+        "The day of their death"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 9:1"
+    },
+    {
+      "id": "ecclesiastes-hard-14",
+      "text": "In Ecclesiastes 5, what does the text say dreams come through?",
+      "options": [
+        "Divine revelation",
+        "Much activity",
+        "Wisdom",
+        "Troubled spirits"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 5:3"
+    },
+    {
+      "id": "ecclesiastes-hard-15",
+      "text": "In Ecclesiastes 7, what is said to be found in the house of mourning but not in the house of feasting?",
+      "options": [
+        "Wisdom",
+        "Peace",
+        "The end of all people",
+        "Truth"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 7:2"
+    },
+    {
+      "id": "ecclesiastes-hard-16",
+      "text": "In Ecclesiastes 12, what is described as 'the almond tree blossoms'?",
+      "options": [
+        "Youth",
+        "Prosperity",
+        "Old age (white hair)",
+        "Wisdom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 12:5"
+    },
+    {
+      "id": "ecclesiastes-hard-17",
+      "text": "According to Ecclesiastes 7, what should not be overly righteous or overly wise?",
+      "options": [
+        "A king",
+        "A priest",
+        "A teacher",
+        "A person"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 7:16"
+    },
+    {
+      "id": "ecclesiastes-hard-18",
+      "text": "In Ecclesiastes 8, what does the author say no one has power over?",
+      "options": [
+        "The day of prosperity",
+        "The day of adversity",
+        "The day of death",
+        "The day of judgment"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 8:8"
+    },
+    {
+      "id": "ecclesiastes-hard-19",
+      "text": "In Ecclesiastes 7, what does the author say he could not find among a thousand?",
+      "options": [
+        "A wise king",
+        "A righteous woman",
+        "A faithful friend",
+        "A honest merchant"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 7:28"
+    },
+    {
+      "id": "ecclesiastes-hard-20",
+      "text": "In Ecclesiastes 10, what is said to be a shelter against both the rain and financial problems?",
+      "options": [
+        "Wisdom",
+        "Money",
+        "Friends",
+        "Family"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Ecclesiastes 10:19"
+    }
+  ]
+}

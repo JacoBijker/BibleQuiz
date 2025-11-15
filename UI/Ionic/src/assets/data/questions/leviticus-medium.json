@@ -1,0 +1,266 @@
+{
+  "bookId": "leviticus",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "lev-medium-1",
+      "text": "What were the first sacrifices that Aaron offered as high priest?",
+      "options": [
+        "A sin offering and a burnt offering",
+        "A guilt offering and a peace offering",
+        "A grain offering and a wave offering",
+        "A fellowship offering and a drink offering"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 9:8-14"
+    },
+    {
+      "id": "lev-medium-2",
+      "text": "What happened after Aaron offered the first sacrifices?",
+      "options": [
+        "It rained",
+        "Fire came from God and consumed the offering",
+        "The ground shook",
+        "A cloud appeared"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 9:24"
+    },
+    {
+      "id": "lev-medium-3",
+      "text": "What were the names of Aaron's sons who offered unauthorized fire?",
+      "options": [
+        "Gershom and Eliezer",
+        "Hophni and Phinehas",
+        "Nadab and Abihu",
+        "Eleazar and Ithamar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 10:1"
+    },
+    {
+      "id": "lev-medium-4",
+      "text": "What did Moses tell Aaron after the death of his sons?",
+      "options": [
+        "To mourn publicly",
+        "To not mourn outwardly",
+        "To offer more sacrifices",
+        "To resign as high priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 10:6"
+    },
+    {
+      "id": "lev-medium-5",
+      "text": "What fish were the Israelites allowed to eat?",
+      "options": [
+        "All fish",
+        "Fish with fins and scales",
+        "Fish from the Mediterranean only",
+        "Fish caught on the Sabbath"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:9"
+    },
+    {
+      "id": "lev-medium-6",
+      "text": "What birds were specifically mentioned as unclean in Leviticus?",
+      "options": [
+        "Doves and pigeons",
+        "Chickens and ducks",
+        "Eagles and vultures",
+        "Sparrows and finches"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:13-19"
+    },
+    {
+      "id": "lev-medium-7",
+      "text": "What insects were the Israelites allowed to eat?",
+      "options": [
+        "All insects",
+        "No insects",
+        "Insects with jointed legs for hopping",
+        "Only butterflies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 11:21-22"
+    },
+    {
+      "id": "lev-medium-8",
+      "text": "How were the Israelites to deal with moldy garments?",
+      "options": [
+        "Wash them",
+        "Burn them",
+        "Isolate them for seven days and then check again",
+        "Give them to the poor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 13:47-59"
+    },
+    {
+      "id": "lev-medium-9",
+      "text": "What did the priest do with live birds in the cleansing ritual for a healed leper?",
+      "options": [
+        "Killed one and set the other free",
+        "Offered both as sacrifices",
+        "Used them for divination",
+        "Gave them to the healed person"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Leviticus 14:4-7"
+    },
+    {
+      "id": "lev-medium-10",
+      "text": "What was done with a house that had persistent mold or mildew?",
+      "options": [
+        "Painted it",
+        "Abandoned it",
+        "Torn down completely",
+        "Sold it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 14:45"
+    },
+    {
+      "id": "lev-medium-11",
+      "text": "On the Day of Atonement, what happened to the scapegoat?",
+      "options": [
+        "It was sacrificed",
+        "It was released into the wilderness",
+        "It was given to the poor",
+        "It was kept in the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 16:20-22"
+    },
+    {
+      "id": "lev-medium-12",
+      "text": "Where were the Israelites commanded to bring animals for slaughter?",
+      "options": [
+        "Their homes",
+        "The city gates",
+        "The entrance to the Tent of Meeting",
+        "Any clean place"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 17:3-4"
+    },
+    {
+      "id": "lev-medium-13",
+      "text": "What was the punishment for committing adultery?",
+      "options": [
+        "Exile",
+        "Public humiliation",
+        "Death for both parties",
+        "Paying a fine"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 20:10"
+    },
+    {
+      "id": "lev-medium-14",
+      "text": "What were the priests forbidden to do regarding their appearance?",
+      "options": [
+        "Wear colored garments",
+        "Grow their hair long",
+        "Make bald spots on their heads or cut the edges of their beards",
+        "Wear sandals"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 21:5"
+    },
+    {
+      "id": "lev-medium-15",
+      "text": "What physical defects disqualified a descendant of Aaron from serving as a priest?",
+      "options": [
+        "Being left-handed",
+        "Being too tall",
+        "Being blind or lame",
+        "Having too many children"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 21:16-23"
+    },
+    {
+      "id": "lev-medium-16",
+      "text": "What were the Israelites commanded to do on the Feast of Tabernacles?",
+      "options": [
+        "Fast and pray",
+        "Live in booths or temporary shelters",
+        "Offer only grain sacrifices",
+        "Stay inside their homes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 23:39-43"
+    },
+    {
+      "id": "lev-medium-17",
+      "text": "What happened to someone who blasphemed the name of God?",
+      "options": [
+        "They were fined",
+        "They were stoned",
+        "They were exiled",
+        "They were imprisoned"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 24:10-16"
+    },
+    {
+      "id": "lev-medium-18",
+      "text": "When did the Year of Jubilee begin?",
+      "options": [
+        "First day of the first month",
+        "Tenth day of the seventh month",
+        "Fourteenth day of the first month",
+        "Fifteenth day of the seventh month"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Leviticus 25:9"
+    },
+    {
+      "id": "lev-medium-19",
+      "text": "What happened to property in the Year of Jubilee?",
+      "options": [
+        "It was taxed heavily",
+        "It was redistributed by lot",
+        "It returned to its original owners",
+        "It became property of the priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 25:13-17"
+    },
+    {
+      "id": "lev-medium-20",
+      "text": "What was the consequence of obedience according to Leviticus 26?",
+      "options": [
+        "Material wealth",
+        "Many children",
+        "Blessings and peace in the land",
+        "Political power"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Leviticus 26:3-13"
+    }
+  ]
+}

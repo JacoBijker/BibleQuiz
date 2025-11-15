@@ -1,0 +1,266 @@
+{
+  "bookId": "matthew",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "matt-easy-1",
+      "text": "Who was Jesus' earthly father?",
+      "options": [
+        "Joseph",
+        "Zechariah",
+        "John",
+        "Peter"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 1:16"
+    },
+    {
+      "id": "matt-easy-2",
+      "text": "Where was Jesus born?",
+      "options": [
+        "Nazareth",
+        "Jerusalem",
+        "Bethlehem",
+        "Galilee"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 2:1"
+    },
+    {
+      "id": "matt-easy-3",
+      "text": "Who baptized Jesus?",
+      "options": [
+        "Peter",
+        "John the Baptist",
+        "James",
+        "Andrew"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 3:13-17"
+    },
+    {
+      "id": "matt-easy-4",
+      "text": "How many disciples did Jesus choose?",
+      "options": [
+        "10",
+        "12",
+        "7",
+        "3"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 10:1-4"
+    },
+    {
+      "id": "matt-easy-5",
+      "text": "What is the first beatitude Jesus taught?",
+      "options": [
+        "Blessed are the meek",
+        "Blessed are the peacemakers",
+        "Blessed are the poor in spirit",
+        "Blessed are the merciful"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 5:3"
+    },
+    {
+      "id": "matt-easy-6",
+      "text": "Which disciple denied Jesus three times?",
+      "options": [
+        "John",
+        "Peter",
+        "Thomas",
+        "Judas"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 26:69-75"
+    },
+    {
+      "id": "matt-easy-7",
+      "text": "Who betrayed Jesus for thirty pieces of silver?",
+      "options": [
+        "Peter",
+        "Thomas",
+        "Judas Iscariot",
+        "Matthew"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 26:14-15"
+    },
+    {
+      "id": "matt-easy-8",
+      "text": "What did Jesus say we should do to our enemies?",
+      "options": [
+        "Avoid them",
+        "Love them",
+        "Forgive them",
+        "Rebuke them"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 5:44"
+    },
+    {
+      "id": "matt-easy-9",
+      "text": "What did Jesus feed to the 5,000?",
+      "options": [
+        "Manna",
+        "Fish and bread",
+        "Quail",
+        "Wine and bread"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 14:17-21"
+    },
+    {
+      "id": "matt-easy-10",
+      "text": "What is the 'Golden Rule' according to Jesus?",
+      "options": [
+        "Do unto others as you would have them do unto you",
+        "Love your neighbor as yourself",
+        "Judge not, lest you be judged",
+        "Ask, and it will be given to you"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 7:12"
+    },
+    {
+      "id": "matt-easy-11",
+      "text": "What parable did Jesus tell about a farmer planting seeds?",
+      "options": [
+        "Parable of the Prodigal Son",
+        "Parable of the Good Samaritan",
+        "Parable of the Sower",
+        "Parable of the Lost Sheep"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 13:3-9"
+    },
+    {
+      "id": "matt-easy-12",
+      "text": "What happened when Jesus was baptized?",
+      "options": [
+        "A dove descended and there was a voice from heaven",
+        "The water turned to wine",
+        "The sky turned dark",
+        "People began speaking in tongues"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 3:16-17"
+    },
+    {
+      "id": "matt-easy-13",
+      "text": "Where did Jesus give the Sermon on the Mount?",
+      "options": [
+        "In a boat",
+        "In the temple",
+        "On a mountain",
+        "In a house"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 5:1"
+    },
+    {
+      "id": "matt-easy-14",
+      "text": "What did Jesus say about the 'eye of a needle'?",
+      "options": [
+        "It's easier for a camel to go through it than for a rich person to enter God's kingdom",
+        "Thread your life with good deeds",
+        "Sew your garments with prayer",
+        "Look through it to find truth"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 19:24"
+    },
+    {
+      "id": "matt-easy-15",
+      "text": "What did the wise men bring to Jesus?",
+      "options": [
+        "Gold, silver, and bronze",
+        "Gold, frankincense, and myrrh",
+        "Bread, wine, and oil",
+        "Sheep, cattle, and doves"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 2:11"
+    },
+    {
+      "id": "matt-easy-16",
+      "text": "Who was the Roman governor who sentenced Jesus to death?",
+      "options": [
+        "Herod",
+        "Caesar",
+        "Pilate",
+        "Felix"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 27:24-26"
+    },
+    {
+      "id": "matt-easy-17",
+      "text": "What did Jesus tell Peter and Andrew they would become?",
+      "options": [
+        "Teachers",
+        "Preachers",
+        "Fishers of men",
+        "Priests"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 4:19"
+    },
+    {
+      "id": "matt-easy-18",
+      "text": "What was Matthew's profession before following Jesus?",
+      "options": [
+        "Fisherman",
+        "Tax collector",
+        "Carpenter",
+        "Priest"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 9:9"
+    },
+    {
+      "id": "matt-easy-19",
+      "text": "What is the first petition in the Lord's Prayer?",
+      "options": [
+        "Give us this day our daily bread",
+        "Hallowed be thy name",
+        "Thy kingdom come",
+        "Forgive us our debts"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Matthew 6:9"
+    },
+    {
+      "id": "matt-easy-20",
+      "text": "What did Jesus say about the greatest commandment?",
+      "options": [
+        "Honor your father and mother",
+        "Do not kill",
+        "Love the Lord your God with all your heart, soul, and mind",
+        "Remember the Sabbath day"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Matthew 22:37-38"
+    }
+  ]
+}

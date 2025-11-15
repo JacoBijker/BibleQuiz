@@ -1,0 +1,266 @@
+{
+  "bookId": "acts",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "acts-hard-1",
+      "text": "How many people were gathered in the upper room after Jesus' ascension?",
+      "options": [
+        "About 70",
+        "About 120",
+        "About 500",
+        "About 3,000"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 1:15"
+    },
+    {
+      "id": "acts-hard-2",
+      "text": "What method did the apostles use to select Matthias?",
+      "options": [
+        "Prayer and fasting",
+        "Casting lots",
+        "Laying on of hands",
+        "Unanimous vote"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 1:26"
+    },
+    {
+      "id": "acts-hard-3",
+      "text": "At what hour of the day did the Holy Spirit come at Pentecost?",
+      "options": [
+        "First hour (6 AM)",
+        "Third hour (9 AM)",
+        "Sixth hour (noon)",
+        "Ninth hour (3 PM)"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 2:15"
+    },
+    {
+      "id": "acts-hard-4",
+      "text": "Which king's tomb did Peter reference in his Pentecost sermon?",
+      "options": [
+        "Saul",
+        "David",
+        "Solomon",
+        "Hezekiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 2:29"
+    },
+    {
+      "id": "acts-hard-5",
+      "text": "What Psalm did Peter quote to prove the resurrection of the Messiah?",
+      "options": [
+        "Psalm 16",
+        "Psalm 22",
+        "Psalm 110",
+        "Psalm 118"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 2:25-28"
+    },
+    {
+      "id": "acts-hard-6",
+      "text": "How old was the lame man whom Peter and John healed at the temple gate?",
+      "options": [
+        "Over 20 years",
+        "Over 30 years",
+        "Over 40 years",
+        "Over 50 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Acts 4:22"
+    },
+    {
+      "id": "acts-hard-7",
+      "text": "What was Barnabas' original name?",
+      "options": [
+        "Joseph",
+        "John",
+        "James",
+        "Joses"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 4:36"
+    },
+    {
+      "id": "acts-hard-8",
+      "text": "Who carried Ananias' body out for burial?",
+      "options": [
+        "His wife Sapphira",
+        "The apostles",
+        "The young men",
+        "The elders"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Acts 5:6"
+    },
+    {
+      "id": "acts-hard-9",
+      "text": "What was the name of the Pharisee who advised the Sanhedrin to leave the apostles alone?",
+      "options": [
+        "Gamaliel",
+        "Nicodemus",
+        "Hillel",
+        "Shammai"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 5:34"
+    },
+    {
+      "id": "acts-hard-10",
+      "text": "From what synagogue were some of Stephen's opponents?",
+      "options": [
+        "Synagogue of the Pharisees",
+        "Synagogue of the Freedmen",
+        "Synagogue of the Sadducees",
+        "Synagogue of the Zealots"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 6:9"
+    },
+    {
+      "id": "acts-hard-11",
+      "text": "What was the name of the sorcerer in Samaria who tried to buy the power of the Holy Spirit?",
+      "options": [
+        "Bar-Jesus",
+        "Simon",
+        "Elymas",
+        "Alexander"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 8:9-24"
+    },
+    {
+      "id": "acts-hard-12",
+      "text": "What passage of Scripture was the Ethiopian eunuch reading when Philip met him?",
+      "options": [
+        "Genesis 12",
+        "Deuteronomy 6",
+        "Psalm 23",
+        "Isaiah 53"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Acts 8:32-33"
+    },
+    {
+      "id": "acts-hard-13",
+      "text": "On what street in Damascus was Saul staying when Ananias found him?",
+      "options": [
+        "Main Street",
+        "Straight Street",
+        "Damascus Road",
+        "Temple Street"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 9:11"
+    },
+    {
+      "id": "acts-hard-14",
+      "text": "How did Saul escape from Damascus when the Jews were trying to kill him?",
+      "options": [
+        "He was escorted by Roman soldiers",
+        "He disguised himself as a merchant",
+        "He was lowered in a basket through an opening in the wall",
+        "He fled at night through the main gate"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Acts 9:25"
+    },
+    {
+      "id": "acts-hard-15",
+      "text": "What was the name of the man in Lydda whom Peter healed from paralysis?",
+      "options": [
+        "Dorcas",
+        "Aeneas",
+        "Cornelius",
+        "Agabus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 9:32-35"
+    },
+    {
+      "id": "acts-hard-16",
+      "text": "To which regiment did Cornelius belong?",
+      "options": [
+        "The Augustus Regiment",
+        "The Roman Legion",
+        "The Italian Regiment",
+        "The Praetorian Guard"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Acts 10:1"
+    },
+    {
+      "id": "acts-hard-17",
+      "text": "Who accompanied Peter to Cornelius' house?",
+      "options": [
+        "John and James",
+        "Barnabas and Saul",
+        "Six believers from Joppa",
+        "The deacons from Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Acts 10:23, 11:12"
+    },
+    {
+      "id": "acts-hard-18",
+      "text": "What was the name of Rhoda's master, at whose house the church was praying for Peter?",
+      "options": [
+        "John Mark",
+        "Mary",
+        "Barnabas",
+        "Simon the Tanner"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Acts 12:12"
+    },
+    {
+      "id": "acts-hard-19",
+      "text": "What was the name of the prophet who predicted a severe famine that happened during the reign of Claudius?",
+      "options": [
+        "Agabus",
+        "Simeon",
+        "Lucius",
+        "Manaen"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Acts 11:27-28"
+    },
+    {
+      "id": "acts-hard-20",
+      "text": "What was the name of the magician who opposed Paul and Barnabas on Cyprus?",
+      "options": [
+        "Simon",
+        "Alexander",
+        "Bar-Jesus (Elymas)",
+        "Demetrius"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Acts 13:6-8"
+    }
+  ]
+}

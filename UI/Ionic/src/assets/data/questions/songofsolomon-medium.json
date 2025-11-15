@@ -1,0 +1,266 @@
+{
+  "bookId": "songofsolomon",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "songofsolomon-medium-1",
+      "text": "What spices are mentioned in the lover's garden in Song of Solomon 4:14?",
+      "options": [
+        "Cinnamon, saffron, and calamus",
+        "Myrrh, aloes, and cassia",
+        "Frankincense, myrrh, and spikenard",
+        "Mint, dill, and cumin"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:14"
+    },
+    {
+      "id": "songofsolomon-medium-2",
+      "text": "In Song of Solomon 3, where does the female lover search for her beloved?",
+      "options": [
+        "In the palace",
+        "In the city streets",
+        "In the vineyard",
+        "In the mountains"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 3:2"
+    },
+    {
+      "id": "songofsolomon-medium-3",
+      "text": "What does the male lover compare the female's hair to?",
+      "options": [
+        "A flock of goats",
+        "Flowing rivers",
+        "Golden wheat",
+        "Cedar branches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:1"
+    },
+    {
+      "id": "songofsolomon-medium-4",
+      "text": "What color are the female lover's lips described as in Song of Solomon?",
+      "options": [
+        "Red like pomegranates",
+        "White like milk",
+        "Scarlet like a ribbon",
+        "Pink like cherry blossoms"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:3"
+    },
+    {
+      "id": "songofsolomon-medium-5",
+      "text": "What is under the female lover's tongue according to Song of Solomon 4:11?",
+      "options": [
+        "Honey and milk",
+        "Sweetness",
+        "Wisdom",
+        "Gold"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:11"
+    },
+    {
+      "id": "songofsolomon-medium-6",
+      "text": "What animals are described as coming up from washing in Song of Solomon 4:2?",
+      "options": [
+        "Gazelles",
+        "Sheep",
+        "Doves",
+        "Foxes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:2"
+    },
+    {
+      "id": "songofsolomon-medium-7",
+      "text": "What trees are mentioned in the praise of the male lover in Song of Solomon 5:15?",
+      "options": [
+        "Palm trees",
+        "Olive trees",
+        "Cedar trees",
+        "Fig trees"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 5:15"
+    },
+    {
+      "id": "songofsolomon-medium-8",
+      "text": "In Song of Solomon 6:4, what two cities is the female lover compared to?",
+      "options": [
+        "Damascus and Jericho",
+        "Tirzah and Jerusalem",
+        "Beersheba and Samaria",
+        "Bethlehem and Nazareth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 6:4"
+    },
+    {
+      "id": "songofsolomon-medium-9",
+      "text": "What does the female lover say is 'as strong as death'?",
+      "options": [
+        "Jealousy",
+        "Love",
+        "Passion",
+        "Devotion"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 8:6"
+    },
+    {
+      "id": "songofsolomon-medium-10",
+      "text": "What is the male lover compared to in Song of Solomon 2:9?",
+      "options": [
+        "A lion",
+        "An eagle",
+        "A gazelle or young stag",
+        "A shepherd"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 2:9"
+    },
+    {
+      "id": "songofsolomon-medium-11",
+      "text": "What animal is asked not to disturb or awaken love in Song of Solomon?",
+      "options": [
+        "Foxes",
+        "Gazelles and does",
+        "Lions",
+        "Eagles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 2:7, 3:5"
+    },
+    {
+      "id": "songofsolomon-medium-12",
+      "text": "In Song of Solomon 7:7, what is the female lover's stature compared to?",
+      "options": [
+        "A palm tree",
+        "A cedar of Lebanon",
+        "A lily of the valley",
+        "A rose of Sharon"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 7:7"
+    },
+    {
+      "id": "songofsolomon-medium-13",
+      "text": "What specific body part of the female lover is compared to a 'round goblet' in Song of Solomon?",
+      "options": [
+        "Her eyes",
+        "Her navel",
+        "Her mouth",
+        "Her hands"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 7:2"
+    },
+    {
+      "id": "songofsolomon-medium-14",
+      "text": "What does the female lover say happened to her after she opened the door for her beloved in Song of Solomon 5?",
+      "options": [
+        "He had disappeared",
+        "He brought her gifts",
+        "He took her to his home",
+        "He embraced her"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 5:6"
+    },
+    {
+      "id": "songofsolomon-medium-15",
+      "text": "What mountains are specifically mentioned in Song of Solomon 4:8?",
+      "options": [
+        "Carmel and Hermon",
+        "Sinai and Horeb",
+        "Amana, Senir, and Hermon",
+        "Gilboa and Tabor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:8"
+    },
+    {
+      "id": "songofsolomon-medium-16",
+      "text": "What animals are the female lover's teeth compared to in Song of Solomon?",
+      "options": [
+        "Lambs",
+        "Sheep",
+        "Doves",
+        "Gazelles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 4:2, 6:6"
+    },
+    {
+      "id": "songofsolomon-medium-17",
+      "text": "What did the female lover ask the watchmen she met in the city?",
+      "options": [
+        "Directions to the palace",
+        "If they had seen her beloved",
+        "For protection",
+        "For water"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 3:3"
+    },
+    {
+      "id": "songofsolomon-medium-18",
+      "text": "What happens to the female lover when she encounters the city guards in Song of Solomon 5?",
+      "options": [
+        "They help her find her beloved",
+        "They take her to the king's palace",
+        "They wound her and take away her veil",
+        "They ignore her"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 5:7"
+    },
+    {
+      "id": "songofsolomon-medium-19",
+      "text": "In Song of Solomon 7:1, what is the female lover's dancing compared to?",
+      "options": [
+        "The dance of angels",
+        "The dance of Mahanaim",
+        "The dance of Jerusalem",
+        "The dance of maidens"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 7:1"
+    },
+    {
+      "id": "songofsolomon-medium-20",
+      "text": "What fruit does the male lover want to climb to take hold of in Song of Solomon 7:8?",
+      "options": [
+        "Apples",
+        "Pomegranates",
+        "Dates",
+        "Figs"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Song of Solomon 7:8"
+    }
+  ]
+}

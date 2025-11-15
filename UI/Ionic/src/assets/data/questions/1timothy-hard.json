@@ -1,0 +1,266 @@
+{
+  "bookId": "1timothy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "1timothy-hard-1",
+      "text": "In 1 Timothy 1, Paul mentions two people who had made shipwreck of their faith. Who were they?",
+      "options": [
+        "Demas and Alexander",
+        "Hymenaeus and Alexander",
+        "Philetus and Hymenaeus",
+        "Diotrephes and Alexander"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 1:19-20"
+    },
+    {
+      "id": "1timothy-hard-2",
+      "text": "What specific behavior does Paul mention that caused him to be a blasphemer, persecutor, and insolent opponent?",
+      "options": [
+        "Stoning Christians",
+        "Collecting taxes",
+        "Teaching false doctrines",
+        "Not specified"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Timothy 1:13"
+    },
+    {
+      "id": "1timothy-hard-3",
+      "text": "According to 1 Timothy 1, for whom is the law made?",
+      "options": [
+        "The righteous",
+        "Everyone",
+        "Lawbreakers and rebels",
+        "Jewish believers"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Timothy 1:9"
+    },
+    {
+      "id": "1timothy-hard-4",
+      "text": "What specific title does Paul use for Jesus Christ in 1 Timothy 1:1?",
+      "options": [
+        "Son of God",
+        "Our hope",
+        "Lord of all",
+        "The Messiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 1:1"
+    },
+    {
+      "id": "1timothy-hard-5",
+      "text": "In 1 Timothy 2, for whom does Paul specifically request prayers besides kings?",
+      "options": [
+        "Priests",
+        "Elders",
+        "All who are in high positions",
+        "The poor"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Timothy 2:2"
+    },
+    {
+      "id": "1timothy-hard-6",
+      "text": "According to 1 Timothy 2, what gave himself as a ransom for all?",
+      "options": [
+        "Jesus, the son of Mary",
+        "Christ Jesus, who gave himself",
+        "The man Christ Jesus",
+        "The Word made flesh"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Timothy 2:5-6"
+    },
+    {
+      "id": "1timothy-hard-7",
+      "text": "What specific role does Paul claim for himself in 1 Timothy 2:7?",
+      "options": [
+        "Apostle and prophet",
+        "Preacher and apostle",
+        "Teacher and evangelist",
+        "Evangelist and prophet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 2:7"
+    },
+    {
+      "id": "1timothy-hard-8",
+      "text": "In 1 Timothy 3, what reason does Paul give for why an overseer must not be a recent convert?",
+      "options": [
+        "They lack experience",
+        "They might fall into pride and condemnation",
+        "They don't know enough Scripture",
+        "They haven't been tested"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 3:6"
+    },
+    {
+      "id": "1timothy-hard-9",
+      "text": "What must deacons be tested for according to 1 Timothy 3?",
+      "options": [
+        "Their knowledge of Scripture",
+        "Their prayer life",
+        "Their family management",
+        "Their blamelessness"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Timothy 3:10"
+    },
+    {
+      "id": "1timothy-hard-10",
+      "text": "What mystery of godliness is mentioned in 1 Timothy 3:16?",
+      "options": [
+        "God was manifested in the flesh",
+        "Christ rose from the dead",
+        "The Holy Spirit's indwelling",
+        "The virgin birth"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Timothy 3:16"
+    },
+    {
+      "id": "1timothy-hard-11",
+      "text": "According to 1 Timothy 4, what will some hypocritical liars have?",
+      "options": [
+        "Seared consciences",
+        "Unclean hearts",
+        "Blind eyes",
+        "Deaf ears"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Timothy 4:2"
+    },
+    {
+      "id": "1timothy-hard-12",
+      "text": "What was given to Timothy with the laying on of hands by the elders?",
+      "options": [
+        "The Holy Spirit",
+        "Authority",
+        "A spiritual gift",
+        "Healing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Timothy 4:14"
+    },
+    {
+      "id": "1timothy-hard-13",
+      "text": "What does Paul tell Timothy not to rebuke?",
+      "options": [
+        "Young men",
+        "Older women",
+        "An older man",
+        "Deacons"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Timothy 5:1"
+    },
+    {
+      "id": "1timothy-hard-14",
+      "text": "What specific good deed does Paul mention that qualified widows for support?",
+      "options": [
+        "Raising children",
+        "Washing the feet of the Lord's people",
+        "Giving to the poor",
+        "Teaching Scripture"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 5:10"
+    },
+    {
+      "id": "1timothy-hard-15",
+      "text": "What does Paul say younger widows have a tendency to do?",
+      "options": [
+        "Become idle and gossip",
+        "Refuse to remarry",
+        "Leave the faith",
+        "Become financially dependent"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Timothy 5:13"
+    },
+    {
+      "id": "1timothy-hard-16",
+      "text": "What animal does Paul quote Scripture about when discussing worker compensation?",
+      "options": [
+        "Sheep",
+        "Ox",
+        "Horse",
+        "Donkey"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 5:18"
+    },
+    {
+      "id": "1timothy-hard-17",
+      "text": "What specific health issue of Timothy's does Paul address?",
+      "options": [
+        "Frequent headaches",
+        "Weak eyes",
+        "Frequent illnesses",
+        "Stomach problems"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "1 Timothy 5:23"
+    },
+    {
+      "id": "1timothy-hard-18",
+      "text": "According to 1 Timothy 6, what do false teachers think godliness is?",
+      "options": [
+        "A means to spiritual power",
+        "A means to financial gain",
+        "A way to gain followers",
+        "A path to political influence"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "1 Timothy 6:5"
+    },
+    {
+      "id": "1timothy-hard-19",
+      "text": "What specific things does Paul tell Timothy to flee from in 1 Timothy 6?",
+      "options": [
+        "Sin and temptation",
+        "False teachers and liars",
+        "All this (referring to the love of money)",
+        "The devil and his schemes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "1 Timothy 6:11"
+    },
+    {
+      "id": "1timothy-hard-20",
+      "text": "What does Paul call God in 1 Timothy 6:15?",
+      "options": [
+        "The Blessed and only Sovereign",
+        "The Creator of all",
+        "The Eternal One",
+        "The Holy One of Israel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Timothy 6:15"
+    }
+  ]
+}

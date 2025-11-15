@@ -1,0 +1,266 @@
+{
+  "bookId": "deuteronomy",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "deut-easy-1",
+      "text": "What does the name 'Deuteronomy' mean?",
+      "options": [
+        "Second Law",
+        "Final Words",
+        "New Beginning",
+        "God's Promise"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 1:1"
+    },
+    {
+      "id": "deut-easy-2",
+      "text": "Who spoke the words recorded in Deuteronomy?",
+      "options": [
+        "Joshua",
+        "Aaron",
+        "Moses",
+        "Caleb"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 1:1"
+    },
+    {
+      "id": "deut-easy-3",
+      "text": "Where were the Israelites when Moses delivered his speeches in Deuteronomy?",
+      "options": [
+        "Mount Sinai",
+        "Egypt",
+        "East of the Jordan River",
+        "Canaan"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 1:1-5"
+    },
+    {
+      "id": "deut-easy-4",
+      "text": "What famous prayer begins with 'Hear, O Israel: The LORD our God, the LORD is one'?",
+      "options": [
+        "The Lord's Prayer",
+        "The Shema",
+        "The Blessing",
+        "The Covenant Prayer"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:4"
+    },
+    {
+      "id": "deut-easy-5",
+      "text": "What did Moses command parents to do with God's commands?",
+      "options": [
+        "Write them on the walls",
+        "Impress them on their children",
+        "Memorize them once a year",
+        "Keep them secret"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:7"
+    },
+    {
+      "id": "deut-easy-6",
+      "text": "What reason did God give for choosing Israel?",
+      "options": [
+        "They were the largest nation",
+        "They were the most righteous",
+        "His love and keeping His oath",
+        "Their military strength"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 7:7-8"
+    },
+    {
+      "id": "deut-easy-7",
+      "text": "What did God provide for the Israelites in the wilderness that never wore out?",
+      "options": [
+        "Their clothing",
+        "Their tents",
+        "Their weapons",
+        "Their cooking pots"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 8:4"
+    },
+    {
+      "id": "deut-easy-8",
+      "text": "Why did God make Israel wander 40 years in the desert?",
+      "options": [
+        "To test them and humble them",
+        "To increase their population",
+        "To train them for battle",
+        "To build the tabernacle"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 8:2"
+    },
+    {
+      "id": "deut-easy-9",
+      "text": "What famous quote from Deuteronomy says 'Man does not live on bread alone'?",
+      "options": [
+        "But by every word that comes from the mouth of God",
+        "But by the strength of his hands",
+        "But by the love of his family",
+        "But by the fruit of the land"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 8:3"
+    },
+    {
+      "id": "deut-easy-10",
+      "text": "What did Moses do with the second set of stone tablets?",
+      "options": [
+        "Broke them",
+        "Buried them",
+        "Put them in the ark",
+        "Gave them to Joshua"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 10:1-5"
+    },
+    {
+      "id": "deut-easy-11",
+      "text": "What does God require of His people according to Deuteronomy 10:12-13?",
+      "options": [
+        "To build a temple",
+        "To fear Him, walk in His ways, love Him, and serve Him",
+        "To conquer many nations",
+        "To become wealthy"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 10:12-13"
+    },
+    {
+      "id": "deut-easy-12",
+      "text": "Where was the central place of worship to be established?",
+      "options": [
+        "Each tribe's territory",
+        "Mount Sinai",
+        "The place God would choose",
+        "Jerusalem"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 12:5"
+    },
+    {
+      "id": "deut-easy-13",
+      "text": "What did Moses say would happen if Israel obeyed God?",
+      "options": [
+        "They would become wealthy",
+        "They would be blessed",
+        "They would rule the world",
+        "They would live forever"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 28:1-14"
+    },
+    {
+      "id": "deut-easy-14",
+      "text": "What did Moses say would happen if Israel disobeyed God?",
+      "options": [
+        "They would be cursed",
+        "They would be forgiven immediately",
+        "Nothing would happen",
+        "Their enemies would disappear"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 28:15-68"
+    },
+    {
+      "id": "deut-easy-15",
+      "text": "What did Moses tell the Israelites to do with the law every seven years?",
+      "options": [
+        "Burn it and rewrite it",
+        "Read it aloud to all the people",
+        "Hide it in a safe place",
+        "Translate it into other languages"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 31:10-13"
+    },
+    {
+      "id": "deut-easy-16",
+      "text": "What did God tell Moses to do before he died?",
+      "options": [
+        "Build an altar",
+        "Write a song",
+        "Count the people",
+        "Divide the land"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 31:19"
+    },
+    {
+      "id": "deut-easy-17",
+      "text": "Who did Moses appoint as his successor?",
+      "options": [
+        "Aaron",
+        "Caleb",
+        "Joshua",
+        "Eleazar"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 31:7-8"
+    },
+    {
+      "id": "deut-easy-18",
+      "text": "From what mountain did Moses view the Promised Land?",
+      "options": [
+        "Sinai",
+        "Nebo",
+        "Hermon",
+        "Carmel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 34:1"
+    },
+    {
+      "id": "deut-easy-19",
+      "text": "How old was Moses when he died?",
+      "options": [
+        "80 years",
+        "100 years",
+        "120 years",
+        "140 years"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 34:7"
+    },
+    {
+      "id": "deut-easy-20",
+      "text": "What physical condition did Moses have when he died?",
+      "options": [
+        "He was blind",
+        "He was deaf",
+        "His strength was gone",
+        "His eyes were not weak nor his strength gone"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 34:7"
+    }
+  ]
+}

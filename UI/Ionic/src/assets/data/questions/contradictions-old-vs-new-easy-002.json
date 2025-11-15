@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-old-vs-new",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-011",
+      "text": "What contradiction exists between Old Testament temple worship requirements and New Testament teaching about worship location?",
+      "options": [
+        "OT required worship at the temple in Jerusalem, NT teaches worship anywhere in spirit and truth",
+        "Both require specific sacred locations for proper worship",
+        "OT allows worship anywhere, NT requires church buildings",
+        "There is no contradiction as both emphasize heart attitude"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 12:5-14; John 4:20-24; 1 Timothy 2:8"
+    },
+    {
+      "id": "cont-old-vs-new-012",
+      "text": "How do Old Testament ceremonial cleanliness laws contradict New Testament teachings about spiritual purity?",
+      "options": [
+        "OT focuses on external ritual washing, NT emphasizes internal heart cleansing",
+        "Both require identical purification ceremonies",
+        "OT ignores purity, NT adds ceremonial requirements",
+        "There is no difference between ceremonial and spiritual purity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Leviticus 11-15; Mark 7:14-23; Acts 10:9-16"
+    },
+    {
+      "id": "cont-old-vs-new-013",
+      "text": "What contradiction exists between Moses' divorce law and Jesus' teaching on divorce?",
+      "options": [
+        "Moses allowed divorce for 'uncleanness,' Jesus restricted it to sexual immorality only",
+        "Both teachers prohibited all divorce equally",
+        "Moses prohibited divorce, Jesus allowed it freely",
+        "Both allowed divorce for any reason the husband desired"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 24:1-4; Matthew 19:3-9; Mark 10:2-12"
+    },
+    {
+      "id": "cont-old-vs-new-014",
+      "text": "How do Old Testament oath-taking practices contradict Jesus' teaching about swearing oaths?",
+      "options": [
+        "OT required oaths in God's name for serious matters, Jesus taught not to swear at all",
+        "Both forbid all oath-taking completely",
+        "OT forbids oaths, NT requires them for legal matters",
+        "Both require elaborate oath ceremonies for validity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:13; Numbers 30:2; Matthew 5:33-37; James 5:12"
+    },
+    {
+      "id": "cont-old-vs-new-015",
+      "text": "What contradiction exists between Old Testament attitudes toward violence and New Testament pacifist teachings?",
+      "options": [
+        "OT commands holy wars and violence, NT teaches turning the other cheek",
+        "Both consistently promote non-violence",
+        "OT teaches pacifism, NT endorses holy war",
+        "There is no difference in their approach to conflict"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Samuel 15:3; Joshua 6:21; Matthew 5:39; Romans 12:19-21"
+    },
+    {
+      "id": "cont-old-vs-new-016",
+      "text": "How do Old Testament blessing and cursing formulas contradict New Testament commands to love enemies?",
+      "options": [
+        "OT includes curses on enemies, NT commands blessing and loving enemies",
+        "Both consistently teach loving all people equally",
+        "OT commands loving enemies, NT allows cursing them",
+        "Neither addresses how to treat enemies"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 27:15-26; Psalm 109:6-15; Matthew 5:44; Romans 12:14"
+    },
+    {
+      "id": "cont-old-vs-new-017",
+      "text": "What contradiction exists between Old Testament exclusivity toward foreigners and New Testament inclusivity?",
+      "options": [
+        "OT often excludes foreign nations from God's people, NT welcomes all nations equally",
+        "Both maintain strict ethnic boundaries for membership",
+        "OT welcomes all nations, NT restricts membership to Jews",
+        "There is no difference in their treatment of foreigners"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 9:1-3; Nehemiah 13:23-27; Galatians 3:28; Ephesians 2:11-22"
+    },
+    {
+      "id": "cont-old-vs-new-018",
+      "text": "How do Old Testament material blessing promises contradict New Testament spiritual focus?",
+      "options": [
+        "OT promises material prosperity for obedience, NT emphasizes spiritual riches and earthly suffering",
+        "Both promise identical material rewards for faithfulness",
+        "OT focuses on spiritual matters, NT emphasizes material wealth",
+        "Neither addresses the relationship between faith and prosperity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 28:1-14; Malachi 3:10; Matthew 5:3-12; 2 Corinthians 6:10"
+    },
+    {
+      "id": "cont-old-vs-new-019",
+      "text": "What contradiction exists between Old Testament theocratic government and New Testament spiritual kingdom teaching?",
+      "options": [
+        "OT establishes earthly religious government, NT teaches a spiritual kingdom not of this world",
+        "Both advocate for identical political systems",
+        "OT separates religion from government, NT combines them",
+        "There is no difference in their governmental approaches"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Samuel 8:4-7; Deuteronomy 17:14-20; John 18:36; Romans 13:1-7"
+    },
+    {
+      "id": "cont-old-vs-new-020",
+      "text": "How do Old Testament fear-based motivations contradict New Testament perfect love teachings?",
+      "options": [
+        "OT emphasizes fear of God as motivation, NT teaches that perfect love casts out fear",
+        "Both use identical fear-based motivational systems",
+        "OT teaches love without fear, NT emphasizes terrifying God",
+        "Neither addresses the relationship between fear and love in religion"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:2; Proverbs 1:7; 1 John 4:18; 2 Timothy 1:7"
+    }
+  ]
+}

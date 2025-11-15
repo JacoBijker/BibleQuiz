@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-synoptic-031",
+      "text": "What contradiction exists between Matthew and Luke regarding Jesus' quotation of the same speech?",
+      "options": [
+        "Matthew records longer versions while Luke gives abbreviated forms of the same teachings",
+        "Both gospels record identical quotations with no differences",
+        "Luke only records speeches that Matthew omits completely",
+        "Matthew focuses on actions while Luke focuses on words"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:3-12; Luke 6:20-23"
+    },
+    {
+      "id": "cont-synoptic-032",
+      "text": "How do the Gospels differ in their symbolic interpretations of the same parables?",
+      "options": [
+        "Matthew emphasizes kingdom themes while Luke emphasizes social justice themes",
+        "All gospels provide identical symbolic interpretations",
+        "Only Matthew provides symbolic interpretations",
+        "The gospels never interpret their own parables"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 13:18-23; Luke 8:11-15"
+    },
+    {
+      "id": "cont-synoptic-033",
+      "text": "What cultural details differ between Gospel accounts of the same events?",
+      "options": [
+        "Matthew includes more Jewish customs while Luke includes more Gentile perspectives",
+        "All gospels describe identical cultural contexts",
+        "Only Mark mentions cultural details",
+        "Cultural details are completely absent from all gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 15:1-20; Mark 7:1-23"
+    },
+    {
+      "id": "cont-synoptic-034",
+      "text": "How do the Gospels contradict each other in their geographical references for the same events?",
+      "options": [
+        "Some events are placed in different cities or regions across the gospels",
+        "All gospels place every event in identical geographical locations",
+        "Only Luke provides geographical references",
+        "Geographical details are never mentioned in any gospel"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:28; Mark 5:1; Luke 8:26"
+    },
+    {
+      "id": "cont-synoptic-035",
+      "text": "What theological emphasis differs between the Gospels when describing the same miracles?",
+      "options": [
+        "Matthew emphasizes Jesus' authority while Mark emphasizes human amazement",
+        "All gospels emphasize identical theological points",
+        "Only John provides theological interpretations",
+        "The synoptic gospels avoid theological commentary"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 8:23-27; Mark 4:35-41"
+    },
+    {
+      "id": "cont-synoptic-036",
+      "text": "How do the Gospels differ in describing character motivations for the same actions?",
+      "options": [
+        "Different gospels attribute different motives to the same characters performing identical actions",
+        "All gospels describe identical motivations for all characters",
+        "Character motivations are never mentioned in any gospel",
+        "Only Matthew describes character motivations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 26:6-13; Mark 14:3-9; Luke 7:36-50"
+    },
+    {
+      "id": "cont-synoptic-037",
+      "text": "What narrative perspectives create contradictions between Gospel accounts?",
+      "options": [
+        "The same events are told from different viewpoints creating conflicting details",
+        "All gospels maintain identical narrative perspectives",
+        "Only Mark uses a distinct narrative perspective",
+        "Narrative perspective never affects the factual content"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 9:18-26; Mark 5:21-43; Luke 8:40-56"
+    },
+    {
+      "id": "cont-synoptic-038",
+      "text": "How do cause-and-effect relationships differ between Gospel accounts of the same events?",
+      "options": [
+        "The same outcomes are attributed to different causes across the gospels",
+        "All gospels describe identical cause-and-effect relationships",
+        "Cause-and-effect relationships are never described",
+        "Only Luke describes causal relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 21:18-22; Mark 11:12-14, 20-25"
+    },
+    {
+      "id": "cont-synoptic-039",
+      "text": "What editorial comments by the Gospel writers contradict each other?",
+      "options": [
+        "The authors provide different explanatory comments about the same events",
+        "All gospel writers provide identical editorial comments",
+        "Editorial comments never appear in the synoptic gospels",
+        "Only Matthew includes editorial commentary"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 27:46; Mark 15:34"
+    },
+    {
+      "id": "cont-synoptic-040",
+      "text": "How do the Gospels differ in their overall message emphasis when describing Jesus' ministry?",
+      "options": [
+        "Matthew emphasizes Jesus as Jewish Messiah while Luke emphasizes Jesus as universal Savior",
+        "All gospels emphasize identical aspects of Jesus' ministry",
+        "Only Mark provides a clear message emphasis",
+        "Message emphasis is completely absent from all gospels"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 1:1; Luke 2:32"
+    }
+  ]
+}

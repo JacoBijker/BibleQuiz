@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-old-vs-new-hard",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-old-vs-new-hard-011",
+      "text": "What contradiction emerges between Temple theology development and New Testament cultic reinterpretation regarding the necessity of physical sacred space?",
+      "options": [
+        "Temple theology required centralized worship at Jerusalem while NT spiritualized worship as occurring anywhere in Spirit and truth",
+        "Both traditions equally emphasized physical sacred spaces for legitimate worship",
+        "Temple theology was never concerned with location, making NT reinterpretation consistent",
+        "NT actually reinforced Temple centralization by establishing church buildings as new temples"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 12:5-14; 1 Kings 8:29; John 4:21-24; 1 Corinthians 6:19",
+      "explanation": "This contradiction involves the tension between Deuteronomistic Temple centralization requiring worship 'at the place the Lord your God will choose' versus Jesus' declaration that worship would no longer be tied to Jerusalem or Mount Gerizim, but would occur 'in Spirit and in truth.' The NT reinterprets the Temple as the believer's body and the Christian community, fundamentally challenging the OT's emphasis on a single, physical sacred location."
+    },
+    {
+      "id": "cont-old-vs-new-hard-012",
+      "text": "How does ancient priesthood functional theology contradict New Testament priestly theology regarding mediation between God and humanity?",
+      "options": [
+        "OT required hereditary Levitical priests as exclusive mediators while NT declares all believers are priests with direct access to God",
+        "Both systems maintained identical priestly mediation structures",
+        "OT never established priestly mediation, making NT priesthood an innovation",
+        "NT actually expanded the Levitical priesthood to include Gentiles in the same hereditary system"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 28:1; Numbers 18:1-7; Hebrews 4:14-16; 1 Peter 2:9; Revelation 1:6",
+      "explanation": "The OT established an exclusive hereditary priesthood through Aaron's lineage, with elaborate ordination rituals and exclusive access to the Holy Place. The NT radically democratizes priesthood through the concept of the 'priesthood of all believers,' eliminating the need for human mediators through Christ's high priestly work. This represents a fundamental shift from hierarchical exclusivity to universal access."
+    },
+    {
+      "id": "cont-old-vs-new-hard-013",
+      "text": "What theological contradiction exists between monarchical ideology in the Old Testament and New Testament political theology?",
+      "options": [
+        "OT endorsed divinely appointed monarchy as God's ideal governance while NT promoted alternative community structures rejecting worldly power",
+        "Both testaments equally promoted monarchical systems",
+        "OT was consistently anti-monarchical, making NT political theology consistent",
+        "NT actually endorsed Roman imperial authority more strongly than OT endorsed Israelite monarchy"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "1 Samuel 8:7; 2 Samuel 7:16; Psalm 2:6-8; Matthew 20:25-28; John 18:36; Philippians 2:6-11",
+      "explanation": "While the OT developed a theology of divinely appointed monarchy with the Davidic covenant promising eternal rule, the NT presents Jesus as a king who explicitly rejects worldly power models. Jesus' teaching about greatness through service and his declaration that his kingdom 'is not of this world' fundamentally contradicts the OT's celebration of monarchical power and territorial conquest."
+    },
+    {
+      "id": "cont-old-vs-new-hard-014",
+      "text": "How do Ancient Near Eastern kingship parallels create contradictions with messianic theological development between the Testaments?",
+      "options": [
+        "OT messianic expectations followed ANE divine kingship patterns emphasizing earthly conquest while NT messiah achieved victory through suffering and death",
+        "Both testaments maintained identical kingship models without ANE influence",
+        "ANE kingship had no influence on biblical messianic theology",
+        "NT messianic theology actually embraced ANE conquest models more than the OT"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Psalm 2:8-9; Isaiah 9:6-7; Zechariah 9:9; Matthew 21:5; Philippians 2:8; 1 Corinthians 1:23",
+      "explanation": "The OT developed messianic expectations influenced by ANE divine kingship ideology, emphasizing military conquest, territorial expansion, and crushing enemies with an iron rod. The NT presents a messiah who enters Jerusalem on a donkey, achieves victory through crucifixion, and establishes a kingdom through sacrificial love—directly contradicting both ANE and OT expectations of victorious royal power."
+    },
+    {
+      "id": "cont-old-vs-new-hard-015",
+      "text": "What contradiction emerges between covenantal lawsuit patterns in the Old Testament and New Testament judgment theology?",
+      "options": [
+        "OT used legal proceedings with evidence, witnesses, and proportional punishment while NT emphasizes grace-based forgiveness transcending legal justice",
+        "Both testaments employed identical legal frameworks for divine judgment",
+        "OT never used legal metaphors, making NT legal language an innovation",
+        "NT judgment theology actually enforces OT legal requirements more strictly"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 32:1; Isaiah 1:2-3; Micah 6:1-8; Romans 3:21-26; 2 Corinthians 5:19; Ephesians 2:8-9",
+      "explanation": "The OT extensively uses rîb (covenant lawsuit) patterns where God calls heaven and earth as witnesses against Israel's covenant violations, presenting evidence and pronouncing proportional judgment. The NT presents justification that bypasses legal requirements through grace, where God doesn't count trespasses and declares the guilty righteous apart from works—a fundamental departure from covenant lawsuit justice."
+    },
+    {
+      "id": "cont-old-vs-new-hard-016",
+      "text": "How does ancient holy war ideology contradict New Testament peace theology regarding divine violence?",
+      "options": [
+        "OT commanded genocidal warfare as divine judgment while NT teaches enemy love and non-retaliation",
+        "Both testaments equally promoted pacifist approaches to conflict",
+        "OT never endorsed warfare, making NT peace teaching consistent",
+        "NT actually promotes more violence than OT through apocalyptic judgment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 7:1-2; 1 Samuel 15:3; Joshua 6:21; Matthew 5:44; Luke 6:35; Romans 12:19-21",
+      "explanation": "The OT contains explicit divine commands for ḥērem (devoted destruction) warfare, including the complete annihilation of Canaanite populations as an act of divine judgment. The NT teaches enemy love, non-retaliation, and blessing persecutors—directly contradicting OT holy war ideology. This represents one of the starkest ethical contradictions between the testaments."
+    },
+    {
+      "id": "cont-old-vs-new-hard-017",
+      "text": "What theological contradiction exists between Deuteronomistic theological framework and Pauline theological innovation?",
+      "options": [
+        "Deuteronomistic theology linked obedience with blessing and disobedience with curse while Pauline theology declares justification apart from law-keeping",
+        "Both theological frameworks maintained identical blessing-curse mechanisms",
+        "Deuteronomistic theology never emphasized law-keeping, making Pauline innovation unnecessary",
+        "Pauline theology actually reinforced Deuteronomistic blessing-curse patterns more strongly"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Deuteronomy 28:1-68; 30:15-20; Romans 3:20; Galatians 3:10-13; Ephesians 2:8-9",
+      "explanation": "The Deuteronomistic theological framework establishes a clear cause-effect relationship between covenant obedience and divine blessing, with elaborate curses for disobedience. Pauline theology argues that all are under sin's curse regardless of law-keeping, and that blessing comes through faith apart from works—fundamentally undermining the Deuteronomistic reward-punishment system."
+    },
+    {
+      "id": "cont-old-vs-new-hard-018",
+      "text": "How does Priestly theological tradition contradict New Testament democratization regarding religious authority?",
+      "options": [
+        "Priestly tradition established hierarchical religious authority through hereditary ordination while NT democratizes religious functions among all believers",
+        "Both traditions maintained identical hierarchical structures",
+        "Priestly tradition was always democratic, making NT innovation consistent",
+        "NT actually reinforced Priestly hierarchy more than the original system"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 29:9; Numbers 16:40; Ezekiel 44:15-16; 1 Corinthians 12:4-11; 1 Peter 4:10; Revelation 1:6",
+      "explanation": "The Priestly tradition (P source) establishes perpetual priesthood through hereditary succession with elaborate ordination rituals and exclusive religious functions. The NT distributes spiritual gifts among all believers, eliminates hereditary religious castes, and declares all believers priests and saints—representing a fundamental democratization that contradicts Priestly hierarchical exclusivity."
+    },
+    {
+      "id": "cont-old-vs-new-hard-019",
+      "text": "What contradiction emerges between ancient purification systems and New Testament holiness theology?",
+      "options": [
+        "OT required elaborate ritual purifications for ceremonial cleanness while NT declares inner transformation makes external purifications obsolete",
+        "Both systems maintained identical purification requirements",
+        "OT never emphasized ritual purification, making NT innovation unnecessary",
+        "NT actually increased ritual purification requirements beyond OT standards"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Leviticus 11-15; Numbers 19:1-22; Mark 7:1-23; Acts 10:9-16; Hebrews 9:13-14",
+      "explanation": "The OT establishes complex purification systems distinguishing clean from unclean foods, bodily conditions, and ritual states, requiring specific ceremonies for restoration to community participation. The NT declares all foods clean, emphasizes heart purity over external washing, and teaches that moral defilement comes from within—fundamentally contradicting the OT's elaborate external purification theology."
+    },
+    {
+      "id": "cont-old-vs-new-hard-020",
+      "text": "How do Sabbath theology development and New Testament freedom theology create contradictions regarding holy time observance?",
+      "options": [
+        "OT established Sabbath as creation ordinance with death penalty for violations while NT teaches freedom from Sabbath requirements through Christ",
+        "Both testaments maintained identical Sabbath requirements",
+        "OT never established Sabbath requirements, making NT teaching consistent",
+        "NT actually enforced Sabbath requirements more strictly than the OT"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 20:8-11; 31:14-15; Numbers 15:32-36; Colossians 2:16; Romans 14:5-6; Galatians 4:9-11",
+      "explanation": "The OT establishes Sabbath observance as a creation ordinance and covenant sign with capital punishment for violations, making it a fundamental distinguishing mark of God's people. The NT teaches that believers are not bound by Sabbath requirements, that every day can be equally holy, and that judging others by Sabbath observance returns to weak and elemental principles—directly contradicting OT Sabbath theology's binding and universal character."
+    }
+  ]
+}

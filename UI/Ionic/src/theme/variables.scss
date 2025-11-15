@@ -1,0 +1,102 @@
+// For information on how to create your own theme, please see:
+// http://ionicframework.com/docs/theming/
+
+/** Ionic CSS Variables **/
+:root {
+  /** primary - deep green **/
+  --ion-color-primary: #3A5A40;
+  --ion-color-primary-rgb: 58, 90, 64;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #334F38;
+  --ion-color-primary-tint: #4E6B53;
+  
+  /** quiz-correct - muted sage green **/
+  --quiz-correct-color: #6B8E23; /* olive-drab */
+  --quiz-correct-bg: rgba(107, 142, 35, 0.15); /* olive-drab with opacity */
+  --quiz-correct-text: #3A5A40; /* deep green */
+  
+  /** quiz-incorrect - muted burgundy **/
+  --quiz-incorrect-color: #8B4513; /* saddle brown */
+  --quiz-incorrect-bg: rgba(139, 69, 19, 0.15); /* saddle brown with opacity */
+  --quiz-incorrect-text: #8B4513; /* deep green */
+
+  /** secondary - gold **/
+  --ion-color-secondary: #FFD700;
+  --ion-color-secondary-rgb: 255, 215, 0;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-contrast-rgb: 0, 0, 0;
+  --ion-color-secondary-shade: #E0BD00;
+  --ion-color-secondary-tint: #FFDB1A;
+
+  /** tertiary - parchment **/
+  --ion-color-tertiary: #F4E1D2;
+  --ion-color-tertiary-rgb: 244, 225, 210;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-contrast-rgb: 0, 0, 0;
+  --ion-color-tertiary-shade: #D7C6B9;
+  --ion-color-tertiary-tint: #F5E4D7;
+
+  /** success **/
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45, 211, 111;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  /** warning **/
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  /** danger **/
+  --ion-color-danger: #eb445a;
+  --ion-color-danger-rgb: 235, 68, 90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #cf3c4f;
+  --ion-color-danger-tint: #ed576b;
+
+  /** dark **/
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34, 36, 40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+
+  /** medium **/
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /** light **/
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  /* Custom Bible Quiz Theme Variables */
+  --bible-quiz-parchment: #F4E1D2;
+  --bible-quiz-parchment-light: #FAF1E8;
+  --bible-quiz-gold: #FFD700;
+  --bible-quiz-deep-green: #3A5A40;
+  --bible-quiz-white: #FFFFFF;
+  --bible-quiz-serif-font: 'Times New Roman', Times, serif;
+  --bible-quiz-sans-font: 'Roboto', 'Helvetica Neue', sans-serif;
+  
+  /* Star colors */
+  --bible-quiz-bronze: #CD7F32;
+  --bible-quiz-bronze-highlight: #E8AC65;
+  --bible-quiz-silver: #C0C0C0;
+  --bible-quiz-silver-highlight: #E8E8E8;
+}

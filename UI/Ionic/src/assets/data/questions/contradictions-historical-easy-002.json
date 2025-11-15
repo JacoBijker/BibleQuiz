@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-historical",
+  "difficulty": "easy", 
+  "questions": [
+    {
+      "id": "cont-hist-011",
+      "text": "What contradiction exists between 1 Kings and 2 Chronicles regarding Solomon's wealth?",
+      "options": [
+        "1 Kings emphasizes his wisdom over wealth, while 2 Chronicles focuses heavily on his material riches",
+        "1 Kings says he was poor, while 2 Chronicles says he was rich", 
+        "Both accounts are identical in their descriptions",
+        "1 Kings mentions gold but 2 Chronicles only mentions silver"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 10:14-29; 2 Chronicles 9:13-28"
+    },
+    {
+      "id": "cont-hist-012", 
+      "text": "How do the accounts of the same battle differ between Kings and Chronicles?",
+      "options": [
+        "Kings and Chronicles often emphasize different aspects - military strategy vs divine intervention",
+        "They always give identical casualty numbers",
+        "Only Chronicles mentions battles",
+        "Only Kings records military conflicts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "2 Kings 14:8-14; 2 Chronicles 25:17-24"
+    },
+    {
+      "id": "cont-hist-013",
+      "text": "What differs between the accounts of king succession in Kings versus Chronicles?",
+      "options": [
+        "Chronicles often adds theological explanations for why successions occurred",
+        "Kings never mentions any successions",
+        "Chronicles only covers northern kingdom successions", 
+        "Both books give identical succession accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 15:9-24; 2 Chronicles 14:1-15:19"
+    },
+    {
+      "id": "cont-hist-014",
+      "text": "How do parallel accounts of treaty negotiations differ between historical books?",
+      "options": [
+        "Some emphasize political advantages while others focus on religious implications",
+        "All treaty accounts are word-for-word identical",
+        "Treaties are only mentioned in Chronicles",
+        "Kings always opposes treaties while Chronicles supports them"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 5:1-12; 2 Chronicles 2:3-16" 
+    },
+    {
+      "id": "cont-hist-015",
+      "text": "What contradiction appears in different accounts of the same conquest?",
+      "options": [
+        "Some accounts emphasize complete destruction while others mention survivors",
+        "All conquest accounts give identical details",
+        "Conquests are only recorded in Joshua",
+        "All accounts deny any military action occurred"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joshua 10:40; Judges 1:21-36"
+    },
+    {
+      "id": "cont-hist-016", 
+      "text": "How do exile and return numbers differ between Ezra and Nehemiah?",
+      "options": [
+        "The books give different totals for the same groups of returnees",
+        "Both books give identical numbers throughout",
+        "Ezra only counts priests while Nehemiah only counts laypeople",
+        "Neither book provides any numerical data"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezra 2:1-70; Nehemiah 7:6-73"
+    },
+    {
+      "id": "cont-hist-017",
+      "text": "What differs between accounts of the same building project?", 
+      "options": [
+        "Different books emphasize different aspects - architectural vs spiritual significance",
+        "All building accounts are completely identical",
+        "Building projects are only mentioned in Chronicles",
+        "No building projects are described in multiple books"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 6:1-38; 2 Chronicles 3:1-17"
+    },
+    {
+      "id": "cont-hist-018",
+      "text": "How do accounts of international alliances differ between historical books?",
+      "options": [
+        "Some books present alliances positively while others emphasize the negative consequences", 
+        "All alliance accounts are word-for-word identical",
+        "International relations are only covered in Kings",
+        "Chronicles never mentions foreign nations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 3:1; 2 Chronicles 8:11"
+    },
+    {
+      "id": "cont-hist-019",
+      "text": "What contradiction exists in different accounts of the same rebellion?",
+      "options": [
+        "Some accounts focus on political causes while others emphasize religious motivations",
+        "All rebellion accounts give identical explanations",
+        "Rebellions are only mentioned in Judges", 
+        "No rebellions are described in multiple books"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 15:1-37; 1 Kings 2:13-25"
+    },
+    {
+      "id": "cont-hist-020",
+      "text": "How do different books describe divine punishment for the same offense?",
+      "options": [
+        "Some emphasize immediate consequences while others focus on long-term effects",
+        "All punishment accounts are completely identical",
+        "Divine punishment is only described in Chronicles",
+        "No punishments are mentioned in historical books"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "2 Samuel 24:1-25; 1 Chronicles 21:1-30"
+    }
+  ]
+}

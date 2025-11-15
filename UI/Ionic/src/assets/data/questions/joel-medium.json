@@ -1,0 +1,266 @@
+{
+  "bookId": "joel",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "joel-medium-1",
+      "text": "What four types of locusts does Joel mention in chapter 1?",
+      "options": [
+        "Grasshopper, cricket, katydid, and locust",
+        "Cutting locust, swarming locust, hopping locust, and destroying locust",
+        "Northern locust, southern locust, eastern locust, and western locust",
+        "Young locust, mature locust, flying locust, and breeding locust"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 1:4"
+    },
+    {
+      "id": "joel-medium-2",
+      "text": "What group does Joel specifically call to lament in Joel 1:5?",
+      "options": [
+        "Priests",
+        "Elders",
+        "Farmers",
+        "Drunkards"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "Joel 1:5"
+    },
+    {
+      "id": "joel-medium-3",
+      "text": "What does Joel say has happened to the grain and drink offerings in the house of the Lord?",
+      "options": [
+        "They have been stolen",
+        "They have been cut off",
+        "They have been corrupted",
+        "They have been doubled"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 1:9"
+    },
+    {
+      "id": "joel-medium-4",
+      "text": "What are the priests told to do in Joel 1:13?",
+      "options": [
+        "Offer more sacrifices",
+        "Put on sackcloth and lament",
+        "Flee to the mountains",
+        "Pray for rain"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 1:13"
+    },
+    {
+      "id": "joel-medium-5",
+      "text": "What specific building does Joel mention as being affected by the crisis?",
+      "options": [
+        "The king's palace",
+        "The temple storehouses",
+        "The city walls",
+        "The marketplace"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 1:17"
+    },
+    {
+      "id": "joel-medium-6",
+      "text": "What does Joel say has dried up in the land?",
+      "options": [
+        "The wells",
+        "The Jordan River",
+        "The streams of water",
+        "The Sea of Galilee"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joel 1:20"
+    },
+    {
+      "id": "joel-medium-7",
+      "text": "What instrument is to be blown in Zion according to Joel 2:1?",
+      "options": [
+        "The trumpet",
+        "The harp",
+        "The cymbal",
+        "The ram's horn"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joel 2:1"
+    },
+    {
+      "id": "joel-medium-8",
+      "text": "What does Joel compare the appearance of the locust army to?",
+      "options": [
+        "A storm cloud",
+        "The dawn spreading across the mountains",
+        "A flowing river",
+        "A forest fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:2"
+    },
+    {
+      "id": "joel-medium-9",
+      "text": "How does Joel describe the land before and after the locust plague?",
+      "options": [
+        "Like the Garden of Eden before, a desolate wilderness after",
+        "Like a desert before, a flowering garden after",
+        "Like Sodom before, like Gomorrah after",
+        "Like Egypt before, like Canaan after"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joel 2:3"
+    },
+    {
+      "id": "joel-medium-10",
+      "text": "What does Joel say about the appearance of the locust army?",
+      "options": [
+        "They look like wolves",
+        "They look like horses",
+        "They look like lions",
+        "They look like eagles"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:4"
+    },
+    {
+      "id": "joel-medium-11",
+      "text": "What does Joel say about how the locust army moves?",
+      "options": [
+        "Like lightning",
+        "Like the wind",
+        "Like warriors scaling a wall",
+        "Like a flood"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joel 2:7"
+    },
+    {
+      "id": "joel-medium-12",
+      "text": "What physical response does Joel say people will have when they see the locust army?",
+      "options": [
+        "They will laugh",
+        "Their faces will grow pale",
+        "They will dance",
+        "They will sing"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:6"
+    },
+    {
+      "id": "joel-medium-13",
+      "text": "What does God tell the people to rend (tear) in Joel 2:13?",
+      "options": [
+        "Their clothes",
+        "Their hearts",
+        "The temple curtain",
+        "The sacrifices"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:13"
+    },
+    {
+      "id": "joel-medium-14",
+      "text": "Who does Joel say should be gathered for the assembly in Joel 2:16?",
+      "options": [
+        "Only the priests and elders",
+        "Only the men",
+        "The entire community including infants and newlyweds",
+        "Only those who have sinned"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joel 2:16"
+    },
+    {
+      "id": "joel-medium-15",
+      "text": "What specific prayer does Joel instruct the priests to pray in Joel 2:17?",
+      "options": [
+        "\"Spare your people, LORD\"",
+        "\"Forgive our sins, LORD\"",
+        "\"Bring us rain, LORD\"",
+        "\"Destroy our enemies, LORD\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Joel 2:17"
+    },
+    {
+      "id": "joel-medium-16",
+      "text": "What does God promise to send in Joel 2:19?",
+      "options": [
+        "Angels",
+        "A king",
+        "Grain, new wine, and olive oil",
+        "Foreign armies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Joel 2:19"
+    },
+    {
+      "id": "joel-medium-17",
+      "text": "What does God promise to remove from Israel in Joel 2:20?",
+      "options": [
+        "The king",
+        "The northern army",
+        "The temple tax",
+        "The priesthood"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:20"
+    },
+    {
+      "id": "joel-medium-18",
+      "text": "According to Joel 2:28-29, who will prophesy when God pours out His Spirit?",
+      "options": [
+        "Only prophets",
+        "Sons and daughters",
+        "Only priests",
+        "Only the king"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:28-29"
+    },
+    {
+      "id": "joel-medium-19",
+      "text": "According to Joel 2:28-29, who will have dreams when God pours out His Spirit?",
+      "options": [
+        "Young men",
+        "Old men",
+        "Children",
+        "Prophets"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 2:28-29"
+    },
+    {
+      "id": "joel-medium-20",
+      "text": "What does Joel say will happen in the Valley of Jehoshaphat?",
+      "options": [
+        "A great battle",
+        "God will judge the nations",
+        "The people will build a monument",
+        "A new temple will be built"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Joel 3:2, 3:12"
+    }
+  ]
+}

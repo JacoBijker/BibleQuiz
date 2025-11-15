@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-numbers",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-numbers-med-001",
+      "text": "What numerical contradiction exists between 1 Kings 4:26 and 2 Chronicles 9:25 regarding Solomon's stalls and horses?",
+      "options": [
+        "1 Kings records 40,000 horse stalls while Chronicles records 4,000, a ten-fold difference",
+        "Both passages record identical numbers but different types of animals",
+        "The discrepancy is only in translation, not in the original Hebrew",
+        "Chronicles corrects an obvious scribal error in Kings"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:26; 2 Chronicles 9:25"
+    },
+    {
+      "id": "cont-numbers-med-002",
+      "text": "Why does the number of 600,000 Israelite men leaving Egypt in Exodus 12:37 present logistical impossibilities?",
+      "options": [
+        "With women and children, this suggests 2+ million people requiring impossible food, water, and space",
+        "The number is too small to account for the tribes described later",
+        "600,000 refers only to fighting men, not the total population",
+        "The Hebrew word 'eleph' always means exactly 1,000"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Exodus 12:37; Numbers 1:46"
+    },
+    {
+      "id": "cont-numbers-med-003",
+      "text": "What contradiction exists between different accounts of Solomon's temple construction timeline?",
+      "options": [
+        "1 Kings 6:38 says 7 years while 2 Chronicles 8:1 implies 20 years for temple and palace together",
+        "Different books use different calendar systems",
+        "The temple took 7 years but required 20 years of planning",
+        "All sources agree on a 7-year construction period"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 6:38; 2 Chronicles 8:1"
+    },
+    {
+      "id": "cont-numbers-med-004",
+      "text": "How do the enumerations of David's mighty men differ between 2 Samuel 23:13 and 1 Chronicles 11:15?",
+      "options": [
+        "2 Samuel refers to 'three' of the thirty while Chronicles mentions 'three' of the thirty-seven",
+        "Samuel lists 30 men while Chronicles lists 37, creating enumeration confusion",
+        "Both passages list identical numbers and names",
+        "The difference is only in the Hebrew manuscript tradition"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Samuel 23:13; 1 Chronicles 11:15"
+    },
+    {
+      "id": "cont-numbers-med-005",
+      "text": "What manuscript evidence exists for different measurements of Goliath's height?",
+      "options": [
+        "Masoretic Text gives 6 cubits while Septuagint and Dead Sea Scrolls give 4 cubits (9+ vs 6+ feet)",
+        "All manuscripts agree on 6 cubits and 1 span",
+        "The difference is only in ancient vs modern cubit measurements",
+        "Goliath's height was deliberately exaggerated in all accounts"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Samuel 17:4"
+    },
+    {
+      "id": "cont-numbers-med-006",
+      "text": "What mathematical challenges arise from the dimensions and capacity requirements of Noah's ark?",
+      "options": [
+        "The ark's size cannot accommodate the food, water, and waste management needs for all animal species",
+        "The ark was clearly designed only for local fauna",
+        "Ancient cubits were much larger than commonly assumed",
+        "The account specifies that God supernaturally suspended normal biological needs"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Genesis 6:15-16; Genesis 7:2-3"
+    },
+    {
+      "id": "cont-numbers-med-007",
+      "text": "What mathematical issue exists in Gideon's army reduction from 32,000 to 300 in Judges 7?",
+      "options": [
+        "The reduction ratios don't add up: 22,000 left + 9,700 tested = 31,700, not starting from 32,000",
+        "The numbers are perfectly consistent throughout the account",
+        "300 men could not realistically defeat the Midianite army",
+        "The Hebrew numbers are symbolic rather than literal"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Judges 7:3-8"
+    },
+    {
+      "id": "cont-numbers-med-008",
+      "text": "How does 1 Kings 4:32's claim that Solomon spoke 3,000 proverbs compare to the actual Book of Proverbs?",
+      "options": [
+        "Proverbs contains far fewer than 3,000 individual proverbs, suggesting most were lost or not recorded",
+        "Proverbs contains exactly 3,000 proverbs when properly counted",
+        "The 3,000 includes all forms of wisdom literature, not just proverbs",
+        "Later scribes added proverbs to reach the claimed total"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "1 Kings 4:32; Book of Proverbs"
+    },
+    {
+      "id": "cont-numbers-med-009",
+      "text": "What numerical discrepancies exist between Ezra and Nehemiah's lists of returned exiles?",
+      "options": [
+        "The same families are listed with different numbers in Ezra 2 vs Nehemiah 7",
+        "Ezra and Nehemiah describe completely different groups of returnees",
+        "The lists are identical in all numerical details",
+        "Nehemiah deliberately inflated numbers for political reasons"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezra 2:3-35; Nehemiah 7:8-38"
+    },
+    {
+      "id": "cont-numbers-med-010",
+      "text": "How do Daniel 5:2 and Ezra 1:7-11 differ in counting Cyrus's temple vessels?",
+      "options": [
+        "Daniel mentions vessels Nebuchadnezzar took while Ezra gives specific counts that don't align with historical expectations",
+        "Both accounts provide identical vessel counts",
+        "Daniel focuses on golden vessels while Ezra includes silver items",
+        "The discrepancy results from different Persian administrative records"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Daniel 5:2; Ezra 1:7-11"
+    }
+  ]
+}

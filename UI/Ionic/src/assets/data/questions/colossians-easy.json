@@ -1,0 +1,266 @@
+{
+  "bookId": "colossians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "col-easy-1",
+      "text": "Who wrote the letter to the Colossians?",
+      "options": [
+        "Peter",
+        "James",
+        "Paul",
+        "John"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:1"
+    },
+    {
+      "id": "col-easy-2",
+      "text": "Who was with Paul when he wrote the letter to the Colossians?",
+      "options": [
+        "Barnabas",
+        "Silas",
+        "Timothy",
+        "Luke"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:1"
+    },
+    {
+      "id": "col-easy-3",
+      "text": "What did Paul say he always does for the Colossians?",
+      "options": [
+        "Sends them money",
+        "Visits them",
+        "Prays for them",
+        "Writes to them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:3"
+    },
+    {
+      "id": "col-easy-4",
+      "text": "What did Paul say he heard about the Colossians that made him thankful?",
+      "options": [
+        "Their faith in Christ and love for all the saints",
+        "Their church building project",
+        "Their missionary work",
+        "Their knowledge of Scripture"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Colossians 1:4"
+    },
+    {
+      "id": "col-easy-5",
+      "text": "According to Colossians 1, who is the image of the invisible God?",
+      "options": [
+        "Adam",
+        "Moses",
+        "Paul",
+        "Christ"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Colossians 1:15"
+    },
+    {
+      "id": "col-easy-6",
+      "text": "According to Colossians 1, who created all things?",
+      "options": [
+        "God the Father alone",
+        "The Trinity",
+        "Christ",
+        "The Holy Spirit"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:16"
+    },
+    {
+      "id": "col-easy-7",
+      "text": "What does Paul say Christ is in relation to the church in Colossians 1?",
+      "options": [
+        "The builder",
+        "The foundation",
+        "The head",
+        "The cornerstone"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:18"
+    },
+    {
+      "id": "col-easy-8",
+      "text": "According to Colossians 1, how did God reconcile all things to himself?",
+      "options": [
+        "Through the law",
+        "Through the prophets",
+        "Through the blood of Christ's cross",
+        "Through angelic mediation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:20"
+    },
+    {
+      "id": "col-easy-9",
+      "text": "What does Paul say he became in Colossians 1:25?",
+      "options": [
+        "A believer",
+        "An apostle",
+        "A minister",
+        "A prisoner"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 1:25"
+    },
+    {
+      "id": "col-easy-10",
+      "text": "What does Paul call the message that had been hidden for ages but now revealed?",
+      "options": [
+        "The gospel",
+        "The mystery",
+        "The truth",
+        "The word"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Colossians 1:26"
+    },
+    {
+      "id": "col-easy-11",
+      "text": "According to Colossians 2, where are all the treasures of wisdom and knowledge hidden?",
+      "options": [
+        "In nature",
+        "In the law",
+        "In Christ",
+        "In the church"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 2:3"
+    },
+    {
+      "id": "col-easy-12",
+      "text": "What does Paul warn the Colossians not to be taken captive by?",
+      "options": [
+        "Roman authorities",
+        "False teachers",
+        "Philosophy and empty deceit",
+        "Worldly pleasures"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 2:8"
+    },
+    {
+      "id": "col-easy-13",
+      "text": "According to Colossians 2, what did Christ do to the record of debt that stood against us?",
+      "options": [
+        "Reduced it",
+        "Canceled it by nailing it to the cross",
+        "Required payment",
+        "Transferred it to himself"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Colossians 2:14"
+    },
+    {
+      "id": "col-easy-14",
+      "text": "In Colossians 3, where does Paul say Christ is seated?",
+      "options": [
+        "On David's throne",
+        "In the holy of holies",
+        "At the right hand of God",
+        "Among the angels"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 3:1"
+    },
+    {
+      "id": "col-easy-15",
+      "text": "According to Colossians 3, what should believers seek?",
+      "options": [
+        "Earthly treasures",
+        "Things that are above",
+        "Human wisdom",
+        "Religious experiences"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Colossians 3:1"
+    },
+    {
+      "id": "col-easy-16",
+      "text": "In Colossians 3, what does Paul say is the perfect bond of unity?",
+      "options": [
+        "Peace",
+        "Faith",
+        "Hope",
+        "Love"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Colossians 3:14"
+    },
+    {
+      "id": "col-easy-17",
+      "text": "According to Colossians 3, what should wives do?",
+      "options": [
+        "Work outside the home",
+        "Submit to their husbands",
+        "Rule their households",
+        "Teach their children"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Colossians 3:18"
+    },
+    {
+      "id": "col-easy-18",
+      "text": "According to Colossians 3, what should husbands do?",
+      "options": [
+        "Rule their wives",
+        "Love their wives",
+        "Provide for their wives",
+        "Teach their wives"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Colossians 3:19"
+    },
+    {
+      "id": "col-easy-19",
+      "text": "According to Colossians 4, what does Paul ask the Colossians to pray for?",
+      "options": [
+        "His release from prison",
+        "Financial support",
+        "An open door for the word",
+        "More workers for the harvest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Colossians 4:3"
+    },
+    {
+      "id": "col-easy-20",
+      "text": "Who does Paul mention carried the letter to the Colossians?",
+      "options": [
+        "Timothy",
+        "Tychicus",
+        "Epaphras",
+        "Mark"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Colossians 4:7-8"
+    }
+  ]
+}

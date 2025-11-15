@@ -1,0 +1,266 @@
+{
+  "bookId": "2peter",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "2peter-easy-1",
+      "text": "How does the author identify himself in 2 Peter?",
+      "options": [
+        "John, an apostle of Jesus Christ",
+        "Simon Peter, a servant and apostle of Jesus Christ",
+        "Paul, a servant of God",
+        "James, a brother of Jesus"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:1"
+    },
+    {
+      "id": "2peter-easy-2",
+      "text": "According to 2 Peter, what has God's divine power granted to believers?",
+      "options": [
+        "Material wealth and prosperity",
+        "Political power and influence",
+        "All things that pertain to life and godliness",
+        "Freedom from all suffering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:3"
+    },
+    {
+      "id": "2peter-easy-3",
+      "text": "What does Peter say believers have become partakers of through God's promises?",
+      "options": [
+        "Earthly riches",
+        "Divine nature",
+        "Political power",
+        "Physical health"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:4"
+    },
+    {
+      "id": "2peter-easy-4",
+      "text": "According to 2 Peter, what qualities should believers add to their faith?",
+      "options": [
+        "Only knowledge and self-control",
+        "Virtue, knowledge, self-control, steadfastness, godliness, brotherly affection, and love",
+        "Just love is sufficient",
+        "Power, wealth, and influence"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:5-7"
+    },
+    {
+      "id": "2peter-easy-5",
+      "text": "What does Peter say happens to a person who lacks the qualities he lists?",
+      "options": [
+        "They are still fully effective Christians",
+        "They are wealthy but unhappy",
+        "They are nearsighted and blind, having forgotten they were cleansed from former sins",
+        "They will lose their salvation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:9"
+    },
+    {
+      "id": "2peter-easy-6",
+      "text": "What does Peter say believers should be diligent to do?",
+      "options": [
+        "Accumulate wealth",
+        "Confirm their calling and election",
+        "Build large churches",
+        "Separate from unbelievers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:10"
+    },
+    {
+      "id": "2peter-easy-7",
+      "text": "What event in Jesus' life does Peter refer to as confirming Jesus' identity?",
+      "options": [
+        "The resurrection",
+        "The feeding of the 5,000",
+        "The transfiguration",
+        "The crucifixion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:16-18"
+    },
+    {
+      "id": "2peter-easy-8",
+      "text": "According to 2 Peter, who carried along the prophets as they spoke?",
+      "options": [
+        "Angels",
+        "The Holy Spirit",
+        "Their own wisdom",
+        "Political leaders"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 1:21"
+    },
+    {
+      "id": "2peter-easy-9",
+      "text": "What does Peter warn will arise among believers?",
+      "options": [
+        "Political persecution",
+        "Natural disasters",
+        "False teachers",
+        "Economic hardship"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 2:1"
+    },
+    {
+      "id": "2peter-easy-10",
+      "text": "What example of judgment does Peter give from the Old Testament?",
+      "options": [
+        "Cain and Abel",
+        "David and Bathsheba",
+        "Angels who sinned, the ancient world in Noah's time, and Sodom and Gomorrah",
+        "Moses and Pharaoh"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 2:4-6"
+    },
+    {
+      "id": "2peter-easy-11",
+      "text": "Who does Peter describe as a righteous man who was tormented by lawless deeds?",
+      "options": [
+        "Abraham",
+        "Moses",
+        "Lot",
+        "Daniel"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 2:7-8"
+    },
+    {
+      "id": "2peter-easy-12",
+      "text": "What animals does Peter compare false teachers to?",
+      "options": [
+        "Wolves in sheep's clothing",
+        "Vipers and snakes",
+        "Irrational animals, creatures of instinct",
+        "Lions seeking prey"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 2:12"
+    },
+    {
+      "id": "2peter-easy-13",
+      "text": "According to 2 Peter, what rebuked Balaam for his transgression?",
+      "options": [
+        "A donkey",
+        "An angel",
+        "A burning bush",
+        "A voice from heaven"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Peter 2:16"
+    },
+    {
+      "id": "2peter-easy-14",
+      "text": "What is worse than never knowing the way of righteousness, according to 2 Peter?",
+      "options": [
+        "Questioning the faith",
+        "Doubting occasionally",
+        "Knowing it and then turning back from the holy commandment",
+        "Being ignorant of some doctrines"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 2:21"
+    },
+    {
+      "id": "2peter-easy-15",
+      "text": "Why does Peter say he wrote both of his letters?",
+      "options": [
+        "To impress others with his knowledge",
+        "To gain authority in the church",
+        "To stir up sincere minds by way of reminder",
+        "To make money from book sales"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:1"
+    },
+    {
+      "id": "2peter-easy-16",
+      "text": "What does Peter say scoffers will say in the last days?",
+      "options": [
+        "\"God doesn't exist\"",
+        "\"Where is the promise of his coming?\"",
+        "\"The Bible is just myths\"",
+        "\"All religions are the same\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:3-4"
+    },
+    {
+      "id": "2peter-easy-17",
+      "text": "According to 2 Peter, how did the earth form and how was it destroyed in the past?",
+      "options": [
+        "By chance, and never destroyed",
+        "By angels, and destroyed by wind",
+        "By God's word out of water, and destroyed by water",
+        "By gods, and destroyed by fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:5-6"
+    },
+    {
+      "id": "2peter-easy-18",
+      "text": "How will the present heavens and earth be destroyed according to 2 Peter?",
+      "options": [
+        "By water",
+        "By fire",
+        "By wind",
+        "By earthquakes"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:7"
+    },
+    {
+      "id": "2peter-easy-19",
+      "text": "Why does Peter say the Lord is not slow to fulfill his promise?",
+      "options": [
+        "Because he forgets",
+        "Because he's waiting for the right political climate",
+        "Because he's patient, not wanting any to perish",
+        "Because he's busy with other matters"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:9"
+    },
+    {
+      "id": "2peter-easy-20",
+      "text": "What does 2 Peter say believers should be as they wait for the new heavens and new earth?",
+      "options": [
+        "Fearful and hiding",
+        "Diligent to be found without spot or blemish",
+        "Focused on accumulating wealth",
+        "Indifferent to moral standards"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "2 Peter 3:14"
+    }
+  ]
+}

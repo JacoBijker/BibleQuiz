@@ -1,0 +1,266 @@
+{
+  "bookId": "ruth",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "ruth-easy-1",
+      "text": "Why did Naomi and her family leave Bethlehem?",
+      "options": [
+        "To escape from enemies",
+        "Because of a famine",
+        "To find better business opportunities",
+        "To visit relatives"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 1:1"
+    },
+    {
+      "id": "ruth-easy-2",
+      "text": "Where did Naomi and her family go when they left Bethlehem?",
+      "options": [
+        "Egypt",
+        "Syria",
+        "Moab",
+        "Edom"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ruth 1:1-2"
+    },
+    {
+      "id": "ruth-easy-3",
+      "text": "What happened to Naomi's husband and sons in Moab?",
+      "options": [
+        "They prospered and became wealthy",
+        "They all died",
+        "They joined the Moabite army",
+        "They became farmers"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 1:3-5"
+    },
+    {
+      "id": "ruth-easy-4",
+      "text": "What were the names of Naomi's daughters-in-law?",
+      "options": [
+        "Ruth and Rachel",
+        "Ruth and Orpah",
+        "Orpah and Leah",
+        "Ruth and Rebecca"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 1:4"
+    },
+    {
+      "id": "ruth-easy-5",
+      "text": "Which daughter-in-law returned to Bethlehem with Naomi?",
+      "options": [
+        "Orpah",
+        "Ruth",
+        "Rachel",
+        "Both returned with her"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 1:14-19"
+    },
+    {
+      "id": "ruth-easy-6",
+      "text": "What famous statement did Ruth make to Naomi?",
+      "options": [
+        "\"Blessed be the name of the Lord\"",
+        "\"Where you go I will go, and where you stay I will stay\"",
+        "\"The Lord is my shepherd\"",
+        "\"Give me your tired, your poor\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 1:16-17"
+    },
+    {
+      "id": "ruth-easy-7",
+      "text": "How did Ruth provide food for herself and Naomi in Bethlehem?",
+      "options": [
+        "She sold jewelry",
+        "She gleaned in the fields",
+        "She baked bread to sell",
+        "She worked as a servant"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 2:2-3"
+    },
+    {
+      "id": "ruth-easy-8",
+      "text": "In whose field did Ruth happen to glean?",
+      "options": [
+        "Elimelech's",
+        "Boaz's",
+        "Samuel's",
+        "Jesse's"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 2:3"
+    },
+    {
+      "id": "ruth-easy-9",
+      "text": "What was Boaz's relationship to Naomi?",
+      "options": [
+        "Brother",
+        "Son",
+        "Relative of her husband",
+        "No relation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ruth 2:1, 2:20"
+    },
+    {
+      "id": "ruth-easy-10",
+      "text": "How did Boaz treat Ruth when he met her?",
+      "options": [
+        "He ignored her",
+        "He sent her away",
+        "He was kind and generous to her",
+        "He accused her of stealing"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ruth 2:8-16"
+    },
+    {
+      "id": "ruth-easy-11",
+      "text": "What plan did Naomi devise for Ruth?",
+      "options": [
+        "To marry the king",
+        "To return to Moab",
+        "To approach Boaz at night on the threshing floor",
+        "To find work in another town"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ruth 3:1-4"
+    },
+    {
+      "id": "ruth-easy-12",
+      "text": "Why was Boaz qualified to help Ruth and Naomi?",
+      "options": [
+        "He was the king",
+        "He was very wealthy",
+        "He was a close relative who could act as a kinsman-redeemer",
+        "He was a priest"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ruth 2:20, 3:9, 12"
+    },
+    {
+      "id": "ruth-easy-13",
+      "text": "What did Ruth ask Boaz to do?",
+      "options": [
+        "Give her money",
+        "Marry Naomi",
+        "Help her return to Moab",
+        "Act as her kinsman-redeemer"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "Ruth 3:9"
+    },
+    {
+      "id": "ruth-easy-14",
+      "text": "Was Boaz the closest relative to Naomi's family?",
+      "options": [
+        "Yes",
+        "No, there was someone closer",
+        "No one knows",
+        "The Bible doesn't say"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 3:12"
+    },
+    {
+      "id": "ruth-easy-15",
+      "text": "What happened when Boaz met with the closer relative?",
+      "options": [
+        "The relative agreed to marry Ruth",
+        "The relative refused to marry Ruth and relinquished his rights",
+        "They fought over Ruth",
+        "The relative had already died"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 4:1-8"
+    },
+    {
+      "id": "ruth-easy-16",
+      "text": "What custom was performed when the closer relative gave up his rights?",
+      "options": [
+        "Drinking from the same cup",
+        "Taking off a sandal",
+        "Signing a document",
+        "Offering a sacrifice"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 4:7-8"
+    },
+    {
+      "id": "ruth-easy-17",
+      "text": "What was the name of Ruth and Boaz's son?",
+      "options": [
+        "David",
+        "Jesse",
+        "Obed",
+        "Solomon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Ruth 4:17"
+    },
+    {
+      "id": "ruth-easy-18",
+      "text": "Who was Ruth and Boaz's great-grandson?",
+      "options": [
+        "Saul",
+        "David",
+        "Solomon",
+        "Samuel"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 4:21-22"
+    },
+    {
+      "id": "ruth-easy-19",
+      "text": "What did the women of Bethlehem say about Ruth to Naomi?",
+      "options": [
+        "She was a foreigner who should return home",
+        "She was better than seven sons",
+        "She would bring trouble to Israel",
+        "She was too young to be a widow"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Ruth 4:15"
+    },
+    {
+      "id": "ruth-easy-20",
+      "text": "What role did Naomi play in caring for Ruth and Boaz's son?",
+      "options": [
+        "She was his nurse",
+        "She was his teacher",
+        "She moved away and never saw him",
+        "She rejected him because he was part Moabite"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ruth 4:16"
+    }
+  ]
+}

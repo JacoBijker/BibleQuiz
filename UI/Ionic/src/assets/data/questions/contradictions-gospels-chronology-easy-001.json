@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-chron-001",
+      "text": "When did Jesus cleanse the temple according to different Gospel accounts?",
+      "options": [
+        "John places it at the beginning of Jesus' ministry, while the Synoptics place it at the end",
+        "All Gospels agree it happened during Passover week",
+        "Matthew and Mark disagree on the timing, but Luke and John agree",
+        "The Synoptics place it at the beginning, while John places it at the end"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "John 2:13-16; Matthew 21:12-13; Mark 11:15-17; Luke 19:45-46"
+    },
+    {
+      "id": "cont-chron-002",
+      "text": "What day of the week was Jesus crucified according to John versus the Synoptic Gospels?",
+      "options": [
+        "John indicates Friday (day of Passover preparation), Synoptics indicate Thursday",
+        "John indicates Thursday (day before Passover), Synoptics indicate Friday (Passover day)",
+        "All Gospels agree it was Friday",
+        "John and Mark agree on Friday, but Matthew and Luke say Thursday"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "John 19:14,31; Mark 15:42; Matthew 27:62; Luke 23:54"
+    },
+    {
+      "id": "cont-chron-003",
+      "text": "When was Jesus baptized in relation to the start of his ministry?",
+      "options": [
+        "Matthew places it immediately before ministry, Luke places it much earlier",
+        "All Gospels place baptism immediately before the 40-day temptation",
+        "Mark places it after he begins preaching, Matthew before",
+        "Luke places it during his ministry, others place it before"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22"
+    },
+    {
+      "id": "cont-chron-004",
+      "text": "What is the order of Jesus' temptations according to Matthew versus Luke?",
+      "options": [
+        "Matthew: stones to bread, temple pinnacle, high mountain; Luke: stones to bread, high mountain, temple pinnacle",
+        "Both follow the same order: temple, mountain, bread",
+        "Matthew: temple, bread, mountain; Luke: bread, temple, mountain",
+        "The order is the same but the locations differ"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 4:1-11; Luke 4:1-13"
+    },
+    {
+      "id": "cont-chron-005",
+      "text": "When did Jesus call his first disciples according to different Gospel accounts?",
+      "options": [
+        "John shows Jesus meeting some disciples before his public ministry begins, while Synoptics show calling during ministry",
+        "All Gospels place the calling at the same point in Jesus' ministry",
+        "Matthew and Mark disagree, but Luke follows John's timeline",
+        "The Synoptics show calling before ministry, John shows it during ministry"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "John 1:35-42; Matthew 4:18-22; Mark 1:16-20; Luke 5:1-11"
+    },
+    {
+      "id": "cont-chron-006",
+      "text": "How long was Jesus' ministry according to the different Gospel accounts?",
+      "options": [
+        "John suggests about 3 years (mentioning 3 Passovers), Synoptics suggest about 1 year",
+        "All Gospels clearly indicate a 3-year ministry",
+        "Matthew suggests 2 years, others suggest 3 years",
+        "The Synoptics suggest 3 years, John suggests 1 year"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "John 2:13; 6:4; 11:55; Mark 1:14-15"
+    },
+    {
+      "id": "cont-chron-007",
+      "text": "When did the Transfiguration occur in relation to Peter's confession?",
+      "options": [
+        "Matthew and Mark say 'six days later', Luke says 'about eight days later'",
+        "All Synoptics agree it was exactly one week later",
+        "Matthew says six days, Mark and Luke say eight days",
+        "Mark says six days, Matthew and Luke say eight days"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 17:1; Mark 9:2; Luke 9:28"
+    },
+    {
+      "id": "cont-chron-008",
+      "text": "When did John the Baptist die in relation to Jesus' ministry timeline?",
+      "options": [
+        "Matthew suggests John died during Jesus' ministry, Mark places it earlier in the timeline",
+        "All Gospels place John's death at the same point in Jesus' ministry",
+        "Mark and Luke disagree on timing, but Matthew follows Mark",
+        "John's Gospel provides the clearest timeline that others follow"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 14:1-12; Mark 6:14-29; Luke 9:7-9"
+    },
+    {
+      "id": "cont-chron-009",
+      "text": "When did Jesus deliver the Sermon on the Mount/Plain according to different Gospels?",
+      "options": [
+        "Matthew places it early in ministry after calling disciples, Luke places it later after choosing the Twelve",
+        "Both Matthew and Luke place it at exactly the same point in Jesus' ministry",
+        "Luke places it earlier than Matthew in the ministry timeline",
+        "Matthew and Luke describe different sermons entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 5:1-2; Luke 6:17-20"
+    },
+    {
+      "id": "cont-chron-010",
+      "text": "What is the timeline of Jesus' post-resurrection appearances according to different Gospels?",
+      "options": [
+        "The Gospels present different sequences and timing of when Jesus appeared to various people",
+        "All Gospels follow the exact same chronological order of appearances",
+        "Only the location differs, but the timing sequence is identical",
+        "Matthew and John agree perfectly, while Mark and Luke differ"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 28:8-10,16-20; Mark 16:9-20; Luke 24:13-53; John 20:11-29"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "philemon",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "philemon-easy-1",
+      "text": "Who wrote the book of Philemon?",
+      "options": [
+        "Peter",
+        "Paul",
+        "John",
+        "Luke"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 1"
+    },
+    {
+      "id": "philemon-easy-2",
+      "text": "To whom was the book of Philemon primarily written?",
+      "options": [
+        "Timothy",
+        "Titus",
+        "Philemon",
+        "Onesimus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 1"
+    },
+    {
+      "id": "philemon-easy-3",
+      "text": "How does Paul refer to himself at the beginning of Philemon?",
+      "options": [
+        "An apostle",
+        "A servant",
+        "A prisoner of Christ Jesus",
+        "A teacher"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 1"
+    },
+    {
+      "id": "philemon-easy-4",
+      "text": "Who is mentioned as being with Paul when he wrote Philemon?",
+      "options": [
+        "Barnabas",
+        "Silas",
+        "Timothy",
+        "Luke"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 1"
+    },
+    {
+      "id": "philemon-easy-5",
+      "text": "What relationship did Onesimus have with Philemon?",
+      "options": [
+        "Brother",
+        "Son",
+        "Slave",
+        "Co-worker"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 16"
+    },
+    {
+      "id": "philemon-easy-6",
+      "text": "What had Onesimus done to Philemon?",
+      "options": [
+        "Stolen from him",
+        "Run away",
+        "Both ran away and potentially wronged him",
+        "Spoke against him"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 15-18"
+    },
+    {
+      "id": "philemon-easy-7",
+      "text": "What does Paul call Onesimus in relation to himself?",
+      "options": [
+        "His servant",
+        "His child",
+        "His brother",
+        "His co-worker"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 10"
+    },
+    {
+      "id": "philemon-easy-8",
+      "text": "What does Paul say Onesimus was to him?",
+      "options": [
+        "Useless",
+        "Useful",
+        "A burden",
+        "A reminder of freedom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 11"
+    },
+    {
+      "id": "philemon-easy-9",
+      "text": "What is Paul doing by writing this letter?",
+      "options": [
+        "Demanding payment",
+        "Appealing to Philemon on behalf of Onesimus",
+        "Rebuking Philemon",
+        "Requesting financial support"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 10"
+    },
+    {
+      "id": "philemon-easy-10",
+      "text": "What does Paul say he could do instead of appealing to Philemon?",
+      "options": [
+        "Take legal action",
+        "Order Philemon to do what is right",
+        "Keep Onesimus with him",
+        "Report him to the authorities"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 8-9"
+    },
+    {
+      "id": "philemon-easy-11",
+      "text": "How does Paul want Philemon to receive Onesimus?",
+      "options": [
+        "As a slave",
+        "As Paul himself",
+        "As a stranger",
+        "As a debtor"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 17"
+    },
+    {
+      "id": "philemon-easy-12",
+      "text": "What does Paul offer to do about any debt Onesimus might owe?",
+      "options": [
+        "Ask the church to pay it",
+        "Ask Onesimus to work it off",
+        "Pay it himself",
+        "Ask for it to be forgiven"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 18-19"
+    },
+    {
+      "id": "philemon-easy-13",
+      "text": "How does Paul sign the promise to repay Onesimus' debt?",
+      "options": [
+        "With his seal",
+        "With his own hand",
+        "With a witness",
+        "With an oath"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 19"
+    },
+    {
+      "id": "philemon-easy-14",
+      "text": "What does Paul remind Philemon that he owes to Paul?",
+      "options": [
+        "Money",
+        "A visit",
+        "His very self",
+        "Hospitality"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 19"
+    },
+    {
+      "id": "philemon-easy-15",
+      "text": "What does Paul ask Philemon to prepare for him?",
+      "options": [
+        "A meal",
+        "A gift",
+        "A guest room",
+        "A letter"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 22"
+    },
+    {
+      "id": "philemon-easy-16",
+      "text": "Why does Paul expect to visit Philemon?",
+      "options": [
+        "To collect money",
+        "To preach in his church",
+        "In response to prayers",
+        "To settle a dispute"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 22"
+    },
+    {
+      "id": "philemon-easy-17",
+      "text": "Who sends greetings to Philemon along with Paul?",
+      "options": [
+        "Peter and John",
+        "James and Jude",
+        "Epaphras, Mark, Aristarchus, Demas and Luke",
+        "Timothy and Titus"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Philemon 23-24"
+    },
+    {
+      "id": "philemon-easy-18",
+      "text": "How does Paul describe Epaphras in his greeting?",
+      "options": [
+        "His brother",
+        "His fellow prisoner in Christ Jesus",
+        "His teacher",
+        "His servant"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 23"
+    },
+    {
+      "id": "philemon-easy-19",
+      "text": "How does Paul describe Mark, Aristarchus, Demas and Luke?",
+      "options": [
+        "His fellow prisoners",
+        "His fellow workers",
+        "His fellow apostles",
+        "His fellow servants"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 24"
+    },
+    {
+      "id": "philemon-easy-20",
+      "text": "What final blessing does Paul give at the end of the letter?",
+      "options": [
+        "The peace of God be with you",
+        "The grace of the Lord Jesus Christ be with your spirit",
+        "May God bless you and keep you",
+        "The love of God be in your heart"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Philemon 25"
+    }
+  ]
+}

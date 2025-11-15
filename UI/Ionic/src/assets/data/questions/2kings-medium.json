@@ -1,0 +1,266 @@
+{
+  "bookId": "2kings",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "2kings-medium-1",
+      "text": "What did Elijah tell King Ahaziah would happen to him after he consulted Baal-Zebub?",
+      "options": [
+        "He would be defeated in battle",
+        "His kingdom would be divided",
+        "He would not recover from his injury",
+        "His family would be cursed"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 1:3-4"
+    },
+    {
+      "id": "2kings-medium-2",
+      "text": "What happened to the soldiers who came to arrest Elijah?",
+      "options": [
+        "They were struck blind",
+        "They were consumed by fire from heaven",
+        "They were scattered by a strong wind",
+        "They fell into a deep sleep"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 1:9-12"
+    },
+    {
+      "id": "2kings-medium-3",
+      "text": "What did Elisha ask for when Elijah was about to be taken away?",
+      "options": [
+        "To be taken with him",
+        "A double portion of Elijah's spirit",
+        "The mantle of leadership",
+        "To see the chariot of fire"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 2:9"
+    },
+    {
+      "id": "2kings-medium-4",
+      "text": "What was the sign that Elisha had received what he asked for from Elijah?",
+      "options": [
+        "A voice from heaven",
+        "The parting of the Jordan River",
+        "Seeing Elijah as he was taken away",
+        "The appearance of angels"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 2:10-12"
+    },
+    {
+      "id": "2kings-medium-5",
+      "text": "How did the Shunammite woman's son die?",
+      "options": [
+        "He fell from a height",
+        "He complained of his head hurting",
+        "He was bitten by a serpent",
+        "He drowned in a well"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 4:18-20"
+    },
+    {
+      "id": "2kings-medium-6",
+      "text": "How did Elisha purify the poisonous stew?",
+      "options": [
+        "By boiling it longer",
+        "By adding salt",
+        "By adding flour",
+        "By blessing it"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 4:38-41"
+    },
+    {
+      "id": "2kings-medium-7",
+      "text": "How did Elisha multiply the loaves of bread?",
+      "options": [
+        "He broke them into pieces",
+        "He instructed them to share what they had",
+        "He prayed over them",
+        "The text doesn't specify how"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Kings 4:42-44"
+    },
+    {
+      "id": "2kings-medium-8",
+      "text": "What was Naaman's reaction when Elisha told him to wash in the Jordan?",
+      "options": [
+        "He was grateful and did it immediately",
+        "He was confused but willing to try",
+        "He was angry because he expected a different cure",
+        "He laughed at the simplicity of the solution"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 5:11-12"
+    },
+    {
+      "id": "2kings-medium-9",
+      "text": "Who advised Naaman to follow Elisha's instructions?",
+      "options": [
+        "The king of Israel",
+        "His wife",
+        "A young Israelite servant girl",
+        "His servants"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Kings 5:13"
+    },
+    {
+      "id": "2kings-medium-10",
+      "text": "How did Elisha reveal the Aramean king's battle plans to the king of Israel?",
+      "options": [
+        "Through dreams",
+        "Through prophetic knowledge",
+        "Through spies",
+        "Through written messages"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 6:8-12"
+    },
+    {
+      "id": "2kings-medium-11",
+      "text": "What did Elisha show his servant to calm his fears about the Aramean army?",
+      "options": [
+        "The Israelite army approaching",
+        "Angels coming to help",
+        "Horses and chariots of fire on the hills",
+        "A vision of the Arameans' defeat"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 6:15-17"
+    },
+    {
+      "id": "2kings-medium-12",
+      "text": "How did Jehu kill Jezebel?",
+      "options": [
+        "He stabbed her with a sword",
+        "He ordered her to be thrown from a window",
+        "He had her poisoned",
+        "He ordered her to be stoned"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 9:30-33"
+    },
+    {
+      "id": "2kings-medium-13",
+      "text": "What happened to Jezebel's body after her death?",
+      "options": [
+        "It was buried with honor",
+        "It was eaten by dogs",
+        "It was burned",
+        "It was thrown into the sea"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 9:35-36"
+    },
+    {
+      "id": "2kings-medium-14",
+      "text": "Who hid Joash from Athaliah?",
+      "options": [
+        "Jehosheba, his aunt",
+        "Jehoiada, the priest",
+        "His nurse",
+        "Palace servants"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "2 Kings 11:2"
+    },
+    {
+      "id": "2kings-medium-15",
+      "text": "How did King Joash repair the temple?",
+      "options": [
+        "He used the royal treasury",
+        "He taxed the people heavily",
+        "He collected offerings from the people",
+        "He used plunder from military campaigns"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 12:4-5"
+    },
+    {
+      "id": "2kings-medium-16",
+      "text": "What happened to the northern kingdom of Israel after the Assyrians conquered it?",
+      "options": [
+        "The people were allowed to remain in their land",
+        "The people were deported and foreigners were brought in",
+        "The land was left uninhabited",
+        "The survivors fled to Judah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "2 Kings 17:24"
+    },
+    {
+      "id": "2kings-medium-17",
+      "text": "What title did the Assyrians give to the god of Israel after lions attacked the settlers?",
+      "options": [
+        "The Great God",
+        "The Lion God",
+        "The God of the Land",
+        "The Mountain God"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 17:26"
+    },
+    {
+      "id": "2kings-medium-18",
+      "text": "How did King Hezekiah respond to the Assyrian threats?",
+      "options": [
+        "He immediately surrendered",
+        "He paid them a large tribute",
+        "He prayed and sought Isaiah's counsel",
+        "He formed an alliance with Egypt"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 19:1-4"
+    },
+    {
+      "id": "2kings-medium-19",
+      "text": "What happened to the Assyrian army that besieged Jerusalem during Hezekiah's reign?",
+      "options": [
+        "They conquered the city",
+        "They withdrew after receiving tribute",
+        "185,000 soldiers died in one night",
+        "They were defeated by an Egyptian army"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "2 Kings 19:35"
+    },
+    {
+      "id": "2kings-medium-20",
+      "text": "Who was the last king of Judah?",
+      "options": [
+        "Josiah",
+        "Jehoiakim",
+        "Jehoiachin",
+        "Zedekiah"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "medium",
+      "reference": "2 Kings 24:18-25:7"
+    }
+  ]
+}

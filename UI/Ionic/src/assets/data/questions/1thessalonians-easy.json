@@ -1,0 +1,266 @@
+{
+  "bookId": "1thessalonians",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "1thess-easy-1",
+      "text": "Who wrote the letter of 1 Thessalonians?",
+      "options": [
+        "Peter",
+        "John",
+        "Paul",
+        "James"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 1:1"
+    },
+    {
+      "id": "1thess-easy-2",
+      "text": "Who were with Paul when he wrote 1 Thessalonians?",
+      "options": [
+        "Timothy and Mark",
+        "Barnabas and Luke",
+        "Silvanus and Timothy",
+        "John and Peter"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 1:1"
+    },
+    {
+      "id": "1thess-easy-3",
+      "text": "For what three things does Paul remember the Thessalonians in his prayers?",
+      "options": [
+        "Their faith, hope, and love",
+        "Their work, labor, and endurance",
+        "Their charity, patience, and kindness",
+        "Their worship, witness, and warfare"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 1:3"
+    },
+    {
+      "id": "1thess-easy-4",
+      "text": "How did the Thessalonians receive the word according to Paul?",
+      "options": [
+        "With intellectual agreement",
+        "With much affliction and joy in the Holy Spirit",
+        "With skepticism and questions",
+        "With immediate rejection"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 1:6"
+    },
+    {
+      "id": "1thess-easy-5",
+      "text": "What did Paul say had 'sounded forth' from the Thessalonians?",
+      "options": [
+        "Their worship music",
+        "Their preaching",
+        "The word of the Lord",
+        "Their testimonies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 1:8"
+    },
+    {
+      "id": "1thess-easy-6",
+      "text": "According to 1 Thessalonians 1, what had the Thessalonians turned from and to?",
+      "options": [
+        "From Judaism to Christianity",
+        "From idols to serve the living God",
+        "From doubt to faith",
+        "From sin to righteousness"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 1:9"
+    },
+    {
+      "id": "1thess-easy-7",
+      "text": "What did Paul say about how he and his companions had been treated in Philippi?",
+      "options": [
+        "They were welcomed warmly",
+        "They were ignored",
+        "They were shamefully treated",
+        "They were asked to leave quietly"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 2:2"
+    },
+    {
+      "id": "1thess-easy-8",
+      "text": "How does Paul describe his team's care for the Thessalonians?",
+      "options": [
+        "Like a teacher with students",
+        "Like a father with his children",
+        "Like a shepherd with sheep",
+        "Like a nursing mother caring for her children"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 2:7"
+    },
+    {
+      "id": "1thess-easy-9",
+      "text": "What did Paul and his companions share with the Thessalonians because they were dear to them?",
+      "options": [
+        "Their possessions",
+        "Their knowledge",
+        "The gospel of God and their own lives",
+        "Their homes"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 2:8"
+    },
+    {
+      "id": "1thess-easy-10",
+      "text": "What did Paul say he and his companions did to support themselves?",
+      "options": [
+        "They asked for donations",
+        "They worked night and day",
+        "They received support from other churches",
+        "They were supported by the Thessalonian church"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 2:9"
+    },
+    {
+      "id": "1thess-easy-11",
+      "text": "What does Paul say about how the Thessalonians received the word of God?",
+      "options": [
+        "As the word of men",
+        "As a religious philosophy",
+        "As the word of God",
+        "As a set of rules"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 2:13"
+    },
+    {
+      "id": "1thess-easy-12",
+      "text": "What happened to the Thessalonian believers from their own countrymen?",
+      "options": [
+        "They were praised",
+        "They were ignored",
+        "They suffered persecution",
+        "They were asked to leave"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 2:14"
+    },
+    {
+      "id": "1thess-easy-13",
+      "text": "Who did Paul send to strengthen the Thessalonians?",
+      "options": [
+        "Silas",
+        "Luke",
+        "Timothy",
+        "Barnabas"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 3:2"
+    },
+    {
+      "id": "1thess-easy-14",
+      "text": "What news did Timothy bring back to Paul?",
+      "options": [
+        "Bad news about persecution",
+        "News about church divisions",
+        "Good news about their faith and love",
+        "News about doctrinal confusion"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 3:6"
+    },
+    {
+      "id": "1thess-easy-15",
+      "text": "In 1 Thessalonians 4, what does Paul say is God's will for believers?",
+      "options": [
+        "That they prosper financially",
+        "That they have large families",
+        "Their sanctification",
+        "That they witness to everyone"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 4:3"
+    },
+    {
+      "id": "1thess-easy-16",
+      "text": "What does Paul say about those who have fallen asleep (died)?",
+      "options": [
+        "They are lost forever",
+        "We should not grieve for them",
+        "We should not grieve as others who have no hope",
+        "They will remain asleep until judgment day"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 4:13"
+    },
+    {
+      "id": "1thess-easy-17",
+      "text": "How will the Lord descend from heaven according to 1 Thessalonians 4?",
+      "options": [
+        "Quietly and secretly",
+        "With a shout, voice of an archangel, and trumpet of God",
+        "In the same way he ascended",
+        "With all the holy angels"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 4:16"
+    },
+    {
+      "id": "1thess-easy-18",
+      "text": "When will the day of the Lord come, according to 1 Thessalonians 5?",
+      "options": [
+        "After the great tribulation",
+        "In the year 2000",
+        "Like a thief in the night",
+        "During the millennium"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 5:2"
+    },
+    {
+      "id": "1thess-easy-19",
+      "text": "What three things does Paul tell the Thessalonians to do in 1 Thessalonians 5:16-18?",
+      "options": [
+        "Pray, give, and serve",
+        "Faith, hope, and love",
+        "Rejoice always, pray without ceasing, give thanks in all circumstances",
+        "Read, study, and memorize Scripture"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 5:16-18"
+    },
+    {
+      "id": "1thess-easy-20",
+      "text": "What does Paul pray would be preserved complete at the coming of the Lord?",
+      "options": [
+        "The church building",
+        "The believers' spirit, soul, and body",
+        "The Scriptures",
+        "The faith traditions"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "1 Thessalonians 5:23"
+    }
+  ]
+}

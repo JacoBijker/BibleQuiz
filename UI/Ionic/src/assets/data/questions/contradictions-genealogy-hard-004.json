@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-genealogy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-genealogy-hard-031",
+      "text": "How do ancient literacy rates in the Ancient Near East (estimated at 1-3% for general population) challenge assumptions about the accuracy of biblical genealogical preservation?",
+      "options": [
+        "Low literacy rates suggest genealogies were primarily preserved through fallible oral transmission rather than reliable written records",
+        "Elite scribal classes maintained perfect genealogical accuracy regardless of general population literacy",
+        "Archaeological evidence shows widespread genealogical literacy among ancient Israelites unlike neighboring cultures",
+        "Divine inspiration guarantees genealogical accuracy independent of human literacy limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Comparative Ancient Near Eastern literacy studies; Biblical genealogical transmission methodology"
+    },
+    {
+      "id": "cont-genealogy-hard-032",
+      "text": "What does comparative analysis of oral tradition preservation in pre-literate societies reveal about biblical genealogical reliability claims?",
+      "options": [
+        "Oral traditions typically maintain core structural accuracy but show significant variation in specific details over multiple generations",
+        "Anthropological studies confirm oral genealogical traditions preserve exact names and relationships indefinitely",
+        "Pre-literate societies demonstrate superior genealogical accuracy compared to literate cultures",
+        "Biblical oral traditions operated under completely different preservation principles than other ancient cultures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Anthropological studies of oral tradition; Biblical genealogical accuracy claims"
+    },
+    {
+      "id": "cont-genealogy-hard-033",
+      "text": "How do ancient memorization techniques (such as mnemonic devices and rhythmic patterns) both support and complicate biblical genealogical transmission fidelity?",
+      "options": [
+        "Memorization aids preserved genealogical structures but encouraged systematic modifications for rhythmic or mnemonic purposes",
+        "Ancient memory techniques guaranteed perfect genealogical transmission without any alterations",
+        "Archaeological evidence shows biblical genealogies were never subjected to mnemonic modification",
+        "Memory techniques only affected poetic texts, leaving genealogies completely unchanged"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient memory culture studies; Biblical genealogical mnemonic patterns"
+    },
+    {
+      "id": "cont-genealogy-hard-034",
+      "text": "What does analysis of ancient scribal editing practices reveal about genealogical textual integrity in biblical manuscripts?",
+      "options": [
+        "Scribal practices included systematic genealogical updates, harmonizations, and corrections that altered original genealogical data",
+        "Ancient scribes maintained strict textual fidelity with no editorial modifications to genealogical material",
+        "Archaeological evidence shows biblical scribes operated under uniquely strict preservation standards",
+        "Textual criticism demonstrates complete genealogical stability across all manuscript traditions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient scribal practices; Biblical manuscript genealogical variants"
+    },
+    {
+      "id": "cont-genealogy-hard-035",
+      "text": "How does ancient historical consciousness (focusing on meaning rather than factual precision) conflict with modern genealogical accuracy expectations?",
+      "options": [
+        "Ancient historians prioritized theological and social meaning over genealogical factual accuracy, creating apparent contradictions",
+        "Archaeological evidence confirms ancient cultures shared modern standards of genealogical historical precision",
+        "Biblical genealogies operate under completely different historical consciousness principles than other ancient texts",
+        "Ancient historical methods produced more accurate genealogical records than modern historical techniques"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient historiographical methodology; Modern historical accuracy expectations"
+    },
+    {
+      "id": "cont-genealogy-hard-036",
+      "text": "What do studies of cultural identity functions in ancient societies reveal about genealogical historical accuracy versus social legitimation purposes?",
+      "options": [
+        "Genealogies primarily served cultural identity and legitimation functions, subordinating historical accuracy to social needs",
+        "Ancient cultures maintained strict separation between genealogical identity functions and historical accuracy",
+        "Archaeological evidence shows biblical genealogies uniquely prioritized historical accuracy over cultural identity",
+        "Social legitimation always required precise historical genealogical accuracy in ancient Near Eastern cultures"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient social identity formation; Genealogical legitimation functions"
+    },
+    {
+      "id": "cont-genealogy-hard-037",
+      "text": "How do religious legitimation needs in ancient Israel create tension with genealogical factual accuracy claims?",
+      "options": [
+        "Genealogies were adapted to support religious authority claims, tribal legitimacy, and covenant theology, potentially altering historical accuracy",
+        "Religious legitimation in ancient Israel required absolute genealogical historical accuracy without any modifications",
+        "Archaeological evidence shows Israelite religious practices had no influence on genealogical preservation",
+        "Biblical genealogical accuracy was completely independent of religious legitimation concerns"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient religious authority legitimation; Biblical genealogical functions"
+    },
+    {
+      "id": "cont-genealogy-hard-038",
+      "text": "What does analysis of ancient cosmological worldviews reveal about genealogical temporal framework assumptions in biblical texts?",
+      "options": [
+        "Ancient cosmological concepts of cyclical time and mythic temporality influenced genealogical chronological structures",
+        "Biblical genealogies operated under modern linear temporal frameworks independent of ancient cosmological concepts",
+        "Archaeological evidence shows ancient Israelites uniquely maintained scientific temporal concepts",
+        "Ancient cosmological worldviews had no influence on genealogical temporal organization"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ancient cosmological temporality; Biblical genealogical chronology"
+    },
+    {
+      "id": "cont-genealogy-hard-039",
+      "text": "How does comparative ancient literature analysis challenge claims of biblical genealogical distinctiveness and unique preservation?",
+      "options": [
+        "Ancient Near Eastern literature contains similar genealogical patterns, functions, and preservation challenges as biblical genealogies",
+        "Comparative literature demonstrates complete biblical genealogical uniqueness in ancient world",
+        "Archaeological discoveries show no genealogical parallels between biblical and other ancient texts",
+        "Ancient literature comparison confirms superior biblical genealogical preservation methods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Comparative Ancient Near Eastern genealogical literature; Biblical distinctiveness claims"
+    },
+    {
+      "id": "cont-genealogy-hard-040",
+      "text": "What do modern historical methodology standards reveal about the reliability of ancient genealogical accuracy standards and preservation claims?",
+      "options": [
+        "Modern historical methodology exposes significant limitations in ancient genealogical preservation standards and accuracy claims",
+        "Ancient genealogical standards consistently meet or exceed modern historical methodology requirements",
+        "Archaeological evidence confirms ancient genealogical methodology was superior to modern historical standards",
+        "Biblical genealogical preservation uniquely satisfies modern historical methodology criteria"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Modern historical methodology; Ancient genealogical preservation standards"
+    }
+  ]
+}

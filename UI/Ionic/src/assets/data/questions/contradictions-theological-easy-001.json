@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-theological",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "cont-theological-001",
+      "text": "What contradiction exists between Romans 8:38-39 and 1 Corinthians 10:12 regarding the security of believers?",
+      "options": [
+        "Romans says nothing can separate us from God's love, while 1 Corinthians warns believers they can fall away",
+        "Both passages teach exactly the same thing about eternal security",
+        "Romans is about God's love only, not about salvation security",
+        "1 Corinthians is only about pride, not about losing salvation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Romans 8:38-39; 1 Corinthians 10:12"
+    },
+    {
+      "id": "cont-theological-002", 
+      "text": "What contradiction exists between Ephesians 2:8-9 and James 2:24 regarding salvation?",
+      "options": [
+        "Ephesians says salvation is by faith alone, while James says we are justified by works and not faith only",
+        "Both passages teach salvation is entirely by works",
+        "Both passages teach salvation is entirely by faith",
+        "There is no contradiction between these passages"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy", 
+      "reference": "Ephesians 2:8-9; James 2:24"
+    },
+    {
+      "id": "cont-theological-003",
+      "text": "What contradiction exists between Deuteronomy 6:4 and Matthew 28:19 regarding the nature of God?",
+      "options": [
+        "Deuteronomy teaches strict monotheism ('The Lord our God is one'), while Matthew references three persons (Father, Son, Holy Spirit)",
+        "Both passages teach the same Trinitarian doctrine",
+        "Deuteronomy denies God's existence entirely",
+        "Matthew teaches polytheism with multiple separate gods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Deuteronomy 6:4; Matthew 28:19"
+    },
+    {
+      "id": "cont-theological-004",
+      "text": "What contradiction exists between John 10:30 and Mark 13:32 regarding Jesus' knowledge?",
+      "options": [
+        "John shows Jesus claiming oneness with the Father, while Mark shows Jesus lacking knowledge that the Father has",
+        "Both passages show Jesus as completely human with limited knowledge",
+        "Both passages show Jesus as completely divine with unlimited knowledge", 
+        "Neither passage addresses Jesus' knowledge or divine nature"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "John 10:30; Mark 13:32"
+    },
+    {
+      "id": "cont-theological-005",
+      "text": "What contradiction exists between Romans 9:11-13 and 2 Peter 3:9 regarding God's will for salvation?",
+      "options": [
+        "Romans suggests God chooses some for salvation before birth, while 2 Peter says God wants all people to be saved",
+        "Both passages teach universal salvation for everyone",
+        "Both passages teach salvation is entirely based on human choice",
+        "Neither passage addresses God's will regarding salvation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Romans 9:11-13; 2 Peter 3:9"
+    },
+    {
+      "id": "cont-theological-006",
+      "text": "What contradiction exists between Malachi 3:6 and Genesis 6:6 regarding God's nature?",
+      "options": [
+        "Malachi says God does not change, while Genesis says God regretted making mankind",
+        "Both passages teach that God constantly changes His mind",
+        "Both passages teach that God never experiences emotions",
+        "Malachi denies God's existence while Genesis affirms it"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Malachi 3:6; Genesis 6:6"
+    },
+    {
+      "id": "cont-theological-007",
+      "text": "What contradiction exists between Matthew 25:46 and 1 Corinthians 15:22 regarding the fate of humanity?",
+      "options": [
+        "Matthew speaks of eternal punishment for some, while 1 Corinthians suggests all will be made alive in Christ",
+        "Both passages teach universal salvation",
+        "Both passages teach universal condemnation",
+        "Neither passage addresses the final fate of humanity"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Matthew 25:46; 1 Corinthians 15:22"
+    },
+    {
+      "id": "cont-theological-008",
+      "text": "What contradiction exists between 1 John 4:8 and Nahum 1:2 regarding God's character?",
+      "options": [
+        "1 John declares 'God is love,' while Nahum describes God as vengeful and furious",
+        "Both passages describe God as only loving and never angry",
+        "Both passages describe God as only wrathful and never loving",
+        "Neither passage makes claims about God's emotional character"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 John 4:8; Nahum 1:2"
+    },
+    {
+      "id": "cont-theological-009",
+      "text": "What contradiction exists between 1 Kings 8:27 and Exodus 33:20 regarding seeing God?",
+      "options": [
+        "1 Kings says heaven cannot contain God (omnipresence), while Exodus implies God has a localized form that can be seen",
+        "Both passages teach God is completely invisible",
+        "Both passages teach God is limited to physical locations",
+        "Neither passage addresses God's presence or visibility"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "1 Kings 8:27; Exodus 33:20"
+    },
+    {
+      "id": "cont-theological-010",
+      "text": "What contradiction exists between Philippians 2:13 and Joshua 24:15 regarding human will and divine sovereignty?",
+      "options": [
+        "Philippians says God works in us to will and act, while Joshua tells people to choose whom they will serve",
+        "Both passages teach that humans have no free will",
+        "Both passages teach that God has no control over human decisions",
+        "Neither passage addresses the relationship between human choice and divine control"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Philippians 2:13; Joshua 24:15"
+    }
+  ]
+}

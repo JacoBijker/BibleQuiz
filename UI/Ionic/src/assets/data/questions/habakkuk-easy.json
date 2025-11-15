@@ -1,0 +1,266 @@
+{
+  "bookId": "habakkuk",
+  "difficulty": "easy",
+  "questions": [
+    {
+      "id": "habakkuk-easy-1",
+      "text": "Who was Habakkuk?",
+      "options": [
+        "A king of Israel",
+        "A prophet",
+        "A priest",
+        "A military leader"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 1:1"
+    },
+    {
+      "id": "habakkuk-easy-2",
+      "text": "What was Habakkuk's first complaint to God about?",
+      "options": [
+        "Famine in the land",
+        "Violence and injustice in Judah",
+        "Foreign invasion",
+        "Idolatry in the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 1:2-4"
+    },
+    {
+      "id": "habakkuk-easy-3",
+      "text": "Which nation did God say He would raise up to punish Judah?",
+      "options": [
+        "Egypt",
+        "Assyria",
+        "Chaldeans (Babylonians)",
+        "Persians"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 1:6"
+    },
+    {
+      "id": "habakkuk-easy-4",
+      "text": "How did Habakkuk describe the Chaldeans' horses?",
+      "options": [
+        "Strong as lions",
+        "Swift as eagles",
+        "Swifter than leopards",
+        "Larger than elephants"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 1:8"
+    },
+    {
+      "id": "habakkuk-easy-5",
+      "text": "What was Habakkuk's second complaint to God about?",
+      "options": [
+        "How God could use a wicked nation to punish Judah",
+        "The length of the coming exile",
+        "The destruction of the temple",
+        "The death of the righteous"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Habakkuk 1:12-17"
+    },
+    {
+      "id": "habakkuk-easy-6",
+      "text": "What did Habakkuk do while waiting for God's response?",
+      "options": [
+        "He went to the temple to pray",
+        "He fled the city",
+        "He stood watch on the ramparts",
+        "He gathered the people to fast"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 2:1"
+    },
+    {
+      "id": "habakkuk-easy-7",
+      "text": "What did God tell Habakkuk to do with the vision?",
+      "options": [
+        "Keep it secret",
+        "Write it down clearly",
+        "Share it only with the king",
+        "Forget about it"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 2:2"
+    },
+    {
+      "id": "habakkuk-easy-8",
+      "text": "According to Habakkuk 2:4, how will the righteous person live?",
+      "options": [
+        "By wealth",
+        "By sacrifice",
+        "By faith",
+        "By works"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 2:4"
+    },
+    {
+      "id": "habakkuk-easy-9",
+      "text": "What does God say will happen to those who build a town with bloodshed?",
+      "options": [
+        "They will be blessed",
+        "They will be forgiven",
+        "They will labor in vain",
+        "They will be honored"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 2:12-13"
+    },
+    {
+      "id": "habakkuk-easy-10",
+      "text": "What contrast does God make regarding idols and Himself?",
+      "options": [
+        "Idols are in temples, but God is in heaven",
+        "Idols are made of gold, but God is spirit",
+        "Idols are dead, but God is in His holy temple",
+        "Idols are many, but God is one"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 2:18-20"
+    },
+    {
+      "id": "habakkuk-easy-11",
+      "text": "What is Habakkuk 3?",
+      "options": [
+        "A list of laws",
+        "A prophecy about the Messiah",
+        "A prayer of Habakkuk",
+        "A letter to the king"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:1"
+    },
+    {
+      "id": "habakkuk-easy-12",
+      "text": "What did Habakkuk ask God to do in the midst of the years?",
+      "options": [
+        "Destroy their enemies",
+        "Revive His work",
+        "Send the Messiah",
+        "End the exile quickly"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:2"
+    },
+    {
+      "id": "habakkuk-easy-13",
+      "text": "From where did God come according to Habakkuk's prayer?",
+      "options": [
+        "Jerusalem",
+        "Heaven",
+        "Teman and Mount Paran",
+        "The east"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:3"
+    },
+    {
+      "id": "habakkuk-easy-14",
+      "text": "What natural phenomena does Habakkuk describe in God's coming?",
+      "options": [
+        "Snow and hail",
+        "Thunder and lightning",
+        "Plague and pestilence",
+        "Wind and rain"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:5"
+    },
+    {
+      "id": "habakkuk-easy-15",
+      "text": "What did the mountains do when they saw God according to Habakkuk?",
+      "options": [
+        "They trembled",
+        "They sang",
+        "They fled",
+        "They bowed down"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:10"
+    },
+    {
+      "id": "habakkuk-easy-16",
+      "text": "For what purpose did God go forth according to Habakkuk?",
+      "options": [
+        "To judge the wicked",
+        "To save His people",
+        "To establish His kingdom",
+        "To create a new heaven and earth"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:13"
+    },
+    {
+      "id": "habakkuk-easy-17",
+      "text": "How did Habakkuk feel when he heard about the coming judgment?",
+      "options": [
+        "Joyful and excited",
+        "Angry and resentful",
+        "His body trembled and his lips quivered",
+        "Confident and peaceful"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:16"
+    },
+    {
+      "id": "habakkuk-easy-18",
+      "text": "What did Habakkuk say he would do even if everything was taken away?",
+      "options": [
+        "Curse God",
+        "Rejoice in the Lord",
+        "Move to another country",
+        "Stop being a prophet"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:17-18"
+    },
+    {
+      "id": "habakkuk-easy-19",
+      "text": "What did Habakkuk say the Lord God was to him?",
+      "options": [
+        "His shield and sword",
+        "His strength and salvation",
+        "His judge and king",
+        "His provider and protector"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:19"
+    },
+    {
+      "id": "habakkuk-easy-20",
+      "text": "To what did Habakkuk compare his feet at the end of his prayer?",
+      "options": [
+        "Like a deer's feet on high places",
+        "Like eagles' talons",
+        "Like a soldier's feet in battle",
+        "Like a runner's feet in a race"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Habakkuk 3:19"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "bookId": "ezekiel",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "ezekiel-medium-1",
+      "text": "What was the name of Ezekiel's father?",
+      "options": [
+        "Jehozadak",
+        "Buzi",
+        "Seraiah",
+        "Hilkiah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezekiel 1:3"
+    },
+    {
+      "id": "ezekiel-medium-2",
+      "text": "In what year of the exile did Ezekiel receive his first vision?",
+      "options": [
+        "The fifth year",
+        "The seventh year",
+        "The tenth year",
+        "The thirtieth year"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 1:2"
+    },
+    {
+      "id": "ezekiel-medium-3",
+      "text": "What did the four living creatures in Ezekiel's vision have on their four faces?",
+      "options": [
+        "Man, lion, ox, and eagle",
+        "Man, bear, lamb, and dove",
+        "Angel, beast, serpent, and bird",
+        "Warrior, king, priest, and prophet"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 1:10"
+    },
+    {
+      "id": "ezekiel-medium-4",
+      "text": "How long was Ezekiel commanded to lie on his left side to bear the iniquity of Israel?",
+      "options": [
+        "40 days",
+        "70 days",
+        "390 days",
+        "430 days"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 4:4-5"
+    },
+    {
+      "id": "ezekiel-medium-5",
+      "text": "How long was Ezekiel commanded to lie on his right side to bear the iniquity of Judah?",
+      "options": [
+        "40 days",
+        "70 days",
+        "120 days",
+        "390 days"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 4:6"
+    },
+    {
+      "id": "ezekiel-medium-6",
+      "text": "What did God initially tell Ezekiel to use as fuel when baking bread as a sign?",
+      "options": [
+        "Wood from a sacred tree",
+        "Human excrement",
+        "Stone from the temple",
+        "Oil from the sanctuary"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezekiel 4:12"
+    },
+    {
+      "id": "ezekiel-medium-7",
+      "text": "After Ezekiel's objection, what did God allow him to use instead of human excrement?",
+      "options": [
+        "Cow dung",
+        "Wood",
+        "Charcoal",
+        "Olive pits"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 4:15"
+    },
+    {
+      "id": "ezekiel-medium-8",
+      "text": "In Ezekiel's vision of the temple abominations, what creature did he see portrayed on the walls?",
+      "options": [
+        "Dragons",
+        "Serpents",
+        "Creeping things and abominable beasts",
+        "Lions and bears"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 8:10"
+    },
+    {
+      "id": "ezekiel-medium-9",
+      "text": "What were the women doing at the north gate of the temple in Ezekiel's vision?",
+      "options": [
+        "Dancing for Asherah",
+        "Weeping for Tammuz",
+        "Sacrificing children",
+        "Selling temple offerings"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezekiel 8:14"
+    },
+    {
+      "id": "ezekiel-medium-10",
+      "text": "What vision did Ezekiel have about the leaders of Jerusalem in a dark room?",
+      "options": [
+        "They were consulting foreign idols",
+        "They were plotting against the king of Babylon",
+        "They were burning incense to images on the walls",
+        "They were dividing temple treasures"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 8:11-12"
+    },
+    {
+      "id": "ezekiel-medium-11",
+      "text": "In the vision of the dry bones, what happened after the bones came together and were covered with flesh?",
+      "options": [
+        "They began to fight one another",
+        "They stood up immediately",
+        "The Spirit breathed life into them",
+        "They spoke prophecies"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 37:9-10"
+    },
+    {
+      "id": "ezekiel-medium-12",
+      "text": "What did God command Ezekiel to do with the two sticks in chapter 37?",
+      "options": [
+        "Break them",
+        "Plant them",
+        "Join them together",
+        "Burn them"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 37:15-17"
+    },
+    {
+      "id": "ezekiel-medium-13",
+      "text": "What did the two sticks in Ezekiel's prophecy represent?",
+      "options": [
+        "The temple and the palace",
+        "The priests and the people",
+        "Judah and Israel",
+        "Jerusalem and Babylon"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 37:19"
+    },
+    {
+      "id": "ezekiel-medium-14",
+      "text": "In Ezekiel's prophecy against Egypt, how many years would Egypt be desolate?",
+      "options": [
+        "7 years",
+        "40 years",
+        "70 years",
+        "100 years"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezekiel 29:11-13"
+    },
+    {
+      "id": "ezekiel-medium-15",
+      "text": "What tree was Pharaoh compared to in Ezekiel 31?",
+      "options": [
+        "An olive tree",
+        "A cedar",
+        "A palm tree",
+        "A fig tree"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezekiel 31:2-3"
+    },
+    {
+      "id": "ezekiel-medium-16",
+      "text": "What were the dimensions of the measuring reed used in Ezekiel's temple vision?",
+      "options": [
+        "Six cubits",
+        "Ten cubits",
+        "Twelve cubits",
+        "Twenty cubits"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 40:5"
+    },
+    {
+      "id": "ezekiel-medium-17",
+      "text": "What did Ezekiel see flowing from under the threshold of the temple in his vision?",
+      "options": [
+        "Oil",
+        "Blood",
+        "Water",
+        "Fire"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 47:1"
+    },
+    {
+      "id": "ezekiel-medium-18",
+      "text": "What happened to the water as it flowed from the temple in Ezekiel's vision?",
+      "options": [
+        "It turned to blood",
+        "It became deeper and wider",
+        "It divided into four rivers",
+        "It evaporated into clouds"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "medium",
+      "reference": "Ezekiel 47:3-5"
+    },
+    {
+      "id": "ezekiel-medium-19",
+      "text": "What did the waters from the temple bring to the Dead Sea in Ezekiel's vision?",
+      "options": [
+        "Healing",
+        "Gold and precious stones",
+        "Salt for purification",
+        "A pathway to Jerusalem"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Ezekiel 47:8-9"
+    },
+    {
+      "id": "ezekiel-medium-20",
+      "text": "Which nation did Ezekiel prophesy would be like a lion among the nations but then be caught in a pit?",
+      "options": [
+        "Babylon",
+        "Edom",
+        "Egypt",
+        "Assyria"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "medium",
+      "reference": "Ezekiel 32:2-3"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "mixed",
+  "questions": [
+    {
+      "id": "cont-prophecy-011",
+      "text": "What contradiction exists between Old Testament prophecies about the immediate establishment of God's kingdom and the New Testament reality?",
+      "options": [
+        "Daniel predicted the kingdom would be established in his lifetime, but it wasn't",
+        "The prophecies were fulfilled spiritually rather than physically",
+        "The kingdom was established but remained invisible",
+        "There is no contradiction, just different timing interpretations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Daniel 2:44; Daniel 7:13-14; Mark 1:15; Acts 1:6-7"
+    },
+    {
+      "id": "cont-prophecy-012",
+      "text": "What contradiction appears between prophecies about Gentile conversion timing and historical reality?",
+      "options": [
+        "Isaiah predicted all nations would come to Jerusalem immediately, but this didn't happen",
+        "The prophecies were only meant for the distant future",
+        "All nations did come, just not physically",
+        "The prophecies were conditional on Israel's obedience"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 2:2-3; Isaiah 60:3; Micah 4:1-2; Acts 15:14-17"
+    },
+    {
+      "id": "cont-prophecy-013",
+      "text": "What contradiction exists regarding Jerusalem's prophetic status between different biblical prophecies?",
+      "options": [
+        "Some prophecies say Jerusalem will never be destroyed again, but Jesus predicted its destruction",
+        "All prophecies about Jerusalem were fulfilled in ancient times",
+        "Jerusalem's destruction was only temporary as prophesied",
+        "Different prophecies refer to different time periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Jeremiah 31:40; Ezekiel 48:35; Luke 21:20-24; Matthew 24:2"
+    },
+    {
+      "id": "cont-prophecy-014",
+      "text": "What contradiction appears between prophecies about the Davidic throne being eternal and historical reality?",
+      "options": [
+        "The throne was promised to last forever, but the Davidic line lost power",
+        "The throne continued spiritually through Jesus",
+        "The prophecy was only about David personally",
+        "The throne will be restored in the future"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "2 Samuel 7:16; Psalm 89:3-4; 2 Kings 25:7; Jeremiah 22:30"
+    },
+    {
+      "id": "cont-prophecy-015",
+      "text": "What contradiction exists between prophecies about priestly restoration and New Testament teaching?",
+      "options": [
+        "Ezekiel prophesied restored Levitical sacrifices, but Hebrews says they're obsolete",
+        "The prophecies were fulfilled in the early church",
+        "Ezekiel was only speaking metaphorically",
+        "Both systems can coexist"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Ezekiel 44:15-16; Ezekiel 45:17; Hebrews 8:13; Hebrews 10:18"
+    },
+    {
+      "id": "cont-prophecy-016",
+      "text": "What contradiction appears in prophecies about Israel's land boundaries?",
+      "options": [
+        "God promised land 'from the river of Egypt to the Euphrates' but Israel never possessed all of it",
+        "The boundaries were spiritual, not physical",
+        "Israel did possess all the promised land under Solomon",
+        "The promise is for the future only"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Genesis 15:18; Exodus 23:31; 1 Kings 4:21; Nehemiah 9:8"
+    },
+    {
+      "id": "cont-prophecy-017",
+      "text": "What contradiction exists between prophecies about population restoration and historical reality?",
+      "options": [
+        "Prophets predicted Israel's population would become 'like the sand of the sea' but it remained small",
+        "The prophecy referred to spiritual Israel, not physical",
+        "The population did grow as predicted",
+        "The prophecy is still being fulfilled"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Hosea 1:10; Jeremiah 33:22; Romans 9:27; Ezra 2:64"
+    },
+    {
+      "id": "cont-prophecy-018",
+      "text": "What contradiction appears between prophecies of economic prosperity for restored Israel and historical reality?",
+      "options": [
+        "Prophecies promised great wealth and abundance, but the returned exiles remained poor",
+        "The prosperity was spiritual, not material",
+        "The prosperity came later under the Maccabees",
+        "The prophecies required complete obedience first"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Haggai 2:7-9; Zechariah 8:12; Malachi 3:10; Ezra 3:12"
+    },
+    {
+      "id": "cont-prophecy-019",
+      "text": "What contradiction exists between prophecies about universal peace and continued biblical warfare?",
+      "options": [
+        "Isaiah prophesied nations would 'beat swords into plowshares' but warfare continued in biblical times",
+        "The prophecy was fulfilled spiritually in people's hearts",
+        "The prophecy only applied to certain nations",
+        "Peace came gradually over time"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Isaiah 2:4; Micah 4:3; 1 Maccabees 1-2; Revelation 19:11-21"
+    },
+    {
+      "id": "cont-prophecy-020",
+      "text": "What contradiction appears between prophecies about natural disasters and their fulfillment?",
+      "options": [
+        "Prophets predicted specific earthquakes and cosmic signs that didn't occur as described",
+        "All the predictions were fulfilled symbolically",
+        "The predictions referred to different historical events",
+        "Natural disasters did occur, just not exactly as predicted"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "easy",
+      "reference": "Joel 2:30-31; Amos 8:9; Matthew 24:29; Acts 2:16-20"
+    }
+  ]
+}

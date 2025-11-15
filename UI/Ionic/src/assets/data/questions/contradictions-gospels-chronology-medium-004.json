@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-chronology",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "cont-chron-031",
+      "text": "What chronological contradiction exists between the Gospels regarding when disciples' understanding developed during Jesus' ministry?",
+      "options": [
+        "Luke portrays gradual understanding while Matthew shows sudden revelation moments",
+        "All Gospels agree disciples understood from the beginning",
+        "Mark shows complete confusion while John shows full comprehension",
+        "The Gospels are consistent about disciples' learning progression"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 16:13-20; Luke 9:18-22; Mark 8:27-30"
+    },
+    {
+      "id": "cont-chron-032",
+      "text": "How do the Gospels differ in their chronology of when Jesus' authority was first clearly demonstrated to religious leaders?",
+      "options": [
+        "John places temple cleansing at ministry start, Synoptics near the end",
+        "All Gospels show authority demonstrations happening simultaneously",
+        "Mark delays all authority claims until the final week",
+        "Luke eliminates authority confrontations entirely"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 2:13-22; Matthew 21:12-13; Mark 11:15-17"
+    },
+    {
+      "id": "cont-chron-033",
+      "text": "What timeline contradiction exists regarding when organized opposition to Jesus first formed among religious authorities?",
+      "options": [
+        "Mark shows early conspiracy formation while Luke delays serious opposition",
+        "All Gospels place opposition formation at identical timeline points",
+        "Matthew shows no organized opposition until crucifixion week",
+        "John presents opposition as consistent throughout without development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 3:6; Luke 6:11; Matthew 12:14; John 5:18"
+    },
+    {
+      "id": "cont-chron-034",
+      "text": "How do the Gospels contradict each other regarding the timing of when Judas Iscariot's betrayal plan developed?",
+      "options": [
+        "Luke suggests Satan's entry at Last Supper, John implies earlier development",
+        "All Gospels agree betrayal was planned from ministry beginning",
+        "Mark places betrayal decision after resurrection predictions",
+        "Matthew shows betrayal as sudden impulse without prior planning"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Luke 22:3-6; John 13:2, 27; Matthew 26:14-16"
+    },
+    {
+      "id": "cont-chron-035",
+      "text": "What chronological inconsistency exists between the Gospels about when preparation for the final week in Jerusalem began?",
+      "options": [
+        "John shows extended Jerusalem presence while Synoptics suggest single final visit",
+        "All Gospels agree on identical preparation timeline and location",
+        "Mark shows no preparation while others show extensive planning",
+        "Luke eliminates Jerusalem preparation entirely from the narrative"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 7:10, 10:22-39; Matthew 19:1; Mark 10:1; Luke 9:51"
+    },
+    {
+      "id": "cont-chron-036",
+      "text": "How do the Gospels differ chronologically regarding when Jesus' visits to Jerusalem occurred during his ministry?",
+      "options": [
+        "John records multiple festival visits while Synoptics focus on final visit",
+        "All Gospels show identical number and timing of Jerusalem visits",
+        "Mark shows continuous Jerusalem residence throughout ministry",
+        "Luke places all teaching exclusively in Jerusalem from the beginning"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "John 2:13, 5:1, 7:10, 10:22; Matthew 21:1; Mark 11:1; Luke 19:28"
+    },
+    {
+      "id": "cont-chron-037",
+      "text": "What contradiction exists between the Gospels about the timing of when Jesus' temple interactions shifted from teaching to confrontation?",
+      "options": [
+        "Mark concentrates confrontations in final week while John spreads them throughout ministry",
+        "All Gospels show teaching and confrontation happening simultaneously always",
+        "Matthew eliminates temple teaching entirely from the narrative",
+        "Luke shows only confrontational interactions without peaceful teaching"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Mark 11:15-12:40; John 2:13-22, 7:14-52, 8:2-59, 10:22-39"
+    },
+    {
+      "id": "cont-chron-038",
+      "text": "How do the Gospels contradict each other regarding when different types of parables were told during Jesus' ministry?",
+      "options": [
+        "Matthew groups parables thematically while Mark shows chronological distribution",
+        "All Gospels present identical parable timing and sequence",
+        "Luke eliminates early parables while John adds later ones",
+        "Mark shows all parables told in single day while others spread them"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 13:1-52; Mark 4:1-34; Luke 8:4-18; Luke 10:25-37, 15:1-32"
+    },
+    {
+      "id": "cont-chron-039",
+      "text": "What timeline contradiction exists regarding when healing campaigns were concentrated during Jesus' ministry?",
+      "options": [
+        "Matthew shows early intensive healing while Luke distributes healings throughout",
+        "All Gospels place healing miracles at identical chronological points",
+        "Mark concentrates all healings in final week of ministry",
+        "John eliminates healing narratives entirely from ministry account"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 4:23-25, 8:1-17; Luke 4:40-41, 6:17-19; Mark 1:32-34"
+    },
+    {
+      "id": "cont-chron-040",
+      "text": "How do the Gospels differ chronologically about when intensive discipleship training occurred during Jesus' ministry?",
+      "options": [
+        "Mark suggests continuous training while Matthew shows concentrated instruction periods",
+        "All Gospels present identical discipleship training timeline and intensity",
+        "Luke eliminates formal discipleship training from ministry narrative",
+        "John shows training only occurring after resurrection appearances"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "medium",
+      "reference": "Matthew 5:1-7:29, 10:1-42; Mark 6:7-13; Luke 9:1-6, 10:1-24"
+    }
+  ]
+}

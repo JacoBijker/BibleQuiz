@@ -1,0 +1,286 @@
+{
+  "bookId": "revelation",
+  "difficulty": "theologian",
+  "questions": [
+    {
+      "id": "rev-theologian-1",
+      "text": "What is the theological significance of Jesus being described as \"the faithful witness, the firstborn of the dead, and the ruler of kings on earth\" in Revelation 1:5?",
+      "options": [
+        "It presents Jesus as prophet, priest, and king",
+        "It emphasizes Jesus's humanity over his divinity",
+        "It connects Jesus to Old Testament prophecies about the Messiah",
+        "It distinguishes Jesus from the emperor cult in Roman society"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Revelation 1:5",
+      "explanation": "In Revelation 1:5, Jesus is described with three titles that correspond to the three-fold office of prophet, priest, and king in biblical theology. As 'the faithful witness,' Jesus fulfills the prophetic role by truthfully revealing God to humanity. As 'the firstborn of the dead,' Jesus embodies the priestly role through his sacrificial death and resurrection, becoming the first to be resurrected to eternal life. As 'the ruler of kings on earth,' Jesus assumes the kingly role with ultimate authority over all earthly powers. This three-fold office was anticipated throughout the Old Testament and fully realized in Christ, establishing his complete authority to judge, intercede for, and rule over his people."
+    },
+    {
+      "id": "rev-theologian-2",
+      "text": "What theological concept is being communicated when Jesus says, \"I am the Alpha and the Omega,\" in Revelation 1:8?",
+      "options": [
+        "Jesus's superiority over Greek philosophy",
+        "Jesus's divine identity as the beginning and end of all things",
+        "Jesus's ability to speak all languages",
+        "Jesus's fulfillment of Greek prophecies"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 1:8",
+      "explanation": "When Jesus declares 'I am the Alpha and the Omega' in Revelation 1:8, he is making a profound claim to divine identity. Alpha and Omega, the first and last letters of the Greek alphabet, symbolize completeness and totality. This statement parallels God's self-declaration in Isaiah 44:6, 'I am the first and the last; besides me there is no god.' By applying this title to himself, Jesus is asserting his eternal nature—existing before all creation and remaining after all things end. This claim is particularly significant in Revelation, as it frames the entire apocalyptic narrative within Christ's sovereign control over history, establishing that all events described in the book—from creation to final judgment—exist within his divine authority and purpose."
+    },
+    {
+      "id": "rev-theologian-3",
+      "text": "What theological message is conveyed by Jesus standing among the seven lampstands and holding seven stars in Revelation 1?",
+      "options": [
+        "Jesus's control over celestial bodies",
+        "Jesus's present and active role in leading and guiding his churches",
+        "Jesus's future return at the end of time",
+        "Jesus's Jewish heritage and fulfillment of temple imagery"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 1:12-20",
+      "explanation": "The vision of Jesus standing among the seven lampstands (which represent the seven churches) and holding the seven stars (which represent the angels or messengers of the churches) conveys a profound theological message about Christ's relationship with his church. This imagery emphasizes that Jesus is not distant or removed from his churches but intimately present among them. He walks in their midst, demonstrating his active involvement, oversight, and care. By holding the stars in his right hand, Jesus shows his sovereign protection and authority over the churches' spiritual leadership. This vision counters any notion that Jesus abandoned the church after his ascension or that he is uninvolved until his second coming. Instead, it reveals Christ as the present Lord who sustains, guides, examines, and empowers his churches in the midst of their struggles and tribulations."
+    },
+    {
+      "id": "rev-theologian-4",
+      "text": "What theological principle is illustrated in the messages to the seven churches by Jesus's knowledge of each church's specific situation?",
+      "options": [
+        "The omniscience of Christ",
+        "The incarnational nature of Christ",
+        "The humanity of Christ",
+        "The compassion of Christ"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Revelation 2-3",
+      "explanation": "The messages to the seven churches in Revelation 2-3 powerfully illustrate the theological principle of Christ's omniscience. In each letter, Jesus begins with the phrase 'I know' followed by specific details about each church's works, trials, perseverance, or failings. This intimate knowledge encompasses not just outward actions but also internal spiritual conditions, revealing that Christ sees beyond the external appearances that humans can maintain. This divine attribute is particularly significant in the context of persecution and false teaching that threatened these churches. Christ's omniscience ensures that faithful service won't go unnoticed, hidden sin won't remain concealed, and that his judgments are perfectly informed and just. This attribute also reinforces Christ's deity, as complete knowledge of human hearts is repeatedly attributed to God alone in Scripture."
+    },
+    {
+      "id": "rev-theologian-5",
+      "text": "What theological understanding of redemption is revealed in the song sung by the elders in Revelation 5:9-10?",
+      "options": [
+        "Redemption is limited to the Jewish people",
+        "Redemption is achieved through ritual sacrifice",
+        "Redemption is accomplished through Christ's blood and extends to all peoples",
+        "Redemption is primarily about escape from earthly suffering"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 5:9-10",
+      "explanation": "The song of the elders in Revelation 5:9-10 reveals a profound theological understanding of redemption that combines several key elements. First, it establishes Christ's sacrificial death ('by your blood you ransomed people') as the means of redemption, affirming substitutionary atonement. Second, it demonstrates the universal scope of redemption, extending across ethnic, linguistic, and national boundaries ('from every tribe and language and people and nation'), countering any notion that salvation is limited to a particular group. Third, it reveals the purpose of redemption—not merely forgiveness, but the establishment of a 'kingdom and priests to our God' who 'shall reign on the earth.' This indicates that redemption has both present and future dimensions, transforming believers' identity and status now while promising future reign. This comprehensive view presents redemption as cosmically significant, personally transformative, and ultimately restorative of humanity's royal-priestly calling that was lost in Eden."
+    },
+    {
+      "id": "rev-theologian-6",
+      "text": "What theological concept regarding worship is illustrated by the four living creatures and twenty-four elders falling down before the Lamb?",
+      "options": [
+        "The equality of the Father and the Son in receiving worship",
+        "The subordination of the Son to the Father",
+        "The distinction between heavenly and earthly worship",
+        "The temporary nature of Christ's divine status"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Revelation 5:8-14",
+      "explanation": "The scene in Revelation 5:8-14 where the four living creatures and twenty-four elders fall down before the Lamb illustrates the theological concept of the equality of the Father and the Son in receiving worship. This passage is theologically significant because it depicts the Lamb (Christ) receiving the same worship previously given to the One seated on the throne (God the Father) in chapter 4. In Jewish monotheistic understanding, worship was reserved exclusively for God alone. By showing Christ receiving identical worship using the same language and postures, Revelation affirms Christ's full deity and equal status with the Father within the Godhead. This scene directly counters early Christological heresies that diminished Christ's divine nature or suggested any subordination in essence. The progression culminates in verse 13 where both 'him who sits on the throne and to the Lamb' receive blessing, honor, glory, and might together, forever, demonstrating the unity of divine worship directed to both persons."
+    },
+    {
+      "id": "rev-theologian-7",
+      "text": "What theological understanding of divine justice is portrayed in the martyrs' cry in Revelation 6:10?",
+      "options": [
+        "God's justice is immediate and without delay",
+        "Divine retribution is primarily the role of believers",
+        "God's justice operates according to his sovereign timing",
+        "Divine justice is primarily restorative rather than punitive"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 6:10-11",
+      "explanation": "The martyrs' cry in Revelation 6:10—'O Sovereign Lord, holy and true, how long before you will judge and avenge our blood?'—and God's response in verse 11 portrays a nuanced theological understanding of divine justice. The passage acknowledges the reality of injustice in this world, where faithful witnesses suffer and die while perpetrators appear to escape consequences. The martyrs' appeal affirms that vengeance belongs to God alone, not to believers. Their question 'how long?' recognizes the apparent delay in justice while expressing faith that God will ultimately act. God's response to 'rest a little longer' until the appointed number of martyrs is complete reveals that divine justice operates according to God's sovereign timing and redemptive purposes, not human impatience. This passage navigates the tension between God's promise of justice and its delayed fulfillment, affirming both the certainty of final judgment and God's mysterious purposes in its timing, challenging simplistic expectations of immediate retribution."
+    },
+    {
+      "id": "rev-theologian-8",
+      "text": "What does the sealing of the 144,000 in Revelation 7 theologically represent?",
+      "options": [
+        "God's protection of a literal number of Jewish converts during the tribulation",
+        "The totality of God's people being preserved through tribulation",
+        "The limitation of salvation to a predetermined number",
+        "The special status of celibate males in God's kingdom"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 7:1-8",
+      "explanation": "The sealing of the 144,000 in Revelation 7 theologically represents the totality of God's people being preserved through tribulation. While some interpretations take the number literally as Jewish converts, the symbolic nature of Revelation and several textual clues suggest otherwise. The number 144,000 is derived from 12 (tribes) × 12 (apostles) × 1,000 (completeness), symbolizing the full number of God's covenant people. The irregular tribal list (including Levi but omitting Dan, with Joseph and Manasseh both included) deviates from any historical listing, suggesting symbolic rather than literal intent. This sealed group is juxtaposed with the 'great multitude that no one could number, from every nation' in 7:9, likely representing the same group from a different perspective. The seal itself recalls Ezekiel 9, where God's people were marked for protection amid judgment. This sealing doesn't promise escape from suffering (many are martyred in Revelation) but rather spiritual preservation—ensuring that God's people, though they may die physically, will not suffer spiritual destruction or separation from God."
+    },
+    {
+      "id": "rev-theologian-9",
+      "text": "What theological truth about salvation is illustrated by the great multitude from every nation in Revelation 7:9-17?",
+      "options": [
+        "Salvation is primarily for the Jewish people",
+        "Salvation is universalist and includes everyone regardless of faith",
+        "Salvation is exclusively for those who suffer martyrdom",
+        "Salvation through Christ extends to people from all ethnic groups"
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "theologian",
+      "reference": "Revelation 7:9-17",
+      "explanation": "Revelation 7:9-17 presents a great multitude 'from every nation, from all tribes and peoples and languages' standing before the throne and the Lamb, illustrating the theological truth that salvation through Christ extends to people from all ethnic groups. This vision powerfully affirms the universal scope of Christ's redemptive work, transcending ethnic, cultural, and linguistic boundaries. This represents the fulfillment of God's promise to Abraham that 'all peoples on earth will be blessed through you' (Genesis 12:3) and aligns with Christ's commission to make disciples of 'all nations' (Matthew 28:19). Importantly, this passage avoids both ethnocentrism (that salvation is primarily for one ethnic group) and universalism (that everyone is saved regardless of faith), as the multitude is specifically identified as those who 'have washed their robes and made them white in the blood of the Lamb' (7:14). The diverse yet unified worship of this multitude reveals that salvation maintains cultural diversity while creating a new unified identity in Christ, foreshadowing the eschatological reality where God's redemptive purposes embrace all peoples while requiring personal faith in Christ."
+    },
+    {
+      "id": "rev-theologian-10",
+      "text": "What theological perspective on suffering is presented when the great multitude is described as having \"come out of the great tribulation\" in Revelation 7:14?",
+      "options": [
+        "Suffering is always a punishment for sin",
+        "Faithful believers will escape all suffering",
+        "Suffering is a temporary experience that precedes eternal comfort",
+        "Suffering is necessary for salvation"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 7:14-17",
+      "explanation": "Revelation 7:14-17 presents a profound theological perspective on suffering by describing the great multitude as those who 'have come out of the great tribulation.' This passage teaches that suffering is a temporary experience that precedes eternal comfort, directly countering several false understandings of suffering. It rejects the view that suffering is always punishment for sin, since these are faithful believers who have 'washed their robes in the blood of the Lamb.' It also contradicts the prosperity gospel notion that faithful believers will escape suffering, as this multitude clearly endured significant tribulation. Additionally, it avoids suggesting that suffering itself is salvific, as their salvation is attributed to the Lamb's blood, not their suffering. The passage provides a theodicy that acknowledges the reality of believers' suffering while promising its definite end—a time when God 'will wipe away every tear' and all sources of suffering (hunger, thirst, scorching heat) will be eliminated. This eschatological perspective doesn't minimize present suffering but reframes it within God's redemptive narrative, where suffering is neither permanent nor purposeless but gives way to eternal comfort."
+    },
+    {
+      "id": "rev-theologian-11",
+      "text": "What theological concept regarding prayer is illustrated by the incense with the prayers of the saints in Revelation 8:3-4?",
+      "options": [
+        "Prayers require mediation by saints",
+        "Prayers are efficacious in bringing about God's judgment",
+        "Prayers are primarily for personal benefit",
+        "Prayers are symbolic but not causative"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 8:3-5",
+      "explanation": "Revelation 8:3-5 presents a powerful theological concept regarding prayer through the imagery of incense mingled with the prayers of the saints. This passage illustrates that prayers are efficacious in bringing about God's judgment and intervention in history. The angel takes the censer filled with incense and the prayers of the saints, fills it with fire from the altar, and throws it to earth, resulting in 'thunder, rumblings, flashes of lightning, and an earthquake'—imagery that consistently signifies divine judgment in Revelation. This sequence directly connects believers' prayers with cosmic events and divine action, showing that prayer is not merely a personal spiritual exercise but a genuine participation in God's governance of history. The incense imagery recalls the Old Testament practice where incense symbolized prayers ascending to God as a pleasing aroma (Psalm 141:2). This passage challenges both deistic views that God is uninvolved in human affairs and fatalistic views that human actions have no effect on divine plans. Instead, it presents the mysterious but real synergy between human prayer and divine action, suggesting that God has sovereignly designed prayer as an instrument through which his judgments are released."
+    },
+    {
+      "id": "rev-theologian-12",
+      "text": "What theological understanding of evil is portrayed by the depiction of demonic locusts in Revelation 9?",
+      "options": [
+        "Evil is an independent force equal to God",
+        "Evil operates only within the boundaries God permits",
+        "Evil is purely symbolic and not a real force",
+        "Evil will ultimately triumph over good"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 9:1-11",
+      "explanation": "The depiction of demonic locusts in Revelation 9 portrays a nuanced theological understanding that evil operates only within the boundaries God permits. This passage reveals several important theological principles about evil. First, the locusts emerge only after 'a star fallen from heaven' is given the key to the bottomless pit (9:1), demonstrating that evil forces cannot act independently but require divine permission—similar to Satan needing God's permission to afflict Job. Second, these destructive beings operate under specific limitations: they can harm only those without God's seal (9:4), can torment but not kill (9:5), and can operate only for a specified time period ('five months,' 9:5). Third, they remain under sovereign control, having 'as king over them the angel of the bottomless pit' (9:11) who ultimately answers to divine authority. This portrayal challenges dualistic worldviews that see good and evil as equal opposing forces, while also taking the reality of evil seriously as more than mere symbol or abstraction. The passage affirms God's ultimate sovereignty without making God the author of evil, presenting a theological framework where evil exists as a real force but always subject to divine boundaries and ultimate defeat."
+    },
+    {
+      "id": "rev-theologian-13",
+      "text": "What theological concept regarding spiritual warfare is illustrated by Michael and his angels fighting against the dragon in Revelation 12?",
+      "options": [
+        "Angels are the primary agents in the defeat of Satan",
+        "Spiritual warfare is primarily fought in heavenly realms not on earth",
+        "Satan's defeat is accomplished through the blood of the Lamb and the testimony of believers",
+        "Spiritual warfare is a future event not a present reality"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 12:7-11",
+      "explanation": "Revelation 12:7-11 presents a multidimensional view of spiritual warfare through the narrative of Michael and his angels fighting against the dragon. While the passage begins with angelic combat, verse 11 reveals the surprising theological truth that Satan's defeat is accomplished 'by the blood of the Lamb and by the word of their testimony,' highlighting the paradoxical means of victory through Christ's sacrificial death and believers' faithful witness. This subverts expectations about spiritual warfare in several ways. First, it challenges militaristic views by showing that Satan's decisive defeat occurred not through superior force but through apparent weakness—Christ's sacrificial death. Second, it involves believers directly in spiritual conflict through their testimony and willingness to suffer ('they loved not their lives even unto death'). Third, it presents spiritual warfare as operating simultaneously on multiple levels—cosmic (angelic battles), historical (persecution of the church), and personal (individual testimony and faithfulness). This multifaceted understanding reveals spiritual warfare not as primarily about techniques, rituals, or binding demons, but about appropriating Christ's victory through faithful witness, even unto death, with the assurance that Satan is already a defeated foe whose time is short (12:12)."
+    },
+    {
+      "id": "rev-theologian-14",
+      "text": "What theological understanding of the relationship between church and state is suggested by the beast from the sea in Revelation 13?",
+      "options": [
+        "The state is always in opposition to the church",
+        "The church should always submit to the state",
+        "Political power can become idolatrous and demand allegiance that belongs only to God",
+        "The church should seek to control the state"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 13:1-10",
+      "explanation": "Revelation 13:1-10's depiction of the beast from the sea suggests a nuanced theological understanding that political power can become idolatrous and demand allegiance that belongs only to God. This beast, representing political authority (historically exemplified by Rome but extending beyond it), is portrayed as demanding worship (13:4,8) and blaspheming against God (13:6)—actions that reveal state power overstepping its legitimate boundaries and setting itself up as a rival to God. This passage avoids both extremes of always opposing the state (as the New Testament elsewhere affirms legitimate government authority in Romans 13) or uncritically submitting to it (as passages like Acts 5:29 establish limits to obedience when it conflicts with divine commands). Rather, it warns that political systems can become demonic when they demand ultimate allegiance, persecute believers, and require participation in idolatrous practices. First-century Christians faced this when required to participate in emperor worship, but the principle extends to any political system that absolutizes itself. This theological framework provides a basis for critical engagement with political authority—respecting its legitimate role while maintaining prophetic distance and refusing to grant it the absolute allegiance that belongs only to God."
+    },
+    {
+      "id": "rev-theologian-15",
+      "text": "What theological concept is illustrated by the number of the beast (666) in Revelation 13:18?",
+      "options": [
+        "The mathematical precision of divine judgment",
+        "The incompleteness and imperfection of evil (falling short of 777)",
+        "The identity of a specific historical figure",
+        "The symbolic representation of the Trinity of evil"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 13:18",
+      "explanation": "The number of the beast (666) in Revelation 13:18 illustrates the theological concept of the incompleteness and imperfection of evil, symbolically falling short of the perfection represented by seven. In biblical numerology, seven represents divine perfection and completeness (seen in the seven days of creation, seven spirits of God, etc.). The repetition of six (666) intensifies the symbolism of falling short—it is not merely imperfect once, but emphatically, repeatedly imperfect. This conveys that despite the beast's claims to divine authority and its mimicry of Christ (including a fatal wound that was healed), it remains fundamentally deficient and incapable of achieving the divine perfection it attempts to counterfeit. While many interpretations focus on calculating a specific historical figure through gematria (numerological systems where letters have numerical values), the primary theological meaning transcends any single identification. This number symbolically reveals the nature of all evil systems throughout history—they may appear impressive and make grand claims, but they ultimately fall short of what they promise and cannot achieve the perfection of God's kingdom. This provides theological encouragement that evil, despite its temporary power, is inherently limited and destined to fail."
+    },
+    {
+      "id": "rev-theologian-16",
+      "text": "What theological concept regarding God's justice is illustrated by the bowl judgments in Revelation 16?",
+      "options": [
+        "God's justice is arbitrary and capricious",
+        "God's justice is delayed but ultimately inescapable",
+        "God's justice is primarily restorative rather than punitive",
+        "God's justice is limited to certain nations"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 16:1-21",
+      "explanation": "The bowl judgments in Revelation 16 powerfully illustrate that God's justice is delayed but ultimately inescapable. This theological concept balances divine patience with the certainty of judgment. The bowls represent the culmination of God's judgments, coming after multiple opportunities for repentance throughout Revelation. Their designation as the 'bowls of the wrath of God' (16:1) indicates they contain the full measure of divine judgment that has accumulated over time. The severity and comprehensive nature of these judgments—affecting land, sea, fresh water, sun, throne of the beast, Euphrates, and air—demonstrates that no realm remains beyond the reach of God's justice. Throughout the sequence, there is explicit acknowledgment of the righteousness of God's judgments: 'Just are you...in these judgments' (16:5) and 'true and just are your judgments' (16:7). Significantly, even amid these severe judgments, the text notes that people 'did not repent' (16:9,11), revealing that judgment comes only after persistent rebellion. This portrayal challenges both the view that divine justice never comes (since judgment is delayed) and the notion that God judges capriciously or hastily. Instead, it presents justice as the inevitable consequence of rejected mercy, affirming that while God is patient and judgment may be delayed, it ultimately comes with perfect righteousness and comprehensive scope."
+    },
+    {
+      "id": "rev-theologian-17",
+      "text": "What theological understanding of false religion is represented by the great prostitute Babylon in Revelation 17?",
+      "options": [
+        "All non-Christian religions are equally false",
+        "False religion is primarily about sexual immorality",
+        "False religion entices with prosperity and luxury while aligning with corrupt political power",
+        "False religion is limited to ancient pagan practices"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 17:1-6",
+      "explanation": "The great prostitute Babylon in Revelation 17 represents a sophisticated theological understanding that false religion entices with prosperity and luxury while aligning with corrupt political power. This multilayered symbolism depicts false religion not merely as incorrect doctrine but as a seductive system that compromises with worldly power for material gain. The prostitute is portrayed as 'arrayed in purple and scarlet, and adorned with gold and jewels and pearls' (17:4), symbolizing luxury and prosperity that attract followers. She sits on 'many waters' (17:1), explained as 'peoples and multitudes and nations and languages' (17:15), indicating her global influence. Most significantly, she rides on the beast (17:3), representing political power, and the 'kings of the earth have committed sexual immorality' with her (17:2), symbolizing unholy alliances between religious and political systems. This presents false religion as fundamentally compromised by its entanglement with political power and economic prosperity. Historically, this applied to Rome's imperial cult, but the principle extends to any religious system that compromises its integrity for political favor or material gain. This warns believers against the subtle temptation to accommodate faith to gain cultural acceptance or material advantage, presenting spiritual compromise not as obvious idolatry but as an intoxicating wine (17:2) that gradually dulls spiritual discernment."
+    },
+    {
+      "id": "rev-theologian-18",
+      "text": "What theological concept regarding Christ's return is portrayed in the description of the rider on the white horse in Revelation 19?",
+      "options": [
+        "Christ's return will be as a military conqueror, not as a suffering servant",
+        "Christ's return will be peaceful and diplomatic",
+        "Christ's return will be secretive and hidden",
+        "Christ's return will be accompanied by opportunities for repentance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "theologian",
+      "reference": "Revelation 19:11-16",
+      "explanation": "Revelation 19:11-16 portrays the theological concept that Christ's return will be as a military conqueror, not as a suffering servant—representing a dramatic contrast to his first coming. In his first advent, Jesus came in humility, rejected violence (Matt 26:52-53), and submitted to crucifixion. In this vision of his return, he appears as a warrior king on a white horse, with eyes like 'flame of fire,' wearing 'many diadems,' clothed in a robe 'dipped in blood,' with armies of heaven following him, and a sharp sword proceeding from his mouth to 'strike down the nations.' This imagery draws on messianic prophecies of judgment (Isaiah 63:1-6) and royal psalms (Psalm 2), presenting Christ's return as the definitive intervention that establishes justice through judgment. This portrayal challenges both pacifistic interpretations that minimize Christ's role as judge and overly militaristic views that miss the symbolic nature of the warfare (the sword proceeds from his mouth, representing the power of his word, not literal weaponry). The theological tension between Christ as both suffering servant and conquering king represents the 'already but not yet' nature of God's kingdom—inaugurated through sacrificial love but consummated through decisive judgment. This vision assures persecuted believers that Christ's seeming absence and the apparent triumph of evil powers are temporary, as history culminates in his victorious return."
+    },
+    {
+      "id": "rev-theologian-19",
+      "text": "What theological concept regarding the afterlife is portrayed in the millennial reign in Revelation 20?",
+      "options": [
+        "All people will eventually be saved",
+        "There will be a period of Christ's reign on earth before the final judgment",
+        "Death is the end of all existence",
+        "There is only one general resurrection of all people"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "theologian",
+      "reference": "Revelation 20:1-6",
+      "explanation": "Revelation 20:1-6 portrays the theological concept that there will be a period of Christ's reign on earth before the final judgment, commonly called the millennium. This passage has generated significant theological debate throughout church history, leading to three major interpretive frameworks: premillennialism (Christ returns before a literal 1,000-year reign), postmillennialism (Christ returns after a figurative millennium of Christian influence), and amillennialism (the millennium represents the current church age symbolically). The text depicts Satan being bound for a thousand years, preventing him from deceiving the nations, while the souls of martyrs and faithful believers 'came to life and reigned with Christ for a thousand years' (20:4). This is called 'the first resurrection' (20:5-6), with the rest of the dead not coming to life until after the thousand years. This portrayal challenges both universalist views (that all will eventually be saved) and annihilationist views (that death ends all existence). It also presents a more complex eschatological timeline than a single general resurrection, suggesting at least two distinct resurrections separated by the millennial period. While interpretations vary widely, the theological significance remains: history is moving toward a time when Christ's reign will be manifested more fully, evil will be restrained, and faithful believers will participate in Christ's rule before the final judgment and the new creation."
+    },
+    {
+      "id": "rev-theologian-20",
+      "text": "What theological concept regarding creation is illustrated by the new heaven and new earth in Revelation 21?",
+      "options": [
+        "God will annihilate the current creation and start over",
+        "The material world is evil and will be replaced by a purely spiritual existence",
+        "God will transform and renew the existing creation rather than destroying it",
+        "Heaven and earth will remain separate domains"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "theologian",
+      "reference": "Revelation 21:1-5",
+      "explanation": "Revelation 21:1-5 illustrates the theological concept that God will transform and renew the existing creation rather than destroying it completely or replacing it with a purely spiritual realm. This renewal theology is captured in the declaration, 'Behold, I am making all things new' (21:5)—not 'making all new things.' The vision describes continuity within discontinuity: a 'new heaven and new earth,' suggesting both connection to and transformation of the present creation. This concept aligns with Romans 8:19-22, which depicts creation groaning for redemption rather than elimination. The descent of the New Jerusalem 'from heaven to earth' (21:2) further emphasizes that God's ultimate purpose is not to evacuate souls to a disembodied heaven but to unite heaven and earth—'the dwelling place of God is with man' (21:3). This portrayal challenges both annihilationist views that God will completely destroy the current cosmos and Gnostic-like perspectives that denigrate the material world as inherently evil. Instead, it presents a holistic redemption where God removes all corruption from creation ('the former things have passed away,' 21:4) while preserving and perfecting its essential goodness. This theology of cosmic renewal affirms the original goodness of creation (Genesis 1:31), the significance of embodied existence, and the ultimate defeat of sin's corrupting effects, resulting in the marriage of heaven and earth in a renewed creation where God dwells fully with his people."
+    }
+  ]
+}

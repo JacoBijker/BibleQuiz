@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-gospels-synoptic",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-syn-hard-061",
+      "text": "How does intercultural interpretation challenge Western textual criticism's dominance in resolving synoptic contradictions, particularly regarding the Parable of the Good Samaritan's cultural context?",
+      "options": [
+        "Non-Western scholarship reveals cultural assumptions in Western interpretation that obscure original meaning",
+        "Western textual criticism provides objective analysis uninfluenced by cultural perspective",
+        "Cultural interpretation is irrelevant to textual critical methodology",
+        "Intercultural approaches confirm Western scholarly conclusions about synoptic relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Luke 10:25-37; Matthew 22:34-40; Mark 12:28-34"
+    },
+    {
+      "id": "cont-syn-hard-062",
+      "text": "What challenges does postcolonial criticism raise regarding traditional textual authority when examining synoptic differences in the Centurion's Servant healing narrative?",
+      "options": [
+        "Postcolonial analysis reveals how imperial power dynamics influenced textual transmission and interpretation",
+        "Colonial perspectives have no bearing on ancient textual criticism methods",
+        "Postcolonial criticism supports traditional Western textual authority structures",
+        "Imperial contexts are irrelevant to synoptic gospel textual relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 8:5-13; Luke 7:1-10"
+    },
+    {
+      "id": "cont-syn-hard-063",
+      "text": "How does ecological hermeneutics challenge anthropocentric textual interpretation when analyzing synoptic differences in the Feeding of the 5000 accounts?",
+      "options": [
+        "Ecological reading reveals environmental consciousness in textual variations that traditional criticism misses",
+        "Environmental perspectives are anachronistic when applied to ancient textual criticism",
+        "Anthropocentric interpretation provides complete understanding of synoptic relationships",
+        "Ecological concerns are irrelevant to textual critical methodology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 14:13-21; Mark 6:30-44; Luke 9:10-17"
+    },
+    {
+      "id": "cont-syn-hard-064",
+      "text": "What insights does psychological criticism offer regarding ancient textual consciousness in the synoptic accounts of Peter's Denial?",
+      "options": [
+        "Psychological analysis reveals different understandings of memory and trauma affecting textual transmission",
+        "Ancient psychological awareness was identical to modern understanding",
+        "Psychological factors have no bearing on textual critical analysis",
+        "Ancient consciousness studies confirm traditional textual relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 26:69-75; Mark 14:66-72; Luke 22:54-62"
+    },
+    {
+      "id": "cont-syn-hard-065",
+      "text": "How does sociological analysis challenge individual textual authorship assumptions when examining synoptic differences in the Cleansing of the Temple accounts?",
+      "options": [
+        "Sociological study reveals community composition and social dynamics behind textual variations",
+        "Individual authorship explains all synoptic textual relationships adequately",
+        "Social factors are irrelevant to understanding textual transmission",
+        "Community involvement in textual production is historically impossible"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 21:12-17; Mark 11:15-19; Luke 19:45-48"
+    },
+    {
+      "id": "cont-syn-hard-066",
+      "text": "What challenges does economic criticism raise regarding textual production historical context in synoptic differences about the Rich Young Man?",
+      "options": [
+        "Economic analysis reveals class interests and material conditions affecting textual development and preservation",
+        "Economic factors had no influence on ancient textual production or content",
+        "Textual criticism operates independently of economic historical context",
+        "Material conditions confirm traditional understanding of synoptic relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 19:16-30; Mark 10:17-31; Luke 18:18-30"
+    },
+    {
+      "id": "cont-syn-hard-067",
+      "text": "How does political criticism expose textual authority power structures in the synoptic accounts of Jesus' Triumphal Entry?",
+      "options": [
+        "Political analysis reveals how imperial and religious power influenced textual authority and interpretation",
+        "Political considerations are anachronistic when applied to ancient textual criticism",
+        "Textual authority developed independently of political power structures",
+        "Ancient political contexts support traditional textual critical conclusions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 21:1-11; Mark 11:1-11; Luke 19:28-44"
+    },
+    {
+      "id": "cont-syn-hard-068",
+      "text": "What does ideological criticism reveal about textual meaning objectivity when analyzing synoptic differences in the Parable of the Talents/Minas?",
+      "options": [
+        "Ideological analysis shows how social and theological biases shaped textual interpretation and transmission",
+        "Textual meaning can be determined objectively without ideological influence",
+        "Ancient texts were produced without ideological considerations",
+        "Ideological factors confirm traditional textual critical methodology"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 25:14-30; Luke 19:11-27"
+    },
+    {
+      "id": "cont-syn-hard-069",
+      "text": "How does deconstructive analysis challenge textual stability assumptions when examining synoptic contradictions in the Resurrection accounts?",
+      "options": [
+        "Deconstruction reveals inherent instability and multiple meanings that resist unified interpretation",
+        "Textual stability is confirmed by deconstructive analytical methods",
+        "Deconstructive approaches support traditional textual critical conclusions",
+        "Textual meaning remains fixed despite deconstructive analysis"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 28:1-20; Mark 16:1-8; Luke 24:1-53"
+    },
+    {
+      "id": "cont-syn-hard-070",
+      "text": "What tension exists between canonical criticism and textual critical fragmentation in understanding synoptic unity versus diversity?",
+      "options": [
+        "Canonical criticism emphasizes theological unity while textual criticism highlights source diversity and contradictions",
+        "Canonical and textual criticism reach identical conclusions about synoptic relationships",
+        "Textual critical fragmentation supports canonical theological unity",
+        "Both approaches deny the existence of synoptic contradictions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew, Mark, and Luke as canonical collection"
+    }
+  ]
+}

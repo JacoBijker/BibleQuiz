@@ -1,0 +1,266 @@
+{
+  "bookId": "obadiah",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "obadiah-hard-1",
+      "text": "What specific phrase does Obadiah use to introduce his prophecy?",
+      "options": [
+        "\"The word of the LORD came to me\"",
+        "\"Thus says the Lord GOD concerning Edom\"",
+        "\"Hear the word of the LORD\"",
+        "\"In the year of King Uzziah's death\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:1"
+    },
+    {
+      "id": "obadiah-hard-2",
+      "text": "What does Obadiah say has been heard from the LORD?",
+      "options": [
+        "A report of judgment",
+        "A call to repentance",
+        "A promise of blessing",
+        "A warning of invasion"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:1"
+    },
+    {
+      "id": "obadiah-hard-3",
+      "text": "What does Obadiah say has been sent among the nations?",
+      "options": [
+        "A prophet",
+        "A king",
+        "An envoy or messenger",
+        "A plague"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:1"
+    },
+    {
+      "id": "obadiah-hard-4",
+      "text": "What exact wording does Obadiah use to describe God's action toward Edom?",
+      "options": [
+        "\"I will destroy you utterly\"",
+        "\"I will bring you down\"",
+        "\"I have made you small among the nations\"",
+        "\"I will scatter you among the nations\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:2"
+    },
+    {
+      "id": "obadiah-hard-5",
+      "text": "What exact phrase does Obadiah use to describe how Edom is regarded?",
+      "options": [
+        "\"You are greatly despised\"",
+        "\"You are utterly despised\"",
+        "\"You are completely rejected\"",
+        "\"You are thoroughly hated\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:2"
+    },
+    {
+      "id": "obadiah-hard-6",
+      "text": "What specific phrase does Edom use about itself according to Obadiah 1:3?",
+      "options": [
+        "\"Who can conquer us?\"",
+        "\"We are invincible\"",
+        "\"Who will bring me down to the ground?\"",
+        "\"None can stand against us\""
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:3"
+    },
+    {
+      "id": "obadiah-hard-7",
+      "text": "What exact comparison does God make about bringing Edom down?",
+      "options": [
+        "\"Like a lion from its den\"",
+        "\"Like a bird from its nest\"",
+        "\"Like an eagle from the sky\"",
+        "\"Though you soar aloft like the eagle, though your nest is set among the stars\""
+      ],
+      "correctAnswerIndex": 3,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:4"
+    },
+    {
+      "id": "obadiah-hard-8",
+      "text": "What specific question does Obadiah ask about grape gatherers?",
+      "options": [
+        "\"Would they not leave some gleanings?\"",
+        "\"Would they not take everything?\"",
+        "\"Would they not leave you destitute?\"",
+        "\"Would they not harvest in secret?\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:5"
+    },
+    {
+      "id": "obadiah-hard-9",
+      "text": "What phrase does Obadiah use to describe what will happen to Esau's treasures?",
+      "options": [
+        "\"They will be plundered\"",
+        "\"How Esau has been pillaged, his treasures sought out!\"",
+        "\"They will be stolen\"",
+        "\"They will be destroyed\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:6"
+    },
+    {
+      "id": "obadiah-hard-10",
+      "text": "What does Obadiah say about the understanding in Edom?",
+      "options": [
+        "\"There is no understanding in him\"",
+        "\"His understanding has been darkened\"",
+        "\"His wisdom has been corrupted\"",
+        "\"His knowledge has been taken away\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:7"
+    },
+    {
+      "id": "obadiah-hard-11",
+      "text": "What specific location does Obadiah mention where wise men will be destroyed?",
+      "options": [
+        "From Edom",
+        "From Teman",
+        "From Seir",
+        "From Bozrah"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:8-9"
+    },
+    {
+      "id": "obadiah-hard-12",
+      "text": "What specific word does Obadiah use to describe what will cover Edom?",
+      "options": [
+        "Destruction",
+        "Judgment",
+        "Shame",
+        "Terror"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:10"
+    },
+    {
+      "id": "obadiah-hard-13",
+      "text": "What specific action does Obadiah accuse Edom of doing when Jerusalem was invaded?",
+      "options": [
+        "They attacked Jerusalem",
+        "They stood aloof",
+        "They entered the city gate",
+        "They burned the temple"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:11"
+    },
+    {
+      "id": "obadiah-hard-14",
+      "text": "What specific warning does Obadiah give about looking on the day of a brother?",
+      "options": [
+        "\"Do not look on the day of your brother in the day of his misfortune\"",
+        "\"Do not gloat over your brother's day in the day of his disaster\"",
+        "\"Do not rejoice over the people of Judah in the day of their destruction\"",
+        "\"Do not boast in the day of distress\""
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:12"
+    },
+    {
+      "id": "obadiah-hard-15",
+      "text": "What specific action does Obadiah warn against at the crossroads?",
+      "options": [
+        "Do not loot their wealth",
+        "Do not cut off their fugitives",
+        "Do not block their escape",
+        "Do not ambush their survivors"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:14"
+    },
+    {
+      "id": "obadiah-hard-16",
+      "text": "What specific place does Obadiah say will have escapees or survivors?",
+      "options": [
+        "Jerusalem",
+        "Samaria",
+        "Mount Zion",
+        "The wilderness"
+      ],
+      "correctAnswerIndex": 2,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:17"
+    },
+    {
+      "id": "obadiah-hard-17",
+      "text": "What specific geographical areas will possess the mountains of Esau according to Obadiah?",
+      "options": [
+        "The people of the South (Negev)",
+        "The people of Jerusalem",
+        "The house of Joseph",
+        "The exiles from Halah"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:19"
+    },
+    {
+      "id": "obadiah-hard-18",
+      "text": "What specific area will the Shephelah (lowland) possess according to Obadiah?",
+      "options": [
+        "The mountains of Esau",
+        "The land of the Philistines",
+        "The fields of Ephraim",
+        "The fields of Samaria"
+      ],
+      "correctAnswerIndex": 1,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:19"
+    },
+    {
+      "id": "obadiah-hard-19",
+      "text": "What specific area does Obadiah say the exiles of Jerusalem who are in Sepharad will possess?",
+      "options": [
+        "The cities of the Negev",
+        "The mountains of Esau",
+        "The land of Canaan",
+        "The fields of Ephraim"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:20"
+    },
+    {
+      "id": "obadiah-hard-20",
+      "text": "What is the final phrase of Obadiah's prophecy?",
+      "options": [
+        "\"And the kingdom shall be the LORD's\"",
+        "\"Thus says the LORD\"",
+        "\"And saviours shall go up to Mount Zion\"",
+        "\"The house of Jacob shall possess their own possessions\""
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Obadiah 1:21"
+    }
+  ]
+}

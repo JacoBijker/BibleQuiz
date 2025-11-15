@@ -1,0 +1,146 @@
+{
+  "bookId": "contradictions-gospels-synoptic", 
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-gospels-synoptic-031",
+      "text": "How do ancient editorial practices differ from modern textual criticism standards when analyzing the synoptic gospels' harmonization tendencies versus original textual diversity?",
+      "options": [
+        "Ancient scribes actively harmonized parallel passages to reduce apparent contradictions, while modern critics seek to identify original variant readings",
+        "Ancient editors maintained strict textual fidelity, while modern critics introduce harmonizing interpretations through translation choices",
+        "Both ancient and modern editors follow identical principles of textual preservation and interpretive consistency",
+        "Ancient editors focused on theological unity, while modern critics prioritize historical fragmentation over literary coherence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 9:9; Mark 2:14; Luke 5:27-28",
+      "explanation": "Textual evidence shows ancient scribes frequently harmonized synoptic parallels (like changing 'Levi' to 'Matthew' in some manuscripts), while modern textual criticism attempts to recover original readings that preserve textual diversity."
+    },
+    {
+      "id": "cont-gospels-synoptic-032",
+      "text": "What challenges do ancient memory techniques versus textual accuracy preservation present when evaluating synoptic gospel transmission reliability?",
+      "options": [
+        "Ancient memorization prioritized thematic accuracy over verbatim precision, creating controlled variation in synoptic parallels",
+        "Ancient memory systems ensured perfect textual preservation, making synoptic differences result from later scribal errors",
+        "Memory techniques had no impact on gospel transmission, as all variants result from translation differences",
+        "Ancient oral tradition was completely unreliable, requiring exclusive dependence on written manuscript evidence"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 5:3-12; Luke 6:20-26",
+      "explanation": "Ancient rhetorical education emphasized thematic memorization with controlled variation, explaining how the Beatitudes maintain core content while varying in specific wording and order across Matthew and Luke."
+    },
+    {
+      "id": "cont-gospels-synoptic-033",
+      "text": "How do oral performance traditions versus written textual stability affect our understanding of synoptic gospel compositional relationships?",
+      "options": [
+        "Oral performance allowed for deliberate variation within stable narrative frameworks, explaining synoptic similarities with intentional differences",
+        "Oral tradition necessarily corrupted written sources, making textual stability impossible in ancient Mediterranean contexts",
+        "Performance culture had no influence on gospel composition, which followed purely literary documentary models",
+        "Oral and written traditions operated in complete isolation, preventing any cross-influence in gospel development"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 14:13-21; Mark 6:30-44; Luke 9:10-17",
+      "explanation": "Oral performance culture allowed controlled variation within fixed narrative structures, explaining how the feeding of the 5000 maintains consistent core elements while varying in specific details across the synoptics."
+    },
+    {
+      "id": "cont-gospels-synoptic-034",
+      "text": "What implications do ancient audience expectations versus textual informational content have for synoptic gospel apparent contradictions?",
+      "options": [
+        "Ancient audiences expected thematic consistency rather than modern historical precision, viewing complementary rather than contradictory accounts",
+        "Ancient readers demanded exact factual accuracy, making any synoptic variation evidence of textual corruption",
+        "Audience expectations were identical to modern standards, requiring explanation of all synoptic discrepancies as errors",
+        "Ancient audiences were indifferent to textual content, making accuracy irrelevant to gospel composition"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 8:5-13; Luke 7:1-10",
+      "explanation": "Ancient biographical convention allowed for thematic presentation over precise historical detail, explaining how the centurion's faith healing can emphasize different aspects (direct approach vs. delegation) for different theological purposes."
+    },
+    {
+      "id": "cont-gospels-synoptic-035",
+      "text": "How do theological interpretation history versus textual criticism methodology create different approaches to resolving synoptic gospel harmonization problems?",
+      "options": [
+        "Theological interpretation seeks doctrinal unity through harmonization, while textual criticism preserves original diversity for historical analysis",
+        "Both approaches use identical methodologies and reach the same conclusions about synoptic relationships",
+        "Theological interpretation ignores textual evidence, while textual criticism dismisses all theological considerations",
+        "Historical methodology requires rejecting all theological perspectives when analyzing synoptic gospel sources"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 27:44; Mark 15:32; Luke 23:39-43",
+      "explanation": "Traditional harmonization explains the thief's conversion between the accounts, while textual criticism notes Luke's distinctive portrayal of one repentant criminal versus the synoptic tradition of both mocking Jesus."
+    },
+    {
+      "id": "cont-gospels-synoptic-036",
+      "text": "What challenges do ancient manuscript production versus textual transmission accuracy present for understanding synoptic gospel source relationships?",
+      "options": [
+        "Ancient copying methods introduced systematic variation patterns that must be distinguished from original authorial differences",
+        "Ancient manuscript production achieved perfect accuracy, making all synoptic differences authorial rather than scribal",
+        "Manuscript transmission was completely unreliable, making source reconstruction impossible through textual analysis",
+        "Production methods had no impact on textual accuracy, allowing direct access to original gospel compositions"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22",
+      "explanation": "Paleographic analysis reveals systematic copying patterns (like harmonization tendencies) that must be separated from original compositional choices when analyzing baptism account variations across the synoptics."
+    },
+    {
+      "id": "cont-gospels-synoptic-037",
+      "text": "How do paleographic analysis versus textual dating methodology affect reconstruction of synoptic gospel compositional chronology?",
+      "options": [
+        "Paleographic dating of manuscript fragments provides terminus ante quem evidence that constrains theories about synoptic source relationships",
+        "Paleographic analysis is irrelevant to textual dating, which depends entirely on internal literary evidence",
+        "Manuscript dating consistently confirms traditional chronological assumptions about synoptic gospel composition",
+        "Paleographic evidence contradicts all theories about synoptic relationships, requiring complete methodological revision"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 24:1-35; Mark 13:1-31; Luke 21:5-33",
+      "explanation": "Early papyrus fragments (like P45) provide dating constraints that affect theories about synoptic source relationships, particularly regarding the eschatological discourse's compositional development."
+    },
+    {
+      "id": "cont-gospels-synoptic-038",
+      "text": "What implications do codicological studies versus textual critical apparatus have for understanding synoptic gospel manuscript relationships?",
+      "options": [
+        "Codicological analysis reveals manuscript production contexts that illuminate how synoptic texts were copied and compared in ancient scriptoriums",
+        "Codicological studies are irrelevant to textual criticism, which focuses exclusively on variant readings",
+        "Manuscript production contexts had no influence on textual transmission or synoptic relationship understanding",
+        "Codicological evidence consistently supports single-source theories over multiple-source synoptic hypotheses"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 26:6-13; Mark 14:3-9; Luke 7:36-50",
+      "explanation": "Codicological study of how synoptic parallels appear in early codices illuminates ancient editorial practices, like whether the anointing accounts were seen as same or different events by early scribes."
+    },
+    {
+      "id": "cont-gospels-synoptic-039",
+      "text": "How do ancient book culture versus textual preservation priorities affect our understanding of synoptic gospel compositional purposes?",
+      "options": [
+        "Ancient book production emphasized community needs over individual authorship, explaining why synoptic gospels adapt shared material for different audiences",
+        "Ancient book culture prioritized exact reproduction, making synoptic differences evidence of textual corruption",
+        "Book production methods were identical to modern standards, requiring explanation of synoptic variation as authorial choice",
+        "Ancient textual culture was purely oral, making written gospel relationships impossible to reconstruct"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 28:1-10; Mark 16:1-8; Luke 24:1-12",
+      "explanation": "Ancient community-oriented book production explains how resurrection accounts could emphasize different aspects (women's witness, apostolic response, christological significance) for distinct pastoral purposes."
+    },
+    {
+      "id": "cont-gospels-synoptic-040",
+      "text": "What challenges do scriptural authority concepts versus textual criticism implications present for synoptic gospel harmonization debates?",
+      "options": [
+        "Traditional scriptural authority emphasizes theological unity requiring harmonization, while textual criticism preserves diversity for historical understanding",
+        "Scriptural authority and textual criticism always reach identical conclusions about synoptic gospel relationships",
+        "Textual criticism undermines all concepts of scriptural authority by identifying variant readings",
+        "Scriptural authority requires rejecting all textual critical methodology when studying synoptic gospel sources"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Matthew 1:1-17; Luke 3:23-38",
+      "explanation": "Traditional harmonization attempts to reconcile genealogical differences through complex family relationships, while textual criticism studies these as distinct theological presentations serving different christological purposes."
+    }
+  ]
+}

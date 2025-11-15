@@ -1,0 +1,136 @@
+{
+  "bookId": "contradictions-prophecy",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "cont-prophecy-hard-041",
+      "text": "How do ancient memorial prophetic contexts challenge biblical prophetic remembrance vision claims regarding perpetual memorial institutions?",
+      "options": [
+        "Archaeological evidence shows temporary nature of ancient memorials contradicts biblical eternal remembrance promises",
+        "Ancient memorial practices were identical to biblical prophetic vision requirements",
+        "Memorial contexts are irrelevant to prophetic interpretation methodology",
+        "Biblical memorial prophecies refer only to spiritual rather than physical remembrance"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Exodus 3:15; Joshua 4:7; 1 Samuel 15:12; Isaiah 55:13"
+    },
+    {
+      "id": "cont-prophecy-hard-042",
+      "text": "What contradiction exists between archaeological ritual prophetic contexts and biblical prophetic spiritual vision regarding ceremonial transformation?",
+      "options": [
+        "Archaeological evidence shows ritual continuity contradicts prophetic claims of ceremonial abolition and spiritual transformation",
+        "Ancient rituals perfectly align with biblical spiritual transformation prophecies",
+        "Ritual archaeological data cannot inform prophetic interpretation methodology",
+        "Biblical prophetic visions only address future rather than contemporary ceremonial practices"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Jeremiah 31:31-34; Ezekiel 36:25-27; Hebrews 8:8-13; Malachi 3:3-4"
+    },
+    {
+      "id": "cont-prophecy-hard-043",
+      "text": "How do historical festival prophetic contexts contradict biblical prophetic celebration vision claims about transformed worship patterns?",
+      "options": [
+        "Historical evidence shows festival continuity contradicts prophetic predictions of worship transformation and new celebration forms",
+        "Ancient festival patterns exactly match biblical prophetic celebration descriptions",
+        "Historical festival data is irrelevant to prophetic fulfillment analysis",
+        "Biblical festival prophecies only concern eschatological rather than historical periods"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Zechariah 14:16-19; Isaiah 66:23; Hosea 2:11; Joel 1:13-16"
+    },
+    {
+      "id": "cont-prophecy-hard-044",
+      "text": "What contradiction exists between ancient burial prophetic contexts and biblical prophetic resurrection vision regarding death and afterlife transformation?",
+      "options": [
+        "Archaeological burial evidence shows death finality contradicts prophetic resurrection claims and afterlife transformation visions",
+        "Ancient burial practices perfectly support biblical resurrection prophecy fulfillment",
+        "Burial archaeological data cannot challenge prophetic resurrection claims",
+        "Biblical resurrection prophecies transcend all historical burial context limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 37:1-14; Daniel 12:2-3; Isaiah 26:19; Job 19:25-27"
+    },
+    {
+      "id": "cont-prophecy-hard-045",
+      "text": "How do archaeological marriage prophetic contexts challenge biblical prophetic covenant vision claims about relationship transformation?",
+      "options": [
+        "Archaeological evidence shows marriage pattern continuity contradicts prophetic claims of covenant relationship transformation",
+        "Ancient marriage customs exactly fulfill biblical covenant prophecy requirements",
+        "Marriage archaeological data is irrelevant to covenant prophetic interpretation",
+        "Biblical covenant prophecies only address spiritual rather than social relationships"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Hosea 2:14-20; Jeremiah 31:32; Ezekiel 16:60-63; Isaiah 54:5-8"
+    },
+    {
+      "id": "cont-prophecy-hard-046",
+      "text": "What contradiction exists between historical birth prophetic contexts and biblical prophetic generation vision regarding demographic transformation?",
+      "options": [
+        "Historical demographic data shows birth pattern continuity contradicts prophetic claims of generational transformation and population changes",
+        "Ancient birth patterns perfectly align with biblical generation prophecy fulfillment",
+        "Historical birth data cannot inform prophetic generation interpretation",
+        "Biblical generation prophecies only concern spiritual rather than physical demographics"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Genesis 17:6; Isaiah 54:1-3; Jeremiah 31:8; Ezekiel 36:37-38"
+    },
+    {
+      "id": "cont-prophecy-hard-047",
+      "text": "How do ancient maturation prophetic contexts contradict biblical prophetic growth vision claims about developmental transformation?",
+      "options": [
+        "Archaeological evidence shows maturation pattern continuity contradicts prophetic claims of developmental transformation and growth acceleration",
+        "Ancient maturation processes exactly match biblical prophetic growth descriptions",
+        "Maturation archaeological data cannot challenge prophetic growth claims",
+        "Biblical growth prophecies transcend all natural developmental limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 11:6-9; Zechariah 8:5; Jeremiah 1:11-12; Ezekiel 17:22-24"
+    },
+    {
+      "id": "cont-prophecy-hard-048",
+      "text": "What contradiction exists between archaeological dietary prophetic contexts and biblical prophetic abundance vision regarding consumption transformation?",
+      "options": [
+        "Archaeological evidence shows dietary limitation continuity contradicts prophetic claims of abundance transformation and consumption changes",
+        "Ancient dietary patterns perfectly support biblical abundance prophecy fulfillment",
+        "Dietary archaeological data is irrelevant to abundance prophetic interpretation",
+        "Biblical abundance prophecies only address spiritual rather than physical nourishment"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 25:6-8; Joel 2:24-26; Amos 9:13-14; Ezekiel 34:29"
+    },
+    {
+      "id": "cont-prophecy-hard-049",
+      "text": "How do historical clothing prophetic contexts challenge biblical prophetic righteousness vision claims about moral transformation symbolism?",
+      "options": [
+        "Historical evidence shows clothing symbolism continuity contradicts prophetic claims of righteousness transformation and moral symbol changes",
+        "Ancient clothing practices exactly fulfill biblical righteousness prophecy requirements",
+        "Clothing historical data cannot inform righteousness prophetic interpretation",
+        "Biblical righteousness prophecies only concern internal rather than external transformation"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Isaiah 61:3; Zechariah 3:3-5; Revelation 7:9; Malachi 3:2-3"
+    },
+    {
+      "id": "cont-prophecy-hard-050",
+      "text": "What contradiction exists between ancient housing prophetic contexts and biblical prophetic dwelling vision regarding habitation transformation?",
+      "options": [
+        "Archaeological evidence shows housing pattern continuity contradicts prophetic claims of dwelling transformation and habitation revolution",
+        "Ancient housing structures perfectly align with biblical dwelling prophecy descriptions",
+        "Housing archaeological data cannot challenge prophetic dwelling claims",
+        "Biblical dwelling prophecies transcend all physical habitation limitations"
+      ],
+      "correctAnswerIndex": 0,
+      "difficulty": "hard",
+      "reference": "Ezekiel 28:26; Isaiah 65:21-22; Jeremiah 31:4; Amos 9:11-12"
+    }
+  ]
+}
