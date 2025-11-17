@@ -121,11 +121,11 @@
     },
     {
       "id": "proverbs-medium-10",
-      "text": "What animal is used to describe a lazy person turning on their bed?",
+      "text": "What does Proverbs compare to a lazy person turning on their bed?",
       "options": [
         "A dog",
         "An ox",
-        "A door",
+        "A door on its hinges",
         "A lion"
       ],
       "correctAnswerIndex": 2,
